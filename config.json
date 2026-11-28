@@ -96,5 +96,8 @@
     "early_price_eur": 89,
     "status": "waitlist"
   },
-  "mailerlite_form": "https://assets.mailerlite.com/jsonp/2831633/forms/205410758000903491/subscribe"
+  "kit_forms": {
+    "newsletter": "10256265",
+    "academy": "10256274"
+  }
 }

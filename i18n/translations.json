@@ -3054,6 +3054,21 @@
       "de": "Danke! Sie stehen auf der Liste.",
       "sq": "Faleminderit! Jeni në listë.",
       "sr": "Hvala! Na listi ste."
+    },
+    "Almost done! Check your inbox and click the link to confirm your subscription.": {
+      "de": "Fast geschafft! Prüfen Sie Ihr Postfach und klicken Sie auf den Link, um Ihr Abonnement zu bestätigen.",
+      "sq": "Pothuajse gati! Kontrolloni emailin dhe klikoni lidhjen për të konfirmuar abonimin.",
+      "sr": "Skoro gotovo! Proverite sanduče i kliknite na link da potvrdite pretplatu."
+    },
+    "Thank you! Please check your inbox and click the link to confirm; we will email you before the course opens.": {
+      "de": "Danke! Bitte prüfen Sie Ihr Postfach und klicken Sie auf den Bestätigungslink; wir schreiben Ihnen, bevor der Kurs startet.",
+      "sq": "Faleminderit! Kontrolloni emailin dhe klikoni lidhjen për ta konfirmuar; do t'ju shkruajmë para se të hapet kursi.",
+      "sr": "Hvala! Proverite sanduče i kliknite na link za potvrdu; javićemo vam se pre početka kursa."
+    },
+    "Newsletter and waitlist sign-ups are stored by the email service Kit (ConvertKit LLC), which sends the confirmation email and the briefings; other forms are delivered to our inbox by the form service FormSubmit. We never sell or share your details for marketing. To unsubscribe, or to have your data corrected or deleted, use the unsubscribe link in any email or contact us; we act within 30 days.": {
+      "de": "Newsletter- und Wartelisten-Anmeldungen werden beim E-Mail-Dienst Kit (ConvertKit LLC) gespeichert, der die Bestätigungs-E-Mail und die Briefings versendet; andere Formulare werden über den Formulardienst FormSubmit in unser Postfach zugestellt. Wir verkaufen oder teilen Ihre Daten niemals für Werbung. Zum Abmelden oder um Ihre Daten berichtigen oder löschen zu lassen, nutzen Sie den Abmeldelink in jeder E-Mail oder kontaktieren Sie uns; wir handeln innerhalb von 30 Tagen.",
+      "sq": "Regjistrimet në buletin dhe në listën e pritjes ruhen te shërbimi i emailit Kit (ConvertKit LLC), i cili dërgon emailin e konfirmimit dhe buletinet; formularët e tjerë dërgohen në kutinë tonë postare nga shërbimi FormSubmit. Nuk i shesim dhe nuk i ndajmë kurrë të dhënat tuaja për marketing. Për t'u çregjistruar, ose për t'i korrigjuar apo fshirë të dhënat, përdorni lidhjen e çregjistrimit në çdo email ose na kontaktoni; veprojmë brenda 30 ditëve.",
+      "sr": "Prijave za bilten i listu čekanja čuvaju se kod email servisa Kit (ConvertKit LLC), koji šalje email za potvrdu i biltene; ostali obrasci se dostavljaju u naše sanduče preko servisa FormSubmit. Nikada ne prodajemo niti delimo vaše podatke za marketing. Za odjavu ili ispravku ili brisanje podataka koristite link za odjavu u bilo kom emailu ili nas kontaktirajte; postupamo u roku od 30 dana."
     }
   },
   "js": {
