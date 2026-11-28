@@ -89,5 +89,11 @@
   "editors": [
     "UrimBex"
   ],
-  "staff_byline": "Analyst Ledger research desk"
+  "staff_byline": "Analyst Ledger research desk",
+  "forms_endpoint": "https://formsubmit.co/ajax/urimbexheti+analystledger@gmail.com",
+  "academy": {
+    "price_eur": 149,
+    "early_price_eur": 89,
+    "status": "waitlist"
+  }
 }

@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Academy: options trading, the careful way") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("A practical options course built on ten years of backtests: covered calls, cash-secured puts, volatility and risk management. In Albanian and English. Join the waitlist for the early price.") }}{% endblock %}
+{% block body %}
+{% set A = CFG.academy %}
+<section class="ac-hero">
+  <span class="pin-tag">{{ _("Analyst Ledger Academy") }}</span>
+  <h1>{{ _("Options trading, the careful way") }}</h1>
+  <p>{{ _("Learn to earn income from options without gambling: how covered calls and cash-secured puts really work, what ten years of data say about them, and the risk rules that keep a small account alive. Taught in Albanian and English, built on the backtests published on this site.") }}</p>
+  <div class="ac-cta"><a class="btn" href="#waitlist">{{ _("Join the waitlist") }}</a><span class="muted">{{ _("Early price €{e} instead of €{p} for waitlist members", e=A.early_price_eur, p=A.price_eur) }}</span></div>
+</section>
+
+<div class="grid3 ac-why">
+  <div class="card"><h3>{{ _("Built on data, not hype") }}</h3><p>{{ _("Every strategy is shown with its real ten-year backtest: returns, worst fall and the weeks it failed.") }}</p></div>
+  <div class="card"><h3>{{ _("In your language") }}</h3><p>{{ _("Lessons in Albanian and English, with German and Serbian subtitles planned. Few serious trading courses exist in the region's languages.") }}</p></div>
+  <div class="card"><h3>{{ _("Risk first") }}</h3><p>{{ _("Position sizing, events to avoid and when to take profits — the rules professionals use, taught before any strategy.") }}</p></div>
+</div>
+
+<h2>{{ _("What you will learn") }}</h2>
+<ol class="ac-mods">
+  <li><b>{{ _("How options work") }}</b><span>{{ _("Calls, puts, strike, expiry and premium — with real examples, not formulas.") }}</span></li>
+  <li><b>{{ _("Volatility and the sigma range") }}</b><span>{{ _("What the market prices in, and how often stocks really move beyond it (our SPY and QQQ backtest).") }}</span></li>
+  <li><b>{{ _("Covered calls") }}</b><span>{{ _("Earning income on shares you own: choosing the strike and expiry, and the 50% take-profit rule.") }}</span></li>
+  <li><b>{{ _("Cash-secured puts") }}</b><span>{{ _("Getting paid while you wait to buy a stock at a lower price.") }}</span></li>
+  <li><b>{{ _("Risk management") }}</b><span>{{ _("Position size, earnings and Fed weeks, what to do when a trade goes wrong.") }}</span></li>
+  <li><b>{{ _("What ten years of backtests say") }}</b><span>{{ _("Which rules helped and which did not, compared with simply holding the S&P 500.") }}</span></li>
+  <li><b>{{ _("Step by step at the broker") }}</b><span>{{ _("Opening the account, paper trading first, placing and closing an options order.") }}</span></li>
+  <li><b>{{ _("Your trading journal") }}</b><span>{{ _("Recording every trade and reviewing the numbers monthly, with our free journal.") }}</span></li>
+</ol>
+
+<div class="grid2">
+  <section class="card"><h2>{{ _("What is included") }}</h2>
+  <ul class="ac-list"><li>{{ _("8 short video lessons with worksheets") }}</li><li>{{ _("Excel trading journal and options calculator") }}</li><li>{{ _("A quiz after each lesson") }}</li><li>{{ _("A monthly live Q&A session") }}</li><li>{{ _("Lifetime access and updates") }}</li></ul></section>
+  <section class="card"><h2>{{ _("Who it is for") }}</h2>
+  <ul class="ac-list"><li>{{ _("Beginners who own or plan to buy shares") }}</li><li>{{ _("Investors who want income, not lottery tickets") }}</li><li>{{ _("Anyone who wants to understand options before risking money") }}</li></ul>
+  <p class="small muted">{{ _("Not for: people looking for signals or quick riches. We teach how to think, not what to buy.") }}</p></section>
+</div>
+
+<section class="card ac-form" id="waitlist">
+  <h2>{{ _("Join the waitlist") }}</h2>
+  <p>{{ _("We open the course once enough people have joined. Waitlist members get the early price of €{e} (regular €{p}) and can shape the content. No payment now.", e=A.early_price_eur, p=A.price_eur) }}</p>
+  <form class="js-form" data-subject="Academy waitlist" data-ok="{{ _('Thank you! You are on the waitlist; we will email you before the course opens.') }}" data-err="{{ _('Sorry, that did not work. Please try again in a minute.') }}">
+    <input type="hidden" name="list" value="academy-waitlist"><input type="hidden" name="site_language" value="{{ lang }}">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="ac-fields">
+      <label>{{ _("Name") }}<input name="name" required autocomplete="name"></label>
+      <label>{{ _("Email") }}<input type="email" name="email" required autocomplete="email"></label>
+      <label>{{ _("Preferred language") }}<select name="course_language"><option>Shqip</option><option>English</option><option>Deutsch</option><option>Srpski</option></select></label>
+      <label>{{ _("Your experience") }}<select name="experience"><option value="new">{{ _("New to investing") }}</option><option value="stocks">{{ _("I own stocks or ETFs") }}</option><option value="options">{{ _("I have traded options") }}</option></select></label>
+      <label>{{ _("Format you prefer") }}<select name="format"><option value="self-paced">{{ _("Self-paced videos") }}</option><option value="live">{{ _("Live online group (4 weeks)") }}</option><option value="both">{{ _("Both") }}</option></select></label>
+    </div>
+    <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> <span>{{ _("I agree to be contacted about the course and accept the {p}.", p='<a href="privacy.html">' ~ _("privacy policy") ~ '</a>')|safe }}</span></label>
+    <label class="su-consent"><input type="checkbox" name="newsletter" value="yes"> <span>{{ _("Also send me the free weekly analyst briefing.") }}</span></label>
+    <button type="submit">{{ _("Join the waitlist") }}</button>
+    <p class="su-msg" role="status"></p>
+  </form>
+</section>
+
+<section class="card ac-form" id="workshops">
+  <h2>{{ _("For companies, banks and universities") }}</h2>
+  <p>{{ _("Financial-literacy and investing workshops for staff or students, in Albanian, English or Serbian: how markets work, saving and pensions, risk, and the basics of stocks and options. Half-day or full-day, on site in Kosovo or online.") }}</p>
+  <form class="js-form" data-subject="Academy workshop enquiry" data-ok="{{ _('Thank you! We will reply by email within two working days.') }}" data-err="{{ _('Sorry, that did not work. Please try again in a minute.') }}">
+    <input type="hidden" name="list" value="workshop-enquiry"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="ac-fields">
+      <label>{{ _("Name") }}<input name="name" required></label>
+      <label>{{ _("Organisation") }}<input name="organisation" required></label>
+      <label>{{ _("Email") }}<input type="email" name="email" required></label>
+      <label>{{ _("Group size") }}<input name="group_size" inputmode="numeric"></label>
+    </div>
+    <label>{{ _("What would you like covered?") }}<textarea name="message" rows="3"></textarea></label>
+    <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> <span>{{ _("I agree to be contacted about this enquiry and accept the {p}.", p='<a href="privacy.html">' ~ _("privacy policy") ~ '</a>')|safe }}</span></label>
+    <button type="submit">{{ _("Send enquiry") }}</button>
+    <p class="su-msg" role="status"></p>
+  </form>
+</section>
+<p class="note">{{ _("Education only. The Academy does not give personal investment advice or trade signals, and does not manage money. Options involve risk, and you can lose money.") }}</p>
+{% endblock %}

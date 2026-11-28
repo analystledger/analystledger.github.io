@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="{{ aroot }}assets/style.css">
 <script>window.ROOT = "{{ root }}"; window.AROOT = "{{ aroot }}"; window.LANG = "{{ lang }}"; window.TR = {{ js_t|safe }}; window.T = function (s) { return window.TR[s] || s; };</script>
 </head>
-<body>
+<body data-forms="{{ CFG.forms_endpoint }}">
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{{ root }}index.html"><img src="{{ aroot }}assets/logo.svg" alt="" width="28" height="28"> {{ CFG.site_name }}</a>
@@ -35,6 +35,7 @@
       </details>
       <a href="{{ root }}news.html">{{ _("News") }}</a>
       <a href="{{ root }}learn.html">{{ _("Learn & tools") }}</a>
+      <a href="{{ root }}academy.html">{{ _("Academy") }}</a>
       <a href="{{ root }}strategies.html">{{ _("AI strategies") }}</a>
       <a href="{{ root }}start.html">{{ _("Open account") }}</a>
       <a href="{{ root }}about.html">{{ _("About") }}</a>
@@ -58,6 +59,7 @@
 </div>{% endif %}
 {% if lang != "en" %}{% block langnote %}{% endblock %}{% endif %}
 {% block body %}{% endblock %}
+{% if page_path not in ("academy.html", "privacy.html", "terms.html") %}{% include "_signup.html" %}{% endif %}
 </main>
 <footer class="wrap foot">
   <p><strong>{{ _("Disclaimer:") }}</strong> {{ _(CFG.disclaimer) }}</p>
