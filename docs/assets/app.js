@@ -71,3 +71,21 @@
   var bar = document.querySelector(".rtabs"), on = bar && bar.querySelector("a.on");
   if (on && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2;
 })();
+(function () {  // newsletter, waitlist and enquiry forms (sent by FormSubmit to the site owner's inbox)
+  var url = document.body.getAttribute("data-forms");
+  document.querySelectorAll("form.js-form").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var msg = f.querySelector(".su-msg"), btn = f.querySelector("button[type=submit]");
+      if (f._honey && f._honey.value) return;
+      var data = {}; new FormData(f).forEach(function (v, k) { if (k !== "_honey") data[k] = v; });
+      data._subject = f.dataset.subject; data._template = "table"; data._captcha = "false"; data.page = location.pathname;
+      btn.disabled = true; msg.className = "su-msg";
+      fetch(url, {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
+        .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== "true") throw j; }); })
+        .then(function () { msg.textContent = f.dataset.ok; msg.className = "su-msg ok"; f.reset(); })
+        .catch(function () { msg.textContent = f.dataset.err; msg.className = "su-msg err"; })
+        .then(function () { btn.disabled = false; });
+    });
+  });
+})();

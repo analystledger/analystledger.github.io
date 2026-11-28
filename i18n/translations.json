@@ -2669,6 +2669,391 @@
       "de": "Spanne",
       "sq": "diapazoni",
       "sr": "raspon"
+    },
+    "8 short video lessons with worksheets": {
+      "de": "8 kurze Videolektionen mit Arbeitsblättern",
+      "sq": "8 mësime të shkurtra video me fletë pune",
+      "sr": "8 kratkih video lekcija sa radnim listovima"
+    },
+    "A monthly live Q&A session": {
+      "de": "Monatliche Live-Fragestunde",
+      "sq": "Një seancë live pyetjesh e përgjigjesh çdo muaj",
+      "sr": "Mesečna sesija pitanja i odgovora uživo"
+    },
+    "A practical options course built on ten years of backtests: covered calls, cash-secured puts, volatility and risk management. In Albanian and English. Join the waitlist for the early price.": {
+      "de": "Ein praxisnaher Optionskurs auf Basis von zehn Jahren Backtests: Covered Calls, Cash-Secured Puts, Volatilität und Risikomanagement. Auf Albanisch und Englisch. Jetzt auf die Warteliste für den Frühbucherpreis.",
+      "sq": "Një kurs praktik për opsionet, i ndërtuar mbi dhjetë vjet testime historike: covered calls, put të mbuluar me para, volatiliteti dhe menaxhimi i rrezikut. Në shqip dhe anglisht. Regjistrohuni në listën e pritjes për çmimin e hershëm.",
+      "sr": "Praktičan kurs o opcijama zasnovan na deset godina istorijskih testova: covered calls, put pokriven gotovinom, volatilnost i upravljanje rizikom. Na albanskom i engleskom. Prijavite se na listu čekanja za raniju cenu."
+    },
+    "A quiz after each lesson": {
+      "de": "Ein Quiz nach jeder Lektion",
+      "sq": "Një kuiz pas çdo mësimi",
+      "sr": "Kviz posle svake lekcije"
+    },
+    "Academy": {
+      "de": "Akademie",
+      "sq": "Akademia",
+      "sr": "Akademija"
+    },
+    "Academy: options trading, the careful way": {
+      "de": "Akademie: Optionshandel mit Bedacht",
+      "sq": "Akademia: tregtimi i opsioneve me kujdes",
+      "sr": "Akademija: trgovanje opcijama, oprezno"
+    },
+    "Also send me the free weekly analyst briefing.": {
+      "de": "Schicken Sie mir auch das kostenlose wöchentliche Analysten-Briefing.",
+      "sq": "Më dërgoni edhe përmbledhjen javore falas të analistëve.",
+      "sr": "Šaljite mi i besplatni nedeljni pregled analitičara."
+    },
+    "Analyst Ledger Academy": {
+      "de": "Analyst Ledger Akademie",
+      "sq": "Akademia Analyst Ledger",
+      "sr": "Analyst Ledger Akademija"
+    },
+    "Anyone who wants to understand options before risking money": {
+      "de": "Alle, die Optionen verstehen wollen, bevor sie Geld riskieren",
+      "sq": "Kushdo që do t'i kuptojë opsionet para se të rrezikojë para",
+      "sr": "Svako ko želi da razume opcije pre nego što rizikuje novac"
+    },
+    "Beginners who own or plan to buy shares": {
+      "de": "Einsteiger, die Aktien besitzen oder kaufen wollen",
+      "sq": "Fillestarët që kanë ose planifikojnë të blejnë aksione",
+      "sr": "Početnici koji poseduju ili planiraju da kupe akcije"
+    },
+    "Both": {
+      "de": "Beides",
+      "sq": "Të dyja",
+      "sr": "Oba"
+    },
+    "Built on data, not hype": {
+      "de": "Auf Daten gebaut, nicht auf Hype",
+      "sq": "Mbi të dhëna, jo mbi zhurmë",
+      "sr": "Zasnovano na podacima, ne na pompi"
+    },
+    "Calls, puts, strike, expiry and premium — with real examples, not formulas.": {
+      "de": "Calls, Puts, Basispreis, Verfall und Prämie — mit echten Beispielen statt Formeln.",
+      "sq": "Call, put, strike, skadimi dhe prima — me shembuj realë, jo formula.",
+      "sr": "Call, put, strike, istek i premija — sa stvarnim primerima, ne formulama."
+    },
+    "Cash-secured puts": {
+      "de": "Cash-Secured Puts",
+      "sq": "Put të mbuluar me para",
+      "sr": "Put pokriven gotovinom"
+    },
+    "Covered calls": {
+      "de": "Covered Calls",
+      "sq": "Covered calls",
+      "sr": "Covered calls"
+    },
+    "Early price €{e} instead of €{p} for waitlist members": {
+      "de": "Frühbucherpreis €{e} statt €{p} für Mitglieder der Warteliste",
+      "sq": "Çmimi i hershëm €{e} në vend të €{p} për anëtarët e listës së pritjes",
+      "sr": "Rana cena €{e} umesto €{p} za članove liste čekanja"
+    },
+    "Earning income on shares you own: choosing the strike and expiry, and the 50% take-profit rule.": {
+      "de": "Einkommen mit Aktien, die Sie besitzen: Basispreis und Laufzeit wählen und die 50-%-Gewinnmitnahmeregel.",
+      "sq": "Të ardhura nga aksionet që keni: zgjedhja e strike-it dhe skadimit, dhe rregulli i marrjes së fitimit në 50%.",
+      "sr": "Prihod od akcija koje posedujete: izbor strike-a i isteka i pravilo uzimanja dobiti na 50%."
+    },
+    "Education only. The Academy does not give personal investment advice or trade signals, and does not manage money. Options involve risk, and you can lose money.": {
+      "de": "Nur Bildung. Die Akademie gibt keine persönliche Anlageberatung oder Handelssignale und verwaltet kein Geld. Optionen sind riskant, Sie können Geld verlieren.",
+      "sq": "Vetëm edukim. Akademia nuk jep këshilla personale investimi apo sinjale tregtimi dhe nuk menaxhon para. Opsionet kanë rrezik dhe mund të humbni para.",
+      "sr": "Samo edukacija. Akademija ne daje lične investicione savete niti signale za trgovanje i ne upravlja novcem. Opcije nose rizik i možete izgubiti novac."
+    },
+    "Email": {
+      "de": "E-Mail",
+      "sq": "Email",
+      "sr": "Email"
+    },
+    "Every Saturday: the week's most important upgrades and downgrades, which analysts were right, what the big banks expect, and one options idea explained. No spam; unsubscribe anytime.": {
+      "de": "Jeden Samstag: die wichtigsten Hoch- und Herabstufungen der Woche, welche Analysten recht hatten, was die Großbanken erwarten, und eine Optionsidee erklärt. Kein Spam; jederzeit abbestellbar.",
+      "sq": "Çdo të shtunë: ngritjet dhe uljet më të rëndësishme të javës, cilët analistë patën të drejtë, çfarë presin bankat e mëdha dhe një ide opsionesh e shpjeguar. Pa spam; çregjistrohuni kur të doni.",
+      "sr": "Svake subote: najvažnija podizanja i snižavanja ocena u nedelji, koji analitičari su bili u pravu, šta očekuju velike banke i jedna objašnjena ideja sa opcijama. Bez spama; odjava u svakom trenutku."
+    },
+    "Every strategy is shown with its real ten-year backtest: returns, worst fall and the weeks it failed.": {
+      "de": "Jede Strategie wird mit ihrem echten Zehn-Jahres-Backtest gezeigt: Rendite, größter Rückgang und die Wochen, in denen sie versagte.",
+      "sq": "Çdo strategji tregohet me testimin e saj real dhjetëvjeçar: kthimi, rënia më e madhe dhe javët kur dështoi.",
+      "sr": "Svaka strategija je prikazana sa stvarnim desetogodišnjim testom: prinos, najveći pad i nedelje kada nije uspela."
+    },
+    "Excel trading journal and options calculator": {
+      "de": "Excel-Handelstagebuch und Optionsrechner",
+      "sq": "Ditar tregtimi në Excel dhe kalkulator opsionesh",
+      "sr": "Excel dnevnik trgovanja i kalkulator opcija"
+    },
+    "Financial-literacy and investing workshops for staff or students, in Albanian, English or Serbian: how markets work, saving and pensions, risk, and the basics of stocks and options. Half-day or full-day, on site in Kosovo or online.": {
+      "de": "Workshops zu Finanzbildung und Investieren für Mitarbeitende oder Studierende, auf Albanisch, Englisch oder Serbisch: wie Märkte funktionieren, Sparen und Rente, Risiko und die Grundlagen von Aktien und Optionen. Halb- oder ganztägig, vor Ort im Kosovo oder online.",
+      "sq": "Punëtori për edukim financiar dhe investime për stafin ose studentët, në shqip, anglisht ose serbisht: si funksionojnë tregjet, kursimet dhe pensionet, rreziku dhe bazat e aksioneve dhe opsioneve. Gjysmë dite ose ditë e plotë, në Kosovë ose online.",
+      "sr": "Radionice finansijske pismenosti i investiranja za zaposlene ili studente, na albanskom, engleskom ili srpskom: kako tržišta rade, štednja i penzije, rizik i osnove akcija i opcija. Pola dana ili ceo dan, na licu mesta na Kosovu ili onlajn."
+    },
+    "For companies, banks and universities": {
+      "de": "Für Unternehmen, Banken und Universitäten",
+      "sq": "Për kompani, banka dhe universitete",
+      "sr": "Za kompanije, banke i univerzitete"
+    },
+    "Format you prefer": {
+      "de": "Bevorzugtes Format",
+      "sq": "Formati që preferoni",
+      "sr": "Format koji vam odgovara"
+    },
+    "Forms are delivered to our inbox by the form service FormSubmit; if we later move the newsletter to an email service, your subscription moves with it for the same purpose. We never sell or share your details for marketing. To unsubscribe, or to have your data corrected or deleted, use the unsubscribe link in any email or contact us; we act within 30 days.": {
+      "de": "Formulare werden über den Formulardienst FormSubmit in unser Postfach zugestellt; wenn wir den Newsletter später zu einem E-Mail-Dienst verlegen, zieht Ihr Abonnement für denselben Zweck mit. Wir verkaufen oder teilen Ihre Daten niemals für Werbung. Zum Abmelden oder um Ihre Daten berichtigen oder löschen zu lassen, nutzen Sie den Abmeldelink in jeder E-Mail oder kontaktieren Sie uns; wir handeln innerhalb von 30 Tagen.",
+      "sq": "Formularët dërgohen në kutinë tonë postare nga shërbimi FormSubmit; nëse më vonë e kalojmë buletinin në një shërbim emaili, abonimi juaj kalon atje për të njëjtin qëllim. Nuk i shesim dhe nuk i ndajmë kurrë të dhënat tuaja për marketing. Për t'u çregjistruar, ose për t'i korrigjuar apo fshirë të dhënat, përdorni lidhjen e çregjistrimit në çdo email ose na kontaktoni; veprojmë brenda 30 ditëve.",
+      "sr": "Obrasci se dostavljaju u naše sanduče preko servisa FormSubmit; ako kasnije premestimo bilten na email servis, vaša pretplata prelazi tamo za istu svrhu. Nikada ne prodajemo niti delimo vaše podatke za marketing. Za odjavu ili ispravku ili brisanje podataka koristite link za odjavu u bilo kom emailu ili nas kontaktirajte; postupamo u roku od 30 dana."
+    },
+    "Getting paid while you wait to buy a stock at a lower price.": {
+      "de": "Bezahlt werden, während Sie darauf warten, eine Aktie günstiger zu kaufen.",
+      "sq": "Të paguheni ndërsa prisni të blini një aksion me çmim më të ulët.",
+      "sr": "Biti plaćen dok čekate da kupite akciju po nižoj ceni."
+    },
+    "Group size": {
+      "de": "Gruppengröße",
+      "sq": "Madhësia e grupit",
+      "sr": "Veličina grupe"
+    },
+    "How options work": {
+      "de": "Wie Optionen funktionieren",
+      "sq": "Si funksionojnë opsionet",
+      "sr": "Kako opcije funkcionišu"
+    },
+    "I agree to be contacted about the course and accept the {p}.": {
+      "de": "Ich bin einverstanden, zum Kurs kontaktiert zu werden, und akzeptiere die {p}.",
+      "sq": "Pajtohem të kontaktohem për kursin dhe pranoj {p}.",
+      "sr": "Saglasan sam da me kontaktirate u vezi sa kursom i prihvatam {p}."
+    },
+    "I agree to be contacted about this enquiry and accept the {p}.": {
+      "de": "Ich bin einverstanden, zu dieser Anfrage kontaktiert zu werden, und akzeptiere die {p}.",
+      "sq": "Pajtohem të kontaktohem për këtë kërkesë dhe pranoj {p}.",
+      "sr": "Saglasan sam da me kontaktirate u vezi sa ovim upitom i prihvatam {p}."
+    },
+    "I agree to receive the weekly email and accept the {p}.": {
+      "de": "Ich möchte die wöchentliche E-Mail erhalten und akzeptiere die {p}.",
+      "sq": "Pajtohem të marr emailin javor dhe pranoj {p}.",
+      "sr": "Saglasan sam da primam nedeljni email i prihvatam {p}."
+    },
+    "I own stocks or ETFs": {
+      "de": "Ich besitze Aktien oder ETFs",
+      "sq": "Kam aksione ose ETF",
+      "sr": "Posedujem akcije ili ETF-ove"
+    },
+    "If you subscribe to the weekly briefing, join the Academy waitlist or send a workshop enquiry, we receive what you enter (such as your name, email address, language and answers) together with the page you used. We use it only for the purpose you chose: sending the briefing, telling you about the course, or replying to your enquiry. Our legal basis is your consent, which you can withdraw at any time.": {
+      "de": "Wenn Sie das wöchentliche Briefing abonnieren, sich auf die Warteliste der Akademie setzen oder eine Workshop-Anfrage senden, erhalten wir Ihre Eingaben (z. B. Name, E-Mail-Adresse, Sprache und Antworten) sowie die genutzte Seite. Wir verwenden sie nur für den gewählten Zweck: Versand des Briefings, Informationen zum Kurs oder Antwort auf Ihre Anfrage. Rechtsgrundlage ist Ihre Einwilligung, die Sie jederzeit widerrufen können.",
+      "sq": "Nëse abonoheni në përmbledhjen javore, regjistroheni në listën e pritjes së Akademisë ose dërgoni një kërkesë për punëtori, ne marrim atë që shkruani (si emri, adresa e emailit, gjuha dhe përgjigjet) bashkë me faqen që përdorët. I përdorim vetëm për qëllimin që zgjodhët: dërgimin e përmbledhjes, informimin për kursin ose përgjigjen ndaj kërkesës. Baza ligjore është pëlqimi juaj, të cilin mund ta tërhiqni në çdo kohë.",
+      "sr": "Ako se pretplatite na nedeljni pregled, prijavite na listu čekanja Akademije ili pošaljete upit za radionicu, primamo ono što unesete (ime, email adresu, jezik i odgovore) zajedno sa stranicom koju ste koristili. Koristimo ih samo za svrhu koju ste izabrali: slanje pregleda, obaveštenja o kursu ili odgovor na upit. Pravni osnov je vaša saglasnost, koju možete povući u bilo kom trenutku."
+    },
+    "In your language": {
+      "de": "In Ihrer Sprache",
+      "sq": "Në gjuhën tuaj",
+      "sr": "Na vašem jeziku"
+    },
+    "Investors who want income, not lottery tickets": {
+      "de": "Anleger, die Einkommen wollen, keine Lotterielose",
+      "sq": "Investitorë që duan të ardhura, jo bileta lotarie",
+      "sr": "Investitori koji žele prihod, a ne loto listiće"
+    },
+    "Join the waitlist": {
+      "de": "Auf die Warteliste",
+      "sq": "Regjistrohu në listën e pritjes",
+      "sr": "Prijavi se na listu čekanja"
+    },
+    "Last updated: 28 November 2026": {
+      "de": "Zuletzt aktualisiert: 28. November 2026",
+      "sq": "Përditësuar së fundmi: 28 nëntor 2026",
+      "sr": "Poslednje ažuriranje: 28. novembar 2026"
+    },
+    "Learn to earn income from options without gambling: how covered calls and cash-secured puts really work, what ten years of data say about them, and the risk rules that keep a small account alive. Taught in Albanian and English, built on the backtests published on this site.": {
+      "de": "Lernen Sie, mit Optionen Einkommen zu erzielen, ohne zu zocken: wie Covered Calls und Cash-Secured Puts wirklich funktionieren, was zehn Jahre Daten darüber sagen und die Risikoregeln, die ein kleines Konto am Leben halten. Unterrichtet auf Albanisch und Englisch, auf Basis der Backtests auf dieser Website.",
+      "sq": "Mësoni të fitoni të ardhura nga opsionet pa lojëra fati: si funksionojnë vërtet covered calls dhe put-et e mbuluara me para, çfarë thonë dhjetë vjet të dhëna për to dhe rregullat e rrezikut që e mbajnë gjallë një llogari të vogël. Mësohet në shqip dhe anglisht, mbi testimet e publikuara në këtë faqe.",
+      "sr": "Naučite da ostvarujete prihod od opcija bez kockanja: kako covered calls i put pokriven gotovinom zaista funkcionišu, šta kaže deset godina podataka i pravila rizika koja održavaju mali račun. Predaje se na albanskom i engleskom, na osnovu testova objavljenih na ovom sajtu."
+    },
+    "Lessons in Albanian and English, with German and Serbian subtitles planned. Few serious trading courses exist in the region's languages.": {
+      "de": "Lektionen auf Albanisch und Englisch, deutsche und serbische Untertitel sind geplant. In den Sprachen der Region gibt es kaum seriöse Tradingkurse.",
+      "sq": "Mësime në shqip dhe anglisht, me titra në gjermanisht dhe serbisht në plan. Ka shumë pak kurse serioze tregtimi në gjuhët e rajonit.",
+      "sr": "Lekcije na albanskom i engleskom, sa planiranim titlovima na nemačkom i srpskom. Na jezicima regiona postoji malo ozbiljnih kurseva trgovanja."
+    },
+    "Lifetime access and updates": {
+      "de": "Lebenslanger Zugang und Updates",
+      "sq": "Qasje dhe përditësime përjetë",
+      "sr": "Doživotni pristup i ažuriranja"
+    },
+    "Live online group (4 weeks)": {
+      "de": "Live-Onlinegruppe (4 Wochen)",
+      "sq": "Grup live online (4 javë)",
+      "sr": "Onlajn grupa uživo (4 nedelje)"
+    },
+    "Name": {
+      "de": "Name",
+      "sq": "Emri",
+      "sr": "Ime"
+    },
+    "Newsletter, Academy waitlist and enquiries": {
+      "de": "Newsletter, Warteliste der Akademie und Anfragen",
+      "sq": "Buletini, lista e pritjes së Akademisë dhe kërkesat",
+      "sr": "Bilten, lista čekanja Akademije i upiti"
+    },
+    "Not for: people looking for signals or quick riches. We teach how to think, not what to buy.": {
+      "de": "Nicht für: Leute, die Signale oder schnellen Reichtum suchen. Wir lehren, wie man denkt, nicht was man kauft.",
+      "sq": "Jo për: ata që kërkojnë sinjale ose pasurim të shpejtë. Mësojmë si të mendoni, jo çfarë të blini.",
+      "sr": "Nije za: one koji traže signale ili brzo bogaćenje. Učimo kako da razmišljate, a ne šta da kupite."
+    },
+    "Opening the account, paper trading first, placing and closing an options order.": {
+      "de": "Konto eröffnen, zuerst Papierhandel, dann eine Optionsorder platzieren und schließen.",
+      "sq": "Hapja e llogarisë, fillimisht tregtim simulues, vendosja dhe mbyllja e një urdhri opsionesh.",
+      "sr": "Otvaranje računa, prvo simulirano trgovanje, postavljanje i zatvaranje naloga za opcije."
+    },
+    "Options trading, the careful way": {
+      "de": "Optionshandel mit Bedacht",
+      "sq": "Tregtimi i opsioneve me kujdes",
+      "sr": "Trgovanje opcijama, oprezno"
+    },
+    "Organisation": {
+      "de": "Organisation",
+      "sq": "Organizata",
+      "sr": "Organizacija"
+    },
+    "Position size, earnings and Fed weeks, what to do when a trade goes wrong.": {
+      "de": "Positionsgröße, Wochen mit Quartalszahlen und Fed-Terminen, was tun, wenn ein Trade schiefgeht.",
+      "sq": "Madhësia e pozicionit, javët e rezultateve dhe të Fed-it, çfarë të bëni kur një tregtim shkon keq.",
+      "sr": "Veličina pozicije, nedelje rezultata i Fed-a, šta raditi kada trgovina krene loše."
+    },
+    "Position sizing, events to avoid and when to take profits — the rules professionals use, taught before any strategy.": {
+      "de": "Positionsgröße, zu meidende Ereignisse und wann Gewinne mitzunehmen sind — die Regeln der Profis, gelehrt vor jeder Strategie.",
+      "sq": "Madhësia e pozicionit, ngjarjet që duhen shmangur dhe kur të merren fitimet — rregullat e profesionistëve, të mësuara para çdo strategjie.",
+      "sr": "Veličina pozicije, događaji koje treba izbegavati i kada uzeti dobit — pravila profesionalaca, naučena pre bilo koje strategije."
+    },
+    "Preferred language": {
+      "de": "Bevorzugte Sprache",
+      "sq": "Gjuha e preferuar",
+      "sr": "Željeni jezik"
+    },
+    "Recording every trade and reviewing the numbers monthly, with our free journal.": {
+      "de": "Jeden Trade festhalten und die Zahlen monatlich prüfen, mit unserem kostenlosen Tagebuch.",
+      "sq": "Regjistrimi i çdo tregtimi dhe shqyrtimi mujor i numrave, me ditarin tonë falas.",
+      "sr": "Beleženje svake trgovine i mesečni pregled brojeva, uz naš besplatni dnevnik."
+    },
+    "Risk first": {
+      "de": "Risiko zuerst",
+      "sq": "Rreziku në radhë të parë",
+      "sr": "Rizik na prvom mestu"
+    },
+    "Risk management": {
+      "de": "Risikomanagement",
+      "sq": "Menaxhimi i rrezikut",
+      "sr": "Upravljanje rizikom"
+    },
+    "Self-paced videos": {
+      "de": "Videos im eigenen Tempo",
+      "sq": "Video me ritmin tuaj",
+      "sr": "Video svojim tempom"
+    },
+    "Send enquiry": {
+      "de": "Anfrage senden",
+      "sq": "Dërgo kërkesën",
+      "sr": "Pošalji upit"
+    },
+    "Sorry, that did not work. Please try again in a minute.": {
+      "de": "Das hat leider nicht geklappt. Bitte versuchen Sie es in einer Minute erneut.",
+      "sq": "Na vjen keq, nuk funksionoi. Ju lutem provoni përsëri pas një minute.",
+      "sr": "Nažalost, nije uspelo. Pokušajte ponovo za minut."
+    },
+    "Step by step at the broker": {
+      "de": "Schritt für Schritt beim Broker",
+      "sq": "Hap pas hapi te brokeri",
+      "sr": "Korak po korak kod brokera"
+    },
+    "Subscribe": {
+      "de": "Abonnieren",
+      "sq": "Abonohu",
+      "sr": "Pretplati se"
+    },
+    "Thank you! We will reply by email within two working days.": {
+      "de": "Danke! Wir antworten innerhalb von zwei Werktagen per E-Mail.",
+      "sq": "Faleminderit! Do t'ju përgjigjemi me email brenda dy ditëve të punës.",
+      "sr": "Hvala! Odgovorićemo emailom u roku od dva radna dana."
+    },
+    "Thank you! You are on the waitlist; we will email you before the course opens.": {
+      "de": "Danke! Sie stehen auf der Warteliste; wir schreiben Ihnen, bevor der Kurs startet.",
+      "sq": "Faleminderit! Jeni në listën e pritjes; do t'ju shkruajmë para se të hapet kursi.",
+      "sr": "Hvala! Na listi čekanja ste; pisaćemo vam pre otvaranja kursa."
+    },
+    "The weekly analyst briefing — free": {
+      "de": "Das wöchentliche Analysten-Briefing — kostenlos",
+      "sq": "Përmbledhja javore e analistëve — falas",
+      "sr": "Nedeljni pregled analitičara — besplatno"
+    },
+    "Volatility and the sigma range": {
+      "de": "Volatilität und die Sigma-Spanne",
+      "sq": "Volatiliteti dhe diapazoni sigma",
+      "sr": "Volatilnost i sigma opseg"
+    },
+    "We open the course once enough people have joined. Waitlist members get the early price of €{e} (regular €{p}) and can shape the content. No payment now.": {
+      "de": "Wir öffnen den Kurs, sobald sich genug Interessenten angemeldet haben. Mitglieder der Warteliste erhalten den Frühbucherpreis von €{e} (regulär €{p}) und können die Inhalte mitgestalten. Jetzt keine Zahlung.",
+      "sq": "E hapim kursin sapo të regjistrohen mjaftueshëm njerëz. Anëtarët e listës së pritjes marrin çmimin e hershëm prej €{e} (zakonisht €{p}) dhe mund ta formësojnë përmbajtjen. Asnjë pagesë tani.",
+      "sr": "Kurs otvaramo kada se prijavi dovoljno ljudi. Članovi liste čekanja dobijaju ranu cenu od €{e} (redovno €{p}) i mogu da utiču na sadržaj. Bez plaćanja sada."
+    },
+    "What is included": {
+      "de": "Was enthalten ist",
+      "sq": "Çfarë përfshihet",
+      "sr": "Šta je uključeno"
+    },
+    "What ten years of backtests say": {
+      "de": "Was zehn Jahre Backtests zeigen",
+      "sq": "Çfarë thonë dhjetë vjet testime historike",
+      "sr": "Šta pokazuje deset godina testova"
+    },
+    "What the market prices in, and how often stocks really move beyond it (our SPY and QQQ backtest).": {
+      "de": "Was der Markt einpreist und wie oft Aktien wirklich darüber hinaus schwanken (unser SPY- und QQQ-Backtest).",
+      "sq": "Çfarë ka parashikuar tregu në çmim dhe sa shpesh aksionet lëvizin vërtet përtej tij (testimi ynë për SPY dhe QQQ).",
+      "sr": "Šta je tržište uračunalo u cenu i koliko često se akcije zaista pomere van toga (naš test za SPY i QQQ)."
+    },
+    "What would you like covered?": {
+      "de": "Welche Themen wünschen Sie sich?",
+      "sq": "Çfarë dëshironi të trajtohet?",
+      "sr": "Šta biste želeli da obradimo?"
+    },
+    "What you will learn": {
+      "de": "Was Sie lernen",
+      "sq": "Çfarë do të mësoni",
+      "sr": "Šta ćete naučiti"
+    },
+    "Which rules helped and which did not, compared with simply holding the S&P 500.": {
+      "de": "Welche Regeln halfen und welche nicht, verglichen mit dem einfachen Halten des S&P 500.",
+      "sq": "Cilat rregulla ndihmuan dhe cilat jo, krahasuar me mbajtjen e thjeshtë të S&P 500.",
+      "sr": "Koja pravila su pomogla, a koja nisu, u poređenju sa običnim držanjem S&P 500."
+    },
+    "Who it is for": {
+      "de": "Für wen",
+      "sq": "Për kë është",
+      "sr": "Za koga je"
+    },
+    "Your email": {
+      "de": "Ihre E-Mail",
+      "sq": "Emaili juaj",
+      "sr": "Vaš email"
+    },
+    "Your experience": {
+      "de": "Ihre Erfahrung",
+      "sq": "Përvoja juaj",
+      "sr": "Vaše iskustvo"
+    },
+    "Your trading journal": {
+      "de": "Ihr Handelstagebuch",
+      "sq": "Ditari juaj i tregtimit",
+      "sr": "Vaš dnevnik trgovanja"
+    },
+    "privacy policy": {
+      "de": "Datenschutzerklärung",
+      "sq": "politikën e privatësisë",
+      "sr": "politiku privatnosti"
+    },
+    "{v0} is a static website. We do not run accounts, logins, advertising trackers or analytics cookies. We collect personal data only when you choose to send it through one of our forms.": {
+      "de": "{v0} ist eine statische Website. Wir betreiben keine Konten, Logins, Werbetracker oder Analyse-Cookies. Personenbezogene Daten erheben wir nur, wenn Sie sie freiwillig über eines unserer Formulare senden.",
+      "sq": "{v0} është një faqe statike. Nuk kemi llogari, hyrje, gjurmues reklamash apo cookies analitike. Mbledhim të dhëna personale vetëm kur zgjidhni t'i dërgoni përmes një prej formularëve tanë.",
+      "sr": "{v0} je statički sajt. Nemamo naloge, prijave, reklamne trekere ni analitičke kolačiće. Lične podatke prikupljamo samo kada ih sami pošaljete preko nekog od naših obrazaca."
+    },
+    "Thanks! You are on the list.": {
+      "de": "Danke! Sie stehen auf der Liste.",
+      "sq": "Faleminderit! Jeni në listë.",
+      "sr": "Hvala! Na listi ste."
     }
   },
   "js": {

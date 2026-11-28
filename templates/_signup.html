@@ -1,0 +1,13 @@
+<section class="card signup" id="newsletter">
+  <div class="su-text">
+    <h2>{{ _("The weekly analyst briefing — free") }}</h2>
+    <p>{{ _("Every Saturday: the week's most important upgrades and downgrades, which analysts were right, what the big banks expect, and one options idea explained. No spam; unsubscribe anytime.") }}</p>
+  </div>
+  <form class="su-form js-form" data-subject="Analyst Ledger newsletter sign-up" data-ok="{{ _('Thanks! You are on the list.') }}" data-err="{{ _('Sorry, that did not work. Please try again in a minute.') }}">
+    <input type="hidden" name="list" value="newsletter"><input type="hidden" name="language" value="{{ lang }}">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="su-row"><input type="email" name="email" required placeholder="{{ _('Your email') }}" aria-label="{{ _('Your email') }}"><button type="submit">{{ _("Subscribe") }}</button></div>
+    <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> <span>{{ _("I agree to receive the weekly email and accept the {p}.", p='<a href="' ~ root ~ 'privacy.html">' ~ _("privacy policy") ~ '</a>')|safe }}</span></label>
+    <p class="su-msg" role="status"></p>
+  </form>
+</section>
