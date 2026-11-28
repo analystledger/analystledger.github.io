@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="{{ aroot }}assets/style.css">
 <script>window.ROOT = "{{ root }}"; window.AROOT = "{{ aroot }}"; window.LANG = "{{ lang }}"; window.TR = {{ js_t|safe }}; window.T = function (s) { return window.TR[s] || s; };</script>
 </head>
-<body data-forms="{{ CFG.forms_endpoint }}" data-ml="{{ CFG.mailerlite_form }}">
+<body data-forms="{{ CFG.forms_endpoint }}" data-kit-news="{{ CFG.kit_forms.newsletter }}" data-kit-academy="{{ CFG.kit_forms.academy }}">
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{{ root }}index.html"><img src="{{ aroot }}assets/logo.svg" alt="" width="28" height="28"> {{ CFG.site_name }}</a>

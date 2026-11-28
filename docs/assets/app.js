@@ -81,19 +81,23 @@
       var data = {}; new FormData(f).forEach(function (v, k) { if (k !== "_honey") data[k] = v; });
       data._subject = f.dataset.subject; data._template = "table"; data._captcha = "false"; data.page = location.pathname;
       btn.disabled = true; msg.className = "su-msg";
-      var ml = document.body.getAttribute("data-ml");
+      var kitNews = document.body.getAttribute("data-kit-news"), kitAcademy = document.body.getAttribute("data-kit-academy");
       function toFormSubmit() {
         return fetch(url, {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
           .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== "true") throw j; }); });
       }
-      function toMailerLite() {  // newsletter subscribers go straight to the MailerLite "Weekly briefing" group
-        var fd = new FormData(); fd.append("fields[email]", data.email); fd.append("ml-submit", "1"); fd.append("anticsrf", "true");
-        return fetch(ml, {method: "POST", body: fd}).then(function (r) { return r.json(); })
-          .then(function (j) { if (!j || !j.success) throw j; });
+      function toKit(form) {  // Kit form subscription; Kit sends its own confirmation (double opt-in) email
+        var fd = new FormData(); fd.append("email_address", data.email);
+        if (data.name) fd.append("fields[first_name]", data.name);
+        return fetch("https://app.kit.com/forms/" + form + "/subscriptions", {method: "POST", body: fd, headers: {"Accept": "application/json"}})
+          .then(function (r) { return r.json(); })
+          .then(function (j) { if (!j || j.status !== "success") throw j; });
       }
-      var wantsNews = data.list === "newsletter" || data.newsletter === "yes", job;
-      if (ml && data.list === "newsletter") job = toMailerLite().catch(toFormSubmit);   // fall back to the inbox if MailerLite is down
-      else if (ml && wantsNews) job = Promise.all([toFormSubmit(), toMailerLite().catch(function () {})]);
+      function quiet(p) { return p.catch(function () {}); }
+      var job;
+      if (kitNews && data.list === "newsletter") job = toKit(kitNews).catch(toFormSubmit);   // fall back to the inbox if Kit is down
+      else if (kitAcademy && data.list === "academy-waitlist")
+        job = Promise.all([toFormSubmit(), quiet(toKit(kitAcademy)), data.newsletter === "yes" && kitNews ? quiet(toKit(kitNews)) : null]);
       else job = toFormSubmit();
       job
         .then(function () { msg.textContent = f.dataset.ok; msg.className = "su-msg ok"; f.reset(); })

@@ -39,7 +39,7 @@
 <section class="card ac-form" id="waitlist">
   <h2>{{ _("Join the waitlist") }}</h2>
   <p>{{ _("We open the course once enough people have joined. Waitlist members get the early price of €{e} (regular €{p}) and can shape the content. No payment now.", e=A.early_price_eur, p=A.price_eur) }}</p>
-  <form class="js-form" data-subject="Academy waitlist" data-ok="{{ _('Thank you! You are on the waitlist; we will email you before the course opens.') }}" data-err="{{ _('Sorry, that did not work. Please try again in a minute.') }}">
+  <form class="js-form" data-subject="Academy waitlist" data-ok="{{ _('Thank you! Please check your inbox and click the link to confirm; we will email you before the course opens.') }}" data-err="{{ _('Sorry, that did not work. Please try again in a minute.') }}">
     <input type="hidden" name="list" value="academy-waitlist"><input type="hidden" name="site_language" value="{{ lang }}">
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="ac-fields">
