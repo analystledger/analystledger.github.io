@@ -1,0 +1,23 @@
+name: Weekly email briefing (Kit draft)
+on:
+  schedule:
+    - cron: "41 6 * * 6"   # Saturday 06:41 UTC (07:41 Tirane), after Friday's closing data
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Build briefing and save it in Kit as a draft (never sends)
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: python scripts/briefing.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: briefing-preview
+          path: build/briefing/
