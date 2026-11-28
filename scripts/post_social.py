@@ -100,7 +100,7 @@ def weekly_post(events):
     hot_txt = ", ".join(f"${t} ({n})" for t, n in hot)
     short = (f"📊 Week in analyst ratings ({start + timedelta(days=1):%b %d}–{end:%b %d})\n"
              f"{len(wk)} changes · {len(ups)} upgrades · {len(downs)} downgrades\n"
-             f"Most covered: {hot_txt}\n{SITE}\n{CFG['post_disclaimer']} #stocks")
+             f"Most covered: {hot_txt}\nFree weekly email: {SITE}/#newsletter\n{CFG['post_disclaimer']} #stocks")
     if len(short) > 275:
         short = short.replace(f"Most covered: {hot_txt}\n", "")
     top_up = "\n".join("• " + describe(e) for e in ups[:4]) or "• none"
@@ -108,7 +108,8 @@ def weekly_post(events):
     long = (f"📊 WEEKLY ANALYST RECAP — {start + timedelta(days=1):%b %d} to {end:%b %d}, {end:%Y}\n\n"
             f"{len(wk)} rating changes tracked: {len(ups)} upgrades, {len(downs)} downgrades.\n"
             f"Most covered: {hot_txt}\n\nNotable upgrades:\n{top_up}\n\nNotable downgrades:\n{top_dn}\n\n"
-            f"Every call, dated, with each analyst's track record: {SITE}\n\n"
+            f"Every call, dated, with each analyst's track record: {SITE}\n"
+            f"📬 Get this recap free by email every Saturday: {SITE}/#newsletter\n\n"
             f"{CFG['post_disclaimer']} " + " ".join(CFG["hashtags"]))
     lines = [(f"{len(wk)} rating changes", None), (f"▲ {len(ups)} upgrades", GREEN), (f"▼ {len(downs)} downgrades", RED),
              (f"Most covered: {hot_txt}", None)]
@@ -233,6 +234,20 @@ def post_bluesky(p):
     r.raise_for_status()
 
 
+def fit_keep_footer(text, limit):
+    """Shorten from the middle so the closing paragraphs (links, newsletter, disclaimer) survive."""
+    if len(text) <= limit:
+        return text
+    parts = text.split("\n\n")
+    tail = "\n\n".join(parts[-2:]) if len(parts) > 2 else ""
+    room = limit - len(tail) - 3
+    if room < 40:
+        return text[:limit - 1] + "…"
+    head = "\n\n".join(parts[:-2])
+    head = head[:room].rsplit("\n", 1)[0] if "\n" in head[:room] else head[:room]
+    return head + "\n\n" + tail
+
+
 def post_mastodon(p):
     inst, h = ENV("MASTODON_INSTANCE").rstrip("/"), {"Authorization": f"Bearer {ENV('MASTODON_TOKEN')}"}
     ids = []
@@ -242,7 +257,7 @@ def post_mastodon(p):
                               data={"description": p["title"]}, timeout=60)
         m.raise_for_status()
         ids.append(m.json()["id"])
-    text = p["long"][:495]
+    text = fit_keep_footer(p["long"], 495)
     r = requests.post(f"{inst}/api/v1/statuses", headers=h, timeout=30,
                       data={"status": text, "media_ids[]": ids, "visibility": "public"})
     r.raise_for_status()
