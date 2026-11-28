@@ -19,6 +19,16 @@ BIO = ("Every Wall Street analyst upgrade and downgrade, dated, with each analys
        f"Free weekly email: {LINK.replace('https://', '')} · Not investment advice.")
 BIO_SHORT = f"Wall Street analyst upgrades & downgrades with track records. Free weekly email: {LINK.replace('https://', '')}"  # X: 160 chars
 ENV = os.environ.get
+NL = "analystledger.com/#newsletter"
+# Per-platform bios, keeping each account's existing style (previous versions are printed by "show").
+BIOS = {
+    "bluesky": ("📊 Every Wall Street analyst upgrade, downgrade & price-target change, dated, with each analyst's track record.\n"
+                f"📬 Free weekly email: {NL}\n👉 analystledger.com\n🤖 Automated. Not investment advice."),
+    "telegram": ("📊 Every Wall Street analyst upgrade, downgrade and price-target change, dated, with track records. "
+                 f"📬 Free weekly email: {NL} 👉 Full histories free at analystledger.com — automated, not investment advice."),
+    "facebook": ("Every Wall Street analyst upgrade, downgrade and price-target change, dated, with each analyst's track record. "
+                 f"Free weekly email: {NL}. Full histories free at analystledger.com — automated, not investment advice."),
+}
 
 
 def bluesky(apply):
@@ -33,7 +43,7 @@ def bluesky(apply):
     rec = r.json().get("value", {"$type": "app.bsky.actor.profile"}) if r.ok else {"$type": "app.bsky.actor.profile"}
     old = rec.get("description", "")
     if apply:
-        rec["description"] = BIO
+        rec["description"] = BIOS["bluesky"]
         w = requests.post(f"{base}/com.atproto.repo.putRecord", headers=h, timeout=30,  # keeps avatar, banner and name
                           json={"repo": s["did"], "collection": "app.bsky.actor.profile", "rkey": "self", "record": rec})
         w.raise_for_status()
@@ -64,7 +74,7 @@ def telegram(apply):
     old = r.json()["result"].get("description", "")
     if apply:
         w = requests.post(f"https://api.telegram.org/bot{tok}/setChatDescription", timeout=30,
-                          data={"chat_id": chat, "description": BIO[:255]})
+                          data={"chat_id": chat, "description": BIOS["telegram"]})
         if not w.ok and "not modified" not in w.text:
             w.raise_for_status()
     return old
@@ -76,7 +86,7 @@ def facebook(apply):
     r.raise_for_status()
     old = r.json().get("about", "")
     if apply:
-        w = requests.post(f"{GRAPH}/{pid}", data={"about": BIO[:255], "access_token": tok}, timeout=30)
+        w = requests.post(f"{GRAPH}/{pid}", data={"about": BIOS["facebook"], "access_token": tok}, timeout=30)
         if not w.ok:
             raise RuntimeError(w.text[:300])
     return old
@@ -97,7 +107,9 @@ def x(apply):
 def main():
     mode = (sys.argv[1:] or ["show"])[0]
     apply = mode == "apply"
-    print(f"New bio ({len(BIO)} chars): {BIO}\nX bio ({len(BIO_SHORT)} chars): {BIO_SHORT}\n")
+    for k, v in BIOS.items():
+        print(f"{k} bio ({len(v)} chars): {v!r}")
+    print(f"generic bio ({len(BIO)} chars): {BIO}\nX bio ({len(BIO_SHORT)} chars): {BIO_SHORT}\n")
     for name, fn, need in [("Bluesky", bluesky, "BSKY_HANDLE"), ("Mastodon", mastodon, "MASTODON_TOKEN"),
                            ("Telegram", telegram, "TELEGRAM_BOT_TOKEN"), ("Facebook", facebook, "FB_PAGE_TOKEN"),
                            ("X", x, "X_ACCESS_TOKEN")]:
