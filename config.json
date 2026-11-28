@@ -95,5 +95,6 @@
     "price_eur": 149,
     "early_price_eur": 89,
     "status": "waitlist"
-  }
+  },
+  "mailerlite_form": "https://assets.mailerlite.com/jsonp/2831633/forms/205410758000903491/subscribe"
 }
