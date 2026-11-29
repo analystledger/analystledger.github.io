@@ -377,5 +377,13 @@
   "facebook": "ok",
   "instagram": "ok",
   "tiktok": "ok"
+ },
+ "hold-nvda-2015": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
  }
 }
