@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Earnings and macro calendar") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("Upcoming earnings dates for the stocks we track, plus Fed meetings and CPI inflation reports — the weeks when options carry extra event risk.") }}{% endblock %}
+{% block body %}
+<style>
+.cal-week{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:12px}
+.cal-week.risk{border-left:4px solid #e0a800}
+.cal-week h2{font-size:16px;margin:0 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cal-badge{font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;background:#fff7e0;color:#7a5a00;border:1px solid #e0a800}
+.cal-badge.e{background:var(--bg);color:var(--muted);border-color:var(--line)}
+.cal-list{list-style:none;margin:0;padding:0}
+.cal-list li{display:flex;gap:10px;padding:5px 0;border-top:1px dashed var(--line);font-size:14.5px}
+.cal-list li:first-child{border-top:0}
+.cal-d{flex:none;width:92px;color:var(--muted)}
+.cal-m b{color:#7a5a00}
+.cal-empty{color:var(--muted);font-size:14px;margin:0}
+.cal-note{color:var(--muted);font-size:13.5px}
+</style>
+<section class="hero small">
+  <h1>{{ _("Earnings and macro calendar") }}</h1>
+  <p>{{ _("Earnings reports, Fed decisions and CPI inflation data can move a stock far outside its normal range overnight. Weeks marked in yellow carry market-wide event risk.") }} <a href="{{ root }}learn.html#events">{{ _("Read the event-risk lesson →") }}</a></p>
+</section>
+
+{% for w in weeks %}
+<section class="cal-week{% if w.risk %} risk{% endif %}">
+  <h2>{{ _("Week of {d}", d=w.start) }}
+    {% if w.risk %}<span class="cal-badge">{{ _("Event-risk week") }}</span>{% endif %}
+    {% if w.n_earn %}<span class="cal-badge e">{{ _("{n} earnings", n=w.n_earn) }}</span>{% endif %}
+  </h2>
+  {% if w["items"] %}
+  <ul class="cal-list">
+  {% for it in w["items"] %}
+    <li><span class="cal-d">{{ it.date }}</span>
+    {% if it.type == "macro" %}
+      <span class="cal-m">
+      {% if it.kind == "fomc_decision" %}<b>{{ _("Fed rate decision (FOMC)") }}</b> — {{ _("statement at 2:00 pm New York time") }}
+      {% elif it.kind == "fomc_strategy" %}<b>{{ _("Fed strategy meeting") }}</b> — {{ _("no rate decision") }}
+      {% elif it.kind == "cpi" %}<b>{{ _("CPI inflation report") }}</b> ({{ it.note }}) — {{ _("8:30 am New York time") }}{% endif %}
+      </span>
+    {% else %}
+      <span><a href="{{ root }}stocks/{{ it.ticker|slug }}.html"><b>{{ it.ticker }}</b></a> {{ _("earnings") }}{% if it.hour == "bmo" %} — {{ _("before the open") }}{% elif it.hour == "amc" %} — {{ _("after the close") }}{% endif %}</span>
+    {% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+  {% else %}<p class="cal-empty">{{ _("No scheduled events for tracked stocks.") }}</p>{% endif %}
+</section>
+{% endfor %}
+
+<p class="cal-note">{{ _("Earnings dates come from Finnhub and can change; companies confirm them a few weeks ahead. Fed and CPI dates are the official Federal Reserve and BLS schedules. Updated every weekday.") }}{% if not cal.earnings_updated %} {{ _("Earnings dates appear after the next daily update.") }}{% endif %}</p>
+{% endblock %}

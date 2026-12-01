@@ -23,6 +23,10 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           STOOQ_API_KEY: ${{ secrets.STOOQ_API_KEY }}
         run: python scripts/update_data.py
+      - name: Update earnings and macro calendar
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python scripts/update_calendar.py
       - name: Build website
         run: python scripts/build_site.py
       - name: Prepare post images

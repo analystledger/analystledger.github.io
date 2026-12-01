@@ -1,0 +1,1386 @@
+{
+ "cats": {
+  "basics": {
+   "en": "Option basics",
+   "sq": "Bazat e opsioneve",
+   "de": "Optionsgrundlagen",
+   "sr": "Osnove opcija"
+  },
+  "greeks": {
+   "en": "Greeks and volatility",
+   "sq": "Grekët dhe volatiliteti",
+   "de": "Griechen und Volatilität",
+   "sr": "Grci i volatilnost"
+  },
+  "strategies": {
+   "en": "Strategies and assignment",
+   "sq": "Strategjitë dhe caktimi",
+   "de": "Strategien und Zuteilung",
+   "sr": "Strategije i dodela"
+  },
+  "trading": {
+   "en": "Orders, costs and accounts",
+   "sq": "Urdhrat, kostot dhe llogaritë",
+   "de": "Orders, Kosten und Konten",
+   "sr": "Nalozi, troškovi i računi"
+  },
+  "risk": {
+   "en": "Risk and events",
+   "sq": "Rreziku dhe ngjarjet",
+   "de": "Risiko und Ereignisse",
+   "sr": "Rizik i događaji"
+  },
+  "markets": {
+   "en": "Markets and analysts",
+   "sq": "Tregjet dhe analistët",
+   "de": "Märkte und Analysten",
+   "sr": "Tržišta i analitičari"
+  }
+ },
+ "terms": [
+  {
+   "id": "option",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Option",
+    "d": "A contract that gives the right, but not the obligation, to buy or sell 100 shares at a set price until a set date."
+   },
+   "sq": {
+    "t": "Opsion",
+    "d": "Kontratë që jep të drejtën, por jo detyrimin, të blesh ose të shesësh 100 aksione me një çmim të caktuar deri në një datë të caktuar."
+   },
+   "de": {
+    "t": "Option",
+    "d": "Ein Vertrag, der das Recht, aber nicht die Pflicht gibt, 100 Aktien zu einem festen Preis bis zu einem festen Datum zu kaufen oder zu verkaufen."
+   },
+   "sr": {
+    "t": "Opcija",
+    "d": "Ugovor koji daje pravo, ali ne i obavezu, da se kupi ili proda 100 akcija po utvrđenoj ceni do utvrđenog datuma."
+   }
+  },
+  {
+   "id": "call",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Call option",
+    "d": "The right to buy 100 shares at the strike price until expiry. The buyer profits when the stock rises well above the strike."
+   },
+   "sq": {
+    "t": "Opsion call (blerjeje)",
+    "d": "E drejta për të blerë 100 aksione me çmimin e ushtrimit deri në skadim. Blerësi fiton kur aksioni ngrihet qartë mbi këtë çmim."
+   },
+   "de": {
+    "t": "Call-Option (Kaufoption)",
+    "d": "Das Recht, 100 Aktien bis zum Verfall zum Basispreis zu kaufen. Der Käufer gewinnt, wenn die Aktie deutlich über den Basispreis steigt."
+   },
+   "sr": {
+    "t": "Call opcija (opcija kupovine)",
+    "d": "Pravo da se kupi 100 akcija po izvršnoj ceni do isteka. Kupac zarađuje kada akcija poraste znatno iznad te cene."
+   }
+  },
+  {
+   "id": "put",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Put option",
+    "d": "The right to sell 100 shares at the strike price until expiry. The buyer profits when the stock falls well below the strike."
+   },
+   "sq": {
+    "t": "Opsion put (shitjeje)",
+    "d": "E drejta për të shitur 100 aksione me çmimin e ushtrimit deri në skadim. Blerësi fiton kur aksioni bie qartë nën këtë çmim."
+   },
+   "de": {
+    "t": "Put-Option (Verkaufsoption)",
+    "d": "Das Recht, 100 Aktien bis zum Verfall zum Basispreis zu verkaufen. Der Käufer gewinnt, wenn die Aktie deutlich unter den Basispreis fällt."
+   },
+   "sr": {
+    "t": "Put opcija (opcija prodaje)",
+    "d": "Pravo da se proda 100 akcija po izvršnoj ceni do isteka. Kupac zarađuje kada akcija padne znatno ispod te cene."
+   }
+  },
+  {
+   "id": "strike",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Strike price",
+    "d": "The price at which the option lets you buy or sell the shares."
+   },
+   "sq": {
+    "t": "Çmimi i ushtrimit (strike)",
+    "d": "Çmimi me të cilin opsioni të lejon të blesh ose të shesësh aksionet."
+   },
+   "de": {
+    "t": "Basispreis (Strike)",
+    "d": "Der Preis, zu dem die Option den Kauf oder Verkauf der Aktien erlaubt."
+   },
+   "sr": {
+    "t": "Izvršna cena (strike)",
+    "d": "Cena po kojoj opcija dozvoljava kupovinu ili prodaju akcija."
+   }
+  },
+  {
+   "id": "premium",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Premium",
+    "d": "The price of an option, quoted per share. One contract covers 100 shares, so a $2.00 premium costs $200."
+   },
+   "sq": {
+    "t": "Primi (premium)",
+    "d": "Çmimi i opsionit, i shprehur për një aksion. Një kontratë përfshin 100 aksione, ndaj një prim prej 2,00 $ kushton 200 $."
+   },
+   "de": {
+    "t": "Prämie",
+    "d": "Der Preis einer Option, angegeben pro Aktie. Ein Kontrakt umfasst 100 Aktien, eine Prämie von 2,00 $ kostet also 200 $."
+   },
+   "sr": {
+    "t": "Premija",
+    "d": "Cena opcije, izražena po akciji. Jedan ugovor obuhvata 100 akcija, pa premija od 2,00 $ košta 200 $."
+   }
+  },
+  {
+   "id": "expiry",
+   "cat": "basics",
+   "link": "learn.html#events",
+   "en": {
+    "t": "Expiration date",
+    "d": "The last day the option can be used. After it, the option is either settled or expires worthless."
+   },
+   "sq": {
+    "t": "Data e skadimit",
+    "d": "Dita e fundit kur opsioni mund të përdoret. Pas saj opsioni ose shlyhet ose nuk vlen më asgjë."
+   },
+   "de": {
+    "t": "Verfallstag",
+    "d": "Der letzte Tag, an dem die Option genutzt werden kann. Danach wird sie abgerechnet oder verfällt wertlos."
+   },
+   "sr": {
+    "t": "Datum isteka",
+    "d": "Poslednji dan kada se opcija može iskoristiti. Posle toga se poravnava ili ističe bez vrednosti."
+   }
+  },
+  {
+   "id": "itm",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "In the money (ITM)",
+    "d": "An option with intrinsic value: a call with its strike below the share price, or a put with its strike above it."
+   },
+   "sq": {
+    "t": "Në para (ITM)",
+    "d": "Opsion që ka vlerë të brendshme: call me strike nën çmimin e aksionit, ose put me strike mbi të."
+   },
+   "de": {
+    "t": "Im Geld (ITM)",
+    "d": "Eine Option mit innerem Wert: ein Call mit Basispreis unter dem Aktienkurs oder ein Put mit Basispreis darüber."
+   },
+   "sr": {
+    "t": "U novcu (ITM)",
+    "d": "Opcija sa unutrašnjom vrednošću: call sa izvršnom cenom ispod cene akcije ili put sa izvršnom cenom iznad nje."
+   }
+  },
+  {
+   "id": "otm",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Out of the money (OTM)",
+    "d": "An option with no intrinsic value, only time value: a call with its strike above the share price, or a put with its strike below it."
+   },
+   "sq": {
+    "t": "Jashtë parave (OTM)",
+    "d": "Opsion pa vlerë të brendshme, vetëm me vlerë kohore: call me strike mbi çmimin e aksionit, ose put me strike nën të."
+   },
+   "de": {
+    "t": "Aus dem Geld (OTM)",
+    "d": "Eine Option ohne inneren Wert, nur mit Zeitwert: ein Call mit Basispreis über dem Kurs oder ein Put darunter."
+   },
+   "sr": {
+    "t": "Van novca (OTM)",
+    "d": "Opcija bez unutrašnje vrednosti, samo sa vremenskom vrednošću: call sa izvršnom cenom iznad cene akcije ili put ispod nje."
+   }
+  },
+  {
+   "id": "atm",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "At the money (ATM)",
+    "d": "The strike is at, or very close to, the current share price."
+   },
+   "sq": {
+    "t": "Në nivel të parave (ATM)",
+    "d": "Strike-u është i barabartë ose shumë afër çmimit aktual të aksionit."
+   },
+   "de": {
+    "t": "Am Geld (ATM)",
+    "d": "Der Basispreis liegt beim oder sehr nahe am aktuellen Aktienkurs."
+   },
+   "sr": {
+    "t": "Na novcu (ATM)",
+    "d": "Izvršna cena je jednaka ili veoma blizu trenutne cene akcije."
+   }
+  },
+  {
+   "id": "intrinsic",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Intrinsic value",
+    "d": "What the option would be worth if it were used right now."
+   },
+   "sq": {
+    "t": "Vlera e brendshme",
+    "d": "Sa do të vlente opsioni nëse do të ushtrohej tani."
+   },
+   "de": {
+    "t": "Innerer Wert",
+    "d": "Was die Option wert wäre, wenn sie jetzt ausgeübt würde."
+   },
+   "sr": {
+    "t": "Unutrašnja vrednost",
+    "d": "Koliko bi opcija vredela kada bi se odmah iskoristila."
+   }
+  },
+  {
+   "id": "time-value",
+   "cat": "basics",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Time value",
+    "d": "The part of the premium above intrinsic value. It shrinks every day and reaches zero at expiry."
+   },
+   "sq": {
+    "t": "Vlera kohore",
+    "d": "Pjesa e primit mbi vlerën e brendshme. Zvogëlohet çdo ditë dhe arrin zero në skadim."
+   },
+   "de": {
+    "t": "Zeitwert",
+    "d": "Der Teil der Prämie über dem inneren Wert. Er schrumpft täglich und ist am Verfallstag null."
+   },
+   "sr": {
+    "t": "Vremenska vrednost",
+    "d": "Deo premije iznad unutrašnje vrednosti. Smanjuje se svakog dana i na dan isteka iznosi nula."
+   }
+  },
+  {
+   "id": "exercise",
+   "cat": "basics",
+   "link": "learn.html#events",
+   "en": {
+    "t": "Exercise",
+    "d": "When the option buyer uses the right to buy or sell the shares."
+   },
+   "sq": {
+    "t": "Ushtrimi",
+    "d": "Kur blerësi i opsionit e përdor të drejtën për të blerë ose shitur aksionet."
+   },
+   "de": {
+    "t": "Ausübung",
+    "d": "Wenn der Käufer einer Option sein Recht nutzt, die Aktien zu kaufen oder zu verkaufen."
+   },
+   "sr": {
+    "t": "Izvršenje",
+    "d": "Kada kupac opcije iskoristi pravo da kupi ili proda akcije."
+   }
+  },
+  {
+   "id": "theta",
+   "cat": "greeks",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Theta (time decay)",
+    "d": "How much an option loses each day from the passing of time alone. It helps sellers and hurts buyers."
+   },
+   "sq": {
+    "t": "Theta (zbehja kohore)",
+    "d": "Sa humb opsioni çdo ditë vetëm nga kalimi i kohës. Ndihmon shitësin dhe dëmton blerësin."
+   },
+   "de": {
+    "t": "Theta (Zeitwertverfall)",
+    "d": "Wie viel eine Option allein durch die verstreichende Zeit pro Tag verliert. Das hilft dem Verkäufer und schadet dem Käufer."
+   },
+   "sr": {
+    "t": "Teta (vremensko opadanje)",
+    "d": "Koliko opcija gubi svakog dana samo zbog protoka vremena. Pomaže prodavcu, a šteti kupcu."
+   }
+  },
+  {
+   "id": "delta",
+   "cat": "greeks",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Delta",
+    "d": "How much the option price moves when the stock moves $1. It is also used as a rough estimate of the chance the option ends in the money."
+   },
+   "sq": {
+    "t": "Delta",
+    "d": "Sa lëviz çmimi i opsionit kur aksioni lëviz 1 $. Përdoret edhe si vlerësim i përafërt i gjasës që opsioni të përfundojë në para."
+   },
+   "de": {
+    "t": "Delta",
+    "d": "Wie stark sich der Optionspreis bewegt, wenn die Aktie um 1 $ steigt oder fällt. Wird auch als grobe Wahrscheinlichkeit genutzt, dass die Option im Geld endet."
+   },
+   "sr": {
+    "t": "Delta",
+    "d": "Koliko se cena opcije pomeri kada se akcija pomeri za 1 $. Koristi se i kao gruba procena verovatnoće da opcija završi u novcu."
+   }
+  },
+  {
+   "id": "gamma",
+   "cat": "greeks",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Gamma",
+    "d": "How fast delta changes. It is highest near the strike and close to expiry."
+   },
+   "sq": {
+    "t": "Gamma",
+    "d": "Sa shpejt ndryshon delta. Është më e lartë pranë strike-ut dhe afër skadimit."
+   },
+   "de": {
+    "t": "Gamma",
+    "d": "Wie schnell sich Delta ändert. Am höchsten nahe am Basispreis und kurz vor dem Verfall."
+   },
+   "sr": {
+    "t": "Gama",
+    "d": "Koliko brzo se menja delta. Najveća je blizu izvršne cene i pred istek."
+   }
+  },
+  {
+   "id": "vega",
+   "cat": "greeks",
+   "link": "learn.html#basics",
+   "en": {
+    "t": "Vega",
+    "d": "How much the option price changes when implied volatility moves by 1 point."
+   },
+   "sq": {
+    "t": "Vega",
+    "d": "Sa ndryshon çmimi i opsionit kur volatiliteti i nënkuptuar lëviz me 1 pikë."
+   },
+   "de": {
+    "t": "Vega",
+    "d": "Wie stark sich der Optionspreis ändert, wenn die implizite Volatilität um 1 Punkt steigt oder fällt."
+   },
+   "sr": {
+    "t": "Vega",
+    "d": "Koliko se menja cena opcije kada se implicirana volatilnost promeni za 1 poen."
+   }
+  },
+  {
+   "id": "iv",
+   "cat": "greeks",
+   "link": "tools.html#em",
+   "en": {
+    "t": "Implied volatility (IV)",
+    "d": "The future movement the market expects, worked out from option prices. Higher IV means more expensive options."
+   },
+   "sq": {
+    "t": "Volatiliteti i nënkuptuar (IV)",
+    "d": "Lëvizja e ardhshme që pret tregu, e nxjerrë nga çmimet e opsioneve. IV më e lartë do të thotë opsione më të shtrenjta."
+   },
+   "de": {
+    "t": "Implizite Volatilität (IV)",
+    "d": "Die vom Markt erwartete künftige Schwankung, abgeleitet aus Optionspreisen. Höhere IV bedeutet teurere Optionen."
+   },
+   "sr": {
+    "t": "Implicirana volatilnost (IV)",
+    "d": "Buduće kretanje koje tržište očekuje, izvedeno iz cena opcija. Viša IV znači skuplje opcije."
+   }
+  },
+  {
+   "id": "hv",
+   "cat": "greeks",
+   "link": "backtest.html",
+   "en": {
+    "t": "Historical volatility",
+    "d": "How much the stock actually moved in the past, expressed per year."
+   },
+   "sq": {
+    "t": "Volatiliteti historik",
+    "d": "Sa ka lëvizur realisht aksioni në të kaluarën, i shprehur në nivel vjetor."
+   },
+   "de": {
+    "t": "Historische Volatilität",
+    "d": "Wie stark die Aktie in der Vergangenheit tatsächlich geschwankt hat, auf ein Jahr hochgerechnet."
+   },
+   "sr": {
+    "t": "Istorijska volatilnost",
+    "d": "Koliko se akcija zaista kretala u prošlosti, izraženo na godišnjem nivou."
+   }
+  },
+  {
+   "id": "expected-move",
+   "cat": "greeks",
+   "link": "tools.html#em",
+   "en": {
+    "t": "Expected move",
+    "d": "The range the options market implies a stock could move by a given date, usually ±1σ."
+   },
+   "sq": {
+    "t": "Lëvizja e pritur",
+    "d": "Diapazoni brenda të cilit tregu i opsioneve pret që aksioni të lëvizë deri në një datë, zakonisht ±1σ."
+   },
+   "de": {
+    "t": "Erwartete Bewegung",
+    "d": "Die Spanne, in der sich eine Aktie laut Optionsmarkt bis zu einem Datum bewegen könnte, meist ±1σ."
+   },
+   "sr": {
+    "t": "Očekivano kretanje",
+    "d": "Raspon u kojem se, prema tržištu opcija, akcija može kretati do određenog datuma, obično ±1σ."
+   }
+  },
+  {
+   "id": "sigma",
+   "cat": "greeks",
+   "link": "learn.html#sigma",
+   "en": {
+    "t": "Sigma (σ), standard deviation",
+    "d": "A measure of spread. On a bell curve about 68% of outcomes fall within ±1σ and 95% within ±2σ; real markets have more extreme moves."
+   },
+   "sq": {
+    "t": "Sigma (σ), devijimi standard",
+    "d": "Masë e shpërndarjes. Në kurbën normale rreth 68% e rezultateve bien brenda ±1σ dhe 95% brenda ±2σ; tregjet reale kanë më shumë lëvizje ekstreme."
+   },
+   "de": {
+    "t": "Sigma (σ), Standardabweichung",
+    "d": "Ein Maß für die Streuung. Bei einer Normalverteilung liegen etwa 68 % der Ergebnisse innerhalb von ±1σ und 95 % innerhalb von ±2σ; echte Märkte haben mehr Extremausschläge."
+   },
+   "sr": {
+    "t": "Sigma (σ), standardna devijacija",
+    "d": "Mera rasipanja. Kod normalne raspodele oko 68% ishoda pada unutar ±1σ, a 95% unutar ±2σ; stvarna tržišta imaju više ekstremnih kretanja."
+   }
+  },
+  {
+   "id": "fat-tails",
+   "cat": "greeks",
+   "link": "backtest.html",
+   "en": {
+    "t": "Fat tails",
+    "d": "Extreme moves happen more often than the bell curve predicts."
+   },
+   "sq": {
+    "t": "Bishta të trashë (fat tails)",
+    "d": "Lëvizjet ekstreme ndodhin më shpesh se sa parashikon kurba normale."
+   },
+   "de": {
+    "t": "Fette Ränder (Fat Tails)",
+    "d": "Extreme Kursbewegungen kommen häufiger vor, als die Normalverteilung vorhersagt."
+   },
+   "sr": {
+    "t": "Debeli repovi (fat tails)",
+    "d": "Ekstremna kretanja dešavaju se češće nego što predviđa normalna raspodela."
+   }
+  },
+  {
+   "id": "covered-call",
+   "cat": "strategies",
+   "link": "learn.html#covered-call",
+   "en": {
+    "t": "Covered call",
+    "d": "You own 100 shares and sell a call on them. You collect the premium but give up gains if the stock rises a lot."
+   },
+   "sq": {
+    "t": "Covered call (call i mbuluar)",
+    "d": "Zotëroni 100 aksione dhe shisni një call mbi to. Merrni primin, por hiqni dorë nga fitimi nëse aksioni ngrihet shumë."
+   },
+   "de": {
+    "t": "Covered Call (gedeckter Call)",
+    "d": "Man besitzt 100 Aktien und verkauft darauf einen Call. Man kassiert die Prämie, verzichtet aber auf Gewinne bei starkem Anstieg."
+   },
+   "sr": {
+    "t": "Pokriveni call (covered call)",
+    "d": "Posedujete 100 akcija i prodajete call na njih. Naplaćujete premiju, ali se odričete dobiti ako akcija snažno poraste."
+   }
+  },
+  {
+   "id": "csp",
+   "cat": "strategies",
+   "link": "learn.html#csp",
+   "en": {
+    "t": "Cash-secured put",
+    "d": "You sell a put and keep enough cash to buy 100 shares at the strike if they are assigned to you."
+   },
+   "sq": {
+    "t": "Put i mbuluar me para (cash-secured put)",
+    "d": "Shisni një put dhe mbani mjaftueshëm para për të blerë 100 aksione me strike nëse ju caktohen."
+   },
+   "de": {
+    "t": "Cash-Secured Put",
+    "d": "Man verkauft einen Put und hält genug Bargeld, um bei Zuteilung 100 Aktien zum Basispreis zu kaufen."
+   },
+   "sr": {
+    "t": "Gotovinom pokriveni put (cash-secured put)",
+    "d": "Prodajete put i držite dovoljno novca da kupite 100 akcija po izvršnoj ceni ako vam budu dodeljene."
+   }
+  },
+  {
+   "id": "credit-spread",
+   "cat": "strategies",
+   "link": "learn.html#spreads",
+   "en": {
+    "t": "Credit spread",
+    "d": "You sell one option and buy another further away with the same expiry. You receive a net premium and the worst case is capped."
+   },
+   "sq": {
+    "t": "Spread me kredi (credit spread)",
+    "d": "Shisni një opsion dhe blini një tjetër më larg, me të njëjtin skadim. Merrni një prim neto dhe humbja maksimale është e kufizuar."
+   },
+   "de": {
+    "t": "Credit Spread",
+    "d": "Man verkauft eine Option und kauft eine weiter entfernte mit gleichem Verfall. Man erhält eine Nettoprämie, der maximale Verlust ist begrenzt."
+   },
+   "sr": {
+    "t": "Kreditni spred (credit spread)",
+    "d": "Prodajete jednu opciju i kupujete udaljeniju sa istim istekom. Dobijate neto premiju, a najveći gubitak je ograničen."
+   }
+  },
+  {
+   "id": "wheel",
+   "cat": "strategies",
+   "link": "strategies.html",
+   "en": {
+    "t": "Wheel strategy",
+    "d": "Sell cash-secured puts until shares are assigned, then sell covered calls on those shares."
+   },
+   "sq": {
+    "t": "Strategjia \"rrota\" (wheel)",
+    "d": "Shisni put të mbuluar me para derisa t'ju caktohen aksionet, pastaj shisni covered calls mbi to."
+   },
+   "de": {
+    "t": "Wheel-Strategie",
+    "d": "Man verkauft Cash-Secured Puts bis zur Zuteilung und danach Covered Calls auf die erhaltenen Aktien."
+   },
+   "sr": {
+    "t": "Strategija \"točak\" (wheel)",
+    "d": "Prodajete gotovinom pokrivene putove dok vam se ne dodele akcije, zatim prodajete pokrivene callove na njih."
+   }
+  },
+  {
+   "id": "assignment",
+   "cat": "strategies",
+   "link": "learn.html#events",
+   "en": {
+    "t": "Assignment",
+    "d": "When the option seller must fulfil the contract: buy (put) or sell (call) 100 shares at the strike."
+   },
+   "sq": {
+    "t": "Caktimi (assignment)",
+    "d": "Kur shitësi i opsionit duhet ta përmbushë kontratën: të blejë (te put) ose të shesë (te call) 100 aksione me strike."
+   },
+   "de": {
+    "t": "Zuteilung (Assignment)",
+    "d": "Wenn der Verkäufer einer Option den Vertrag erfüllen muss: 100 Aktien zum Basispreis kaufen (Put) oder verkaufen (Call)."
+   },
+   "sr": {
+    "t": "Dodela (assignment)",
+    "d": "Kada prodavac opcije mora da ispuni ugovor: da kupi (put) ili proda (call) 100 akcija po izvršnoj ceni."
+   }
+  },
+  {
+   "id": "early-assignment",
+   "cat": "strategies",
+   "link": "learn.html#events",
+   "en": {
+    "t": "Early assignment",
+    "d": "American-style options can be assigned on any day before expiry, often just before a dividend is paid."
+   },
+   "sq": {
+    "t": "Caktimi i hershëm",
+    "d": "Opsionet amerikane mund të caktohen çdo ditë para skadimit, shpesh pak para pagesës së dividendit."
+   },
+   "de": {
+    "t": "Vorzeitige Zuteilung",
+    "d": "Amerikanische Optionen können an jedem Tag vor dem Verfall zugeteilt werden, oft kurz vor einer Dividendenzahlung."
+   },
+   "sr": {
+    "t": "Rana dodela",
+    "d": "Američke opcije mogu biti dodeljene bilo kog dana pre isteka, često neposredno pred isplatu dividende."
+   }
+  },
+  {
+   "id": "rolling",
+   "cat": "strategies",
+   "link": "learn.html#mistakes",
+   "en": {
+    "t": "Rolling",
+    "d": "Closing an option and opening a similar one with a later expiry or a different strike."
+   },
+   "sq": {
+    "t": "Shtyrja (rolling)",
+    "d": "Mbyllja e një opsioni dhe hapja e një të ngjashmi me skadim më të vonë ose me strike tjetër."
+   },
+   "de": {
+    "t": "Rollen",
+    "d": "Eine Option schließen und eine ähnliche mit späterem Verfall oder anderem Basispreis eröffnen."
+   },
+   "sr": {
+    "t": "Rolovanje",
+    "d": "Zatvaranje opcije i otvaranje slične sa kasnijim istekom ili drugom izvršnom cenom."
+   }
+  },
+  {
+   "id": "break-even",
+   "cat": "strategies",
+   "link": "tools.html#pl",
+   "en": {
+    "t": "Break-even",
+    "d": "The share price at expiry at which the trade neither makes nor loses money, before costs."
+   },
+   "sq": {
+    "t": "Pika e barazimit (break-even)",
+    "d": "Çmimi i aksionit në skadim ku tregtia as fiton, as humb, para kostove."
+   },
+   "de": {
+    "t": "Break-even",
+    "d": "Der Aktienkurs am Verfallstag, bei dem der Trade vor Kosten weder Gewinn noch Verlust bringt."
+   },
+   "sr": {
+    "t": "Tačka pokrića (break-even)",
+    "d": "Cena akcije na dan isteka pri kojoj trgovina, pre troškova, niti zarađuje niti gubi."
+   }
+  },
+  {
+   "id": "max-loss",
+   "cat": "strategies",
+   "link": "tools.html#pl",
+   "en": {
+    "t": "Maximum loss",
+    "d": "The most a trade can lose. For a buyer it is the premium; for an uncovered seller it can be very large."
+   },
+   "sq": {
+    "t": "Humbja maksimale",
+    "d": "Sa më shumë mund të humbë një tregti. Për blerësin është primi; për shitësin e pambuluar mund të jetë shumë e madhe."
+   },
+   "de": {
+    "t": "Maximaler Verlust",
+    "d": "Was ein Trade höchstens verlieren kann. Für Käufer ist es die Prämie, für ungedeckte Verkäufer kann er sehr groß sein."
+   },
+   "sr": {
+    "t": "Maksimalni gubitak",
+    "d": "Najviše što trgovina može da izgubi. Za kupca je to premija, a za nepokrivenog prodavca može biti veoma velik."
+   }
+  },
+  {
+   "id": "naked",
+   "cat": "strategies",
+   "link": "learn.html#mistakes",
+   "en": {
+    "t": "Naked (uncovered) option",
+    "d": "Selling an option without owning the shares or a protecting option. The loss can be far larger than the premium."
+   },
+   "sq": {
+    "t": "Opsion i pambuluar (naked)",
+    "d": "Shitja e një opsioni pa zotëruar aksionet ose pa një opsion mbrojtës. Humbja mund të jetë shumë më e madhe se primi."
+   },
+   "de": {
+    "t": "Ungedeckte Option (Naked)",
+    "d": "Verkauf einer Option ohne die Aktien oder eine absichernde Option. Der Verlust kann weit über der Prämie liegen."
+   },
+   "sr": {
+    "t": "Nepokrivena opcija (naked)",
+    "d": "Prodaja opcije bez posedovanja akcija ili zaštitne opcije. Gubitak može biti mnogo veći od premije."
+   }
+  },
+  {
+   "id": "bid-ask",
+   "cat": "trading",
+   "link": "learn.html#mistakes",
+   "en": {
+    "t": "Bid, ask and spread",
+    "d": "The bid is the highest price a buyer offers, the ask the lowest a seller accepts. The gap between them is a hidden cost."
+   },
+   "sq": {
+    "t": "Bid, ask dhe diferenca",
+    "d": "Bid është çmimi më i lartë që ofron blerësi, ask më i ulëti që pranon shitësi. Diferenca mes tyre është një kosto e fshehur."
+   },
+   "de": {
+    "t": "Geld-, Briefkurs und Spanne",
+    "d": "Der Geldkurs (Bid) ist das höchste Kaufgebot, der Briefkurs (Ask) das niedrigste Verkaufsangebot. Die Differenz ist ein versteckter Kostenfaktor."
+   },
+   "sr": {
+    "t": "Bid, ask i razlika",
+    "d": "Bid je najviša cena koju nudi kupac, a ask najniža koju prihvata prodavac. Razlika između njih je skriveni trošak."
+   }
+  },
+  {
+   "id": "open-interest",
+   "cat": "trading",
+   "link": "learn.html#mistakes",
+   "en": {
+    "t": "Open interest",
+    "d": "The number of option contracts still open. The higher it is, the easier it is to trade at a fair price."
+   },
+   "sq": {
+    "t": "Interesi i hapur (open interest)",
+    "d": "Numri i kontratave të opsioneve ende të hapura. Sa më i lartë, aq më lehtë tregtohet me çmim të drejtë."
+   },
+   "de": {
+    "t": "Open Interest",
+    "d": "Die Zahl der noch offenen Optionskontrakte. Je höher, desto leichter lässt sich zu fairen Preisen handeln."
+   },
+   "sr": {
+    "t": "Otvoreni interes (open interest)",
+    "d": "Broj još otvorenih ugovora o opcijama. Što je veći, lakše je trgovati po fer ceni."
+   }
+  },
+  {
+   "id": "limit-order",
+   "cat": "trading",
+   "link": "start.html",
+   "en": {
+    "t": "Limit order",
+    "d": "Buy or sell only at your price or better. Recommended for options."
+   },
+   "sq": {
+    "t": "Urdhër limit",
+    "d": "Blini ose shisni vetëm me çmimin tuaj ose më mirë. I rekomanduar për opsionet."
+   },
+   "de": {
+    "t": "Limit-Order",
+    "d": "Kauf oder Verkauf nur zu Ihrem Preis oder besser. Für Optionen empfohlen."
+   },
+   "sr": {
+    "t": "Limit nalog",
+    "d": "Kupovina ili prodaja samo po vašoj ceni ili boljoj. Preporučuje se za opcije."
+   }
+  },
+  {
+   "id": "market-order",
+   "cat": "trading",
+   "link": "start.html",
+   "en": {
+    "t": "Market order",
+    "d": "Executed at once at the best price available; with options the price can be poor."
+   },
+   "sq": {
+    "t": "Urdhër tregu",
+    "d": "Ekzekutohet menjëherë me çmimin më të mirë të disponueshëm; te opsionet çmimi mund të jetë i keq."
+   },
+   "de": {
+    "t": "Market-Order",
+    "d": "Wird sofort zum besten verfügbaren Kurs ausgeführt; bei Optionen kann der Preis schlecht sein."
+   },
+   "sr": {
+    "t": "Tržišni nalog",
+    "d": "Izvršava se odmah po najboljoj dostupnoj ceni; kod opcija cena može biti loša."
+   }
+  },
+  {
+   "id": "stop-order",
+   "cat": "trading",
+   "link": "learn.html#mistakes",
+   "en": {
+    "t": "Stop order",
+    "d": "Becomes a market order when the price reaches a set level. It does not protect you when the price gaps past that level."
+   },
+   "sq": {
+    "t": "Urdhër stop",
+    "d": "Bëhet urdhër tregu kur çmimi arrin një nivel të caktuar. Nuk ju mbron kur çmimi kërcen përtej atij niveli."
+   },
+   "de": {
+    "t": "Stop-Order",
+    "d": "Wird zur Market-Order, wenn der Kurs ein festgelegtes Niveau erreicht. Schützt nicht, wenn der Kurs über dieses Niveau springt."
+   },
+   "sr": {
+    "t": "Stop nalog",
+    "d": "Postaje tržišni nalog kada cena dostigne zadati nivo. Ne štiti vas kada cena preskoči taj nivo."
+   }
+  },
+  {
+   "id": "gap",
+   "cat": "trading",
+   "link": "learn.html#events",
+   "en": {
+    "t": "Gap",
+    "d": "The price jumps from one close to the next open without trading in between, often after results or news."
+   },
+   "sq": {
+    "t": "Kërcimi i çmimit (gap)",
+    "d": "Çmimi kërcen nga mbyllja në hapjen e radhës pa u tregtuar në mes, shpesh pas rezultateve ose lajmeve."
+   },
+   "de": {
+    "t": "Kurslücke (Gap)",
+    "d": "Der Kurs springt vom Schluss- zum nächsten Eröffnungskurs, ohne dazwischen gehandelt zu werden, oft nach Zahlen oder Nachrichten."
+   },
+   "sr": {
+    "t": "Jaz u ceni (gap)",
+    "d": "Cena skoči od zatvaranja do sledećeg otvaranja bez trgovanja između, često posle rezultata ili vesti."
+   }
+  },
+  {
+   "id": "margin",
+   "cat": "trading",
+   "link": "start.html",
+   "en": {
+    "t": "Margin",
+    "d": "Collateral or borrowed money the broker requires. It can force you to sell at the worst moment."
+   },
+   "sq": {
+    "t": "Marzha (margin)",
+    "d": "Kolaterali ose paratë e huazuara që kërkon ndërmjetësi. Mund t'ju detyrojë të shisni në momentin më të keq."
+   },
+   "de": {
+    "t": "Margin",
+    "d": "Die Sicherheitsleistung oder das geliehene Geld, das der Broker verlangt. Kann zu Verkäufen im ungünstigsten Moment zwingen."
+   },
+   "sr": {
+    "t": "Marža (margin)",
+    "d": "Kolateral ili pozajmljeni novac koji broker traži. Može vas primorati da prodate u najgorem trenutku."
+   }
+  },
+  {
+   "id": "margin-call",
+   "cat": "trading",
+   "link": "start.html",
+   "en": {
+    "t": "Margin call",
+    "d": "The broker's demand to add money when the account falls below the minimum; otherwise positions are closed."
+   },
+   "sq": {
+    "t": "Thirrje për marzhë (margin call)",
+    "d": "Kërkesa e ndërmjetësit për të shtuar para kur llogaria bie nën minimumin; përndryshe pozicionet mbyllen."
+   },
+   "de": {
+    "t": "Margin Call (Nachschussforderung)",
+    "d": "Die Aufforderung des Brokers, Geld nachzuschießen, wenn das Konto unter das Minimum fällt; sonst werden Positionen geschlossen."
+   },
+   "sr": {
+    "t": "Margin poziv (margin call)",
+    "d": "Zahtev brokera da uplatite novac kada račun padne ispod minimuma; u suprotnom se pozicije zatvaraju."
+   }
+  },
+  {
+   "id": "paper-trading",
+   "cat": "trading",
+   "link": "start.html",
+   "en": {
+    "t": "Paper trading",
+    "d": "Practising with simulated money, with no real risk."
+   },
+   "sq": {
+    "t": "Tregti demo (paper trading)",
+    "d": "Praktikë me para virtuale, pa rrezik real."
+   },
+   "de": {
+    "t": "Papierhandel (Paper Trading)",
+    "d": "Üben mit simuliertem Geld, ohne echtes Risiko."
+   },
+   "sr": {
+    "t": "Probno trgovanje (paper trading)",
+    "d": "Vežbanje sa virtuelnim novcem, bez stvarnog rizika."
+   }
+  },
+  {
+   "id": "earnings",
+   "cat": "risk",
+   "link": "calendar.html",
+   "en": {
+    "t": "Earnings report",
+    "d": "A company's quarterly results. They often move the stock sharply; IV rises before them and falls afterwards."
+   },
+   "sq": {
+    "t": "Raporti i fitimeve",
+    "d": "Rezultatet tremujore të një kompanie. Shpesh e lëvizin fort aksionin; IV rritet para tyre dhe bie pas tyre."
+   },
+   "de": {
+    "t": "Quartalszahlen",
+    "d": "Die vierteljährlichen Ergebnisse eines Unternehmens. Sie bewegen die Aktie oft stark; die IV steigt davor und fällt danach."
+   },
+   "sr": {
+    "t": "Kvartalni rezultati",
+    "d": "Tromesečni rezultati kompanije. Često snažno pomeraju akciju; IV raste pre njih i pada posle."
+   }
+  },
+  {
+   "id": "iv-crush",
+   "cat": "risk",
+   "link": "learn.html#events",
+   "en": {
+    "t": "IV crush",
+    "d": "A sharp drop in implied volatility after an event. Option buyers can lose money even when the stock moves."
+   },
+   "sq": {
+    "t": "Shembja e IV (IV crush)",
+    "d": "Rënie e fortë e volatilitetit të nënkuptuar pas një ngjarjeje. Blerësit e opsioneve mund të humbin edhe kur aksioni lëviz."
+   },
+   "de": {
+    "t": "IV-Crush",
+    "d": "Ein starker Rückgang der impliziten Volatilität nach einem Ereignis. Optionskäufer können verlieren, obwohl sich die Aktie bewegt."
+   },
+   "sr": {
+    "t": "Pad IV (IV crush)",
+    "d": "Nagli pad implicirane volatilnosti posle događaja. Kupci opcija mogu izgubiti novac čak i kada se akcija pomeri."
+   }
+  },
+  {
+   "id": "fomc",
+   "cat": "risk",
+   "link": "calendar.html",
+   "en": {
+    "t": "Fed meeting (FOMC)",
+    "d": "The US central bank decides interest rates eight times a year; markets often move sharply."
+   },
+   "sq": {
+    "t": "Mbledhja e Fed-it (FOMC)",
+    "d": "Banka qendrore e SHBA-së vendos për normat e interesit tetë herë në vit; tregjet shpesh lëvizin fort."
+   },
+   "de": {
+    "t": "Fed-Sitzung (FOMC)",
+    "d": "Die US-Notenbank entscheidet achtmal im Jahr über die Leitzinsen; die Märkte reagieren oft stark."
+   },
+   "sr": {
+    "t": "Sastanak Feda (FOMC)",
+    "d": "Centralna banka SAD odlučuje o kamatnim stopama osam puta godišnje; tržišta često snažno reaguju."
+   }
+  },
+  {
+   "id": "cpi",
+   "cat": "risk",
+   "link": "calendar.html",
+   "en": {
+    "t": "CPI (consumer price index)",
+    "d": "The monthly US inflation report; it often moves the whole market."
+   },
+   "sq": {
+    "t": "CPI (indeksi i çmimeve të konsumit)",
+    "d": "Raporti mujor i inflacionit në SHBA; shpesh e lëviz fort të gjithë tregun."
+   },
+   "de": {
+    "t": "CPI (Verbraucherpreisindex)",
+    "d": "Der monatliche US-Inflationsbericht; er bewegt oft den gesamten Markt."
+   },
+   "sr": {
+    "t": "CPI (indeks potrošačkih cena)",
+    "d": "Mesečni izveštaj o inflaciji u SAD; često pomera celo tržište."
+   }
+  },
+  {
+   "id": "position-sizing",
+   "cat": "risk",
+   "link": "learn.html#sizing",
+   "en": {
+    "t": "Position sizing",
+    "d": "Deciding how much to risk on one trade. A common rule is 1–2% of the account."
+   },
+   "sq": {
+    "t": "Madhësia e pozicionit",
+    "d": "Vendimi sa të rrezikoni në një tregti. Rregull i zakonshëm: 1–2% e llogarisë."
+   },
+   "de": {
+    "t": "Positionsgröße",
+    "d": "Die Entscheidung, wie viel pro Trade riskiert wird. Eine übliche Regel sind 1–2 % des Kontos."
+   },
+   "sr": {
+    "t": "Veličina pozicije",
+    "d": "Odluka koliko rizikovati po jednoj trgovini. Uobičajeno pravilo je 1–2% računa."
+   }
+  },
+  {
+   "id": "win-rate",
+   "cat": "risk",
+   "link": "journal.html",
+   "en": {
+    "t": "Win rate",
+    "d": "The share of trades that make money. On its own it says little without the size of the losses."
+   },
+   "sq": {
+    "t": "Shkalla e fitimit (win rate)",
+    "d": "Përqindja e tregtive fitimprurëse. Vetëm ajo nuk tregon shumë pa ditur sa të mëdha janë humbjet."
+   },
+   "de": {
+    "t": "Trefferquote (Win Rate)",
+    "d": "Der Anteil der Trades mit Gewinn. Ohne die Größe der Verluste sagt sie wenig aus."
+   },
+   "sr": {
+    "t": "Stopa uspeha (win rate)",
+    "d": "Udeo trgovina koje donose dobit. Bez veličine gubitaka sama po sebi ne govori mnogo."
+   }
+  },
+  {
+   "id": "drawdown",
+   "cat": "risk",
+   "link": "strategies.html",
+   "en": {
+    "t": "Drawdown",
+    "d": "The fall in account value from a peak to the following low."
+   },
+   "sq": {
+    "t": "Rënia nga maja (drawdown)",
+    "d": "Rënia e vlerës së llogarisë nga maja deri te pika më e ulët që pason."
+   },
+   "de": {
+    "t": "Drawdown",
+    "d": "Der Rückgang des Kontowerts vom Höchststand bis zum folgenden Tiefpunkt."
+   },
+   "sr": {
+    "t": "Pad od vrha (drawdown)",
+    "d": "Pad vrednosti računa od najviše tačke do najniže tačke koja sledi."
+   }
+  },
+  {
+   "id": "backtest",
+   "cat": "risk",
+   "link": "backtest.html",
+   "en": {
+    "t": "Backtest",
+    "d": "Testing a strategy on past data. Past results do not guarantee future ones."
+   },
+   "sq": {
+    "t": "Testim historik (backtest)",
+    "d": "Provimi i një strategjie mbi të dhëna të kaluara. Rezultatet e kaluara nuk garantojnë ato të ardhshme."
+   },
+   "de": {
+    "t": "Backtest",
+    "d": "Das Testen einer Strategie mit historischen Daten. Vergangene Ergebnisse garantieren keine künftigen."
+   },
+   "sr": {
+    "t": "Istorijski test (backtest)",
+    "d": "Testiranje strategije na prošlim podacima. Prošli rezultati ne garantuju buduće."
+   }
+  },
+  {
+   "id": "short",
+   "cat": "risk",
+   "link": "learn.html#mistakes",
+   "en": {
+    "t": "Short selling",
+    "d": "Borrowing shares to sell them, hoping to buy them back cheaper later. The possible loss is unlimited in theory."
+   },
+   "sq": {
+    "t": "Shitja e shkurtër (short)",
+    "d": "Huazimi i aksioneve për t'i shitur, me shpresën që t'i blini më lirë më vonë. Humbja e mundshme teorikisht është e pakufizuar."
+   },
+   "de": {
+    "t": "Leerverkauf (Short)",
+    "d": "Geliehene Aktien verkaufen in der Hoffnung, sie später billiger zurückzukaufen. Der mögliche Verlust ist theoretisch unbegrenzt."
+   },
+   "sr": {
+    "t": "Kratka prodaja (short)",
+    "d": "Pozajmljivanje akcija radi prodaje u nadi da će se kasnije kupiti jeftinije. Mogući gubitak je teorijski neograničen."
+   }
+  },
+  {
+   "id": "diversification",
+   "cat": "risk",
+   "link": "planner.html",
+   "en": {
+    "t": "Diversification",
+    "d": "Spreading money across many investments so that one loss cannot badly hurt the account."
+   },
+   "sq": {
+    "t": "Diversifikimi",
+    "d": "Shpërndarja e parave në shumë investime, që një humbje e vetme të mos e dëmtojë rëndë llogarinë."
+   },
+   "de": {
+    "t": "Diversifikation",
+    "d": "Das Geld auf viele Anlagen verteilen, damit ein einzelner Verlust das Konto nicht schwer trifft."
+   },
+   "sr": {
+    "t": "Diversifikacija",
+    "d": "Raspoređivanje novca na više investicija, da jedan gubitak ne bi teško pogodio račun."
+   }
+  },
+  {
+   "id": "compounding",
+   "cat": "risk",
+   "link": "tools.html",
+   "en": {
+    "t": "Compounding",
+    "d": "Returns that earn further returns; over time, growth speeds up."
+   },
+   "sq": {
+    "t": "Interesi i përbërë",
+    "d": "Fitime që sjellin fitime të reja; me kalimin e kohës rritja përshpejtohet."
+   },
+   "de": {
+    "t": "Zinseszins",
+    "d": "Erträge, die selbst wieder Erträge bringen; mit der Zeit beschleunigt sich das Wachstum."
+   },
+   "sr": {
+    "t": "Složena kamata",
+    "d": "Dobit koja donosi novu dobit; vremenom se rast ubrzava."
+   }
+  },
+  {
+   "id": "rating",
+   "cat": "markets",
+   "link": "analysts/index.html",
+   "en": {
+    "t": "Analyst rating",
+    "d": "A bank analyst's Buy, Hold or Sell view on a stock."
+   },
+   "sq": {
+    "t": "Vlerësimi i analistit",
+    "d": "Mendimi Blej, Mbaj ose Shit i një analisti bankar për një aksion."
+   },
+   "de": {
+    "t": "Analystenrating",
+    "d": "Die Einstufung Kaufen, Halten oder Verkaufen eines Bankanalysten für eine Aktie."
+   },
+   "sr": {
+    "t": "Ocena analitičara",
+    "d": "Mišljenje Kupi, Drži ili Prodaj analitičara banke o nekoj akciji."
+   }
+  },
+  {
+   "id": "upgrade",
+   "cat": "markets",
+   "link": "index.html",
+   "en": {
+    "t": "Upgrade / downgrade",
+    "d": "When an analyst raises or lowers a stock's rating."
+   },
+   "sq": {
+    "t": "Rritje / ulje e vlerësimit",
+    "d": "Kur analisti e përmirëson ose e përkeqëson vlerësimin e një aksioni (upgrade / downgrade)."
+   },
+   "de": {
+    "t": "Hochstufung / Herabstufung",
+    "d": "Wenn ein Analyst die Einstufung einer Aktie anhebt oder senkt."
+   },
+   "sr": {
+    "t": "Povećanje / smanjenje ocene",
+    "d": "Kada analitičar poboljša ili pogorša ocenu akcije (upgrade / downgrade)."
+   }
+  },
+  {
+   "id": "price-target",
+   "cat": "markets",
+   "link": "stocks/index.html",
+   "en": {
+    "t": "Price target",
+    "d": "An analyst's estimate of where a stock will trade, usually in 12 months."
+   },
+   "sq": {
+    "t": "Çmimi i synuar",
+    "d": "Vlerësimi i analistit se ku do të tregtohet aksioni, zakonisht pas 12 muajsh."
+   },
+   "de": {
+    "t": "Kursziel",
+    "d": "Die Schätzung eines Analysten, wo die Aktie meist in 12 Monaten notieren wird."
+   },
+   "sr": {
+    "t": "Ciljana cena",
+    "d": "Procena analitičara gde će se akcija trgovati, obično za 12 meseci."
+   }
+  },
+  {
+   "id": "consensus",
+   "cat": "markets",
+   "link": "stocks/index.html",
+   "en": {
+    "t": "Consensus",
+    "d": "The average of all analysts' ratings and price targets for a stock."
+   },
+   "sq": {
+    "t": "Konsensusi",
+    "d": "Mesatarja e vlerësimeve dhe e çmimeve të synuara të të gjithë analistëve për një aksion."
+   },
+   "de": {
+    "t": "Konsens",
+    "d": "Der Durchschnitt aller Analystenratings und Kursziele für eine Aktie."
+   },
+   "sr": {
+    "t": "Konsenzus",
+    "d": "Prosek ocena i ciljanih cena svih analitičara za neku akciju."
+   }
+  },
+  {
+   "id": "track-record",
+   "cat": "markets",
+   "link": "analysts/index.html",
+   "en": {
+    "t": "Track record",
+    "d": "How often an analyst's past calls turned out to be right."
+   },
+   "sq": {
+    "t": "Historiku i saktësisë",
+    "d": "Sa shpesh vlerësimet e kaluara të një analisti dolën të sakta."
+   },
+   "de": {
+    "t": "Trefferbilanz",
+    "d": "Wie oft die früheren Einschätzungen eines Analysten richtig lagen."
+   },
+   "sr": {
+    "t": "Istorija tačnosti",
+    "d": "Koliko često su prethodne procene analitičara bile tačne."
+   }
+  },
+  {
+   "id": "initiate",
+   "cat": "markets",
+   "link": "index.html",
+   "en": {
+    "t": "Initiating coverage",
+    "d": "When an analyst starts following a stock and gives a first rating."
+   },
+   "sq": {
+    "t": "Fillimi i mbulimit",
+    "d": "Kur një analist fillon të ndjekë një aksion dhe jep vlerësimin e parë."
+   },
+   "de": {
+    "t": "Coverage-Aufnahme",
+    "d": "Wenn ein Analyst eine Aktie erstmals beobachtet und einstuft."
+   },
+   "sr": {
+    "t": "Početak praćenja",
+    "d": "Kada analitičar počne da prati akciju i da prvu ocenu."
+   }
+  },
+  {
+   "id": "13f",
+   "cat": "markets",
+   "link": "investors.html",
+   "en": {
+    "t": "13F filing",
+    "d": "A quarterly report in which large US investment managers disclose the shares they hold."
+   },
+   "sq": {
+    "t": "Raporti 13F",
+    "d": "Raport tremujor ku menaxherët e mëdhenj të investimeve në SHBA deklarojnë aksionet që zotërojnë."
+   },
+   "de": {
+    "t": "13F-Meldung",
+    "d": "Ein Quartalsbericht, in dem große US-Vermögensverwalter ihre Aktienbestände offenlegen."
+   },
+   "sr": {
+    "t": "Izveštaj 13F",
+    "d": "Tromesečni izveštaj u kojem veliki američki upravljači investicijama objavljuju akcije koje drže."
+   }
+  },
+  {
+   "id": "etf",
+   "cat": "markets",
+   "link": "backtest.html",
+   "en": {
+    "t": "ETF",
+    "d": "A fund that trades like a stock and often follows an index, such as SPY or QQQ."
+   },
+   "sq": {
+    "t": "ETF",
+    "d": "Fond që tregtohet si aksion dhe shpesh ndjek një indeks, si SPY ose QQQ."
+   },
+   "de": {
+    "t": "ETF",
+    "d": "Ein Fonds, der wie eine Aktie gehandelt wird und oft einen Index abbildet, etwa SPY oder QQQ."
+   },
+   "sr": {
+    "t": "ETF",
+    "d": "Fond kojim se trguje kao akcijom i koji često prati indeks, npr. SPY ili QQQ."
+   }
+  },
+  {
+   "id": "sp500",
+   "cat": "markets",
+   "link": "wall-street.html",
+   "en": {
+    "t": "S&P 500",
+    "d": "An index of 500 large US companies."
+   },
+   "sq": {
+    "t": "S&P 500",
+    "d": "Indeks i 500 kompanive të mëdha amerikane."
+   },
+   "de": {
+    "t": "S&P 500",
+    "d": "Ein Index aus 500 großen US-Unternehmen."
+   },
+   "sr": {
+    "t": "S&P 500",
+    "d": "Indeks 500 velikih američkih kompanija."
+   }
+  },
+  {
+   "id": "market-cap",
+   "cat": "markets",
+   "link": "stocks/index.html",
+   "en": {
+    "t": "Market capitalisation",
+    "d": "The total value of a company's shares: share price times the number of shares."
+   },
+   "sq": {
+    "t": "Kapitalizimi i tregut",
+    "d": "Vlera totale e aksioneve të një kompanie: çmimi i aksionit herë numrin e aksioneve."
+   },
+   "de": {
+    "t": "Marktkapitalisierung",
+    "d": "Der Gesamtwert aller Aktien eines Unternehmens: Kurs mal Anzahl der Aktien."
+   },
+   "sr": {
+    "t": "Tržišna kapitalizacija",
+    "d": "Ukupna vrednost akcija kompanije: cena akcije puta broj akcija."
+   }
+  },
+  {
+   "id": "pe",
+   "cat": "markets",
+   "link": "stocks/index.html",
+   "en": {
+    "t": "Price-to-earnings (P/E) ratio",
+    "d": "Share price divided by earnings per share: how much you pay for each dollar of profit."
+   },
+   "sq": {
+    "t": "Raporti çmim/fitim (P/E)",
+    "d": "Çmimi i aksionit pjesëtuar me fitimin për aksion: sa paguani për çdo dollar fitimi."
+   },
+   "de": {
+    "t": "Kurs-Gewinn-Verhältnis (KGV)",
+    "d": "Aktienkurs geteilt durch den Gewinn je Aktie: wie viel man für jeden Dollar Gewinn zahlt."
+   },
+   "sr": {
+    "t": "Odnos cene i zarade (P/E)",
+    "d": "Cena akcije podeljena zaradom po akciji: koliko plaćate za svaki dolar dobiti."
+   }
+  },
+  {
+   "id": "dividend",
+   "cat": "markets",
+   "link": "learn.html#events",
+   "en": {
+    "t": "Dividend",
+    "d": "Part of a company's profit paid to shareholders, usually every quarter."
+   },
+   "sq": {
+    "t": "Dividenti",
+    "d": "Pjesë e fitimit që kompania ua paguan aksionarëve, zakonisht çdo tremujor."
+   },
+   "de": {
+    "t": "Dividende",
+    "d": "Ein Teil des Gewinns, den das Unternehmen an die Aktionäre ausschüttet, meist vierteljährlich."
+   },
+   "sr": {
+    "t": "Dividenda",
+    "d": "Deo dobiti koji kompanija isplaćuje akcionarima, obično tromesečno."
+   }
+  },
+  {
+   "id": "bull-bear",
+   "cat": "markets",
+   "link": "wall-street.html",
+   "en": {
+    "t": "Bull / bear market",
+    "d": "A bull market is a long rise in prices; a bear market is a fall of 20% or more from the peak."
+   },
+   "sq": {
+    "t": "Treg në rritje / në rënie (bull / bear)",
+    "d": "Treg \"bull\" është rritje e gjatë e çmimeve; treg \"bear\" është rënie prej 20% ose më shumë nga maja."
+   },
+   "de": {
+    "t": "Bullen- / Bärenmarkt",
+    "d": "Ein Bullenmarkt ist ein längerer Kursanstieg, ein Bärenmarkt ein Rückgang von 20 % oder mehr vom Hoch."
+   },
+   "sr": {
+    "t": "Bikovsko / medveđe tržište",
+    "d": "Bikovsko tržište je dug rast cena, a medveđe pad od 20% ili više od vrha."
+   }
+  }
+ ]
+}
