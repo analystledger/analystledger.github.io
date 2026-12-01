@@ -926,19 +926,19 @@
    "link": "calendar.html",
    "en": {
     "t": "Fed meeting (FOMC)",
-    "d": "The US central bank decides interest rates eight times a year; markets often move sharply."
+    "d": "The US central bank sets interest rates at its scheduled meetings, usually seven or eight a year; markets often move sharply."
    },
    "sq": {
     "t": "Mbledhja e Fed-it (FOMC)",
-    "d": "Banka qendrore e SHBA-së vendos për normat e interesit tetë herë në vit; tregjet shpesh lëvizin fort."
+    "d": "Banka qendrore e SHBA-së vendos për normat e interesit në mbledhjet e planifikuara, zakonisht shtatë ose tetë në vit; tregjet shpesh lëvizin fort."
    },
    "de": {
     "t": "Fed-Sitzung (FOMC)",
-    "d": "Die US-Notenbank entscheidet achtmal im Jahr über die Leitzinsen; die Märkte reagieren oft stark."
+    "d": "Die US-Notenbank entscheidet bei ihren planmäßigen Sitzungen, meist sieben- oder achtmal im Jahr, über die Leitzinsen; die Märkte reagieren oft stark."
    },
    "sr": {
     "t": "Sastanak Feda (FOMC)",
-    "d": "Centralna banka SAD odlučuje o kamatnim stopama osam puta godišnje; tržišta često snažno reaguju."
+    "d": "Centralna banka SAD odlučuje o kamatnim stopama na redovnim sastancima, obično sedam ili osam puta godišnje; tržišta često snažno reaguju."
    }
   },
   {
