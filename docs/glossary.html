@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Options and markets glossary | Analyst Ledger</title>
+<meta name="description" content="Plain-English definitions of option and market terms — calls, puts, strike, premium, theta, implied volatility, assignment, sigma — each linked to a free lesson or tool.">
+<meta property="og:title" content="Options and markets glossary | Analyst Ledger">
+<meta property="og:description" content="Plain-English definitions of option and market terms — calls, puts, strike, premium, theta, implied volatility, assignment, sigma — each linked to a free lesson or tool.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://analystledger.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://analystledger.com/glossary.html">
+<link rel="alternate" hreflang="de" href="https://analystledger.com/de/glossary.html">
+<link rel="alternate" hreflang="sq" href="https://analystledger.com/sq/glossary.html">
+<link rel="alternate" hreflang="sr" href="https://analystledger.com/sr/glossary.html">
+<link rel="alternate" hreflang="x-default" href="https://analystledger.com/glossary.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Analyst Ledger" href="feed.xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.ROOT = ""; window.AROOT = ""; window.LANG = "en"; window.TR = {}; window.T = function (s) { return window.TR[s] || s; };</script>
+</head>
+<body data-forms="https://formsubmit.co/ajax/urimbexheti+analystledger@gmail.com" data-kit-news="10256265" data-kit-academy="10256274">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"> Analyst Ledger</a>
+    <nav>
+      <a href="index.html">Latest</a>
+      
+      <details class="navdd">
+        <summary>Research<span class="car" aria-hidden="true">▾</span></summary>
+        <div class="navmenu">
+          <a href="analysts/index.html"><b>Analysts</b><span>Ratings and track records</span></a>
+          <a href="stocks/index.html"><b>Stocks</b><span>Consensus, targets and history</span></a>
+          <a href="investors.html"><b>Investors</b><span>Famous investors and articles</span></a>
+          <a href="wall-street.html"><b>Wall Street views</b><span>Goldman Sachs and other big banks&#39; outlooks</span></a>
+        </div>
+      </details>
+      <a href="news.html">News</a>
+      <a href="learn.html">Learn &amp; tools</a>
+      <a href="academy.html">Academy</a>
+      <a href="strategies.html">AI strategies</a>
+      <a href="start.html">Open account</a>
+      <a href="about.html">About</a>
+    </nav>
+    <details class="langs">
+      <summary aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>EN<span class="car" aria-hidden="true">▾</span></summary>
+      <div class="langmenu"><a href="glossary.html" hreflang="en" lang="en" class="on" aria-current="true"><b>EN</b> English</a><a href="de/glossary.html" hreflang="de" lang="de"><b>DE</b> Deutsch</a><a href="sq/glossary.html" hreflang="sq" lang="sq"><b>SQ</b> Shqip</a><a href="sr/glossary.html" hreflang="sr" lang="sr"><b>SR</b> Srpski</a></div>
+    </details>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search ticker, analyst, firm…" autocomplete="off" aria-label="Search">
+      <div id="qres" class="qres" hidden></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+
+
+
+<style>
+.gl-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
+.gl-tools input{flex:1;min-width:220px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:var(--card);color:var(--ink)}
+.gl-cats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.gl-cats button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13.5px;cursor:pointer}
+.gl-cats button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.gl h2{margin:22px 0 8px;font-size:19px}
+.gl dl{margin:0;display:grid;gap:8px}
+.gl .t{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.gl .t:target{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand)}
+.gl dt{font-weight:700}
+.gl dd{margin:3px 0 0;color:var(--ink)}
+.gl dd a{font-size:13.5px;white-space:nowrap}
+.gl-none{color:var(--muted);display:none}
+</style>
+<section class="hero small">
+  <h1>Options and markets glossary</h1>
+  <p>64 terms explained in one or two sentences, each linked to the lesson or tool that goes deeper. Educational only — not investment advice.</p>
+</section>
+
+<div class="gl-tools"><input id="glq" type="search" placeholder="Search terms…" aria-label="Search terms…"></div>
+<div class="gl-cats" id="glc">
+  <button type="button" class="on" data-c="">All</button>
+  <button type="button" data-c="basics">Option basics</button><button type="button" data-c="greeks">Greeks and volatility</button><button type="button" data-c="strategies">Strategies and assignment</button><button type="button" data-c="trading">Orders, costs and accounts</button><button type="button" data-c="risk">Risk and events</button><button type="button" data-c="markets">Markets and analysts</button>
+</div>
+
+<div class="gl" id="gl">
+
+  <section data-c="basics">
+  <h2>Option basics</h2>
+  <dl>
+  
+    <div class="t" id="option" data-s="option option a contract that gives the right, but not the obligation, to buy or sell 100 shares at a set price until a set date.">
+      <dt>Option</dt>
+      <dd>A contract that gives the right, but not the obligation, to buy or sell 100 shares at a set price until a set date. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="call" data-s="call option call option the right to buy 100 shares at the strike price until expiry. the buyer profits when the stock rises well above the strike.">
+      <dt>Call option</dt>
+      <dd>The right to buy 100 shares at the strike price until expiry. The buyer profits when the stock rises well above the strike. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="put" data-s="put option put option the right to sell 100 shares at the strike price until expiry. the buyer profits when the stock falls well below the strike.">
+      <dt>Put option</dt>
+      <dd>The right to sell 100 shares at the strike price until expiry. The buyer profits when the stock falls well below the strike. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="strike" data-s="strike price strike price the price at which the option lets you buy or sell the shares.">
+      <dt>Strike price</dt>
+      <dd>The price at which the option lets you buy or sell the shares. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="premium" data-s="premium premium the price of an option, quoted per share. one contract covers 100 shares, so a $2.00 premium costs $200.">
+      <dt>Premium</dt>
+      <dd>The price of an option, quoted per share. One contract covers 100 shares, so a $2.00 premium costs $200. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="expiry" data-s="expiration date expiration date the last day the option can be used. after it, the option is either settled or expires worthless.">
+      <dt>Expiration date</dt>
+      <dd>The last day the option can be used. After it, the option is either settled or expires worthless. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="itm" data-s="in the money (itm) in the money (itm) an option with intrinsic value: a call with its strike below the share price, or a put with its strike above it.">
+      <dt>In the money (ITM)</dt>
+      <dd>An option with intrinsic value: a call with its strike below the share price, or a put with its strike above it. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="otm" data-s="out of the money (otm) out of the money (otm) an option with no intrinsic value, only time value: a call with its strike above the share price, or a put with its strike below it.">
+      <dt>Out of the money (OTM)</dt>
+      <dd>An option with no intrinsic value, only time value: a call with its strike above the share price, or a put with its strike below it. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="atm" data-s="at the money (atm) at the money (atm) the strike is at, or very close to, the current share price.">
+      <dt>At the money (ATM)</dt>
+      <dd>The strike is at, or very close to, the current share price. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="intrinsic" data-s="intrinsic value intrinsic value what the option would be worth if it were used right now.">
+      <dt>Intrinsic value</dt>
+      <dd>What the option would be worth if it were used right now. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="time-value" data-s="time value time value the part of the premium above intrinsic value. it shrinks every day and reaches zero at expiry.">
+      <dt>Time value</dt>
+      <dd>The part of the premium above intrinsic value. It shrinks every day and reaches zero at expiry. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="exercise" data-s="exercise exercise when the option buyer uses the right to buy or sell the shares.">
+      <dt>Exercise</dt>
+      <dd>When the option buyer uses the right to buy or sell the shares. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+  </dl>
+  </section>
+
+  <section data-c="greeks">
+  <h2>Greeks and volatility</h2>
+  <dl>
+  
+    <div class="t" id="theta" data-s="theta (time decay) theta (time decay) how much an option loses each day from the passing of time alone. it helps sellers and hurts buyers.">
+      <dt>Theta (time decay)</dt>
+      <dd>How much an option loses each day from the passing of time alone. It helps sellers and hurts buyers. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="delta" data-s="delta delta how much the option price moves when the stock moves $1. it is also used as a rough estimate of the chance the option ends in the money.">
+      <dt>Delta</dt>
+      <dd>How much the option price moves when the stock moves $1. It is also used as a rough estimate of the chance the option ends in the money. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="gamma" data-s="gamma gamma how fast delta changes. it is highest near the strike and close to expiry.">
+      <dt>Gamma</dt>
+      <dd>How fast delta changes. It is highest near the strike and close to expiry. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="vega" data-s="vega vega how much the option price changes when implied volatility moves by 1 point.">
+      <dt>Vega</dt>
+      <dd>How much the option price changes when implied volatility moves by 1 point. <a href="learn.html#basics">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="iv" data-s="implied volatility (iv) implied volatility (iv) the future movement the market expects, worked out from option prices. higher iv means more expensive options.">
+      <dt>Implied volatility (IV)</dt>
+      <dd>The future movement the market expects, worked out from option prices. Higher IV means more expensive options. <a href="tools.html#em">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="hv" data-s="historical volatility historical volatility how much the stock actually moved in the past, expressed per year.">
+      <dt>Historical volatility</dt>
+      <dd>How much the stock actually moved in the past, expressed per year. <a href="backtest.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="expected-move" data-s="expected move expected move the range the options market implies a stock could move by a given date, usually ±1σ.">
+      <dt>Expected move</dt>
+      <dd>The range the options market implies a stock could move by a given date, usually ±1σ. <a href="tools.html#em">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="sigma" data-s="sigma (σ), standard deviation sigma (σ), standard deviation a measure of spread. on a bell curve about 68% of outcomes fall within ±1σ and 95% within ±2σ; real markets have more extreme moves.">
+      <dt>Sigma (σ), standard deviation</dt>
+      <dd>A measure of spread. On a bell curve about 68% of outcomes fall within ±1σ and 95% within ±2σ; real markets have more extreme moves. <a href="learn.html#sigma">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="fat-tails" data-s="fat tails fat tails extreme moves happen more often than the bell curve predicts.">
+      <dt>Fat tails</dt>
+      <dd>Extreme moves happen more often than the bell curve predicts. <a href="backtest.html">Learn more →</a></dd>
+    </div>
+  
+  </dl>
+  </section>
+
+  <section data-c="strategies">
+  <h2>Strategies and assignment</h2>
+  <dl>
+  
+    <div class="t" id="covered-call" data-s="covered call covered call you own 100 shares and sell a call on them. you collect the premium but give up gains if the stock rises a lot.">
+      <dt>Covered call</dt>
+      <dd>You own 100 shares and sell a call on them. You collect the premium but give up gains if the stock rises a lot. <a href="learn.html#covered-call">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="csp" data-s="cash-secured put cash-secured put you sell a put and keep enough cash to buy 100 shares at the strike if they are assigned to you.">
+      <dt>Cash-secured put</dt>
+      <dd>You sell a put and keep enough cash to buy 100 shares at the strike if they are assigned to you. <a href="learn.html#csp">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="credit-spread" data-s="credit spread credit spread you sell one option and buy another further away with the same expiry. you receive a net premium and the worst case is capped.">
+      <dt>Credit spread</dt>
+      <dd>You sell one option and buy another further away with the same expiry. You receive a net premium and the worst case is capped. <a href="learn.html#spreads">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="wheel" data-s="wheel strategy wheel strategy sell cash-secured puts until shares are assigned, then sell covered calls on those shares.">
+      <dt>Wheel strategy</dt>
+      <dd>Sell cash-secured puts until shares are assigned, then sell covered calls on those shares. <a href="strategies.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="assignment" data-s="assignment assignment when the option seller must fulfil the contract: buy (put) or sell (call) 100 shares at the strike.">
+      <dt>Assignment</dt>
+      <dd>When the option seller must fulfil the contract: buy (put) or sell (call) 100 shares at the strike. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="early-assignment" data-s="early assignment early assignment american-style options can be assigned on any day before expiry, often just before a dividend is paid.">
+      <dt>Early assignment</dt>
+      <dd>American-style options can be assigned on any day before expiry, often just before a dividend is paid. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="rolling" data-s="rolling rolling closing an option and opening a similar one with a later expiry or a different strike.">
+      <dt>Rolling</dt>
+      <dd>Closing an option and opening a similar one with a later expiry or a different strike. <a href="learn.html#mistakes">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="break-even" data-s="break-even break-even the share price at expiry at which the trade neither makes nor loses money, before costs.">
+      <dt>Break-even</dt>
+      <dd>The share price at expiry at which the trade neither makes nor loses money, before costs. <a href="tools.html#pl">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="max-loss" data-s="maximum loss maximum loss the most a trade can lose. for a buyer it is the premium; for an uncovered seller it can be very large.">
+      <dt>Maximum loss</dt>
+      <dd>The most a trade can lose. For a buyer it is the premium; for an uncovered seller it can be very large. <a href="tools.html#pl">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="naked" data-s="naked (uncovered) option naked (uncovered) option selling an option without owning the shares or a protecting option. the loss can be far larger than the premium.">
+      <dt>Naked (uncovered) option</dt>
+      <dd>Selling an option without owning the shares or a protecting option. The loss can be far larger than the premium. <a href="learn.html#mistakes">Learn more →</a></dd>
+    </div>
+  
+  </dl>
+  </section>
+
+  <section data-c="trading">
+  <h2>Orders, costs and accounts</h2>
+  <dl>
+  
+    <div class="t" id="bid-ask" data-s="bid, ask and spread bid, ask and spread the bid is the highest price a buyer offers, the ask the lowest a seller accepts. the gap between them is a hidden cost.">
+      <dt>Bid, ask and spread</dt>
+      <dd>The bid is the highest price a buyer offers, the ask the lowest a seller accepts. The gap between them is a hidden cost. <a href="learn.html#mistakes">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="open-interest" data-s="open interest open interest the number of option contracts still open. the higher it is, the easier it is to trade at a fair price.">
+      <dt>Open interest</dt>
+      <dd>The number of option contracts still open. The higher it is, the easier it is to trade at a fair price. <a href="learn.html#mistakes">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="limit-order" data-s="limit order limit order buy or sell only at your price or better. recommended for options.">
+      <dt>Limit order</dt>
+      <dd>Buy or sell only at your price or better. Recommended for options. <a href="start.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="market-order" data-s="market order market order executed at once at the best price available; with options the price can be poor.">
+      <dt>Market order</dt>
+      <dd>Executed at once at the best price available; with options the price can be poor. <a href="start.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="stop-order" data-s="stop order stop order becomes a market order when the price reaches a set level. it does not protect you when the price gaps past that level.">
+      <dt>Stop order</dt>
+      <dd>Becomes a market order when the price reaches a set level. It does not protect you when the price gaps past that level. <a href="learn.html#mistakes">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="gap" data-s="gap gap the price jumps from one close to the next open without trading in between, often after results or news.">
+      <dt>Gap</dt>
+      <dd>The price jumps from one close to the next open without trading in between, often after results or news. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="margin" data-s="margin margin collateral or borrowed money the broker requires. it can force you to sell at the worst moment.">
+      <dt>Margin</dt>
+      <dd>Collateral or borrowed money the broker requires. It can force you to sell at the worst moment. <a href="start.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="margin-call" data-s="margin call margin call the broker&#39;s demand to add money when the account falls below the minimum; otherwise positions are closed.">
+      <dt>Margin call</dt>
+      <dd>The broker&#39;s demand to add money when the account falls below the minimum; otherwise positions are closed. <a href="start.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="paper-trading" data-s="paper trading paper trading practising with simulated money, with no real risk.">
+      <dt>Paper trading</dt>
+      <dd>Practising with simulated money, with no real risk. <a href="start.html">Learn more →</a></dd>
+    </div>
+  
+  </dl>
+  </section>
+
+  <section data-c="risk">
+  <h2>Risk and events</h2>
+  <dl>
+  
+    <div class="t" id="earnings" data-s="earnings report earnings report a company&#39;s quarterly results. they often move the stock sharply; iv rises before them and falls afterwards.">
+      <dt>Earnings report</dt>
+      <dd>A company&#39;s quarterly results. They often move the stock sharply; IV rises before them and falls afterwards. <a href="calendar.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="iv-crush" data-s="iv crush iv crush a sharp drop in implied volatility after an event. option buyers can lose money even when the stock moves.">
+      <dt>IV crush</dt>
+      <dd>A sharp drop in implied volatility after an event. Option buyers can lose money even when the stock moves. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="fomc" data-s="fed meeting (fomc) fed meeting (fomc) the us central bank decides interest rates eight times a year; markets often move sharply.">
+      <dt>Fed meeting (FOMC)</dt>
+      <dd>The US central bank decides interest rates eight times a year; markets often move sharply. <a href="calendar.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="cpi" data-s="cpi (consumer price index) cpi (consumer price index) the monthly us inflation report; it often moves the whole market.">
+      <dt>CPI (consumer price index)</dt>
+      <dd>The monthly US inflation report; it often moves the whole market. <a href="calendar.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="position-sizing" data-s="position sizing position sizing deciding how much to risk on one trade. a common rule is 1–2% of the account.">
+      <dt>Position sizing</dt>
+      <dd>Deciding how much to risk on one trade. A common rule is 1–2% of the account. <a href="learn.html#sizing">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="win-rate" data-s="win rate win rate the share of trades that make money. on its own it says little without the size of the losses.">
+      <dt>Win rate</dt>
+      <dd>The share of trades that make money. On its own it says little without the size of the losses. <a href="journal.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="drawdown" data-s="drawdown drawdown the fall in account value from a peak to the following low.">
+      <dt>Drawdown</dt>
+      <dd>The fall in account value from a peak to the following low. <a href="strategies.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="backtest" data-s="backtest backtest testing a strategy on past data. past results do not guarantee future ones.">
+      <dt>Backtest</dt>
+      <dd>Testing a strategy on past data. Past results do not guarantee future ones. <a href="backtest.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="short" data-s="short selling short selling borrowing shares to sell them, hoping to buy them back cheaper later. the possible loss is unlimited in theory.">
+      <dt>Short selling</dt>
+      <dd>Borrowing shares to sell them, hoping to buy them back cheaper later. The possible loss is unlimited in theory. <a href="learn.html#mistakes">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="diversification" data-s="diversification diversification spreading money across many investments so that one loss cannot badly hurt the account.">
+      <dt>Diversification</dt>
+      <dd>Spreading money across many investments so that one loss cannot badly hurt the account. <a href="planner.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="compounding" data-s="compounding compounding returns that earn further returns; over time, growth speeds up.">
+      <dt>Compounding</dt>
+      <dd>Returns that earn further returns; over time, growth speeds up. <a href="tools.html">Learn more →</a></dd>
+    </div>
+  
+  </dl>
+  </section>
+
+  <section data-c="markets">
+  <h2>Markets and analysts</h2>
+  <dl>
+  
+    <div class="t" id="rating" data-s="analyst rating analyst rating a bank analyst&#39;s buy, hold or sell view on a stock.">
+      <dt>Analyst rating</dt>
+      <dd>A bank analyst&#39;s Buy, Hold or Sell view on a stock. <a href="analysts/index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="upgrade" data-s="upgrade / downgrade upgrade / downgrade when an analyst raises or lowers a stock&#39;s rating.">
+      <dt>Upgrade / downgrade</dt>
+      <dd>When an analyst raises or lowers a stock&#39;s rating. <a href="index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="price-target" data-s="price target price target an analyst&#39;s estimate of where a stock will trade, usually in 12 months.">
+      <dt>Price target</dt>
+      <dd>An analyst&#39;s estimate of where a stock will trade, usually in 12 months. <a href="stocks/index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="consensus" data-s="consensus consensus the average of all analysts&#39; ratings and price targets for a stock.">
+      <dt>Consensus</dt>
+      <dd>The average of all analysts&#39; ratings and price targets for a stock. <a href="stocks/index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="track-record" data-s="track record track record how often an analyst&#39;s past calls turned out to be right.">
+      <dt>Track record</dt>
+      <dd>How often an analyst&#39;s past calls turned out to be right. <a href="analysts/index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="initiate" data-s="initiating coverage initiating coverage when an analyst starts following a stock and gives a first rating.">
+      <dt>Initiating coverage</dt>
+      <dd>When an analyst starts following a stock and gives a first rating. <a href="index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="13f" data-s="13f filing 13f filing a quarterly report in which large us investment managers disclose the shares they hold.">
+      <dt>13F filing</dt>
+      <dd>A quarterly report in which large US investment managers disclose the shares they hold. <a href="investors.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="etf" data-s="etf etf a fund that trades like a stock and often follows an index, such as spy or qqq.">
+      <dt>ETF</dt>
+      <dd>A fund that trades like a stock and often follows an index, such as SPY or QQQ. <a href="backtest.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="sp500" data-s="s&amp;p 500 s&amp;p 500 an index of 500 large us companies.">
+      <dt>S&amp;P 500</dt>
+      <dd>An index of 500 large US companies. <a href="wall-street.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="market-cap" data-s="market capitalisation market capitalisation the total value of a company&#39;s shares: share price times the number of shares.">
+      <dt>Market capitalisation</dt>
+      <dd>The total value of a company&#39;s shares: share price times the number of shares. <a href="stocks/index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="pe" data-s="price-to-earnings (p/e) ratio price-to-earnings (p/e) ratio share price divided by earnings per share: how much you pay for each dollar of profit.">
+      <dt>Price-to-earnings (P/E) ratio</dt>
+      <dd>Share price divided by earnings per share: how much you pay for each dollar of profit. <a href="stocks/index.html">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="dividend" data-s="dividend dividend part of a company&#39;s profit paid to shareholders, usually every quarter.">
+      <dt>Dividend</dt>
+      <dd>Part of a company&#39;s profit paid to shareholders, usually every quarter. <a href="learn.html#events">Learn more →</a></dd>
+    </div>
+  
+    <div class="t" id="bull-bear" data-s="bull / bear market bull / bear market a bull market is a long rise in prices; a bear market is a fall of 20% or more from the peak.">
+      <dt>Bull / bear market</dt>
+      <dd>A bull market is a long rise in prices; a bear market is a fall of 20% or more from the peak. <a href="wall-street.html">Learn more →</a></dd>
+    </div>
+  
+  </dl>
+  </section>
+
+<p class="gl-none" id="gln">No matching terms.</p>
+</div>
+
+<script>
+(function(){
+  var q=document.getElementById("glq"),cat="",items=[].slice.call(document.querySelectorAll("#gl .t")),secs=[].slice.call(document.querySelectorAll("#gl section"));
+  function run(){
+    var s=(q.value||"").trim().toLowerCase(),any=false;
+    secs.forEach(function(sec){
+      var show=0;
+      [].forEach.call(sec.querySelectorAll(".t"),function(t){
+        var ok=(!cat||sec.dataset.c===cat)&&(!s||t.dataset.s.indexOf(s)>=0);
+        t.style.display=ok?"":"none"; if(ok)show++;
+      });
+      sec.style.display=show?"":"none"; if(show)any=true;
+    });
+    document.getElementById("gln").style.display=any?"none":"block";
+  }
+  q.addEventListener("input",run);
+  [].forEach.call(document.querySelectorAll("#glc button"),function(b){
+    b.addEventListener("click",function(){
+      cat=b.dataset.c;
+      [].forEach.call(document.querySelectorAll("#glc button"),function(x){x.classList.toggle("on",x===b)});
+      run();
+    });
+  });
+})();
+</script>
+
+<section class="card signup" id="newsletter">
+  <div class="su-text">
+    <h2>The weekly analyst briefing — free</h2>
+    <p>Every Saturday: the week&#39;s most important upgrades and downgrades, which analysts were right, what the big banks expect, and one options idea explained. No spam; unsubscribe anytime.</p>
+  </div>
+  <form class="su-form js-form" data-subject="Analyst Ledger newsletter sign-up" data-ok="Almost done! Check your inbox and click the link to confirm your subscription." data-err="Sorry, that did not work. Please try again in a minute.">
+    <input type="hidden" name="list" value="newsletter"><input type="hidden" name="language" value="en">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="su-row"><input type="email" name="email" required placeholder="Your email" aria-label="Your email"><button type="submit">Subscribe</button></div>
+    <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree to receive the weekly email and accept the <a href="privacy.html">privacy policy</a>.</span></label>
+    <p class="su-msg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap foot">
+  <p><strong>Disclaimer:</strong> Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.</p>
+  <p>431 rating changes · 132 analysts · 311 stocks · Updated 2026-12-01 18:44 UTC · <a href="feed.xml">RSS</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

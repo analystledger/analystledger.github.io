@@ -26,7 +26,7 @@ def pct(v):
     return f"{v:+.1f}%" if isinstance(v, (int, float)) else "—"
 
 
-env.filters.update(money=money, pct=pct)
+env.filters.update(money=money, pct=pct, slug=slugify)
 env.globals.update(ACTIONS=ACTIONS, CFG=CFG, stance=stance)
 
 
@@ -84,6 +84,24 @@ def render(path, template, depth, **ctx):
             js_t=json.dumps(js_dict(lang), ensure_ascii=False).replace("</", "<\\/"), **ctx)
         with open(full, "w", encoding="utf-8") as f:
             f.write(html)
+
+
+def calendar_weeks(cal, weeks=10):
+    """Group upcoming earnings and macro dates by week (Monday start) for calendar.html."""
+    from datetime import date as _d, timedelta as _td
+    today = _d.today()
+    start = today - _td(days=today.weekday())
+    out = []
+    for i in range(weeks):
+        ws, we = start + _td(weeks=i), start + _td(weeks=i, days=6)
+        rng = (max(ws, today).isoformat(), we.isoformat())
+        macro = [m for m in cal.get("macro", []) if rng[0] <= m["date"] <= rng[1]]
+        earn = [e for e in cal.get("earnings", []) if rng[0] <= e["date"] <= rng[1]]
+        items = sorted([dict(m, type="macro") for m in macro] + [dict(e, type="earn") for e in earn],
+                       key=lambda x: (x["date"], x["type"] != "macro", x.get("ticker", "")))
+        out.append({"start": ws.isoformat(), "end": we.isoformat(), "items": items,
+                    "risk": any(m["kind"] in ("fomc_decision", "cpi") for m in macro), "n_earn": len(earn)})
+    return out
 
 
 def main():
@@ -190,6 +208,9 @@ def main():
         render(f"articles/{a['slug']}.html", "article.html", 1, a=a, tracked=set(stocks), **common)
     render("learn.html", "learn.html", 0, **common)
     render("tools.html", "tools.html", 0, **common)
+    render("calendar.html", "calendar.html", 0, cal=load_json(os.path.join(DATA, "calendar.json"), {}),
+           weeks=calendar_weeks(load_json(os.path.join(DATA, "calendar.json"), {})), tracked=set(stocks), **common)
+    render("glossary.html", "glossary.html", 0, G=load_json(os.path.join(DATA, "glossary.json"), {"cats": {}, "terms": []}), **common)
     render("journal.html", "journal.html", 0, **common)
     render("strategies.html", "strategies.html", 0, strategies=load_json(os.path.join(DATA, "strategies.json"), []),
            sb=load_json(os.path.join(DATA, "strategy_backtest.json"), {}), **common)
@@ -208,7 +229,7 @@ def main():
     base = CFG["base_url"].rstrip("/") + CFG.get("base_path", "")
     urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "strategies.html", "tools.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
            [f"analysts/{a['slug']}.html" for a in a_list] + [f"stocks/{slugify(s['ticker'])}.html" for s in s_list] + \
-           [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html"]
+           [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html"]
     urls = [("" if L["code"] == "en" else L["code"] + "/") + u for L in LANGS for u in urls]
     with open(os.path.join(DOCS, "sitemap.xml"), "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

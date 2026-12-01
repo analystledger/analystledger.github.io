@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% set L = lang if lang in ("en","sq","de","sr") else "en" %}
+{% block title %}{{ _("Options and markets glossary") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("Plain-English definitions of option and market terms — calls, puts, strike, premium, theta, implied volatility, assignment, sigma — each linked to a free lesson or tool.") }}{% endblock %}
+{% block body %}
+<style>
+.gl-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
+.gl-tools input{flex:1;min-width:220px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:var(--card);color:var(--ink)}
+.gl-cats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.gl-cats button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13.5px;cursor:pointer}
+.gl-cats button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.gl h2{margin:22px 0 8px;font-size:19px}
+.gl dl{margin:0;display:grid;gap:8px}
+.gl .t{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.gl .t:target{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand)}
+.gl dt{font-weight:700}
+.gl dd{margin:3px 0 0;color:var(--ink)}
+.gl dd a{font-size:13.5px;white-space:nowrap}
+.gl-none{color:var(--muted);display:none}
+</style>
+<section class="hero small">
+  <h1>{{ _("Options and markets glossary") }}</h1>
+  <p>{{ _("{n} terms explained in one or two sentences, each linked to the lesson or tool that goes deeper. Educational only — not investment advice.", n=G.terms|length) }}</p>
+</section>
+
+<div class="gl-tools"><input id="glq" type="search" placeholder="{{ _("Search terms…") }}" aria-label="{{ _("Search terms…") }}"></div>
+<div class="gl-cats" id="glc">
+  <button type="button" class="on" data-c="">{{ _("All") }}</button>
+  {% for c, names in G.cats.items() %}<button type="button" data-c="{{ c }}">{{ names[L] }}</button>{% endfor %}
+</div>
+
+<div class="gl" id="gl">
+{% for c, names in G.cats.items() %}
+  <section data-c="{{ c }}">
+  <h2>{{ names[L] }}</h2>
+  <dl>
+  {% for t in G.terms if t.cat == c %}
+    <div class="t" id="{{ t.id }}" data-s="{{ (t[L].t ~ ' ' ~ t.en.t ~ ' ' ~ t[L].d)|lower }}">
+      <dt>{{ t[L].t }}</dt>
+      <dd>{{ t[L].d }} <a href="{{ root }}{{ t.link }}">{{ _("Learn more →") }}</a></dd>
+    </div>
+  {% endfor %}
+  </dl>
+  </section>
+{% endfor %}
+<p class="gl-none" id="gln">{{ _("No matching terms.") }}</p>
+</div>
+
+<script>
+(function(){
+  var q=document.getElementById("glq"),cat="",items=[].slice.call(document.querySelectorAll("#gl .t")),secs=[].slice.call(document.querySelectorAll("#gl section"));
+  function run(){
+    var s=(q.value||"").trim().toLowerCase(),any=false;
+    secs.forEach(function(sec){
+      var show=0;
+      [].forEach.call(sec.querySelectorAll(".t"),function(t){
+        var ok=(!cat||sec.dataset.c===cat)&&(!s||t.dataset.s.indexOf(s)>=0);
+        t.style.display=ok?"":"none"; if(ok)show++;
+      });
+      sec.style.display=show?"":"none"; if(show)any=true;
+    });
+    document.getElementById("gln").style.display=any?"none":"block";
+  }
+  q.addEventListener("input",run);
+  [].forEach.call(document.querySelectorAll("#glc button"),function(b){
+    b.addEventListener("click",function(){
+      cat=b.dataset.c;
+      [].forEach.call(document.querySelectorAll("#glc button"),function(x){x.classList.toggle("on",x===b)});
+      run();
+    });
+  });
+})();
+</script>
+{% endblock %}
