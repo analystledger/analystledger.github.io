@@ -123,7 +123,7 @@
  },
  {
   "id": "video-lesson-06",
-  "status": "pending",
+  "status": "posted",
   "not_before": "2026-12-01T12:00:00+00:00",
   "kicker": "Options lesson 6/8",
   "title": "Position sizing: the 1–2% rule",
@@ -134,7 +134,8 @@
   ],
   "short": "Options lesson 6/8: Position sizing: the 1–2% rule. Decide your maximum loss before you trade.\n▶ https://youtube.com/shorts/l0joOHtLydo\nhttps://analystledger.github.io/learn.html#sizing\n#options #investing",
   "long": "Options lesson 6 of 8: Position sizing: the 1–2% rule\n\nDecide your maximum loss before you trade.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/l0joOHtLydo\n📖 Full lesson, free: https://analystledger.github.io/learn.html#sizing\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-06.mp4"
+  "video": "videos/lesson-06.mp4",
+  "posted_utc": "2026-12-01 12:50"
  },
  {
   "id": "video-lesson-07",
@@ -420,7 +421,7 @@
  },
  {
   "id": "news-rbrk-q3-beat-q4-outlook-selloff-2026-11-30",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Rubrik beats, raises, then drops 14%",
   "card_lines": [
@@ -429,11 +430,12 @@
    "Q4 guide $456M-$458M implies sequential dip"
   ],
   "short": "Rubrik topped Q3 forecasts with $461.5M revenue (+32%) and raised FY guidance, yet $RBRK fell 14%+ after hours as its Q4 outlook implies a sequential revenue dip. https://analystledger.github.io/news.html #Rubrik #earnings",
-  "long": "Rubrik's results show how little room for error AI-linked software stocks have after a strong year.\n\n• Fiscal Q3 revenue rose 32% to $461.5M vs about $430M expected; adjusted EPS $0.27 vs $0.08\n• Full-year revenue guidance raised to $1.732B-$1.734B\n• Q4 revenue guide of $456M-$458M implies a sequential decline; shares fell more than 14% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Rubrik #earnings #AnalystLedger"
+  "long": "Rubrik's results show how little room for error AI-linked software stocks have after a strong year.\n\n• Fiscal Q3 revenue rose 32% to $461.5M vs about $430M expected; adjusted EPS $0.27 vs $0.08\n• Full-year revenue guidance raised to $1.732B-$1.734B\n• Q4 revenue guide of $456M-$458M implies a sequential decline; shares fell more than 14% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Rubrik #earnings #AnalystLedger",
+  "posted_utc": "2026-12-01 12:50"
  },
  {
   "id": "news-be-spacex-starbase-fuel-cell-filing-2026-11-30",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Bloom Energy +18% on SpaceX 4.3 GW filing",
   "card_lines": [
@@ -442,6 +444,7 @@
    "For a $24B Starbase supercomputing site"
   ],
   "short": "Bloom Energy closed up 18% after a SpaceX permit filing showed its $24B Starbase supercomputing site would run on ~4.3 GW of Bloom fuel cells. No order value is disclosed yet. https://analystledger.github.io/news.html #BloomEnergy #AI",
-  "long": "A Texas permit filing puts a number on how much on-site power AI computing may demand.\n\n• SpaceX's air-quality permit request lists about 4.3 GW of Bloom fuel cells for a $24B Starbase supercomputing site\n• $BE closed up 18% at $192.42, adding about $8.7B in value, then rose about 8% after hours\n• No order, contract value or delivery schedule has been announced; the permit is pending\n\nSources: https://analystledger.github.io/news.html\n\n#BloomEnergy #AIpower #AnalystLedger"
+  "long": "A Texas permit filing puts a number on how much on-site power AI computing may demand.\n\n• SpaceX's air-quality permit request lists about 4.3 GW of Bloom fuel cells for a $24B Starbase supercomputing site\n• $BE closed up 18% at $192.42, adding about $8.7B in value, then rose about 8% after hours\n• No order, contract value or delivery schedule has been announced; the permit is pending\n\nSources: https://analystledger.github.io/news.html\n\n#BloomEnergy #AIpower #AnalystLedger",
+  "posted_utc": "2026-12-01 12:50"
  }
 ]

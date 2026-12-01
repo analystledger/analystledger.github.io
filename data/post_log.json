@@ -393,5 +393,29 @@
   "facebook": "ok",
   "instagram": "ok",
   "tiktok": "ok"
+ },
+ "video-lesson-06": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
+ },
+ "news-rbrk-q3-beat-q4-outlook-selloff-2026-11-30": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
+ },
+ "news-be-spacex-starbase-fuel-cell-filing-2026-11-30": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
  }
 }
