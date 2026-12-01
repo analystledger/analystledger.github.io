@@ -107,7 +107,7 @@
  },
  {
   "id": "video-lesson-05",
-  "status": "pending",
+  "status": "posted",
   "not_before": "2026-11-30T12:00:00+00:00",
   "kicker": "Options lesson 5/8",
   "title": "Expected move & sigma bands",
@@ -118,7 +118,8 @@
   ],
   "short": "Options lesson 5/8: Expected move & sigma bands. What option prices imply — and why real markets break the bell curve.\n▶ https://youtube.com/shorts/fWcrZIj2tTc\nhttps://analystledger.github.io/learn.html#sigma\n#options #investing",
   "long": "Options lesson 5 of 8: Expected move & sigma bands\n\nWhat option prices imply — and why real markets break the bell curve.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/fWcrZIj2tTc\n📖 Full lesson, free: https://analystledger.github.io/learn.html#sigma\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-05.mp4"
+  "video": "videos/lesson-05.mp4",
+  "posted_utc": "2026-12-01 03:24"
  },
  {
   "id": "video-lesson-06",
