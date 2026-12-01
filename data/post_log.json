@@ -417,5 +417,21 @@
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
   "tiktok": "ok"
+ },
+ "news-macro-ism-november-55-4-yields-5pct-2026-12-01": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
+ },
+ "news-cbrs-nvda-inference-partnership-2026-12-01": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
  }
 }
