@@ -449,7 +449,7 @@
  },
  {
   "id": "news-macro-ism-november-55-4-yields-5pct-2026-12-01",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Factories hold firm, 10-year tops 5%",
   "card_lines": [
@@ -458,11 +458,12 @@
    "10-year yield rose to ~5.03% after data"
   ],
   "short": "ISM manufacturing held at 55.4 in November vs 55.0 expected; hiring gauge hit its highest since 2022 and the 10-year yield rose to ~5.03%. Fed meets Dec 9. https://analystledger.com/news.html #Fed #Macro",
-  "long": "A resilient factory sector keeps pressure on rates ahead of the Fed's December 9 meeting.\n\n• ISM manufacturing PMI 55.4 in November vs 55.0 consensus (Oct: 55.5)\n• New orders 56.9; employment 54.2, highest since August 2022; prices paid eased to 70.2\n• The 10-year Treasury yield rose to about 5.03% from 4.93% after the release\n\nSources: https://analystledger.com/news.html\n\n#Fed #Macro #AnalystLedger"
+  "long": "A resilient factory sector keeps pressure on rates ahead of the Fed's December 9 meeting.\n\n• ISM manufacturing PMI 55.4 in November vs 55.0 consensus (Oct: 55.5)\n• New orders 56.9; employment 54.2, highest since August 2022; prices paid eased to 70.2\n• The 10-year Treasury yield rose to about 5.03% from 4.93% after the release\n\nSources: https://analystledger.com/news.html\n\n#Fed #Macro #AnalystLedger",
+  "posted_utc": "2026-12-01 20:49"
  },
  {
   "id": "news-cbrs-nvda-inference-partnership-2026-12-01",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Nvidia teams with Cerebras; $CBRS up ~25%",
   "card_lines": [
@@ -471,6 +472,7 @@
    "$NVDA up ~3%; no contract value disclosed"
   ],
   "short": "$CBRS rose ~25% by midday after a multiyear Nvidia deal pairing GB300 racks with Cerebras CS-3 systems for AI inference. No contract value was disclosed; $NVDA gained ~3%. https://analystledger.com/news.html #AI #Semiconductors",
-  "long": "Nvidia is integrating a rival's specialist chips into its inference stack rather than competing head-on.\n\n• Multiyear deal: $NVDA GB300 NVL72 racks process prompts, Cerebras CS-3 systems generate replies\n• $CBRS rose ~22% premarket and ~25% by midday, still below its $185 IPO price\n• No contract value or named customers; deployments have already begun\n\nSources: https://analystledger.com/news.html\n\n#AI #Semiconductors #AnalystLedger"
+  "long": "Nvidia is integrating a rival's specialist chips into its inference stack rather than competing head-on.\n\n• Multiyear deal: $NVDA GB300 NVL72 racks process prompts, Cerebras CS-3 systems generate replies\n• $CBRS rose ~22% premarket and ~25% by midday, still below its $185 IPO price\n• No contract value or named customers; deployments have already begun\n\nSources: https://analystledger.com/news.html\n\n#AI #Semiconductors #AnalystLedger",
+  "posted_utc": "2026-12-01 20:49"
  }
 ]
