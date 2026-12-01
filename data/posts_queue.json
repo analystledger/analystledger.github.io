@@ -417,5 +417,31 @@
   "short": "Weekly options watch: $MRVL prices a ~15.6% earnings move (Dec 1), $CRM ~11.5% vs ~8% avg (Dec 2), $DG ~9.4% after a Piper upgrade (Dec 3). https://analystledger.github.io #options #stocks",
   "long": "Weekly options watch: here is what the options market is pricing for the week of Nov 30, after VIX spiked near 40 on Nov 20 and eased to the high 20s as stocks rebounded.\n\n• $MRVL — reports Tue Dec 1 after the close. Options imply a move of about ±15.6%, well above its ~10% historical average reaction, a sign traders expect an outsized AI-chip print after a volatile month for semis.\n\n• $CRM — reports Wed Dec 2 after the close with an implied move near ±11.5%, versus a historical average around 8%. Last quarter the stock moved +23.8%, so the market is pricing a wider-than-usual range again.\n\n• $DG — reports Thu Dec 3 before the open with an implied move near ±9.4%. Piper Sandler upgraded the stock this week on our tracker, making it a read on budget-consumer demand going into the holidays.\n\nAlso on deck: $SNOW (±15%), $MDB (±17%), $OKTA (±16%), $ULTA and $KR.\n\nTrack every rating change free at https://analystledger.github.io\n\nEducational only — not investment advice.\n#options #stocks",
   "posted_utc": "2026-11-27 20:18"
+ },
+ {
+  "id": "news-rbrk-q3-beat-q4-outlook-selloff-2026-11-30",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Rubrik beats, raises, then drops 14%",
+  "card_lines": [
+   "$RBRK Q3 revenue $461.5M, +32% YoY vs ~$430M est.",
+   "Adj. EPS $0.27 vs $0.08 consensus",
+   "Q4 guide $456M-$458M implies sequential dip"
+  ],
+  "short": "Rubrik topped Q3 forecasts with $461.5M revenue (+32%) and raised FY guidance, yet $RBRK fell 14%+ after hours as its Q4 outlook implies a sequential revenue dip. https://analystledger.github.io/news.html #Rubrik #earnings",
+  "long": "Rubrik's results show how little room for error AI-linked software stocks have after a strong year.\n\n• Fiscal Q3 revenue rose 32% to $461.5M vs about $430M expected; adjusted EPS $0.27 vs $0.08\n• Full-year revenue guidance raised to $1.732B-$1.734B\n• Q4 revenue guide of $456M-$458M implies a sequential decline; shares fell more than 14% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Rubrik #earnings #AnalystLedger"
+ },
+ {
+  "id": "news-be-spacex-starbase-fuel-cell-filing-2026-11-30",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Bloom Energy +18% on SpaceX 4.3 GW filing",
+  "card_lines": [
+   "$BE closed +18% at $192.42, about $8.7B added",
+   "SpaceX filing lists ~4.3 GW of Bloom fuel cells",
+   "For a $24B Starbase supercomputing site"
+  ],
+  "short": "Bloom Energy closed up 18% after a SpaceX permit filing showed its $24B Starbase supercomputing site would run on ~4.3 GW of Bloom fuel cells. No order value is disclosed yet. https://analystledger.github.io/news.html #BloomEnergy #AI",
+  "long": "A Texas permit filing puts a number on how much on-site power AI computing may demand.\n\n• SpaceX's air-quality permit request lists about 4.3 GW of Bloom fuel cells for a $24B Starbase supercomputing site\n• $BE closed up 18% at $192.42, adding about $8.7B in value, then rose about 8% after hours\n• No order, contract value or delivery schedule has been announced; the permit is pending\n\nSources: https://analystledger.github.io/news.html\n\n#BloomEnergy #AIpower #AnalystLedger"
  }
 ]
