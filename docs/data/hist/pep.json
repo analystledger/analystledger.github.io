@@ -1,7 +1,5 @@
-{"t":"PEP","src":"Yahoo Finance","updated":"2026-11-28",
+{"t":"PEP","src":"Yahoo Finance","updated":"2026-12-01",
 "p":[
-["2021-11-29", 164.14],
-["2021-11-30", 159.78],
 ["2021-12-01", 160.16],
 ["2021-12-02", 160.62],
 ["2021-12-03", 164.71],
@@ -1254,7 +1252,8 @@
 ["2026-11-23", 140.21],
 ["2026-11-24", 142.68],
 ["2026-11-25", 143.93],
-["2026-11-27", 144.6]],
+["2026-11-27", 144.6],
+["2026-11-30", 142.19]],
 "a":[
 ["2026-10-12", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 126.0, 133.0],
 ["2026-10-09", "Citigroup", "Neutral", "Neutral", "pt_change", 135.0, 142.0],
@@ -1287,7 +1286,6 @@
 ["2026-06-25", "B of A Securities", "Neutral", "Neutral", "pt_change", 164.0, 173.0],
 ["2026-06-18", "Deutsche Bank", "Buy", "Buy", "pt_change", 168.0, 173.0],
 ["2026-06-12", "Piper Sandler", "Overweight", "Overweight", "pt_change", 178.0, 181.0],
-["2026-06-12", "Bernstein", "", "Market Perform", "initiate", 143.0, null],
 ["2026-06-11", "TD Cowen", "Hold", "Hold", "pt_change", 150.0, 165.0],
 ["2026-06-11", "Bernstein", "", "Market Perform", "initiate", 143.0, null],
 ["2026-06-05", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 150.0, 160.0],
@@ -1475,4 +1473,4 @@
 ["2021-01-06", "Evercore ISI Group", "Outperform", "In-Line", "downgrade", null, null],
 ["2021-01-04", "RBC Capital", "Outperform", "Sector Perform", "downgrade", null, null],
 ["2020-12-08", "Wells Fargo", "", "Equal-Weight", "initiate", 157.0, null]],
-"r":[["2026-08", 4, 3, 16, 1, 0], ["2026-09", 2, 3, 18, 1, 0], ["2026-10", 2, 4, 17, 1, 0], ["2026-11", 3, 3, 17, 1, 1]]}
+"r":[["2026-09", 4, 3, 16, 1, 0], ["2026-10", 2, 3, 18, 1, 0], ["2026-11", 2, 4, 17, 1, 0], ["2026-12", 3, 3, 17, 1, 1]]}

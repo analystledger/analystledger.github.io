@@ -1,7 +1,5 @@
-{"t":"ORLY","src":"Yahoo Finance","updated":"2026-11-28",
+{"t":"ORLY","src":"Yahoo Finance","updated":"2026-12-01",
 "p":[
-["2021-11-29", 42.94],
-["2021-11-30", 42.54],
 ["2021-12-01", 42.45],
 ["2021-12-02", 43.82],
 ["2021-12-03", 43.95],
@@ -1254,7 +1252,8 @@
 ["2026-11-23", 93.62],
 ["2026-11-24", 95.43],
 ["2026-11-25", 96.69],
-["2026-11-27", 96.28]],
+["2026-11-27", 96.28],
+["2026-11-30", 94.6]],
 "a":[
 ["2026-10-31", "UBS", "Buy", "Buy", "pt_change", 122.0, 120.0],
 ["2026-10-29", "Wells Fargo", "Overweight", "Overweight", "pt_change", 105.0, 100.0],
@@ -1285,6 +1284,9 @@
 ["2026-02-05", "DA Davidson", "Buy", "Buy", "pt_change", 110.0, 110.0],
 ["2026-02-03", "DA Davidson", "Buy", "Buy", "pt_change", 110.0, 110.0],
 ["2026-01-30", "RBC Capital", "Outperform", "Outperform", "pt_change", 111.0, 110.0],
+["2026-01-15", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 110.0, 115.0],
+["2025-12-16", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 110.0, 112.0],
+["2025-12-04", "Baird", "", "Outperform", "initiate", 115.0, null],
 ["2025-09-15", "TD Cowen", "Buy", "Buy", "pt_change", 125.0, 112.0],
 ["2025-08-12", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 110.0, 108.0],
 ["2025-07-25", "Citigroup", "Buy", "Buy", "pt_change", 114.0, 104.0],
@@ -1305,4 +1307,4 @@
 ["2025-04-25", "BMO Capital", "Outperform", "Outperform", "pt_change", 100.0, 96.67],
 ["2025-04-24", "UBS", "Buy", "Buy", "pt_change", 105.33, 102.33],
 ["2025-04-16", "Wells Fargo", "Overweight", "Overweight", "pt_change", 103.33, 95.0]],
-"r":[["2026-08", 5, 18, 5, 0, 0], ["2026-09", 5, 18, 6, 0, 0], ["2026-10", 5, 18, 6, 0, 0], ["2026-11", 5, 19, 6, 0, 0]]}
+"r":[["2026-09", 5, 18, 5, 0, 0], ["2026-10", 5, 18, 6, 0, 0], ["2026-11", 5, 18, 6, 0, 0], ["2026-12", 5, 19, 6, 0, 0]]}
