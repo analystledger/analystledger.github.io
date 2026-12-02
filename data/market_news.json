@@ -1,5 +1,81 @@
 [
  {
+  "id": "argx-empassion-mmn-phase-3-win-2026-12-02",
+  "date": "2026-12-02 06:00 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "argenx jumps about 17% as empasiprubart outperforms IVIg in Phase 3 nerve-disease trial",
+  "summary": "argenx said its complement inhibitor empasiprubart met the primary goal of the 154-patient Phase 3 EMPASSION study in multifocal motor neuropathy, improving grip strength by 18.82 kPa more than IVIg at week 24 (p<0.0001) and beating IVIg on every key secondary endpoint, including patient-reported daily function. The drug is given as a short infusion every four weeks versus IVIg's ongoing regimen, and argenx shares were up roughly 17% by early afternoon New York time.",
+  "why": "IVIg is the only approved therapy for the condition, so the data put a potential substitute in front of plasma-product makers such as Takeda and Grifols and add a second pillar beyond argenx's Vyvgart franchise. The company gave no filing timeline, full results are still to be presented at a medical meeting, and the diagnosed patient pool is small at about 1–2 per 100,000 people.",
+  "tickers": [
+   "ARGX",
+   "TAK",
+   "GRFS"
+  ],
+  "sources": [
+   {
+    "name": "argenx press release",
+    "url": "https://argenx.com/news/2026/press-release-3413643"
+   },
+   {
+    "name": "BioPharm International",
+    "url": "https://www.biopharminternational.com/view/empasiprubart-meets-phase-3-primary-endpoint-versus-ivig-in-multifocal-motor-neuropathy"
+   },
+   {
+    "name": "StockTitan market live",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   }
+  ]
+ },
+ {
+  "id": "m-q3-beat-guide-below-consensus-selloff-2026-12-02",
+  "date": "2026-12-02 12:00 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Macy's beats and nudges outlook up, yet shares sink 14% as low-income shoppers pull back",
+  "summary": "Macy's reported third-quarter net sales of $4.70 billion, flat year on year, with an adjusted loss of 6 cents a share against an expected 17-cent loss, as comparable sales rose 1.0% led by a 5.8% gain at Bloomingdale's while the Macy's banner was flat. It narrowed its 2026 sales forecast to $21.725–$21.825 billion, below analysts' $21.90 billion, and lifted the low end of adjusted EPS guidance to $2.20–$2.35; the stock was down about 14% in Wednesday trading.",
+  "why": "Management said lower-income customers were the softest part of the business, an early holiday-season signal for department-store peers such as Kohl's and Dillard's and for broader discretionary retail. Macy's gave no explicit fourth-quarter breakdown in its release, so how deep the low-end pullback runs through the rest of the holiday season remains the key unknown.",
+  "tickers": [
+   "M",
+   "KSS",
+   "DDS"
+  ],
+  "sources": [
+   {
+    "name": "Macy's 8-K (Ex. 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000794367/000162828026076604/m-20261202xexx991.htm"
+   },
+   {
+    "name": "Reuters via Lufkin Daily News",
+    "url": "https://lufkindailynews.com/news_reuters/business/macys-shares-fall-despite-forecast-boost-as-cash-strapped-holiday-shoppers-retreat/article_3b449c13-58e8-5983-9074-e8b8ad4d7702.html"
+   }
+  ]
+ },
+ {
+  "id": "gtlb-q3-fy27-beat-raise-rally-2026-12-01",
+  "date": "2026-12-01 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "GitLab tops its own forecast by 4% and raises outlook, lifting shares as much as 27%",
+  "summary": "GitLab's fiscal third-quarter revenue rose 20.2% to $293.6 million, about 4.1% above the company's own guidance, with a 14.8% non-GAAP operating margin and non-GAAP EPS of $0.24; it also bought back roughly 3.1 million shares for about $144 million. It now expects full-year revenue of $1.156–$1.158 billion and fourth-quarter revenue of $312–$314 million, and the stock was up nearly 27% premarket on Wednesday before paring gains to about 9% by early afternoon.",
+  "why": "The results ease fears that AI coding assistants will erode demand for developer-platform seats, a debate that also hangs over Atlassian and Microsoft's GitHub. The fading intraday gain shows investors are still weighing whether usage-based AI revenue can offset slower seat growth, and EPS dipped slightly from a year earlier.",
+  "tickers": [
+   "GTLB",
+   "TEAM",
+   "MSFT"
+  ],
+  "sources": [
+   {
+    "name": "GitLab press release (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-gitlab-reports-third-quarter-fiscal-year-2027-financial-results"
+   },
+   {
+    "name": "StockTitan market live",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   }
+  ]
+ },
+ {
   "id": "brk-warren-buffett-dies-at-96-2026-12-01",
   "date": "2026-12-01 23:01 UTC",
   "impact": "high",
