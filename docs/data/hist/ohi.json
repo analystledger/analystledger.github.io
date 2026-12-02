@@ -1,6 +1,5 @@
-{"t":"OHI","src":"Yahoo Finance","updated":"2026-12-01",
+{"t":"OHI","src":"Yahoo Finance","updated":"2026-12-02",
 "p":[
-["2021-12-01", 27.47],
 ["2021-12-02", 28.43],
 ["2021-12-03", 27.62],
 ["2021-12-06", 28.61],
@@ -1253,7 +1252,9 @@
 ["2026-11-24", 47.06],
 ["2026-11-25", 47.35],
 ["2026-11-27", 47.35],
-["2026-11-30", 46.82]],
+["2026-11-30", 46.82],
+["2026-12-01", 46.11],
+["2026-12-02", 46.76]],
 "a":[
 ["2026-11-11", "UBS", "Buy", "Buy", "pt_change", 56.0, 52.0],
 ["2026-10-22", "Citizens", "Market Perform", "Market Outperform", "upgrade", null, null],
@@ -1367,6 +1368,5 @@
 ["2021-06-15", "Wolfe Research", "", "Peer Perform", "initiate", 43.0, null],
 ["2021-01-13", "Mizuho", "Buy", "Neutral", "downgrade", 36.0, null],
 ["2021-01-13", "Jefferies", "Hold", "Buy", "upgrade", 40.0, 35.0],
-["2020-12-03", "JMP Securities", "Market Perform", "Market Outperform", "upgrade", 43.0, null],
-["2020-11-30", "B of A Securities", "Underperform", "Buy", "upgrade", 40.0, 32.0]],
-"r":[["2026-09", 2, 6, 10, 0, 2], ["2026-10", 2, 6, 10, 0, 2], ["2026-11", 3, 6, 9, 0, 2], ["2026-12", 3, 6, 9, 0, 2]]}
+["2020-12-03", "JMP Securities", "Market Perform", "Market Outperform", "upgrade", 43.0, null]],
+"r":[["2026-09", 2, 6, 10, 0, 2], ["2026-10", 3, 6, 9, 0, 2], ["2026-11", 3, 6, 9, 0, 2], ["2026-12", 3, 6, 9, 0, 2]]}
