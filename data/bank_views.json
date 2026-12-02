@@ -75,14 +75,14 @@
   },
   {
    "bank": "Bank of America",
-   "strategist": "",
-   "target": 8200,
+   "strategist": "Savita Subramanian",
+   "target": 7800,
    "horizon": "end-2027",
-   "date": "2026-11",
-   "note": "Earnings per share of about $425 in 2027.",
+   "date": "2026-11-25",
+   "note": "Lowest major target; bear case 6,600, bull case 8,500. Cites rising share issuance, fading buybacks and AI payoff doubts.",
    "source": {
-    "name": "Beinsure",
-    "url": "https://beinsure.com/news/sp500-forecast-wall-street-sees-recovery-after-correction/"
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/25/bank-of-america-sp-500-outlook.html"
    }
   },
   {
@@ -111,6 +111,59 @@
   }
  ],
  "notes": [
+  {
+   "id": "citi-fed-two-hikes-2026-12-02",
+   "date": "2026-12-02",
+   "bank": "Citi",
+   "topic": "Fed & economy",
+   "headline": "Citi now sees two Fed hikes of 0.25 point, in December and January, before cuts later in 2027",
+   "summary": "Citi economists added a January 2027 quarter-point hike to the December one they already expected, after calling recent US data clearly hawkish, including a surprise rise in October job openings and strong November manufacturing. They still pencil in rate cuts in June, September and November 2027.",
+   "why": "Citi warned that higher policy rates raise borrowing costs, weigh on stock valuations and could slow funding for AI infrastructure compared with the 2026 pace. Forecasts like this are often revised, so upcoming inflation data and the Fed's December projections are the main test.",
+   "sources": [
+    {
+     "name": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/citi-expects-back-to-back-fed-rate-hikes-warns-higher-borrowing-costs-could-slow-ai-spending/cN5T8hLR9pu"
+    },
+    {
+     "name": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/citi-c-now-expects-the-fed-to-hike-by-25bps-in-january-2027-prev-no-hikes-in-2027"
+    }
+   ]
+  },
+  {
+   "id": "ubs-gwm-fed-hikes-eps-15pct-2026-11-30",
+   "date": "2026-11-30",
+   "bank": "UBS Global Wealth Management",
+   "topic": "Fed & economy",
+   "headline": "UBS expects Fed hikes in December and March but still sees about 15% earnings growth in 2027",
+   "summary": "UBS Global Wealth Management expects quarter-point Fed hikes in December 2026 and March 2027 and says the risk of back-to-back moves has grown, after October core inflation came in at 0.3% for the month. It still forecasts S&P 500 earnings growth of roughly 15% in 2027, helped by an economy that grew about 4.3% annualized in the third quarter.",
+   "why": "UBS advises staying invested but spreading exposure across regions and sectors and managing concentrated single-stock positions, while rating bonds attractive at current yields. The main uncertainty is whether inflation forces more tightening than expected, with the 10-year yield near 4.9%.",
+   "sources": [
+    {
+     "name": "UBS",
+     "url": "https://ubs.com/us/en/wealth-management/insights/market-news/article.4065167.html"
+    }
+   ]
+  },
+  {
+   "id": "bofa-2027-outlook-7800-2026-11-25",
+   "date": "2026-11-25",
+   "bank": "Bank of America",
+   "topic": "Market outlook",
+   "headline": "Bank of America sets the Street's lowest end-2027 S&P 500 target at 7,800",
+   "summary": "Savita Subramanian's team sees the S&P 500 at 7,800 by end-2027, about 8% above the 24 November close near 7,200 but only back to the early-October record, with a bear case of 6,600 and a bull case of 8,500. Rivals sit higher, with Goldman Sachs and Morgan Stanley at 8,700 and Deutsche Bank at 9,000.",
+   "why": "BofA expects a choppier 2027 as share issuance and new listings rise while buybacks fade, and it prefers communication services, financials, health care and consumer discretionary over consumer staples. The key uncertainty is whether heavy AI investment turns into the profits investors are counting on.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/25/bank-of-america-sp-500-outlook.html"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stock-market-update/bofa-sees-s-p-500-at-7-800-by-end-2027-a-target-that-only-takes-it-back-to-october/"
+    }
+   ]
+  },
   {
    "id": "db-2027-eps-430-positioning-2026-12-02",
    "date": "2026-12-02",
