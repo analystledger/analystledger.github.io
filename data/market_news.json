@@ -1,5 +1,133 @@
 [
  {
+  "id": "brk-warren-buffett-dies-at-96-2026-12-01",
+  "date": "2026-12-01 23:01 UTC",
+  "impact": "high",
+  "category": "Leadership",
+  "headline": "Warren Buffett dies at 96, closing an era three months after he left Berkshire's chair",
+  "summary": "Berkshire Hathaway said at 6:01 p.m. ET on Tuesday that chairman emeritus Warren Buffett had died peacefully at 96, roughly three months after he stepped down as chairman in September 2026. Greg Abel remains chief executive and Howard Buffett chairs the board, and early indications showed Berkshire shares about 1% lower, a muted reaction given that succession was settled well in advance.",
+  "why": "The news closes the book on the conglomerate's founder era and puts the focus squarely on Abel's handling of Berkshire's large cash reserves, buybacks and equity portfolio, with read-through to the big holdings long associated with Buffett such as Apple, American Express and Coca-Cola. Open questions include how Buffett's remaining Berkshire stake moves to his children and family foundations over time and whether investors keep paying any premium tied to his reputation.",
+  "tickers": [
+   "BRK.B",
+   "BRK.A"
+  ],
+  "sources": [
+   {
+    "name": "Berkshire Hathaway via Business Wire",
+    "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+   },
+   {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
+   },
+   {
+    "name": "FX Leaders",
+    "url": "https://www.fxleaders.com/news/2026/12/02/berkshire-hathaway-shares-dip-1-after-warren-buffett-dies-at-96/"
+   }
+  ]
+ },
+ {
+  "id": "market-ai-selloff-huang-testimony-futures-2026-12-02",
+  "date": "2026-12-02 10:10 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Nasdaq futures drop 1.1% as Huang's 11-hour testimony fails to reassure lawmakers",
+  "summary": "Nasdaq 100 futures fell 1.07% by 5:10 a.m. ET Wednesday while Dow futures edged up 0.25%, with Nvidia down 2.4% premarket, AMD off 4%, Micron 3.7% lower and neocloud names CoreWeave, Nebius and Iren down more than 5%. The selling followed Jensen Huang's 11-hour closed-door House session on Tuesday, where he denied sharing secrets with former Megaspeed executive Alice Huang but, according to Rep. Gregory Meeks, acknowledged that advanced AI chips had reached China despite export curbs.",
+  "why": "Political scrutiny of Nvidia's export compliance adds a policy risk layer to an AI chip complex that lost heavily in November, with spillover to suppliers and cloud customers such as AMD, Broadcom, Micron and CoreWeave. Nvidia general counsel Tim Teter faces closed-door questions on Wednesday and Huang testifies publicly to the Senate Banking Committee on Thursday, so it is unclear whether new restrictions or investigations will follow.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "MU",
+   "AVGO",
+   "CRWV"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing"
+   },
+   {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+   }
+  ]
+ },
+ {
+  "id": "mrvl-q3-record-guide-lumentum-selloff-2026-12-01",
+  "date": "2026-12-01 21:05 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Marvell guides above Street at $3.9 billion, yet shares sink 8% on Lumentum deal worries",
+  "summary": "Marvell posted record fiscal third-quarter revenue of $3.155 billion, up 52% year on year and in line with estimates, with data center sales up 75%, and guided fourth-quarter revenue to $3.9 billion plus or minus 5% against a $3.75 billion LSEG consensus. It also raised its fiscal 2028 revenue outlook and now aims to close its $115 billion all-stock Lumentum purchase by end-2027, yet shares that slipped 1.5% after hours were down 8.4% premarket Wednesday.",
+  "why": "Marvell's forecast that data center revenue will more than double year on year in the fourth quarter is a fresh datapoint on custom AI silicon and optical networking demand relevant to Broadcom, Credo and Coherent. The open question is the Lumentum price tag and dilution, with the merger proxy only now being filed and closing still about a year away.",
+  "tickers": [
+   "MRVL",
+   "LITE"
+  ],
+  "sources": [
+   {
+    "name": "Marvell investor relations",
+    "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+   },
+   {
+    "name": "Reuters",
+    "url": "https://lufkindailynews.com/news_reuters/business/marvell-forecasts-quarterly-revenue-largely-above-estimates/article_9de111f5-1380-50ff-8cd5-40e849ca3392.html"
+   },
+   {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
+   }
+  ]
+ },
+ {
+  "id": "mdb-q3-beat-raise-growth-slows-selloff-2026-12-01",
+  "date": "2026-12-01 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "MongoDB beats and raises, but shares fall about 12% as growth cools to 24%",
+  "summary": "MongoDB reported fiscal third-quarter revenue of $781.7 million, up 24% year on year and above its own guidance, with adjusted EPS of $1.68 also topping estimates. It guided fourth-quarter revenue to $814–819 million versus roughly $805.5 million expected and lifted full-year guidance to $3.055–3.06 billion, yet the stock fell 12.4% in extended trading as growth slowed from about 30% the prior quarter.",
+  "why": "The reaction suggests investors in database and data-infrastructure software such as Snowflake, Confluent and Elastic are rewarding acceleration rather than beats alone. Whether the deceleration reflects tougher comparisons or softer cloud consumption will only become clearer with the next quarters' Atlas trends.",
+  "tickers": [
+   "MDB"
+  ],
+  "sources": [
+   {
+    "name": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4678147-mongodb-tumbles-even-as-q3-results-guidance-surge-past-estimates"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+   }
+  ]
+ },
+ {
+  "id": "crdo-q2-revenue-doubles-margin-guide-selloff-2026-12-01",
+  "date": "2026-12-01 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Credo doubles revenue to $540 million, but optical mix squeezes margin outlook",
+  "summary": "Credo's fiscal second-quarter revenue rose 101.5% to $540.2 million, ahead of the $531.8 million FactSet consensus, and adjusted EPS of $1.36 beat the $1.29 estimate. Third-quarter revenue guidance of $645–655 million was slightly above forecasts, but an adjusted gross margin range of 65%–67%, below the 67.5% expected and blamed on lower-margin optical products, sent shares as much as 11% lower after hours.",
+  "why": "The margin guide is a reminder that the shift toward optical interconnects can dilute profitability even as AI data center volumes surge, a theme also relevant to Marvell, Coherent and Lumentum. How quickly Credo's optical lines scale and whether margins stabilise after the fourth quarter remain the key uncertainties.",
+  "tickers": [
+   "CRDO"
+  ],
+  "sources": [
+   {
+    "name": "Credo SEC filing (Ex. 99.1)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
+   },
+   {
+    "name": "BigGo Finance",
+    "url": "https://finance.biggo.com/news/9bc1e2ce-171a-4249-835e-e3dabc43efa1"
+   }
+  ]
+ },
+ {
   "id": "macro-ism-november-55-4-yields-5pct-2026-12-01",
   "date": "2026-12-01 15:00 UTC",
   "impact": "high",
