@@ -139,7 +139,7 @@
  },
  {
   "id": "video-lesson-07",
-  "status": "pending",
+  "status": "posted",
   "not_before": "2026-12-02T12:00:00+00:00",
   "kicker": "Options lesson 7/8",
   "title": "Event risk & expiry day",
@@ -150,7 +150,8 @@
   ],
   "short": "Options lesson 7/8: Event risk & expiry day. Why many option sellers close before big news.\n▶ https://youtube.com/shorts/KT6bUyoZ1tI\nhttps://analystledger.com/learn.html#events\n#options #investing",
   "long": "Options lesson 7 of 8: Event risk & expiry day\n\nWhy many option sellers close before big news.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/KT6bUyoZ1tI\n📖 Full lesson, free: https://analystledger.com/learn.html#events\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-07.mp4"
+  "video": "videos/lesson-07.mp4",
+  "posted_utc": "2026-12-02 12:51"
  },
  {
   "id": "video-lesson-08",
@@ -477,7 +478,7 @@
  },
  {
   "id": "news-brk-warren-buffett-dies-at-96-2026-12-01",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Warren Buffett dies at 96",
   "card_lines": [
@@ -486,11 +487,12 @@
    "Early indications: Berkshire shares ~1% lower"
   ],
   "short": "Warren Buffett has died at 96, Berkshire Hathaway said Tuesday, three months after he left the chair. Greg Abel stays CEO; early indications showed $BRK.B about 1% lower. https://analystledger.github.io/news.html #Berkshire #Investing",
-  "long": "The death of Warren Buffett closes the founder era at Berkshire Hathaway, with succession already in place.\n\n• Berkshire announced his death at age 96 at 6:01 p.m. ET Tuesday\n• He retired as chairman in September 2026; Greg Abel is CEO and Howard Buffett chairs the board\n• Early indications showed $BRK.B shares about 1% lower\n\nSources: https://analystledger.github.io/news.html\n\n#Berkshire #Investing #AnalystLedger"
+  "long": "The death of Warren Buffett closes the founder era at Berkshire Hathaway, with succession already in place.\n\n• Berkshire announced his death at age 96 at 6:01 p.m. ET Tuesday\n• He retired as chairman in September 2026; Greg Abel is CEO and Howard Buffett chairs the board\n• Early indications showed $BRK.B shares about 1% lower\n\nSources: https://analystledger.github.io/news.html\n\n#Berkshire #Investing #AnalystLedger",
+  "posted_utc": "2026-12-02 12:51"
  },
  {
   "id": "news-market-ai-selloff-huang-testimony-futures-2026-12-02",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Nasdaq futures -1.1% after Huang testimony",
   "card_lines": [
@@ -499,11 +501,12 @@
    "Huang testifies to Senate Banking on Thursday"
   ],
   "short": "Nasdaq 100 futures fell 1.1% early Wednesday after Jensen Huang's 11-hour House session; $NVDA -2.4%, $AMD -4% premarket. A public Senate hearing follows Thursday. https://analystledger.github.io/news.html #Nvidia #AI",
-  "long": "Political scrutiny of Nvidia's China exposure is weighing on the AI chip trade again.\n\n• Nasdaq 100 futures -1.07% by 5:10 a.m. ET; Dow futures +0.25%\n• $NVDA -2.4%, $AMD -4%, $MU -3.7%; $CRWV and other neoclouds down over 5%\n• Rep. Meeks said Huang acknowledged advanced chips reached China despite curbs; Huang testifies publicly Thursday\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AI #AnalystLedger"
+  "long": "Political scrutiny of Nvidia's China exposure is weighing on the AI chip trade again.\n\n• Nasdaq 100 futures -1.07% by 5:10 a.m. ET; Dow futures +0.25%\n• $NVDA -2.4%, $AMD -4%, $MU -3.7%; $CRWV and other neoclouds down over 5%\n• Rep. Meeks said Huang acknowledged advanced chips reached China despite curbs; Huang testifies publicly Thursday\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AI #AnalystLedger",
+  "posted_utc": "2026-12-02 12:51"
  },
  {
   "id": "news-mrvl-q3-record-guide-lumentum-selloff-2026-12-01",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Marvell guides $3.9B, stock -8% premarket",
   "card_lines": [
@@ -512,6 +515,7 @@
    "$MRVL -8.4% premarket on Lumentum deal worries"
   ],
   "short": "$MRVL guided Q4 revenue to $3.9B vs $3.75B expected after record Q3 sales of $3.155B (+52%), yet shares fell 8.4% premarket as focus shifted to its $115B Lumentum deal. https://analystledger.github.io/news.html #Semiconductors #Earnings",
-  "long": "Marvell's AI-driven growth is strong, but investors are weighing the cost of its Lumentum acquisition.\n\n• Record Q3 revenue of $3.155B, up 52% YoY; data center sales up 75%\n• Q4 revenue guided to $3.9B ±5% vs a $3.75B LSEG consensus\n• $115B all-stock $LITE deal now targeted to close by end-2027; $MRVL -8.4% premarket\n\nSources: https://analystledger.github.io/news.html\n\n#Semiconductors #Earnings #AnalystLedger"
+  "long": "Marvell's AI-driven growth is strong, but investors are weighing the cost of its Lumentum acquisition.\n\n• Record Q3 revenue of $3.155B, up 52% YoY; data center sales up 75%\n• Q4 revenue guided to $3.9B ±5% vs a $3.75B LSEG consensus\n• $115B all-stock $LITE deal now targeted to close by end-2027; $MRVL -8.4% premarket\n\nSources: https://analystledger.github.io/news.html\n\n#Semiconductors #Earnings #AnalystLedger",
+  "posted_utc": "2026-12-02 12:51"
  }
 ]

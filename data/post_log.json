@@ -465,5 +465,37 @@
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
   "tiktok": "ok"
+ },
+ "video-lesson-07": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
+ },
+ "news-brk-warren-buffett-dies-at-96-2026-12-01": {
+  "bluesky": "error: {\"error\":\"UpstreamFailure\",\"message\":\"UpstreamFailure\"}",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
+ },
+ "news-market-ai-selloff-huang-testimony-futures-2026-12-02": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
+ },
+ "news-mrvl-q3-record-guide-lumentum-selloff-2026-12-01": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
  }
 }
