@@ -474,5 +474,44 @@
   "short": "$CBRS rose ~25% by midday after a multiyear Nvidia deal pairing GB300 racks with Cerebras CS-3 systems for AI inference. No contract value was disclosed; $NVDA gained ~3%. https://analystledger.com/news.html #AI #Semiconductors",
   "long": "Nvidia is integrating a rival's specialist chips into its inference stack rather than competing head-on.\n\n• Multiyear deal: $NVDA GB300 NVL72 racks process prompts, Cerebras CS-3 systems generate replies\n• $CBRS rose ~22% premarket and ~25% by midday, still below its $185 IPO price\n• No contract value or named customers; deployments have already begun\n\nSources: https://analystledger.com/news.html\n\n#AI #Semiconductors #AnalystLedger",
   "posted_utc": "2026-12-01 20:49"
+ },
+ {
+  "id": "news-brk-warren-buffett-dies-at-96-2026-12-01",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Warren Buffett dies at 96",
+  "card_lines": [
+   "Berkshire confirms death at 6:01 p.m. ET Tuesday",
+   "Stepped down as $BRK.B chairman in Sept 2026",
+   "Early indications: Berkshire shares ~1% lower"
+  ],
+  "short": "Warren Buffett has died at 96, Berkshire Hathaway said Tuesday, three months after he left the chair. Greg Abel stays CEO; early indications showed $BRK.B about 1% lower. https://analystledger.github.io/news.html #Berkshire #Investing",
+  "long": "The death of Warren Buffett closes the founder era at Berkshire Hathaway, with succession already in place.\n\n• Berkshire announced his death at age 96 at 6:01 p.m. ET Tuesday\n• He retired as chairman in September 2026; Greg Abel is CEO and Howard Buffett chairs the board\n• Early indications showed $BRK.B shares about 1% lower\n\nSources: https://analystledger.github.io/news.html\n\n#Berkshire #Investing #AnalystLedger"
+ },
+ {
+  "id": "news-market-ai-selloff-huang-testimony-futures-2026-12-02",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Nasdaq futures -1.1% after Huang testimony",
+  "card_lines": [
+   "Nasdaq 100 futures -1.07% by 5:10 a.m. ET",
+   "$NVDA -2.4%, $AMD -4%, $MU -3.7% premarket",
+   "Huang testifies to Senate Banking on Thursday"
+  ],
+  "short": "Nasdaq 100 futures fell 1.1% early Wednesday after Jensen Huang's 11-hour House session; $NVDA -2.4%, $AMD -4% premarket. A public Senate hearing follows Thursday. https://analystledger.github.io/news.html #Nvidia #AI",
+  "long": "Political scrutiny of Nvidia's China exposure is weighing on the AI chip trade again.\n\n• Nasdaq 100 futures -1.07% by 5:10 a.m. ET; Dow futures +0.25%\n• $NVDA -2.4%, $AMD -4%, $MU -3.7%; $CRWV and other neoclouds down over 5%\n• Rep. Meeks said Huang acknowledged advanced chips reached China despite curbs; Huang testifies publicly Thursday\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AI #AnalystLedger"
+ },
+ {
+  "id": "news-mrvl-q3-record-guide-lumentum-selloff-2026-12-01",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Marvell guides $3.9B, stock -8% premarket",
+  "card_lines": [
+   "Q3 revenue $3.155B, up 52% YoY",
+   "Q4 guide $3.9B vs $3.75B consensus",
+   "$MRVL -8.4% premarket on Lumentum deal worries"
+  ],
+  "short": "$MRVL guided Q4 revenue to $3.9B vs $3.75B expected after record Q3 sales of $3.155B (+52%), yet shares fell 8.4% premarket as focus shifted to its $115B Lumentum deal. https://analystledger.github.io/news.html #Semiconductors #Earnings",
+  "long": "Marvell's AI-driven growth is strong, but investors are weighing the cost of its Lumentum acquisition.\n\n• Record Q3 revenue of $3.155B, up 52% YoY; data center sales up 75%\n• Q4 revenue guided to $3.9B ±5% vs a $3.75B LSEG consensus\n• $115B all-stock $LITE deal now targeted to close by end-2027; $MRVL -8.4% premarket\n\nSources: https://analystledger.github.io/news.html\n\n#Semiconductors #Earnings #AnalystLedger"
  }
 ]
