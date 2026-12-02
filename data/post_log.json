@@ -447,7 +447,7 @@
   "mastodon": "ok",
   "telegram": "ok",
   "facebook": "ok",
-  "instagram": "error: {\"error\":{\"message\":\"The image format is not supported.\",\"code\":36001,\"type\":\"OAuthException\",\"error_subcode\":2207084,\"is_transient\":false,\"error_user_msg\":\"The image format image/png was successfully",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
   "tiktok": "ok"
  },
  "alert-166d25cf6184": {
