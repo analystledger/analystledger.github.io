@@ -520,7 +520,7 @@
  },
  {
   "id": "news-argx-empassion-mmn-phase-3-win-2026-12-02",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "argenx drug beats IVIg in Phase 3",
   "card_lines": [
@@ -529,6 +529,7 @@
    "154 patients; dosed once every four weeks"
   ],
   "short": "argenx shares rose ~17% after empasiprubart beat IVIg, the only approved therapy, in a 154-patient Phase 3 nerve-disease trial. $ARGX https://analystledger.github.io/news.html #Biotech #Stocks",
-  "long": "argenx delivered a head-to-head Phase 3 win against IVIg, the only approved treatment for multifocal motor neuropathy, putting a second growth driver next to its Vyvgart franchise.\n\n• Empasiprubart improved grip strength 18.82 kPa more than IVIg at week 24 (p<0.0001) in 154 patients\n• It beat IVIg on all key secondary endpoints and is dosed every four weeks\n• $ARGX traded about 17% higher; no filing timeline has been given yet\n\nSources: https://analystledger.github.io/news.html\n\n#Biotech #Stocks"
+  "long": "argenx delivered a head-to-head Phase 3 win against IVIg, the only approved treatment for multifocal motor neuropathy, putting a second growth driver next to its Vyvgart franchise.\n\n• Empasiprubart improved grip strength 18.82 kPa more than IVIg at week 24 (p<0.0001) in 154 patients\n• It beat IVIg on all key secondary endpoints and is dosed every four weeks\n• $ARGX traded about 17% higher; no filing timeline has been given yet\n\nSources: https://analystledger.github.io/news.html\n\n#Biotech #Stocks",
+  "posted_utc": "2026-12-02 20:47"
  }
 ]

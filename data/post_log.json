@@ -447,7 +447,7 @@
   "mastodon": "ok",
   "telegram": "ok",
   "facebook": "ok",
-  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "instagram": "error: {\"error\":{\"message\":\"The image format is not supported.\",\"code\":36001,\"type\":\"OAuthException\",\"error_subcode\":2207084,\"is_transient\":false,\"error_user_msg\":\"The image format image/png was successfully",
   "tiktok": "ok"
  },
  "alert-166d25cf6184": {
@@ -491,6 +491,14 @@
   "tiktok": "ok"
  },
  "news-mrvl-q3-record-guide-lumentum-selloff-2026-12-01": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
+  "tiktok": "ok"
+ },
+ "news-argx-empassion-mmn-phase-3-win-2026-12-02": {
   "bluesky": "ok",
   "mastodon": "ok",
   "telegram": "ok",
