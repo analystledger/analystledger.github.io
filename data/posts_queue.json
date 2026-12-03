@@ -560,5 +560,18 @@
   "short": "Snowflake's product revenue grew 45% to $1.68B, a fourth straight quarter of acceleration, and it raised its full-year guide to $6.23B; shares rose ~7% after hours. $SNOW https://analystledger.github.io/news.html #Earnings #AI",
   "long": "Snowflake's results stood out on a heavy software evening, showing consumption-based data platforms gaining from AI workloads even as Salesforce's outlook cooled.\n\n• Product revenue rose 45% to $1.68B; total revenue of $1.74B topped estimates near $1.65B\n• Full-year product revenue guidance raised to $6.23B from $6.07B, plus a multi-billion-dollar Azure commitment with Microsoft\n• Adjusted EPS of $0.57 trailed the $0.60 estimate; $SNOW rose ~7% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #AI",
   "posted_utc": "2026-12-03 12:52"
+ },
+ {
+  "id": "news-crypto-nsa-ai-encryption-warning-selloff-2026-12-03",
+  "status": "pending",
+  "kicker": "Sector alert",
+  "title": "Encryption scare hits crypto stocks",
+  "card_lines": [
+   "Bitcoin -15% intraday, below $51,000 (2-yr low)",
+   "$COIN -11%, $MSTR -13–16%, $CRCL -7%",
+   "Trigger: NSA warning on AI-found encryption flaws"
+  ],
+  "short": "Sector alert: bitcoin fell up to 15% to below $51K after an NSA warning that AI firms found threats to encryption. $COIN -11%, $MSTR -13%+, $CRCL -7%. https://analystledger.com/news.html #crypto #stocks",
+  "long": "Sector alert for crypto-linked stocks.\n\nThe NSA said on 2 Dec that AI companies disclosed discoveries that could threaten cryptographic systems, and urged faster moves to post-quantum encryption.\n\n• Bitcoin fell as much as 15% to below $51,000, a two-year low\n• $COIN fell about 11%, $MSTR roughly 13–16%, $CRCL about 7%\n• Affected group: exchanges, bitcoin treasury firms, stablecoin issuers, miners, crypto ETFs\n\nAnalysts stress current bitcoin encryption has not been broken.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger"
  }
 ]

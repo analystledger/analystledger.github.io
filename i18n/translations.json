@@ -3209,6 +3209,11 @@
    "sq": "Datat e rezultateve shfaqen pas përditësimit të radhës ditor.",
    "de": "Termine für Quartalszahlen erscheinen nach dem nächsten täglichen Update.",
    "sr": "Datumi rezultata pojaviće se posle sledećeg dnevnog ažuriranja."
+  },
+  "Sector alert": {
+   "de": "Sektor-Warnung",
+   "sq": "Paralajmërim sektori",
+   "sr": "Upozorenje za sektor"
   }
  },
  "js": {

@@ -1,5 +1,34 @@
 [
  {
+  "id": "crypto-nsa-ai-encryption-warning-selloff-2026-12-03",
+  "date": "2026-12-03 14:00 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "NSA warning on AI-found encryption flaws sends bitcoin to two-year low, crypto stocks slide",
+  "summary": "Bitcoin fell as much as 15% to below $51,000, its lowest in about two years, after the National Security Agency said on 2 December that AI companies had disclosed discoveries that could pose a significant threat to cryptographic systems and urged faster moves to post-quantum encryption. Crypto-linked stocks fell sharply on Thursday: Coinbase dropped about 11% to near $96, Strategy lost roughly 13–16% and stablecoin issuer Circle fell about 7%, while leveraged crypto positions worth well over $800 million were liquidated.",
+  "why": "Affected group: crypto exchanges and brokers (COIN, HOOD), bitcoin treasury companies (MSTR), stablecoin issuers (CRCL), bitcoin miners and crypto ETFs; encryption-dependent payment and cybersecurity names may also be watched. Analysts note the warning does not mean bitcoin's current encryption has been broken, and the size and timing of any real-world threat remain unclear.",
+  "tickers": [
+   "COIN",
+   "MSTR",
+   "CRCL",
+   "HOOD"
+  ],
+  "sources": [
+   {
+    "name": "AP via Anchorage Daily News",
+    "url": "https://www.adn.com/business-economy/2026/12/03/bitcoin-drops-toward-53000-and-stocks-slip-after-warning-about-ai-threats-to-encryption/"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://investing.com/news/stock-market-news/why-is-coinbase-stock-tumbling-today-93CH-5063817"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-coinbase-shares-plunge-amid-160400627.html"
+   }
+  ]
+ },
+ {
   "id": "crm-q3-fy27-q4-guide-below-selloff-2026-12-02",
   "date": "2026-12-02 21:01 UTC",
   "impact": "high",
