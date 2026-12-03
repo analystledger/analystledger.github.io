@@ -563,7 +563,7 @@
  },
  {
   "id": "news-crypto-nsa-ai-encryption-warning-selloff-2026-12-03",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Encryption scare hits crypto stocks",
   "card_lines": [
@@ -572,6 +572,7 @@
    "Trigger: NSA warning on AI-found encryption flaws"
   ],
   "short": "Sector alert: bitcoin fell up to 15% to below $51K after an NSA warning that AI firms found threats to encryption. $COIN -11%, $MSTR -13%+, $CRCL -7%. https://analystledger.com/news.html #crypto #stocks",
-  "long": "Sector alert for crypto-linked stocks.\n\nThe NSA said on 2 Dec that AI companies disclosed discoveries that could threaten cryptographic systems, and urged faster moves to post-quantum encryption.\n\n• Bitcoin fell as much as 15% to below $51,000, a two-year low\n• $COIN fell about 11%, $MSTR roughly 13–16%, $CRCL about 7%\n• Affected group: exchanges, bitcoin treasury firms, stablecoin issuers, miners, crypto ETFs\n\nAnalysts stress current bitcoin encryption has not been broken.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger"
+  "long": "Sector alert for crypto-linked stocks.\n\nThe NSA said on 2 Dec that AI companies disclosed discoveries that could threaten cryptographic systems, and urged faster moves to post-quantum encryption.\n\n• Bitcoin fell as much as 15% to below $51,000, a two-year low\n• $COIN fell about 11%, $MSTR roughly 13–16%, $CRCL about 7%\n• Affected group: exchanges, bitcoin treasury firms, stablecoin issuers, miners, crypto ETFs\n\nAnalysts stress current bitcoin encryption has not been broken.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger",
+  "posted_utc": "2026-12-03 19:29"
  }
 ]
