@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "earnings_updated": null,
  "earnings": [],
  "macro": [
@@ -22,6 +22,11 @@
    "date": "2027-01-27",
    "kind": "fomc_decision",
    "note": ""
+  },
+  {
+   "date": "2027-02-11",
+   "kind": "cpi",
+   "note": "Jan 2027"
   }
  ]
 }
