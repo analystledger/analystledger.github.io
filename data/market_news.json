@@ -1,5 +1,107 @@
 [
  {
+  "id": "crm-q3-fy27-q4-guide-below-selloff-2026-12-02",
+  "date": "2026-12-02 21:01 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Salesforce posts record quarter, yet shares slide 11% as Q4 forecast trails Street",
+  "summary": "Salesforce reported fiscal third-quarter revenue of $11.63 billion, up 13% and ahead of the roughly $11.45 billion analysts expected, with non-GAAP EPS up 27% to $4.14 and current remaining performance obligations up 14% to $33.6 billion. It guided fourth-quarter revenue to $12.14–$12.29 billion, below the $12.34 billion LSEG consensus, and flagged cRPO growth slowing to about 10% in constant currency, sending shares down about 11% after hours.",
+  "why": "The outlook feeds the debate over whether AI agents expand or erode spending on seat-based enterprise software, a question that also hangs over peers such as ServiceNow, Workday and Adobe. Management blamed the cRPO slowdown on lapping the Informatica deal, early renewals and a shift to consumption pricing, and it is unclear how quickly Agentforce revenue will offset those effects.",
+  "tickers": [
+   "CRM",
+   "NOW",
+   "WDAY",
+   "ADBE"
+  ],
+  "sources": [
+   {
+    "name": "Salesforce press release",
+    "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+   },
+   {
+    "name": "Reuters via The Star",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/salesforce-shares-slide-on-weaker-than-expected-revenue-forecast"
+   }
+  ]
+ },
+ {
+  "id": "snow-q3-fy27-product-revenue-45pct-raise-2026-12-02",
+  "date": "2026-12-02 21:05 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Snowflake accelerates to 45% product growth and lifts outlook, sending shares up 7%",
+  "summary": "Snowflake's fiscal third-quarter product revenue rose 45% to $1.68 billion, its fourth straight quarter of acceleration, while total revenue of $1.74 billion topped estimates near $1.65 billion and net revenue retention improved to 129% from 126%. The company raised its full-year product revenue forecast to $6.23 billion from $6.07 billion, guided Q4 product revenue to $1.719–$1.724 billion and disclosed a multi-billion-dollar, five-year Azure commitment with Microsoft; shares rose about 7% after hours.",
+  "why": "The consumption-driven acceleration contrasts sharply with Salesforce's slowing outlook the same evening and offers a read on AI-related data workloads for data-infrastructure peers such as Datadog and MongoDB. Profitability remains thin, with adjusted EPS of $0.57 trailing the $0.60 estimate and a GAAP operating loss of $224.5 million, so margins stay the key open question.",
+  "tickers": [
+   "SNOW",
+   "MSFT",
+   "ORCL",
+   "DDOG",
+   "MDB"
+  ],
+  "sources": [
+   {
+    "name": "Snowflake release (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+   },
+   {
+    "name": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9237058/snowflake-shares-jump-after-earnings-beat-and-major-forecast-boost"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   }
+  ]
+ },
+ {
+  "id": "ai-c3-q2-fy27-guidance-withdrawn-selloff-2026-12-02",
+  "date": "2026-12-02 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "C3.ai pulls full-year outlook as revenue drops 29%, shares sink about 18%",
+  "summary": "C3.ai reported fiscal second-quarter revenue of $53.2 million, down 29% from $75.1 million a year earlier, as GAAP gross margin fell to 27% from 40% and the net loss narrowed to $84.1 million. The company withdrew its fiscal 2027 guidance as it moves to selling everything through its C3 Code app-building platform, guided Q3 revenue to $47–$57 million, and saw its shares fall about 18% after hours.",
+  "why": "The business-model reset is another data point on how AI coding tools are reshaping application-software vendors, a theme that also hung over Salesforce's results the same evening. With no annual outlook and a wide quarterly range, investors lack visibility on when the transition stabilizes revenue, though $636.9 million in cash and investments provides runway.",
+  "tickers": [
+   "AI"
+  ],
+  "sources": [
+   {
+    "name": "C3 AI press release",
+    "url": "https://ir.c3.ai/news-releases/news-release-details/c3-ai-announces-fiscal-second-quarter-2027-results"
+   },
+   {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/02/c3-ai-pulls-guidance-as-revenue-drops-29-stock-down-20-rapid-earnings-reaction/"
+   }
+  ]
+ },
+ {
+  "id": "five-q3-comps-15-9pct-raises-outlook-2026-12-02",
+  "date": "2026-12-02 21:01 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Five Below grows comps 15.9% and raises full-year EPS outlook, lifting shares 6%",
+  "summary": "Five Below's third-quarter net sales rose 25.4% to $1.30 billion on a 15.9% comparable-sales gain, and diluted EPS more than doubled to $1.55 from $0.66 a year earlier. The retailer lifted its full-year adjusted EPS outlook to $10.57–$10.81 from $9.83–$10.31, guided holiday-quarter comps up 4%–6%, bought back about $400 million of stock in the quarter, and saw its shares rise about 6% after hours.",
+  "why": "The result points to resilient demand for low-price discretionary goods heading into the holidays, a read-through for value retailers such as Dollar Tree, Dollar General and Ollie's, and a contrast with Macy's comments on stretched lower-income shoppers. The fourth-quarter comp guide implies a sharp slowdown from year-to-date growth of 17.5%, so the holiday period remains the key test.",
+  "tickers": [
+   "FIVE",
+   "DLTR",
+   "DG",
+   "OLLI"
+  ],
+  "sources": [
+   {
+    "name": "Five Below release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001177609/000117760926000083/q32026fivebelowexhibit991.htm"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   }
+  ]
+ },
+ {
   "id": "argx-empassion-mmn-phase-3-win-2026-12-02",
   "date": "2026-12-02 06:00 UTC",
   "impact": "high",

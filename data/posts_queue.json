@@ -531,5 +531,31 @@
   "short": "argenx shares rose ~17% after empasiprubart beat IVIg, the only approved therapy, in a 154-patient Phase 3 nerve-disease trial. $ARGX https://analystledger.github.io/news.html #Biotech #Stocks",
   "long": "argenx delivered a head-to-head Phase 3 win against IVIg, the only approved treatment for multifocal motor neuropathy, putting a second growth driver next to its Vyvgart franchise.\n\n• Empasiprubart improved grip strength 18.82 kPa more than IVIg at week 24 (p<0.0001) in 154 patients\n• It beat IVIg on all key secondary endpoints and is dosed every four weeks\n• $ARGX traded about 17% higher; no filing timeline has been given yet\n\nSources: https://analystledger.github.io/news.html\n\n#Biotech #Stocks",
   "posted_utc": "2026-12-02 20:47"
+ },
+ {
+  "id": "news-crm-q3-fy27-q4-guide-below-selloff-2026-12-02",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Salesforce slides 11% on soft Q4 outlook",
+  "card_lines": [
+   "$CRM Q3 revenue $11.63B, up 13%, above Street",
+   "Q4 guide $12.14B-$12.29B vs $12.34B expected",
+   "cRPO growth seen slowing to ~10% in Q4"
+  ],
+  "short": "Salesforce beat on Q3 revenue ($11.63B, +13%), but its Q4 forecast of up to $12.29B trailed the $12.34B consensus and shares fell ~11% after hours. $CRM https://analystledger.github.io/news.html #Earnings #Software",
+  "long": "Salesforce delivered a record quarter, but a softer outlook revived questions about whether AI agents will lift or squeeze enterprise software spending.\n\n• Q3 revenue rose 13% to $11.63B, above the ~$11.45B estimate; non-GAAP EPS rose 27% to $4.14\n• Q4 revenue guide of $12.14B–$12.29B sits below the $12.34B LSEG consensus\n• cRPO growth is expected to slow to about 10% in constant currency; $CRM fell ~11% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #Software"
+ },
+ {
+  "id": "news-snow-q3-fy27-product-revenue-45pct-raise-2026-12-02",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Snowflake growth hits 45%, outlook raised",
+  "card_lines": [
+   "$SNOW product revenue $1.68B, up 45% YoY",
+   "FY27 product guide raised to $6.23B from $6.07B",
+   "Net revenue retention up to 129% from 126%"
+  ],
+  "short": "Snowflake's product revenue grew 45% to $1.68B, a fourth straight quarter of acceleration, and it raised its full-year guide to $6.23B; shares rose ~7% after hours. $SNOW https://analystledger.github.io/news.html #Earnings #AI",
+  "long": "Snowflake's results stood out on a heavy software evening, showing consumption-based data platforms gaining from AI workloads even as Salesforce's outlook cooled.\n\n• Product revenue rose 45% to $1.68B; total revenue of $1.74B topped estimates near $1.65B\n• Full-year product revenue guidance raised to $6.23B from $6.07B, plus a multi-billion-dollar Azure commitment with Microsoft\n• Adjusted EPS of $0.57 trailed the $0.60 estimate; $SNOW rose ~7% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #AI"
  }
 ]
