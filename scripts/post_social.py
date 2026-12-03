@@ -35,6 +35,32 @@ DRY = "--dry-run" in sys.argv
 ENV = os.environ.get
 GRAPH = "https://graph.facebook.com/v21.0"
 RETRY_DAYS = 3  # failed platforms are retried for alerts on events this recent
+DIGEST = CFG.get("digest", {})  # platforms that get one merged post a few times a day instead of every post
+DIGEST_PATH = os.path.join(DATA, "digest_pending.json")
+
+
+def paused(name):
+    """paused_platforms: list of names, or {name: "YYYY-MM-DD"} = paused until (not including) that date."""
+    p = CFG.get("paused_platforms", [])
+    if isinstance(p, dict):
+        return name in p and date.today().isoformat() < p[name]
+    return name in p
+
+
+def digested(name, post):
+    """Normal posts skip digest platforms; urgent sector alerts, videos and carousels still go out on their own."""
+    return (name in DIGEST.get("platforms", []) and not post.get("digest") and not post.get("video") and not post.get("images")
+            and post.get("kicker") not in DIGEST.get("send_now_kickers", []))
+
+
+def add_to_digest(post):
+    items = load_json(DIGEST_PATH, [])
+    if any(i["id"] == post["id"] for i in items) or not post.get("image"):
+        return
+    line = re.sub(r"https?://\S+|#\w+|\n.*", "", post["short"], flags=re.S).strip()
+    items.append({"id": post["id"], "title": post["title"], "line": line[:200],
+                  "image": os.path.relpath(post["image"], DOCS), "added": datetime.now(timezone.utc).isoformat()})
+    save_json(DIGEST_PATH, items)
 
 
 def money(v):
@@ -138,7 +164,7 @@ def queued_posts():
         long = p.get("long", p["short"]).strip()
         if CFG["post_disclaimer"] not in long:
             long += f"\n\n{CFG['post_disclaimer']}"
-        item = {"id": p["id"], "short": short, "long": long, "image": img, "title": p["title"]}
+        item = {"id": p["id"], "short": short, "long": long, "image": img, "title": p["title"], "kicker": p.get("kicker", "")}
         if p.get("video") and os.path.exists(os.path.join(DOCS, p["video"])):
             item["video"] = os.path.join(DOCS, p["video"])  # Reels/TikTok/Facebook/Telegram post the video
         out.append(item)
@@ -456,13 +482,17 @@ PLATFORMS = [
 ]
 
 
-def publish(post, log):
+def publish(post, log, only=None):
     done = log.setdefault(post["id"], {})
+    if not only and not DRY and any(digested(n, post) for n, _, _ in PLATFORMS):
+        add_to_digest(post)
     for name, keys, fn in PLATFORMS:
         if done.get(name) == "ok":
             continue
-        if name in CFG.get("paused_platforms", []):
-            done.pop(name, None)  # paused: skip, and drop old errors so it doesn't block retries/queue
+        if only and name not in only:
+            continue
+        if paused(name) or digested(name, post):
+            done.pop(name, None)  # skipped here; old errors must not block retries or the queue
             continue
         if not all(ENV(k) for k in keys):
             continue
@@ -518,10 +548,15 @@ def main():
             posts.append(p)
     elif mode == "queue":
         posts = queued_posts()
+    elif mode == "digest":
+        run_digest(log)
+        if not DRY:
+            save_json(log_path, dict(list(log.items())[-500:]))
+        return
     elif mode == "hold":
         hp = hold_post()
         posts = [hp] if hp else []
-    configured = [n for n, keys, _ in PLATFORMS if all(ENV(k) for k in keys) and n not in CFG.get("paused_platforms", [])]
+    configured = [n for n, keys, _ in PLATFORMS if all(ENV(k) for k in keys) and not paused(n)]
     print(f"Mode {mode}: {len(posts)} post(s); platforms configured: {configured or 'none yet'}")
     for p in posts:
         if DRY:
@@ -537,6 +572,35 @@ def main():
                     item["status"] = "posted"
                     item["posted_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
             save_json(os.path.join(DATA, "posts_queue.json"), q[-100:])
+
+
+def run_digest(log):
+    """One merged post (carousel of the cards + one caption) for the digest platforms."""
+    items = load_json(DIGEST_PATH, [])
+    cutoff = (datetime.now(timezone.utc) - timedelta(hours=DIGEST.get("max_age_hours", 36))).isoformat()
+    items = [i for i in items if i["added"] >= cutoff and os.path.exists(os.path.join(DOCS, i["image"]))]
+    targets = [n for n, keys, _ in PLATFORMS if n in DIGEST.get("platforms", []) and all(ENV(k) for k in keys) and not paused(n)]
+    if DRY:
+        targets = DIGEST.get("platforms", [])
+    print(f"Digest: {len(items)} item(s) waiting; platforms: {targets or 'none (paused or not connected)'}")
+    if not items or not targets:
+        if not DRY:
+            save_json(DIGEST_PATH, items)  # drop stale items, keep the rest for the next run
+        return
+    batch = items[:DIGEST.get("max_items", 8)]
+    now = datetime.now(timezone.utc)
+    cap = f"Market roundup – {now:%d %b %Y}" + (" (evening)" if now.hour >= 15 else "") + "\n\n"
+    cap += "\n\n".join(f"• {i['title']}: {i['line']}" for i in batch)
+    cap += f"\n\nDetails and sources: {SITE.replace('https://', '')}\n\n{CFG['post_disclaimer']}\n\n#stocks #investing #WallStreet"
+    imgs = [os.path.join(DOCS, i["image"]) for i in batch]
+    post = {"id": f"digest-{now:%Y-%m-%d-%H}", "title": "Market roundup", "short": cap[:280], "long": cap,
+            "image": imgs[0], "digest": True}
+    if len(imgs) > 1:
+        post["images"] = imgs
+    print("-" * 60 + f"\n{cap}\n")
+    ok = publish(post, log, only=targets)
+    if not DRY:
+        save_json(DIGEST_PATH, items[len(batch):] if ok else items)
 
 
 if __name__ == "__main__":
