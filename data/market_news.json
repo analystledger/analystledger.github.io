@@ -1,5 +1,98 @@
 [
  {
+  "id": "tsla-spcx-merger-talks-christmas-2026-12-03",
+  "date": "2026-12-03 17:23 UTC",
+  "impact": "high",
+  "category": "Mergers & acquisitions",
+  "headline": "Tesla and SpaceX push for a pre-Christmas merger that would unite $3.6 trillion of value",
+  "summary": "CNBC reported that Tesla and SpaceX are in intense talks aiming to agree merger terms before Christmas, a combination of companies valued at roughly $1.7 trillion and $1.9 trillion respectively. Special committees at both firms are negotiating, the exchange ratio and national-security review are the main sticking points, and Tesla traded about 1% higher in the afternoon while SpaceX slipped about 1%.",
+  "why": "A deal would fold Tesla's autonomy and robotics units into SpaceX's rocket, Starlink and xAI operations, reshaping the largest weights in growth and EV indexes and drawing attention to Musk's other holdings. Approval needs a majority of all outstanding Tesla shares, and regulators may scrutinise Tesla's China manufacturing alongside SpaceX's US defense contracts.",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-race-strike-merger-173400047.html"
+   }
+  ]
+ },
+ {
+  "id": "macro-jobless-claims-181k-ism-services-55-8-2026-12-03",
+  "date": "2026-12-03 13:30 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "Jobless claims sink to 1969 low and services ISM hits 55.8, cementing Fed hike bets",
+  "summary": "Initial jobless claims fell 10,000 to 181,000 in the week to Nov. 28, the lowest since May 1969 and well below the 195,000 forecast, while the ISM services index rose to 55.8 from 54.5 as new orders surged to 61.9. CME FedWatch put the odds of a quarter-point Fed hike at the Dec. 9 meeting above 90%, and the 10-year Treasury yield climbed back above 5.09% by midday.",
+  "why": "Firmer growth data with yields above 5% keeps pressure on rate-sensitive groups such as homebuilders, small caps and long-duration tech, and lifted the dollar to a cycle high. Holiday distortions may have exaggerated the claims drop, and Friday's November payrolls report (about 90,000 jobs expected) is the next test before the Fed decides.",
+  "tickers": [
+   "SPY",
+   "IWM",
+   "TLT"
+  ],
+  "sources": [
+   {
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
+   },
+   {
+    "name": "Trading and Investment News",
+    "url": "https://www.tradingandinvestmentnews.co.uk/slug-10-year-treasury-yield-tops-5-09/"
+   }
+  ]
+ },
+ {
+  "id": "vsxy-q3-eps-miss-adore-me-wind-down-selloff-2026-12-03",
+  "date": "2026-12-03 11:45 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Victoria's Secret beats on sales but breaks even; shares sink 20% as it exits Adore Me",
+  "summary": "Victoria's Secret grew third-quarter revenue 11% to $1.64 billion, ahead of the $1.60 billion consensus and its own $1.57–1.60 billion guidance, but adjusted EPS of $0.00 missed the $0.02 estimate. The company lifted its full-year sales outlook to $7.20–7.24 billion and said it will wind down plus-size brand Adore Me at a cost of $28–38 million, and the shares fell about 22% to roughly $75 by mid-morning.",
+  "why": "The reaction suggests investors in specialty apparel names are punishing thin profitability even when sales hold up, a read-through for peers reporting through the holiday quarter. Whether the Adore Me exit and the $3.00–3.15 fourth-quarter EPS guide deliver the margin gains management expects in fiscal 2027 remains to be shown.",
+  "tickers": [
+   "VSXY"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://in.investing.com/news/stock-market-news/victorias-secret-drops-20-after-missing-q3-earnings-estimate-93CH-5737757"
+   },
+   {
+    "name": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4679202-victorias-secret-tumbles-22-percent-amid-mixed-third-quarter-results-and-adore-me-wind-down"
+   }
+  ]
+ },
+ {
+  "id": "dg-q3-eps-beat-raises-floor-fuel-costs-2026-12-03",
+  "date": "2026-12-03 11:55 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Dollar General lifts profit floor after 16% EPS gain but flags fuel-cost squeeze",
+  "summary": "Dollar General earned $1.49 per share in the third quarter, up 16% year on year and above the $1.41 consensus, on a 4.5% sales rise to $11.1 billion, 3.1% same-store sales growth and a 65-basis-point gross-margin gain. It narrowed full-year EPS guidance upward to $7.90–8.00 and plans up to $700 million of buybacks this year, yet the shares slipped about 1.4% premarket as executives flagged higher fourth-quarter fuel-related costs.",
+  "why": "Management describing its core customer as financially constrained is a read-through for discount and grocery peers such as Dollar Tree, Walmart and Kroger heading into the holidays. The fourth quarter laps a 4.3% comparable-sales gain boosted by storm stock-up buying, making the comparison harder.",
+  "tickers": [
+   "DG",
+   "DLTR",
+   "WMT"
+  ],
+  "sources": [
+   {
+    "name": "Dollar General (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-dollar-general-posts-q3-2026-profit-beat-stock-slips-93CH-5738364"
+   }
+  ]
+ },
+ {
   "id": "crypto-nsa-ai-encryption-warning-selloff-2026-12-03",
   "date": "2026-12-03 14:00 UTC",
   "impact": "high",
