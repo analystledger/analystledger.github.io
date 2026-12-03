@@ -1,17 +1,1 @@
-[
- {
-  "id": "03bb811cea47",
-  "reason": "upgrade on a major stock",
-  "queued": "2026-12-03"
- },
- {
-  "id": "600fe969d607",
-  "reason": "double upgrade/downgrade",
-  "queued": "2026-12-03"
- },
- {
-  "id": "3e5a95d6023e",
-  "reason": "upgrade on a major stock",
-  "queued": "2026-12-03"
- }
-]
+[]
