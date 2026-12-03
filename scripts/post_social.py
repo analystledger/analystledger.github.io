@@ -461,6 +461,9 @@ def publish(post, log):
     for name, keys, fn in PLATFORMS:
         if done.get(name) == "ok":
             continue
+        if name in CFG.get("paused_platforms", []):
+            done.pop(name, None)  # paused: skip, and drop old errors so it doesn't block retries/queue
+            continue
         if not all(ENV(k) for k in keys):
             continue
         if name == "tiktok" and not (os.path.exists(os.path.join(DATA, "tiktok_token.enc")) or ENV("TIKTOK_REFRESH_TOKEN")):
@@ -518,7 +521,7 @@ def main():
     elif mode == "hold":
         hp = hold_post()
         posts = [hp] if hp else []
-    configured = [n for n, keys, _ in PLATFORMS if all(ENV(k) for k in keys)]
+    configured = [n for n, keys, _ in PLATFORMS if all(ENV(k) for k in keys) and n not in CFG.get("paused_platforms", [])]
     print(f"Mode {mode}: {len(posts)} post(s); platforms configured: {configured or 'none yet'}")
     for p in posts:
         if DRY:

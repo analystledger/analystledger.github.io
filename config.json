@@ -99,5 +99,9 @@
   "kit_forms": {
     "newsletter": "10256265",
     "academy": "10256274"
-  }
+  },
+  "paused_platforms": [
+    "instagram"
+  ],
+  "paused_platforms_note": "Instagram paused 3 Dec 2026: Meta returned 'Application request limit reached / action is blocked'. Remove it from paused_platforms to resume."
 }
