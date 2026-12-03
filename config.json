@@ -100,8 +100,20 @@
     "newsletter": "10256265",
     "academy": "10256274"
   },
-  "paused_platforms": [
-    "instagram"
-  ],
-  "paused_platforms_note": "Instagram paused 3 Dec 2026: Meta returned 'Application request limit reached / action is blocked'. Remove it from paused_platforms to resume."
+  "paused_platforms": {
+    "instagram": "2026-12-08"
+  },
+  "paused_platforms_note": "Instagram paused until 8 Dec 2026 (Meta 'Application request limit reached'). Date = resumes that day.",
+  "digest": {
+    "platforms": [
+      "instagram",
+      "facebook"
+    ],
+    "send_now_kickers": [
+      "Sector alert"
+    ],
+    "max_items": 8,
+    "max_age_hours": 36,
+    "note": "These platforms get one merged post (carousel) from .github/workflows/digest.yml instead of every post. Sector alerts and videos still go out at once."
+  }
 }
