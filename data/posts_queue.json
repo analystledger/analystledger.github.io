@@ -155,7 +155,7 @@
  },
  {
   "id": "video-lesson-08",
-  "status": "pending",
+  "status": "posted",
   "not_before": "2026-12-03T12:00:00+00:00",
   "kicker": "Options lesson 8/8",
   "title": "7 beginner mistakes",
@@ -166,7 +166,8 @@
   ],
   "short": "Options lesson 8/8: 7 beginner mistakes. Avoid these and you're ahead of most new traders.\n▶ https://youtube.com/shorts/p9qqkiVv3Lo\nhttps://analystledger.com/learn.html#mistakes\n#options #investing",
   "long": "Options lesson 8 of 8: 7 beginner mistakes\n\nAvoid these and you're ahead of most new traders.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/p9qqkiVv3Lo\n📖 Full lesson, free: https://analystledger.com/learn.html#mistakes\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-08.mp4"
+  "video": "videos/lesson-08.mp4",
+  "posted_utc": "2026-12-03 12:52"
  },
  {
   "id": "news-market-ai-rebound-rally-2026-11-23",
@@ -534,7 +535,7 @@
  },
  {
   "id": "news-crm-q3-fy27-q4-guide-below-selloff-2026-12-02",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Salesforce slides 11% on soft Q4 outlook",
   "card_lines": [
@@ -543,11 +544,12 @@
    "cRPO growth seen slowing to ~10% in Q4"
   ],
   "short": "Salesforce beat on Q3 revenue ($11.63B, +13%), but its Q4 forecast of up to $12.29B trailed the $12.34B consensus and shares fell ~11% after hours. $CRM https://analystledger.github.io/news.html #Earnings #Software",
-  "long": "Salesforce delivered a record quarter, but a softer outlook revived questions about whether AI agents will lift or squeeze enterprise software spending.\n\n• Q3 revenue rose 13% to $11.63B, above the ~$11.45B estimate; non-GAAP EPS rose 27% to $4.14\n• Q4 revenue guide of $12.14B–$12.29B sits below the $12.34B LSEG consensus\n• cRPO growth is expected to slow to about 10% in constant currency; $CRM fell ~11% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #Software"
+  "long": "Salesforce delivered a record quarter, but a softer outlook revived questions about whether AI agents will lift or squeeze enterprise software spending.\n\n• Q3 revenue rose 13% to $11.63B, above the ~$11.45B estimate; non-GAAP EPS rose 27% to $4.14\n• Q4 revenue guide of $12.14B–$12.29B sits below the $12.34B LSEG consensus\n• cRPO growth is expected to slow to about 10% in constant currency; $CRM fell ~11% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #Software",
+  "posted_utc": "2026-12-03 12:52"
  },
  {
   "id": "news-snow-q3-fy27-product-revenue-45pct-raise-2026-12-02",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Snowflake growth hits 45%, outlook raised",
   "card_lines": [
@@ -556,6 +558,7 @@
    "Net revenue retention up to 129% from 126%"
   ],
   "short": "Snowflake's product revenue grew 45% to $1.68B, a fourth straight quarter of acceleration, and it raised its full-year guide to $6.23B; shares rose ~7% after hours. $SNOW https://analystledger.github.io/news.html #Earnings #AI",
-  "long": "Snowflake's results stood out on a heavy software evening, showing consumption-based data platforms gaining from AI workloads even as Salesforce's outlook cooled.\n\n• Product revenue rose 45% to $1.68B; total revenue of $1.74B topped estimates near $1.65B\n• Full-year product revenue guidance raised to $6.23B from $6.07B, plus a multi-billion-dollar Azure commitment with Microsoft\n• Adjusted EPS of $0.57 trailed the $0.60 estimate; $SNOW rose ~7% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #AI"
+  "long": "Snowflake's results stood out on a heavy software evening, showing consumption-based data platforms gaining from AI workloads even as Salesforce's outlook cooled.\n\n• Product revenue rose 45% to $1.68B; total revenue of $1.74B topped estimates near $1.65B\n• Full-year product revenue guidance raised to $6.23B from $6.07B, plus a multi-billion-dollar Azure commitment with Microsoft\n• Adjusted EPS of $0.57 trailed the $0.60 estimate; $SNOW rose ~7% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#Earnings #AI",
+  "posted_utc": "2026-12-03 12:52"
  }
 ]
