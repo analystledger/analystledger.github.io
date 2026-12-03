@@ -533,5 +533,17 @@
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm",
   "tiktok": "ok"
+ },
+ "news-tsla-spcx-merger-talks-christmas-2026-12-03": {
+  "bluesky": "ok",
+  "mastodon": "error: \n      <!DOCTYPE html>\n      <html lang=\"en\">\n        <head>\n          <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n          <meta charset=\"utf-8\" />\n          <title>This pa",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-macro-jobless-claims-181k-ism-services-55-8-2026-12-03": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
