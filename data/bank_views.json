@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -108,9 +108,36 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/stocks/articles/no-bear-sight-major-wall-130611909.html"
    }
+  },
+  {
+   "bank": "Citi",
+   "strategist": "Scott Chronert",
+   "target": 8300,
+   "horizon": "end-2027",
+   "date": "2026-12-02",
+   "note": "About 12% upside; assumes Fed tightening early in 2027 and easing in the second half.",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-cross-8-000-033758970.html"
+   }
   }
  ],
  "notes": [
+  {
+   "id": "citi-sp500-8300-2026-12-02",
+   "date": "2026-12-02",
+   "bank": "Citi",
+   "topic": "Market outlook",
+   "headline": "Citi sets an 8,300 end-2027 S&P 500 target, about 12% above current levels",
+   "summary": "Citi strategist Scott Chronert expects the S&P 500 to reach 8,300 by the end of 2027, betting that a gradual slowdown in chipmaker earnings growth is already more than priced in. The target sits between Bank of America's 7,800 and the 8,700 to 9,000 range set by Goldman Sachs, Morgan Stanley and Deutsche Bank.",
+   "why": "The call rests on continued demand for AI computing and on data-centre build-out problems being resolved, so it ties the index outlook closely to AI spending. It also assumes the Fed tightens in the first quarter of 2027 before easing later in the year, so a longer hiking cycle is the main risk to the forecast.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-cross-8-000-033758970.html"
+    }
+   ]
+  },
   {
    "id": "citi-fed-two-hikes-2026-12-02",
    "date": "2026-12-02",
