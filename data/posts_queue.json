@@ -619,7 +619,7 @@
  },
  {
   "id": "news-ant-nasdaq-100-fast-entry-december-21-2026-12-04",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Anthropic fast-tracked into Nasdaq-100",
   "card_lines": [
@@ -628,6 +628,7 @@
    "$ANT closed +8.3% at $121.04 before the news"
   ],
   "short": "Anthropic will join the Nasdaq-100 before the Dec 21 open under Nasdaq's new Fast Entry rule. JPMorgan sees ~$12.7B of index buying in $ANT within ~$80B of rebalancing trades. https://analystledger.com/news.html #Anthropic #Nasdaq100",
-  "long": "Anthropic's fast-track entry into the Nasdaq-100 sets up the biggest index-fund inflow for any Nasdaq-100 addition this year, per JPMorgan.\n\n• Nasdaq said $ANT joins the index before the open on Monday, Dec 21, under its new Fast Entry rule for large new listings\n• JPMorgan estimates ~$12.7B of index-fund buying in $ANT, within roughly $80B of total rebalancing trades\n• $ANT closed up 8.3% at $121.04 Thursday, before the announcement; other changes are due after the Dec 11 close\n\nSources: https://analystledger.com/news.html\n\n#Anthropic #Nasdaq100 #stocks"
+  "long": "Anthropic's fast-track entry into the Nasdaq-100 sets up the biggest index-fund inflow for any Nasdaq-100 addition this year, per JPMorgan.\n\n• Nasdaq said $ANT joins the index before the open on Monday, Dec 21, under its new Fast Entry rule for large new listings\n• JPMorgan estimates ~$12.7B of index-fund buying in $ANT, within roughly $80B of total rebalancing trades\n• $ANT closed up 8.3% at $121.04 Thursday, before the announcement; other changes are due after the Dec 11 close\n\nSources: https://analystledger.com/news.html\n\n#Anthropic #Nasdaq100 #stocks",
+  "posted_utc": "2026-12-04 12:59"
  }
 ]
