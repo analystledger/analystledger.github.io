@@ -1,5 +1,35 @@
 [
  {
+  "id": "ai-openai-revenue-target-miss-selloff-2026-12-04",
+  "date": "2026-12-04 05:30 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "OpenAI revenue shortfall report hits AI trade; Nasdaq 100 futures fall 2.2%",
+  "summary": "The Wall Street Journal reported that OpenAI's annualized revenue was about $50 billion at the end of November, roughly flat from two months earlier and about 20% below an internal fourth-quarter target, with a muted reception for its latest model cited as a main cause; OpenAI has reportedly cut a planned raise to $20 billion at a $1.25 trillion valuation. In Friday's Asian session Nasdaq 100 futures fell 2.2% and S&P 500 futures 1.1%, SoftBank slid as much as 10% in Tokyo, SK Hynix and Samsung Electronics each reversed to losses of more than 4%, and Nvidia, AMD and Intel lost about 2% in after-hours trading, according to market reports.",
+  "why": "Affected group: AI chips and infrastructure tied to OpenAI spending, including NVDA, AMD, ORCL, neocloud provider CRWV and SoftBank (SFTBY), plus Asian memory makers SK Hynix and Samsung. The open question is whether OpenAI's slower growth changes its multiyear compute commitments; OpenAI had not publicly confirmed the figures, and US cash-market trading plus November payrolls later Friday will show whether the futures drop holds.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "ORCL",
+   "CRWV",
+   "SFTBY"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+   },
+   {
+    "name": "Longbridge",
+    "url": "https://longbridge.com/en/news/307704447"
+   },
+   {
+    "name": "Longbridge",
+    "url": "https://longbridge.com/en/news/307702587"
+   }
+  ]
+ },
+ {
   "id": "tsla-spcx-merger-talks-christmas-2026-12-03",
   "date": "2026-12-03 17:23 UTC",
   "impact": "high",

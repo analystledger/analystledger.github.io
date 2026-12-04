@@ -602,5 +602,18 @@
   "short": "US jobless claims fell to 181,000, the lowest since 1969, and ISM services rose to 55.8. Odds of a Fed hike on Dec. 9 topped 90%, with the 10-year yield above 5.09%. https://analystledger.github.io/news.html #Fed #economy",
   "long": "Two strong US data points reinforced expectations that the Fed will raise rates next week, keeping yields above 5%.\n\n• Initial jobless claims fell to 181,000 vs. 195,000 expected, the lowest since May 1969\n• ISM services index rose to 55.8 from 54.5; new orders jumped to 61.9\n• CME FedWatch: over 90% odds of a quarter-point hike on Dec. 9\n\nHoliday effects may have flattered claims; November payrolls are due Friday.\n\nSources: https://analystledger.github.io/news.html\n\n#Fed #economy #stocks",
   "posted_utc": "2026-12-03 20:47"
+ },
+ {
+  "id": "news-ai-openai-revenue-target-miss-selloff-2026-12-04",
+  "status": "pending",
+  "kicker": "Sector alert",
+  "title": "OpenAI revenue report hits AI stocks",
+  "card_lines": [
+   "OpenAI run-rate ~$50B, ~20% below target (WSJ)",
+   "Nasdaq 100 futures -2.2%, S&P 500 -1.1%",
+   "SoftBank -10% at worst; $NVDA $AMD ~-2% late"
+  ],
+  "short": "Sector alert: WSJ says OpenAI revenue is ~20% below an internal Q4 target. Nasdaq 100 futures -2.2%; $NVDA, $AMD about -2% after hours; SoftBank down as much as 10%. https://analystledger.com/news.html #AI #semiconductors #stocks",
+  "long": "Sector alert for AI chip and infrastructure stocks.\n\n• The Wall Street Journal reported OpenAI's annualized revenue was about $50 billion at end-November, roughly 20% below an internal Q4 target\n• Nasdaq 100 futures fell 2.2% and S&P 500 futures 1.1% in Asian trading; SoftBank slid as much as 10%\n• $NVDA, $AMD and $INTC lost about 2% after hours\n• Affected group: $NVDA $AMD $ORCL $CRWV and SoftBank\n\nOpenAI has not publicly confirmed the figures, and US cash trading has not opened.\n\nSources: https://analystledger.com/news.html\n\n#AI #semiconductors #stocks"
  }
 ]
