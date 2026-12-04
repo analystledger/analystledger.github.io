@@ -633,7 +633,7 @@
  },
  {
   "id": "options-2026-12-04",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Weekly options watch",
   "title": "Fed day meets $AVGO and $ADBE earnings",
   "card_lines": [
@@ -642,6 +642,7 @@
    "$LULU: ~10.9% implied, below ~12.2% avg; Dec 8"
   ],
   "short": "Options watch: $AVGO prices ~9.8% vs ~7.4% avg and $ADBE ~11% vs ~7.3%, both Dec 9 on Fed day; $LULU ~10.9%, below its ~12.2% avg (Dec 8). https://analystledger.github.io #options #stocks",
-  "long": "Weekly options watch: next week stacks a Fed decision (Wed Dec 9, with a 25 bp hike widely priced) and November CPI (Thu Dec 10) on top of big earnings. VIX eased to about 24 last week, but SPX 1-month skew stayed near its 78th percentile, so demand for downside protection has not faded.\n\n• $AVGO — reports Wed Dec 9 after the close, hours after the Fed. Options imply a move near ±9.8% versus a ~7.4% historical average. Goldman reshuffled chip ratings this week on our tracker (upgraded $MU; downgraded $NXPI and $ON), adding context for the AI-chip read.\n\n• $ADBE — also Dec 9 after the close, with an implied move near ±11.0% against a ~7.3% average, one of the widest premiums to history among large caps this week.\n\n• $LULU — reports Tue Dec 8 after the close. The ~10.9% implied move is actually below its ~12.2% historical average, so the market is pricing a calmer reaction than usual.\n\nAlso on deck: $SNPS (±9.4%), $CIEN (±13.9%), $COST (±4.3%). Implied moves are as of Dec 3 and change with option prices.\n\nTrack every rating change free at https://analystledger.github.io\n\nEducational only — not investment advice.\n#options #stocks"
+  "long": "Weekly options watch: next week stacks a Fed decision (Wed Dec 9, with a 25 bp hike widely priced) and November CPI (Thu Dec 10) on top of big earnings. VIX eased to about 24 last week, but SPX 1-month skew stayed near its 78th percentile, so demand for downside protection has not faded.\n\n• $AVGO — reports Wed Dec 9 after the close, hours after the Fed. Options imply a move near ±9.8% versus a ~7.4% historical average. Goldman reshuffled chip ratings this week on our tracker (upgraded $MU; downgraded $NXPI and $ON), adding context for the AI-chip read.\n\n• $ADBE — also Dec 9 after the close, with an implied move near ±11.0% against a ~7.3% average, one of the widest premiums to history among large caps this week.\n\n• $LULU — reports Tue Dec 8 after the close. The ~10.9% implied move is actually below its ~12.2% historical average, so the market is pricing a calmer reaction than usual.\n\nAlso on deck: $SNPS (±9.4%), $CIEN (±13.9%), $COST (±4.3%). Implied moves are as of Dec 3 and change with option prices.\n\nTrack every rating change free at https://analystledger.github.io\n\nEducational only — not investment advice.\n#options #stocks",
+  "posted_utc": "2026-12-04 20:16"
  }
 ]
