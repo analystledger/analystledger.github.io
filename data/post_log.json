@@ -606,5 +606,11 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "ok"
+ },
+ "alert-4119898dfcb9": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
