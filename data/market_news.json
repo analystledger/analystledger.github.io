@@ -1,5 +1,101 @@
 [
  {
+  "id": "macro-november-payrolls-minus-6k-2026-12-04",
+  "date": "2026-12-04 13:30 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "US payrolls unexpectedly shrink by 6,000 in November, yet jobless rate dips to 4.0%",
+  "summary": "Nonfarm payrolls fell by 6,000 in November against economists' forecasts for a gain of about 90,000, and revisions cut 78,000 jobs from September and October, leaving the three-month average at 47,000. The unemployment rate fell to 4.0% from 4.1% and average hourly earnings rose only 0.2% (3% year on year); by mid-afternoon the S&P 500 was down about 1.4% and the Nasdaq about 2.3%, with losses driven mainly by the AI-chip selloff, while the 10-year Treasury yield slipped to about 5.01%.",
+  "why": "The mixed report feeds directly into the Fed's Dec. 8–9 meeting, where futures had priced roughly a 92% chance of a quarter-point hike from the current 3.75%–4% range; rate-sensitive groups such as homebuilders, banks and small caps are most exposed. The open question is whether shrinking payrolls alongside a falling jobless rate and lower participation shifts policymakers' view, as economists quoted by Yahoo Finance said a hike remained priced in.",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "IWM"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+   },
+   {
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+   }
+  ]
+ },
+ {
+  "id": "nvda-10q-filing-delay-report-selloff-2026-12-04",
+  "date": "2026-12-04 14:05 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Nvidia drops about 7.5% on report it will miss Friday's 10-Q filing deadline",
+  "summary": "Semafor reported, citing sources, that Nvidia was expected to delay its quarterly 10-Q filing, which was due Dec. 4; the company normally files the report alongside its earnings, and CFO Colette Kress had said extra diligence on risk disclosures was needed but the filing was progressing. Shares fell more than 7% before the open and were down about 7.5% in Friday afternoon trading, compounding the AI-sector selloff triggered by a Wall Street Journal report on OpenAI's revenue shortfall, with AMD also down more than 7%.",
+  "why": "A late filing from the market's most heavily weighted AI supplier weighs on chip peers such as AMD and Micron and on index funds, and follows Jensen Huang's Senate testimony that raised lawmakers' questions over internal controls and chip diversion. The key unknowns are why the filing is late, whether Nvidia files an SEC extension notice and what new risk disclosures the 10-Q ultimately contains.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "MU"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-set-delay-key-143430230.html"
+   }
+  ]
+ },
+ {
+  "id": "ulta-q3-fy26-beat-raises-outlook-2026-12-03",
+  "date": "2026-12-03 21:05 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Ulta Beauty beats on 5.8% comps and lifts full-year outlook; shares climb about 6%",
+  "summary": "Ulta's fiscal third-quarter diluted EPS rose 14.8% to $5.90, about $0.27 above analyst estimates, as net sales grew 7.8% to $3.08 billion versus roughly $2.99 billion expected and comparable sales rose 5.8% on a 4.0% gain in transactions. The retailer raised its fiscal 2026 guidance for net sales growth to 7.9%–8.0% (from 6.7%–7.2%), comps to 4.4%–4.5% (from 3.2%–3.7%) and EPS to $29.05–$29.25 (from $28.70–$29.00), and the stock rose about 6% to around $678 in Friday trading.",
+  "why": "Transaction-led growth heading into the holidays offers a read-through for beauty brands and discretionary retailers such as e.l.f. Beauty and Estee Lauder that sell through its stores. The key open question is whether transaction growth holds through the holiday quarter, on which the raised full-year guide now depends.",
+  "tickers": [
+   "ULTA",
+   "ELF",
+   "EL"
+  ],
+  "sources": [
+   {
+    "name": "Ulta Beauty (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-shares-jump-6-154600253.html"
+   }
+  ]
+ },
+ {
+  "id": "docu-q3-fy27-beat-raise-rally-2026-12-03",
+  "date": "2026-12-03 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Docusign jumps about 19% as IAM push lifts results and full-year revenue guide",
+  "summary": "Docusign's fiscal third-quarter revenue rose 9.6% to $896.9 million, ahead of the roughly $889 million consensus, and non-GAAP EPS of $1.25 topped the $1.18 estimate and rose from $1.01 a year earlier, while its Intelligent Agreement Management products reached 17.4% of ARR from 15.1% a quarter earlier. The company raised fiscal 2027 revenue guidance to $3.513–$3.515 billion from $3.499–$3.507 billion, bought back $274.7 million of stock, and shares traded up about 18.7% at $91.06 shortly after Friday's open.",
+  "why": "The reaction suggests investors are rewarding software vendors that show AI-related products gaining traction, a contrast with this week's guidance-driven selloffs in Salesforce and UiPath. Fourth-quarter revenue guidance of $910–$912 million was only marginally above estimates, leaving questions about whether IAM adoption accelerates overall growth beyond roughly 9%.",
+  "tickers": [
+   "DOCU",
+   "CRM",
+   "ADBE"
+  ],
+  "sources": [
+   {
+    "name": "Docusign (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm"
+   },
+   {
+    "name": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/docusign-stock-jumps-q3-results-raised-outlook-2026-12-04"
+   }
+  ]
+ },
+ {
   "id": "ant-nasdaq-100-fast-entry-december-21-2026-12-04",
   "date": "2026-12-04 02:59 UTC",
   "impact": "high",
