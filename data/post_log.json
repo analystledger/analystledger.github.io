@@ -582,5 +582,11 @@
  },
  "digest-2026-12-04-19": {
   "facebook": "ok"
+ },
+ "options-2026-12-04": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
