@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -325,6 +325,40 @@
     {
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/11/16/morgan-stanley-sp-500-target-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "bofa-hartnett-defensive-no-capitulation-2026-12-04",
+   "date": "2026-12-04",
+   "bank": "Bank of America",
+   "topic": "Flows & positioning",
+   "headline": "$96 billion into money funds in a week, but BofA's Hartnett sees no stock capitulation yet",
+   "summary": "In the week to 2 December, money market funds took in $96.3 billion and global equity funds $22 billion, while bond funds lost $12 billion for a third straight week. Hartnett sketches 2027 S&P 500 paths of roughly 8,888 in a bubble, 7,777 in a soft landing and 6,666 in a hard landing, and says stocks still underprice economic risks.",
+   "why": "He stays defensive, favouring government bonds, real estate, top-rated stocks and gold, until Fed hikes end, AI-related credit worries fade and inflation cools without a recession. The open question is whether investors sell stocks hard enough to mark a low, since past big outflows lined up with bottoms in 2018, 2020 and 2022.",
+   "sources": [
+    {
+     "name": "Financial Advisor (Bloomberg)",
+     "url": "https://www.fa-mag.com/news/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy-89450.html"
+    },
+    {
+     "name": "ROIC.ai",
+     "url": "https://www.roic.ai/news/bofas-hartnett-stocks-underprice-recession-risk-no-capitulation-yet-12-04-2026"
+    }
+   ]
+  },
+  {
+   "id": "gs-systematic-rewind-80bn-2026-12-03",
+   "date": "2026-12-03",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "Goldman models up to $80 billion of systematic stock buying in a week if markets keep rising",
+   "summary": "Goldman's futures models estimate rules-based funds sold about $273 billion of equities over three months, $206 billion of it from trend-following CTAs, which now hold a net short of about $65 billion, the lowest in a year. In a moderately rising market, these funds could buy about $80 billion in one week and $170 billion over a month, mostly from CTAs.",
+   "why": "With systematic funds this light, a steady market could bring mechanical buying into year-end. These are model estimates, not reported flows, and a renewed sell-off would delay or reverse the buying.",
+   "sources": [
+    {
+     "name": "Tickmill (Goldman Sachs desk note)",
+     "url": "https://www.tickmill.com/blog/institutional-insights-goldman-sachs-chart-of-the-day-systematic-unwind-meets-systematic-rewind"
     }
    ]
   }
