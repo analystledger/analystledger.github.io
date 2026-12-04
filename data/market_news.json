@@ -1,5 +1,83 @@
 [
  {
+  "id": "ant-nasdaq-100-fast-entry-december-21-2026-12-04",
+  "date": "2026-12-04 02:59 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Anthropic gets fast-track Nasdaq-100 entry, with $12.7 billion of index buying seen",
+  "summary": "Nasdaq said late Thursday that Anthropic (ANT) will join the Nasdaq-100 before the open on Monday, December 21, using the index's new Fast Entry rule that lets very large new listings skip the usual minimum seasoning period; the stock listed at an $83 IPO price. JPMorgan estimates index funds will need to buy about $12.7 billion of Anthropic shares within roughly $80 billion of total rebalancing trades; the stock had already closed up 8.3% at $121.04 on Thursday before the announcement and was down about 2% premarket Friday amid a broad AI-stock selloff.",
+  "why": "The inclusion coincides with the annual December reconstitution, so funds tracking the Nasdaq-100 (such as QQQ) will have to trim existing holdings, including megacaps like NVDA, MSFT and AAPL, to make room. Nasdaq will name the remaining additions and removals after the close on December 11, and the final weight and flow size depend on Anthropic's free float and share price on the effective date.",
+  "tickers": [
+   "ANT",
+   "QQQ",
+   "NVDA",
+   "MSFT",
+   "AAPL"
+  ],
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-confirmed-december-21/"
+   },
+   {
+    "name": "Seeking Alpha via TradingView",
+    "url": "https://www.tradingview.com/news/seekingalpha:0738cf7c9094b:0-anthropic-set-to-join-nasdaq-100-index-in-december-21-reconstitution/"
+   },
+   {
+    "name": "TradingKey",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262335104-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-nfp-spcx-tradingkey"
+   }
+  ]
+ },
+ {
+  "id": "gwre-q1-fy27-beat-services-cut-selloff-2026-12-04",
+  "date": "2026-12-03 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Guidewire beats on profit and ARR, but a services outlook cut sends shares down 12%",
+  "summary": "Guidewire's fiscal first-quarter revenue rose 15% to $381.4 million, ahead of the roughly $376 million consensus, and adjusted EPS of $0.90 topped the $0.74 estimate, while annual recurring revenue reached $1.262 billion, up 19% in constant currency, as subscription and support revenue grew 29% and license and services revenue fell. Management raised its subscription revenue outlook but lowered expected professional-services revenue by about $15 million, citing faster AI-assisted implementations and more work shifting to systems integrators, and guided full-year standalone revenue to $1.698–$1.718 billion; the shares fell about 12% to $132.75 after hours.",
+  "why": "The services cut is an early, concrete sign of AI compressing implementation revenue at vertical software vendors, a read-through for services-heavy software peers and IT integrators such as ACN and EPAM. The open questions are how fast services shrink from here and how the pending Hyperexponential deal, due to close in December and expected to add about $85 million of ARR but trim non-GAAP operating income by about $15 million this year, changes the margin path.",
+  "tickers": [
+   "GWRE",
+   "ACN",
+   "EPAM"
+  ],
+  "sources": [
+   {
+    "name": "Guidewire (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm"
+   },
+   {
+    "name": "Investing.com via News Minimalist",
+    "url": "https://www.newsminimalist.com/articles/guidewire-beats-q1-estimates-but-shares-slide-on-services-outlook-cut-14d1e658"
+   }
+  ]
+ },
+ {
+  "id": "path-q3-fy27-beat-q4-guide-below-selloff-2026-12-04",
+  "date": "2026-12-03 21:10 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "UiPath tops Q3 forecasts, but a soft Q4 revenue guide knocks shares 8.5% lower",
+  "summary": "UiPath's fiscal third-quarter revenue rose 12% to $461 million against a $443 million consensus and adjusted EPS of $0.21 beat the $0.19 estimate, with ARR up 12% to $1.998 billion and non-GAAP operating margin widening more than 7 points to 29%. Its fourth-quarter revenue guide of $502–$507 million fell short of the roughly $520.6 million analysts expected, with the CFO citing new currency headwinds and an increasingly dynamic macro backdrop, and the shares dropped 8.5% after hours despite $268.5 million of buybacks so far this fiscal year.",
+  "why": "The cautious guide adds to a run of software outlooks this week that disappointed despite beats, including CRM, sharpening investor focus on whether AI agents expand or cannibalize automation budgets at peers such as NOW and MSFT. It remains unclear how much of the shortfall is currency versus slower deal closings, which management's commentary and ARR in the January quarter will need to clarify.",
+  "tickers": [
+   "PATH",
+   "NOW",
+   "CRM"
+  ],
+  "sources": [
+   {
+    "name": "UiPath (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/earnings/uipath-stock-sinks-as-revenue-guidance-disappoints-5065623"
+   }
+  ]
+ },
+ {
   "id": "ai-openai-revenue-target-miss-selloff-2026-12-04",
   "date": "2026-12-04 05:30 UTC",
   "impact": "high",
