@@ -1,6 +1,5 @@
-{"t":"UNH","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"UNH","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 449.32],
 ["2021-12-06", 460.11],
 ["2021-12-07", 464.73],
 ["2021-12-08", 468.86],
@@ -1619,10 +1618,5 @@
 ["2021-01-15", "Jefferies", "Hold", "Hold", "pt_change", 375.0, 335.0],
 ["2020-12-18", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 462.0, 454.0],
 ["2020-12-14", "SVB Leerink", "", "Outperform", "pt_change", 390.0, 378.0],
-["2020-12-03", "Deutsche Bank", "Buy", "Buy", "pt_change", 359.0, 332.0],
-["2020-12-02", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 380.0, 355.0],
-["2020-12-02", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 395.0, 385.0],
-["2020-12-02", "Morgan Stanley", "", "Overweight", "pt_change", 454.0, 371.0],
-["2020-12-02", "Raymond James", "", "Strong Buy", "pt_change", 405.0, 355.0],
-["2020-12-02", "SVB Leerink", "", "Outperform", "pt_change", 378.0, 373.0]],
+["2020-12-03", "Deutsche Bank", "Buy", "Buy", "pt_change", 359.0, 332.0]],
 "r":[["2026-09", 7, 15, 4, 0, 0], ["2026-10", 6, 15, 5, 0, 0], ["2026-11", 7, 16, 4, 0, 0], ["2026-12", 6, 17, 4, 0, 0]]}

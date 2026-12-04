@@ -1,6 +1,5 @@
-{"t":"PLTR","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"PLTR","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 18.98],
 ["2021-12-06", 18.8],
 ["2021-12-07", 19.46],
 ["2021-12-08", 19.82],
@@ -1496,6 +1495,5 @@
 ["2021-02-17", "Goldman Sachs", "Neutral", "Buy", "upgrade", 34.0, 13.0],
 ["2021-01-20", "William Blair", "", "Market Perform", "initiate", null, null],
 ["2021-01-13", "Citigroup", "Neutral", "Sell", "downgrade", 15.0, 10.0],
-["2020-12-18", "Credit Suisse", "Neutral", "Underperform", "downgrade", 17.0, null],
-["2020-12-02", "Morgan Stanley", "Equal-Weight", "Underweight", "downgrade", 17.0, null]],
+["2020-12-18", "Credit Suisse", "Neutral", "Underperform", "downgrade", 17.0, null]],
 "r":[["2026-10", 1, 19, 9, 1, 1], ["2026-11", 3, 19, 9, 1, 1], ["2026-12", 3, 23, 8, 1, 1]]}

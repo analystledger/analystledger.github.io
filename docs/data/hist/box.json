@@ -1,6 +1,5 @@
-{"t":"BOX","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"BOX","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 25.79],
 ["2021-12-06", 25.88],
 ["2021-12-07", 26.14],
 ["2021-12-08", 26.26],
@@ -1360,6 +1359,5 @@
 ["2021-04-14", "Morgan Stanley", "", "Overweight", "pt_change", 25.0, 23.0],
 ["2021-03-23", "Keybanc", "", "Overweight", "pt_change", 27.0, 22.0],
 ["2021-01-25", "DA Davidson", "Buy", "Neutral", "downgrade", 18.0, null],
-["2021-01-15", "KeyBanc", "", "Overweight", "initiate", null, null],
-["2020-12-02", "Morgan Stanley", "", "Overweight", "pt_change", 23.0, 25.0]],
+["2021-01-15", "KeyBanc", "", "Overweight", "initiate", null, null]],
 "r":[["2026-09", 1, 3, 4, 0, 1], ["2026-10", 1, 3, 4, 0, 1], ["2026-11", 1, 4, 3, 0, 1], ["2026-12", 1, 4, 3, 0, 1]]}

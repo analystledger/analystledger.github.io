@@ -1,6 +1,5 @@
-{"t":"PGR","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"PGR","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 95.22],
 ["2021-12-06", 96.79],
 ["2021-12-07", 96.81],
 ["2021-12-08", 95.12],
@@ -1588,6 +1587,5 @@
 ["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 98.0, 103.0],
 ["2021-01-08", "Goldman Sachs", "Neutral", "Sell", "downgrade", null, null],
 ["2021-01-04", "Wells Fargo", "Equal-Weight", "Underweight", "downgrade", 99.0, null],
-["2020-12-08", "Citigroup", "Buy", "Neutral", "downgrade", 96.0, 102.0],
-["2020-12-02", "Keefe, Bruyette & Woods", "Underperform", "Market Perform", "upgrade", null, null]],
+["2020-12-08", "Citigroup", "Buy", "Neutral", "downgrade", 96.0, 102.0]],
 "r":[["2026-10", 4, 4, 16, 1, 0], ["2026-11", 4, 4, 15, 1, 1], ["2026-12", 4, 4, 15, 1, 1]]}

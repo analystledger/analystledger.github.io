@@ -1,6 +1,5 @@
-{"t":"TXRH","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"TXRH","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 82.5],
 ["2021-12-06", 87.51],
 ["2021-12-07", 87.17],
 ["2021-12-08", 89.72],
@@ -1551,6 +1550,5 @@
 ["2021-01-11", "Evercore ISI Group", "Outperform", "In-Line", "downgrade", null, null],
 ["2021-01-07", "Stephens & Co.", "", "Equal-Weight", "pt_change", 76.0, 67.0],
 ["2021-01-05", "Truist Securities", "", "Buy", "initiate", 93.0, null],
-["2020-12-08", "Raymond James", "", "Strong Buy", "pt_change", 90.0, 88.0],
-["2020-12-02", "Raymond James", "", "Strong Buy", "pt_change", 88.0, 82.0]],
+["2020-12-08", "Raymond James", "", "Strong Buy", "pt_change", 90.0, 88.0]],
 "r":[["2026-10", 2, 13, 12, 1, 0], ["2026-11", 2, 17, 8, 1, 0], ["2026-12", 3, 18, 7, 1, 0]]}

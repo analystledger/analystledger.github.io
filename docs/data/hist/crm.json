@@ -1,6 +1,5 @@
-{"t":"CRM","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"CRM","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 258.32],
 ["2021-12-06", 258.75],
 ["2021-12-07", 266.99],
 ["2021-12-08", 266.31],
@@ -1929,8 +1928,5 @@
 ["2021-01-22", "Goldman Sachs", "", "Buy", "initiate", 315.0, null],
 ["2021-01-15", "Credit Suisse", "", "Outperform", "pt_change", 260.0, 245.0],
 ["2021-01-11", "Piper Sandler", "Overweight", "Neutral", "downgrade", 242.0, 278.0],
-["2020-12-03", "Morgan Stanley", "", "Equal-Weight", "pt_change", 270.0, 275.0],
-["2020-12-02", "Citigroup", "Buy", "Neutral", "downgrade", 250.0, null],
-["2020-12-02", "Raymond James", "", "Strong Buy", "pt_change", 280.0, 255.0],
-["2020-12-02", "Piper Sandler", "", "Overweight", "pt_change", 278.0, 285.0]],
+["2020-12-03", "Morgan Stanley", "", "Equal-Weight", "pt_change", 270.0, 275.0]],
 "r":[["2026-09", 6, 32, 15, 0, 2], ["2026-10", 6, 34, 15, 0, 1], ["2026-11", 7, 34, 14, 0, 1], ["2026-12", 7, 33, 14, 0, 1]]}

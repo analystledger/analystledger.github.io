@@ -1,6 +1,5 @@
-{"t":"PRG","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"PRG","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 45.14],
 ["2021-12-06", 43.53],
 ["2021-12-07", 42.64],
 ["2021-12-08", 44.06],
@@ -1313,7 +1312,5 @@
 ["2021-08-02", "Raymond James", "", "Outperform", "pt_change", 60.0, 65.0],
 ["2021-06-09", "Keybanc", "", "Overweight", "pt_change", 70.0, 65.0],
 ["2021-04-30", "Raymond James", "", "Outperform", "pt_change", 65.0, 63.0],
-["2020-12-15", "Morgan Stanley", "", "Overweight", "pt_change", 52.0, 50.0],
-["2020-12-02", "Raymond James", "Strong Buy", "Outperform", "downgrade", 63.0, 68.0],
-["2020-12-02", "Keybanc", "", "Overweight", "initiate", 65.0, null]],
+["2020-12-15", "Morgan Stanley", "", "Overweight", "pt_change", 52.0, 50.0]],
 "r":[["2026-10", 1, 5, 1, 0, 0], ["2026-11", 1, 6, 0, 0, 0], ["2026-12", 1, 4, 1, 0, 0]]}

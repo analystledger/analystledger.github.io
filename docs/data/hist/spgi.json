@@ -1,6 +1,5 @@
-{"t":"SPGI","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"SPGI","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 431.24],
 ["2021-12-06", 431.91],
 ["2021-12-07", 445.09],
 ["2021-12-08", 447.49],
@@ -1459,6 +1458,5 @@
 ["2021-04-12", "Morgan Stanley", "", "Overweight", "pt_change", 398.3, 385.05],
 ["2021-04-01", "Raymond James", "Market Perform", "Outperform", "upgrade", 380.32, null],
 ["2021-02-10", "Wells Fargo", "", "Overweight", "pt_change", 402.08, 392.62],
-["2021-02-10", "UBS", "", "Buy", "pt_change", 411.54, 397.35],
-["2020-12-02", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 392.62, 312.2]],
+["2021-02-10", "UBS", "", "Buy", "pt_change", 411.54, 397.35]],
 "r":[["2026-09", 6, 17, 1, 0, 0], ["2026-10", 6, 16, 1, 0, 0], ["2026-11", 6, 17, 1, 0, 0], ["2026-12", 6, 17, 1, 0, 0]]}

@@ -1,6 +1,5 @@
-{"t":"DIS","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"DIS","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 146.22],
 ["2021-12-06", 150.37],
 ["2021-12-07", 150.81],
 ["2021-12-08", 153.34],
@@ -1543,6 +1542,5 @@
 ["2020-12-09", "Credit Suisse", "", "Outperform", "pt_change", 178.0, 146.0],
 ["2020-12-09", "Morgan Stanley", "", "Overweight", "pt_change", 175.0, 160.0],
 ["2020-12-09", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 182.0, null],
-["2020-12-09", "Keybanc", "", "Overweight", "initiate", 177.0, null],
-["2020-12-02", "Citigroup", "", "Buy", "pt_change", 175.0, 150.0]],
+["2020-12-09", "Keybanc", "", "Overweight", "initiate", 177.0, null]],
 "r":[["2026-09", 6, 23, 3, 1, 0], ["2026-10", 6, 23, 3, 1, 0], ["2026-11", 6, 21, 4, 1, 0], ["2026-12", 6, 21, 4, 1, 0]]}

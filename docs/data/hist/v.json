@@ -1,6 +1,5 @@
-{"t":"V","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"V","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 196.32],
 ["2021-12-06", 202.68],
 ["2021-12-07", 207.37],
 ["2021-12-08", 208.99],
@@ -1620,7 +1619,5 @@
 ["2021-01-14", "Deutsche Bank", "", "Buy", "pt_change", 270.0, 220.0],
 ["2021-01-13", "Jefferies", "Hold", "Buy", "upgrade", 250.0, 195.0],
 ["2021-01-13", "KeyBanc", "", "Overweight", "pt_change", 225.0, 210.0],
-["2020-12-07", "Seaport Global", "", "Buy", "initiate", 250.0, null],
-["2020-12-02", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 225.0, 225.0],
-["2020-12-02", "Piper Sandler", "Overweight", "Overweight", "pt_change", 220.0, 200.0]],
+["2020-12-07", "Seaport Global", "", "Buy", "initiate", 250.0, null]],
 "r":[["2026-09", 9, 27, 3, 0, 1], ["2026-10", 9, 27, 3, 0, 1], ["2026-11", 9, 28, 4, 0, 1], ["2026-12", 9, 28, 4, 0, 1]]}

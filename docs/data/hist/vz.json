@@ -1,6 +1,5 @@
-{"t":"VZ","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"VZ","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 51.42],
 ["2021-12-06", 51.07],
 ["2021-12-07", 50.79],
 ["2021-12-08", 50.49],
@@ -1414,6 +1413,5 @@
 ["2021-03-24", "Tigress Financial", "Neutral", "Buy", "upgrade", null, null],
 ["2021-03-11", "Goldman Sachs", "Buy", "Buy", "pt_change", 64.0, 68.0],
 ["2021-02-25", "Oppenheimer", "Outperform", "Perform", "downgrade", null, null],
-["2021-01-19", "Credit Suisse", "", "Neutral", "pt_change", 59.0, 61.0],
-["2020-12-02", "MoffettNathanson", "Neutral", "Buy", "upgrade", 66.0, 59.0]],
+["2021-01-19", "Credit Suisse", "", "Neutral", "pt_change", 59.0, 61.0]],
 "r":[["2026-10", 3, 8, 15, 0, 0], ["2026-11", 3, 9, 12, 0, 0], ["2026-12", 2, 8, 14, 0, 0]]}

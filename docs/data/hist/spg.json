@@ -1,6 +1,5 @@
-{"t":"SPG","src":"Yahoo Finance","updated":"2026-12-03",
+{"t":"SPG","src":"Yahoo Finance","updated":"2026-12-04",
 "p":[
-["2021-12-03", 149.19],
 ["2021-12-06", 152.6],
 ["2021-12-07", 156.25],
 ["2021-12-08", 157.45],
@@ -1410,6 +1409,5 @@
 ["2021-02-09", "BTIG", "", "Buy", "pt_change", 125.0, 99.0],
 ["2021-02-09", "Mizuho", "", "Neutral", "pt_change", 97.0, 74.0],
 ["2021-01-27", "Morgan Stanley", "", "Equal-Weight", "pt_change", 88.0, 82.0],
-["2020-12-16", "Edward Jones", "Hold", "Sell", "downgrade", null, null],
-["2020-12-02", "Argus Research", "Buy", "Hold", "downgrade", null, null]],
+["2020-12-16", "Edward Jones", "Hold", "Sell", "downgrade", null, null]],
 "r":[["2026-09", 1, 5, 14, 0, 0], ["2026-10", 1, 5, 15, 0, 0], ["2026-11", 1, 5, 15, 0, 0], ["2026-12", 1, 5, 15, 0, 0]]}
