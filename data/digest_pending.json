@@ -5,5 +5,26 @@
   "line": "Options watch: $AVGO prices ~9.8% vs ~7.4% avg and $ADBE ~11% vs ~7.3%, both Dec 9 on Fed day; $LULU ~10.9%, below its ~12.2% avg (Dec 8).",
   "image": "social/options-2026-12-04.png",
   "added": "2026-12-04T20:15:34.802283+00:00"
+ },
+ {
+  "id": "news-macro-november-payrolls-minus-6k-2026-12-04",
+  "title": "US payrolls shrink by 6,000 in November",
+  "line": "US payrolls fell 6,000 in November vs ~90,000 expected, and revisions cut 78,000 jobs. Unemployment dipped to 4.0% ahead of the Fed's Dec 9 decision.",
+  "image": "social/news-macro-november-payrolls-minus-6k-2026-12-04.png",
+  "added": "2026-12-04T20:46:51.447614+00:00"
+ },
+ {
+  "id": "news-nvda-10q-filing-delay-report-selloff-2026-12-04",
+  "title": "Nvidia slides ~7.5% on 10-Q delay report",
+  "line": "$NVDA fell about 7.5% Friday after Semafor reported Nvidia is expected to delay its 10-Q, due Dec 4, adding to an AI selloff sparked by OpenAI revenue worries.",
+  "image": "social/news-nvda-10q-filing-delay-report-selloff-2026-12-04.png",
+  "added": "2026-12-04T20:47:55.721116+00:00"
+ },
+ {
+  "id": "news-ulta-q3-fy26-beat-raises-outlook-2026-12-03",
+  "title": "Ulta beats and raises; shares up ~6%",
+  "line": "$ULTA rose ~6% after Q3 EPS of $5.90 beat by ~$0.27 on 5.8% comp growth, and the retailer lifted its full-year EPS guide to $29.05–$29.25.",
+  "image": "social/news-ulta-q3-fy26-beat-raises-outlook-2026-12-03.png",
+  "added": "2026-12-04T20:48:13.667315+00:00"
  }
 ]
