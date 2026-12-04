@@ -647,7 +647,7 @@
  },
  {
   "id": "news-macro-november-payrolls-minus-6k-2026-12-04",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "US payrolls shrink by 6,000 in November",
   "card_lines": [
@@ -656,11 +656,12 @@
    "Fed decides Dec 9; ~92% hike odds priced"
   ],
   "short": "US payrolls fell 6,000 in November vs ~90,000 expected, and revisions cut 78,000 jobs. Unemployment dipped to 4.0% ahead of the Fed's Dec 9 decision. https://analystledger.github.io/news.html #JobsReport #Fed",
-  "long": "November payrolls unexpectedly shrank, complicating the Fed's path into next week's decision.\n\n• Payrolls fell 6,000 vs forecasts for a ~90,000 gain; revisions removed 78,000 jobs from Sep–Oct\n• Unemployment fell to 4.0% from 4.1%; hourly earnings rose 0.2% (3% y/y)\n• The Fed decides Dec 9; futures had priced ~92% odds of a quarter-point hike\n\nSources: https://analystledger.github.io/news.html\n\n#JobsReport #Fed #stocks"
+  "long": "November payrolls unexpectedly shrank, complicating the Fed's path into next week's decision.\n\n• Payrolls fell 6,000 vs forecasts for a ~90,000 gain; revisions removed 78,000 jobs from Sep–Oct\n• Unemployment fell to 4.0% from 4.1%; hourly earnings rose 0.2% (3% y/y)\n• The Fed decides Dec 9; futures had priced ~92% odds of a quarter-point hike\n\nSources: https://analystledger.github.io/news.html\n\n#JobsReport #Fed #stocks",
+  "posted_utc": "2026-12-04 20:48"
  },
  {
   "id": "news-nvda-10q-filing-delay-report-selloff-2026-12-04",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Nvidia slides ~7.5% on 10-Q delay report",
   "card_lines": [
@@ -669,11 +670,12 @@
    "$AMD also fell more than 7%"
   ],
   "short": "$NVDA fell about 7.5% Friday after Semafor reported Nvidia is expected to delay its 10-Q, due Dec 4, adding to an AI selloff sparked by OpenAI revenue worries. https://analystledger.github.io/news.html #Nvidia #AIstocks",
-  "long": "A reported filing delay at Nvidia deepened Friday's selloff in AI stocks.\n\n• Semafor reported $NVDA is expected to delay its 10-Q, which was due Dec 4\n• Shares fell about 7.5% in afternoon trading; $AMD dropped more than 7%\n• CFO Colette Kress had said extra diligence on risk disclosures was needed, though the filing was progressing\n• The reason for the delay has not been disclosed\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AIstocks #semiconductors"
+  "long": "A reported filing delay at Nvidia deepened Friday's selloff in AI stocks.\n\n• Semafor reported $NVDA is expected to delay its 10-Q, which was due Dec 4\n• Shares fell about 7.5% in afternoon trading; $AMD dropped more than 7%\n• CFO Colette Kress had said extra diligence on risk disclosures was needed, though the filing was progressing\n• The reason for the delay has not been disclosed\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AIstocks #semiconductors",
+  "posted_utc": "2026-12-04 20:48"
  },
  {
   "id": "news-ulta-q3-fy26-beat-raises-outlook-2026-12-03",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Ulta beats and raises; shares up ~6%",
   "card_lines": [
@@ -682,6 +684,7 @@
    "FY EPS guide raised to $29.05–$29.25"
   ],
   "short": "$ULTA rose ~6% after Q3 EPS of $5.90 beat by ~$0.27 on 5.8% comp growth, and the retailer lifted its full-year EPS guide to $29.05–$29.25. https://analystledger.github.io/news.html #UltaBeauty #earnings",
-  "long": "Ulta Beauty's transaction-led beat and raised outlook give a read on beauty demand heading into the holidays.\n\n• Q3 EPS rose 14.8% to $5.90, ~$0.27 above estimates; sales +7.8% to $3.08B\n• Comparable sales +5.8%, with transactions up 4.0%\n• FY26 EPS guide raised to $29.05–$29.25 from $28.70–$29.00\n• Revenue topped the ~$2.99B consensus; $ULTA rose about 6% to ~$678 on Friday\n\nSources: https://analystledger.github.io/news.html\n\n#UltaBeauty #earnings #retail"
+  "long": "Ulta Beauty's transaction-led beat and raised outlook give a read on beauty demand heading into the holidays.\n\n• Q3 EPS rose 14.8% to $5.90, ~$0.27 above estimates; sales +7.8% to $3.08B\n• Comparable sales +5.8%, with transactions up 4.0%\n• FY26 EPS guide raised to $29.05–$29.25 from $28.70–$29.00\n• Revenue topped the ~$2.99B consensus; $ULTA rose about 6% to ~$678 on Friday\n\nSources: https://analystledger.github.io/news.html\n\n#UltaBeauty #earnings #retail",
+  "posted_utc": "2026-12-04 20:48"
  }
 ]
