@@ -605,7 +605,7 @@
  },
  {
   "id": "news-ai-openai-revenue-target-miss-selloff-2026-12-04",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "OpenAI revenue report hits AI stocks",
   "card_lines": [
@@ -614,6 +614,7 @@
    "SoftBank -10% at worst; $NVDA $AMD ~-2% late"
   ],
   "short": "Sector alert: WSJ says OpenAI revenue is ~20% below an internal Q4 target. Nasdaq 100 futures -2.2%; $NVDA, $AMD about -2% after hours; SoftBank down as much as 10%. https://analystledger.com/news.html #AI #semiconductors #stocks",
-  "long": "Sector alert for AI chip and infrastructure stocks.\n\n• The Wall Street Journal reported OpenAI's annualized revenue was about $50 billion at end-November, roughly 20% below an internal Q4 target\n• Nasdaq 100 futures fell 2.2% and S&P 500 futures 1.1% in Asian trading; SoftBank slid as much as 10%\n• $NVDA, $AMD and $INTC lost about 2% after hours\n• Affected group: $NVDA $AMD $ORCL $CRWV and SoftBank\n\nOpenAI has not publicly confirmed the figures, and US cash trading has not opened.\n\nSources: https://analystledger.com/news.html\n\n#AI #semiconductors #stocks"
+  "long": "Sector alert for AI chip and infrastructure stocks.\n\n• The Wall Street Journal reported OpenAI's annualized revenue was about $50 billion at end-November, roughly 20% below an internal Q4 target\n• Nasdaq 100 futures fell 2.2% and S&P 500 futures 1.1% in Asian trading; SoftBank slid as much as 10%\n• $NVDA, $AMD and $INTC lost about 2% after hours\n• Affected group: $NVDA $AMD $ORCL $CRWV and SoftBank\n\nOpenAI has not publicly confirmed the figures, and US cash trading has not opened.\n\nSources: https://analystledger.com/news.html\n\n#AI #semiconductors #stocks",
+  "posted_utc": "2026-12-04 06:14"
  }
 ]

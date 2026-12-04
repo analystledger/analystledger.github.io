@@ -563,5 +563,12 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "ok"
+ },
+ "news-ai-openai-revenue-target-miss-selloff-2026-12-04": {
+  "bluesky": "ok",
+  "mastodon": "error: \n      <!DOCTYPE html>\n      <html lang=\"en\">\n        <head>\n          <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n          <meta charset=\"utf-8\" />\n          <title>This pa",
+  "telegram": "ok",
+  "facebook": "ok",
+  "tiktok": "ok"
  }
 }
