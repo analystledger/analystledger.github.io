@@ -1,4 +1,4 @@
-{"t":"OHI","src":"Yahoo Finance","updated":"2026-12-04",
+{"t":"OHI","src":"Yahoo Finance","updated":"2026-12-05",
 "p":[
 ["2021-12-06", 28.61],
 ["2021-12-07", 28.51],
@@ -1253,7 +1253,8 @@
 ["2026-11-30", 46.82],
 ["2026-12-01", 46.11],
 ["2026-12-02", 46.75],
-["2026-12-03", 47.56]],
+["2026-12-03", 47.56],
+["2026-12-04", 48.65]],
 "a":[
 ["2026-11-11", "UBS", "Buy", "Buy", "pt_change", 56.0, 52.0],
 ["2026-10-22", "Citizens", "Market Perform", "Market Outperform", "upgrade", null, null],
@@ -1366,6 +1367,5 @@
 ["2021-06-17", "Scotiabank", "Outperform", "Sector Perform", "downgrade", 39.0, null],
 ["2021-06-15", "Wolfe Research", "", "Peer Perform", "initiate", 43.0, null],
 ["2021-01-13", "Mizuho", "Buy", "Neutral", "downgrade", 36.0, null],
-["2021-01-13", "Jefferies", "Hold", "Buy", "upgrade", 40.0, 35.0],
-["2020-12-03", "JMP Securities", "Market Perform", "Market Outperform", "upgrade", 43.0, null]],
+["2021-01-13", "Jefferies", "Hold", "Buy", "upgrade", 40.0, 35.0]],
 "r":[["2026-09", 2, 6, 10, 0, 2], ["2026-10", 3, 6, 9, 0, 2], ["2026-11", 3, 6, 9, 0, 2], ["2026-12", 3, 6, 9, 0, 2]]}

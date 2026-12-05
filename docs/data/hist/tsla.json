@@ -1,4 +1,4 @@
-{"t":"TSLA","src":"Yahoo Finance","updated":"2026-12-04",
+{"t":"TSLA","src":"Yahoo Finance","updated":"2026-12-05",
 "p":[
 ["2021-12-06", 336.34],
 ["2021-12-07", 350.58],
@@ -1253,7 +1253,8 @@
 ["2026-11-30", 413.73],
 ["2026-12-01", 424.46],
 ["2026-12-02", 424.59],
-["2026-12-03", 424.76]],
+["2026-12-03", 424.76],
+["2026-12-04", 410.65]],
 "a":[
 ["2026-11-05", "GLJ Research", "Sell", "Sell", "reiterate", 24.86, 24.86],
 ["2026-10-26", "Barclays", "Equal-Weight", "Overweight", "upgrade", 450.0, 370.0],
@@ -2102,6 +2103,5 @@
 ["2020-12-18", "CFRA", "Strong Buy", "Hold", "downgrade", 250.0, null],
 ["2020-12-11", "Jefferies", "Buy", "Hold", "downgrade", 216.67, 166.67],
 ["2020-12-10", "New Street Research", "Buy", "Neutral", "downgrade", 192.67, null],
-["2020-12-09", "JP Morgan", "", "Underweight", "pt_change", 30.0, 26.67],
-["2020-12-03", "Goldman Sachs", "Neutral", "Buy", "upgrade", 260.0, null]],
+["2020-12-09", "JP Morgan", "", "Underweight", "pt_change", 30.0, 26.67]],
 "r":[["2026-09", 4, 15, 21, 2, 2], ["2026-10", 5, 15, 22, 2, 0], ["2026-11", 6, 16, 22, 1, 0], ["2026-12", 6, 16, 22, 1, 0]]}

@@ -1,4 +1,4 @@
-{"t":"BANR","src":"Yahoo Finance","updated":"2026-12-04",
+{"t":"BANR","src":"Yahoo Finance","updated":"2026-12-05",
 "p":[
 ["2021-12-06", 58.87],
 ["2021-12-07", 58.54],
@@ -1253,7 +1253,8 @@
 ["2026-11-30", 69.84],
 ["2026-12-01", 68.93],
 ["2026-12-02", 68.38],
-["2026-12-03", 68.06]],
+["2026-12-03", 68.06],
+["2026-12-04", 67.37]],
 "a":[
 ["2026-10-26", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 78.0, 77.0],
 ["2026-10-23", "DA Davidson", "Neutral", "Neutral", "pt_change", 76.0, 74.0],
@@ -1312,6 +1313,5 @@
 ["2021-05-21", "Raymond James", "", "Strong Buy", "pt_change", 66.0, 63.0],
 ["2021-04-07", "Raymond James", "Outperform", "Strong Buy", "upgrade", 63.0, 57.0],
 ["2021-01-25", "Raymond James", "", "Outperform", "pt_change", 57.0, 42.0],
-["2021-01-25", "Janney Montgomery Scott", "Buy", "Neutral", "downgrade", null, null],
-["2020-12-03", "Piper Sandler", "Neutral", "Overweight", "upgrade", 50.0, 41.0]],
+["2021-01-25", "Janney Montgomery Scott", "Buy", "Neutral", "downgrade", null, null]],
 "r":[["2026-10", 1, 2, 4, 0, 0], ["2026-11", 1, 2, 4, 0, 0], ["2026-12", 1, 3, 3, 0, 0]]}
