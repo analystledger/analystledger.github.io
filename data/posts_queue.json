@@ -689,7 +689,7 @@
  },
  {
   "id": "news-crypto-openai-pbqp-rumor-btc-42k-2026-12-04",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Denied rumor sinks bitcoin below $42K",
   "card_lines": [
@@ -698,6 +698,7 @@
    "$MSTR -9%, $COIN -6% in Friday session"
   ],
   "short": "Sector alert: a denied rumor that OpenAI cracked key encryption math sent bitcoin below $42K, a near 2-yr low. $MSTR -9%, $COIN -6% Friday; $IBIT next trades Monday. https://analystledger.com/news.html #crypto #stocks",
-  "long": "Sector alert for crypto-linked stocks.\n\nAn unsupported X post claimed OpenAI had found a classical route to quantum-level computing that could threaten encryption. OpenAI researchers denied it.\n\n• Bitcoin fell below $42,000 late Friday, its lowest since January 2024\n• More than $3.6B of leveraged crypto positions were liquidated in 24 hours (CoinGlass data via crypto outlets)\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNo break of bitcoin's cryptography has been shown; US-listed crypto stocks next trade Monday.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger"
+  "long": "Sector alert for crypto-linked stocks.\n\nAn unsupported X post claimed OpenAI had found a classical route to quantum-level computing that could threaten encryption. OpenAI researchers denied it.\n\n• Bitcoin fell below $42,000 late Friday, its lowest since January 2024\n• More than $3.6B of leveraged crypto positions were liquidated in 24 hours (CoinGlass data via crypto outlets)\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNo break of bitcoin's cryptography has been shown; US-listed crypto stocks next trade Monday.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger",
+  "posted_utc": "2026-12-05 13:11"
  }
 ]

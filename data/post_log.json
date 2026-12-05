@@ -615,5 +615,12 @@
  },
  "digest-2026-12-05-02": {
   "facebook": "ok"
+ },
+ "news-crypto-openai-pbqp-rumor-btc-42k-2026-12-04": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "tiktok": "ok"
  }
 }
