@@ -1,5 +1,35 @@
 [
  {
+  "id": "crypto-openai-pbqp-rumor-btc-42k-2026-12-04",
+  "date": "2026-12-04 22:45 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Denied OpenAI encryption rumor sends bitcoin below $42,000, its lowest since January 2024",
+  "summary": "Bitcoin slid from about $47,500 to below $42,000 in roughly half an hour late Friday, its lowest level since January 2024, after an unsupported X post by Martin Shkreli claimed OpenAI had told US intelligence it found a classical route to quantum-level computing that could undermine encryption; OpenAI scientist Dan Roberts and chief research officer Mark Chen publicly denied the claim. More than $3.6 billion of leveraged crypto positions were liquidated in 24 hours according to CoinGlass data cited by crypto outlets, bitcoin bounced to about $44,600 before trading back near $42,000 on Saturday, and Strategy and Coinbase had already lost about 9% and 6% in Friday's US session before most of the crash.",
+  "why": "Affected group: crypto exchanges and brokers (COIN, HOOD), bitcoin treasury company MSTR, stablecoin issuer CRCL, miners such as MARA and RIOT, and spot bitcoin ETFs such as IBIT, which next trade at Monday's US open. No break of bitcoin's cryptography has been shown, so the open question is whether forced selling by leveraged traders and corporate holders (Japan's Metaplanet has reportedly said it may sell part of its bitcoin) keeps weighing on prices through the weekend.",
+  "tickers": [
+   "COIN",
+   "MSTR",
+   "IBIT",
+   "HOOD",
+   "CRCL"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
+   },
+   {
+    "name": "Stock Circle (summary citing CoinDesk, CoinGlass)",
+    "url": "https://stockcircle.com/feed/bitcoin-crashed-below-42-000-friday-night-its-lowest-since-january-2024-as-a-8fc14b4f"
+   },
+   {
+    "name": "The Library: Global Crypto Morning Brief",
+    "url": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-falls-to-41541-in-asia-as-a-denied-cryptography-rumor-meets-3-7-billion-in-liquidations-dec-5-2026/"
+   }
+  ]
+ },
+ {
   "id": "macro-november-payrolls-minus-6k-2026-12-04",
   "date": "2026-12-04 13:30 UTC",
   "impact": "high",
