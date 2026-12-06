@@ -631,5 +631,12 @@
  },
  "digest-2026-12-06-01": {
   "facebook": "ok"
+ },
+ "hold-aapl-2007": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "tiktok": "ok"
  }
 }
