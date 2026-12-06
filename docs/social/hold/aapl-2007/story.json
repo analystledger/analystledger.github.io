@@ -3,10 +3,10 @@
  "name": "Apple",
  "year": 2007,
  "start_day": "2007-01-03",
- "end_day": "2026-11-27",
- "final": 1197985.7741828377,
- "multiple": 119.79857741828377,
- "cagr": 0.27189609243854207,
+ "end_day": "2026-12-04",
+ "final": 1155651.5981260822,
+ "multiple": 115.56515981260821,
+ "cagr": 0.2693069889985249,
  "max_dd": 0.608667411642672,
  "episodes": [
   {
@@ -73,9 +73,9 @@
    }
   }
  ],
- "pct_below": 0.20571200319552627,
+ "pct_below": 0.20550678371907422,
  "longest_below_days": 497,
- "caption": "$10,000 in $AAPL in 2007 \u2192 $1.20 million today. Sounds easy. It meant sitting through a 61% drop ($23,800 \u2192 $9,332) and more. Volatility is the price of long-term returns.\n\nTrack every analyst call on $AAPL: https://analystledger.com/stocks/aapl.html\n\nHypothetical, price only. Not investment advice. #AAPL #stocks #investing #longterminvesting",
+ "caption": "$10,000 in $AAPL in 2007 \u2192 $1.16 million today. Sounds easy. It meant sitting through a 61% drop ($23,800 \u2192 $9,332) and more. Volatility is the price of long-term returns.\n\nTrack every analyst call on $AAPL: https://analystledger.com/stocks/aapl.html\n\nHypothetical, price only. Not investment advice. #AAPL #stocks #investing #longterminvesting",
  "slides": [
   "docs/social/hold/aapl-2007/1.png",
   "docs/social/hold/aapl-2007/2.png",
