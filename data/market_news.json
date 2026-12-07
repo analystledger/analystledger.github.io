@@ -1,5 +1,84 @@
 [
  {
+  "id": "tsla-spcx-merger-talks-ended-2026-12-07",
+  "date": "2026-12-07 12:00 UTC",
+  "impact": "high",
+  "category": "Mergers & acquisitions",
+  "headline": "Tesla walks away from SpaceX merger over valuation; shares slide about 9% premarket",
+  "summary": "Tesla said in an 8-K filing on Monday that it has ended talks on a possible combination with SpaceX after the two companies' special committees could not agree on key terms, including valuation, and that it has dissolved its committee and released its advisers. The break comes four days after reports that both sides wanted terms before Christmas, and Tesla fell 9.4% in premarket trading as of 7:01 a.m. ET while SpaceX rose 3.3%.",
+  "why": "The collapse unwinds a deal premium that had lifted Tesla about 15% between Oct. 20 and Dec. 3, and it bears on other Musk-linked holdings, including Tesla's roughly $2 billion stake in xAI, now a SpaceX subsidiary. Tesla did not say whether other forms of cooperation with SpaceX will be pursued, leaving open whether talks could resume in a different form.",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
+   },
+   {
+    "name": "Investing.com (SEC filing)",
+    "url": "https://investing.com/news/sec-filings/tesla-ends-talks-with-spacex-over-potential-business-combination-93CH-5070576"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/"
+   }
+  ]
+ },
+ {
+  "id": "mmsi-bsx-embolization-coils-750m-2026-12-07",
+  "date": "2026-12-07 12:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Merit Medical pays $750 million for Boston Scientific coils freed up by Penumbra deal",
+  "summary": "Merit Medical agreed to buy Boston Scientific's peripheral embolization coil portfolio, including the EMBOLD, Interlock, IDC and VortX lines, for $750 million in cash, roughly 3.1 times the business's expected 2026 revenue of about $240 million. Merit expects net leverage to rise to about 2.1 times from 1.5 times, reaffirmed its 2026 guidance and said the deal should add meaningfully to non-GAAP EPS through 2029, with closing expected in early 2027.",
+  "why": "The sale is a divestiture tied to antitrust review of Boston Scientific's planned acquisition of Penumbra, so it signals how the larger deal is being positioned with regulators. Merit's purchase can only close if the Penumbra acquisition does, and about a quarter of the portfolio's sales come from China, where Merit projects slower growth.",
+  "tickers": [
+   "MMSI",
+   "BSX",
+   "PEN"
+  ],
+  "sources": [
+   {
+    "name": "Merit Medical 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-20261206x8k.htm"
+   },
+   {
+    "name": "Merit Medical release via StockTitan",
+    "url": "https://www.stocktitan.net/news/MMSI/merit-medical-announces-definitive-agreement-to-acquire-portfolio-of-ysgbj5co2trb.html"
+   }
+  ]
+ },
+ {
+  "id": "mod-samsung-15b-takeover-talks-2026-12-04",
+  "date": "2026-12-04 22:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Samsung nears $15 billion cash deal for Modexus, nearly double its market value",
+  "summary": "Bloomberg reported after Friday's close that Samsung Electronics is in final talks to buy data-center cooling maker Modexus Solutions, formerly Modine Manufacturing, for about $15 billion in cash, close to twice its roughly $7.6 billion market value at Friday's $142.59 close. Shares rose about 65% after hours on Friday and were up around 44% to 47% in Monday's premarket session, while a Samsung official said the company could not confirm the talks.",
+  "why": "A deal at that price would put a high value on liquid-cooling suppliers for AI data centers and is a read-through for peers such as Vertiv and nVent. Nothing is signed, no per-share price has been reported, and Bloomberg's sources said timing could slip or the talks could still collapse.",
+  "tickers": [
+   "MOD",
+   "VRT",
+   "NVT"
+  ],
+  "sources": [
+   {
+    "name": "Stocktwits (citing Bloomberg)",
+    "url": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ"
+   },
+   {
+    "name": "TechTimes",
+    "url": "https://www.techtimes.com/articles/332284/20261207/samsung-said-near-15-billion-modine-deal-31-times-ebitda-nvidia-says-ai-racks-skip-chillers.htm"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63904578/why-modexus-solutions-shares-are-trading-higher-by-around-47-here-are-20-stocks-moving-premarket"
+   }
+  ]
+ },
+ {
   "id": "semis-nvidia-taiwan-shipment-review-taiex-2026-12-07",
   "date": "2026-12-07 01:30 UTC",
   "impact": "high",
