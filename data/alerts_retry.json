@@ -133,5 +133,15 @@
   "id": "4119898dfcb9",
   "reason": "upgrade on a major stock",
   "queued": "2026-12-04"
+ },
+ {
+  "id": "0e9a0a199ca2",
+  "reason": "downgrade on a major stock",
+  "queued": "2026-12-07"
+ },
+ {
+  "id": "631a4c2194a9",
+  "reason": "price target moved 21%",
+  "queued": "2026-12-07"
  }
 ]
