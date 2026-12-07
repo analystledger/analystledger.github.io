@@ -703,7 +703,7 @@
  },
  {
   "id": "news-semis-nvidia-taiwan-shipment-review-taiex-2026-12-07",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Nvidia review hits Taiwan chip stocks",
   "card_lines": [
@@ -712,6 +712,7 @@
    "$NVDA down as much as 2.7% overnight"
   ],
   "short": "Sector alert: Nvidia's review of Taiwan shipments of controlled products hit Taiwan chips; Taiex down as much as 5%. TSMC -3.5%, ASE -5.2%, $NVDA -2.7% overnight. $TSM $ASX next. https://analystledger.com/news.html #semiconductors #stocks",
-  "long": "Sector alert for Taiwan-linked chip stocks.\n\nNvidia said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules, in the same notice that delayed its quarterly report.\n\n• Taiwan's Taiex fell as much as 5% on Monday; Dow Jones had it down 3.9% in early trade\n• TSMC fell 3.5% and ASE Technology 5.2%; several chip suppliers dropped more than 9%\n• Nvidia fell as much as 2.7% in US overnight trading\n• Affected group: $NVDA, $TSM, $ASX, $UMC, $EWT\n\nNvidia has not said which products or customers the review covers.\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger"
+  "long": "Sector alert for Taiwan-linked chip stocks.\n\nNvidia said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules, in the same notice that delayed its quarterly report.\n\n• Taiwan's Taiex fell as much as 5% on Monday; Dow Jones had it down 3.9% in early trade\n• TSMC fell 3.5% and ASE Technology 5.2%; several chip suppliers dropped more than 9%\n• Nvidia fell as much as 2.7% in US overnight trading\n• Affected group: $NVDA, $TSM, $ASX, $UMC, $EWT\n\nNvidia has not said which products or customers the review covers.\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger",
+  "posted_utc": "2026-12-07 08:14"
  }
 ]
