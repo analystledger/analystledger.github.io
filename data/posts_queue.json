@@ -728,5 +728,31 @@
   "short": "Tesla ended SpaceX merger talks after the special committees failed to agree on valuation. $TSLA fell 9.4% premarket, $SPCX rose 3.3%. https://analystledger.com/news.html #Tesla #stocks",
   "long": "Tesla has ended talks on combining with SpaceX, removing a deal premium that had lifted its shares since October.\n\n• Special committees could not agree on key terms, including valuation, Tesla said in an 8-K\n• Tesla dissolved its special committee and released its advisers\n• $TSLA fell 9.4% premarket as of 7:01 a.m. ET; $SPCX rose 3.3%\n\nTesla did not say whether other forms of cooperation with SpaceX will be pursued.\n\nSources: https://analystledger.com/news.html\n\n#Tesla #SpaceX #stocks",
   "posted_utc": "2026-12-07 12:47"
+ },
+ {
+  "id": "news-memory-bernstein-micron-downgrade-sandisk-selloff-2026-12-07",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Memory peak call hits Sandisk, Micron",
+  "card_lines": [
+   "Bernstein cuts $MU to market-perform",
+   "Sees memory prices peaking in 2027",
+   "$SNDK -11.8%, $MU -7.7% by 1:05 p.m. ET"
+  ],
+  "short": "Bernstein downgraded $MU, arguing memory prices peak in 2027 as Chinese cloud demand cools. $SNDK fell 11.8% and $MU 7.7% by 1:05 p.m. ET. https://analystledger.github.io/news.html #Semiconductors #stocks",
+  "long": "A Bernstein call that memory pricing is nearing its peak hit the stocks that led this year's chip rally.\n\n• Analyst Mark Li cut $MU to market-perform from outperform, seeing prices peak in 2027 and normalize in 2028\n• He cites weaker buying by Chinese cloud providers amid tighter AI-chip export controls\n• $SNDK was down 11.8% and $MU 7.7% at 1:05 p.m. ET\n\nWhether contract prices actually roll over is still unknown.\n\nSources: https://analystledger.github.io/news.html\n\n#Semiconductors #stocks"
+ },
+ {
+  "id": "news-crwv-jane-street-3b-stock-warrants-2026-12-07",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "CoreWeave takes $3B from Jane Street at $60",
+  "card_lines": [
+   "$CRWV sells $3B of stock at $60, 25% premium",
+   "50M detachable warrants struck at $95",
+   "Also prices ~$4.3B contract-backed loan"
+  ],
+  "short": "$CRWV sold Jane Street $3B of stock at $60, a 25% premium to Friday's ~$48 close, plus warrants at $95. Shares still fell 10%+ premarket. https://analystledger.github.io/news.html #AI #stocks",
+  "long": "CoreWeave secured fresh capital for its AI cloud build-out on a day when the case for neocloud spending came under pressure.\n\n• Jane Street buys about $3B of $CRWV stock and pre-funded warrants at $60, a 25% premium to Friday's close\n• Each unit carries a detachable warrant exercisable at $95 through 2031\n• CoreWeave says the funding, with a ~$4.3B loan, covers existing contracts through 2027\n\nShares fell more than 10% premarket.\n\nSources: https://analystledger.github.io/news.html\n\n#AI #stocks"
  }
 ]
