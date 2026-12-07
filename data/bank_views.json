@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -124,6 +124,108 @@
  ],
  "notes": [
   {
+   "id": "gs-hedge-funds-net-buyers-2026-12-07",
+   "date": "2026-12-07",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "First net buying in 5 weeks: Goldman says hedge funds returned to global stocks via short covering",
+   "summary": "Goldman's prime brokerage desk says hedge funds were net buyers of global equities in the week to December 3, with short covering outpacing long sales by 2.7 to 1 and net leverage rising 1.6 points to 71.4%, still low versus the past year. In the US, tech and communication services saw their biggest combined net buying in about three months, while financials were net sold for a fourth straight week, mostly via new short bets.",
+   "why": "Professional investors are starting to rebuild exposure from light levels, which can support prices if the rebound holds. Because the buying came mainly from closing bets against stocks rather than fresh conviction, it may fade quickly if the Fed or AI news disappoints.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/hedge-funds-return-to-buying-global-stocks-after-fiveweek-pause-93CH-5070308"
+    }
+   ]
+  },
+  {
+   "id": "ms-fed-peak-hawkish-semis-2026-12-07",
+   "date": "2026-12-07",
+   "bank": "Morgan Stanley",
+   "topic": "Market outlook",
+   "headline": "Morgan Stanley's Wilson turns bullish on chip stocks for the first time since June ahead of the Fed",
+   "summary": "Mike Wilson's team expects this week's Fed meeting, where a second rate hike of 2026 is widely expected, to deliver a calmer message than investors fear and says it would buy any sell-off around the press conference. After the S&P 500's roughly 10% drop in November, the team favours quality cyclical stocks and AI infrastructure names and now likes semiconductors, which it says price in almost no earnings growth.",
+   "why": "Morgan Stanley argues the Fed is close to peak hawkishness because higher long-term yields, a stronger dollar and wider credit spreads are already tightening conditions. The view could be wrong if the Fed signals several more hikes in 2027 or if AI-related worries flare up again.",
+   "sources": [
+    {
+     "name": "Bloomberg via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-sees-fed-093011606.html"
+    }
+   ]
+  },
+  {
+   "id": "hsbc-kettner-year-end-rebound-2026-12-07",
+   "date": "2026-12-07",
+   "bank": "HSBC",
+   "topic": "Market outlook",
+   "headline": "HSBC: three chip stocks drove two-thirds of the S&P 500 12% fall; sees a year-end rebound",
+   "summary": "HSBC multi-asset strategist Max Kettner says the S&P 500 lost 12% of its market value from October 6 to November 20, with nearly two-thirds of that coming from Nvidia, Micron and Broadcom. He sees a decent rebound by year-end and a strong start to 2027, noting systematic investors cut positions by the most in a single month since March 2020.",
+   "why": "HSBC reads the sell-off as a problem of a few large stocks rather than broad market weakness, and sees washed-out positioning as room for buying. The call depends on the chip-stock troubles staying contained and on the Fed not tightening more than expected.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-07/hbsc-s-kettner-sees-path-to-rally-after-idiosyncratic-selloff"
+    },
+    {
+     "name": "Longbridge",
+     "url": "https://longbridge.com/en/news/307970837"
+    }
+   ]
+  },
+  {
+   "id": "bofa-hartnett-defensive-no-capitulation-2026-12-04",
+   "date": "2026-12-04",
+   "bank": "Bank of America",
+   "topic": "Flows & positioning",
+   "headline": "$96 billion into money funds in a week, but BofA's Hartnett sees no stock capitulation yet",
+   "summary": "In the week to 2 December, money market funds took in $96.3 billion and global equity funds $22 billion, while bond funds lost $12 billion for a third straight week. Hartnett sketches 2027 S&P 500 paths of roughly 8,888 in a bubble, 7,777 in a soft landing and 6,666 in a hard landing, and says stocks still underprice economic risks.",
+   "why": "He stays defensive, favouring government bonds, real estate, top-rated stocks and gold, until Fed hikes end, AI-related credit worries fade and inflation cools without a recession. The open question is whether investors sell stocks hard enough to mark a low, since past big outflows lined up with bottoms in 2018, 2020 and 2022.",
+   "sources": [
+    {
+     "name": "Financial Advisor (Bloomberg)",
+     "url": "https://www.fa-mag.com/news/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy-89450.html"
+    },
+    {
+     "name": "ROIC.ai",
+     "url": "https://www.roic.ai/news/bofas-hartnett-stocks-underprice-recession-risk-no-capitulation-yet-12-04-2026"
+    }
+   ]
+  },
+  {
+   "id": "gs-2028-eps-460-below-consensus-2026-12-04",
+   "date": "2026-12-04",
+   "bank": "Goldman Sachs",
+   "topic": "Earnings",
+   "headline": "Goldman sees $460 S&P 500 earnings per share in 2028, about 8% below the $499 consensus",
+   "summary": "Goldman strategists led by Ben Snider expect S&P 500 earnings per share of $415 in 2027 and $460 in 2028, implying growth slowing from 18% to 11%, while analysts' consensus implies about 16% growth in 2028. The main reason is that they expect AI spending by the big cloud companies to grow much more slowly after 2027.",
+   "why": "It suggests the market's next earnings worry is 2028 rather than 2027, with chipmakers and other AI suppliers most exposed. The size of the gap depends on how far cloud spending slows and whether chip profit margins fall back toward their historical average.",
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/goldman-sachs-sp-500-earnings-2028-warning/"
+    },
+    {
+     "name": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/market-commentary/the-week-ahead-the-bounce-and-the-chop-came-on-schedule-now-the-fed-broadcom-and-cpi-get-their-say"
+    }
+   ]
+  },
+  {
+   "id": "gs-systematic-rewind-80bn-2026-12-03",
+   "date": "2026-12-03",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "Goldman models up to $80 billion of systematic stock buying in a week if markets keep rising",
+   "summary": "Goldman's futures models estimate rules-based funds sold about $273 billion of equities over three months, $206 billion of it from trend-following CTAs, which now hold a net short of about $65 billion, the lowest in a year. In a moderately rising market, these funds could buy about $80 billion in one week and $170 billion over a month, mostly from CTAs.",
+   "why": "With systematic funds this light, a steady market could bring mechanical buying into year-end. These are model estimates, not reported flows, and a renewed sell-off would delay or reverse the buying.",
+   "sources": [
+    {
+     "name": "Tickmill (Goldman Sachs desk note)",
+     "url": "https://www.tickmill.com/blog/institutional-insights-goldman-sachs-chart-of-the-day-systematic-unwind-meets-systematic-rewind"
+    }
+   ]
+  },
+  {
    "id": "citi-sp500-8300-2026-12-02",
    "date": "2026-12-02",
    "bank": "Citi",
@@ -154,40 +256,6 @@
     {
      "name": "Newsquawk",
      "url": "https://www.newsquawk.com/headlines/citi-c-now-expects-the-fed-to-hike-by-25bps-in-january-2027-prev-no-hikes-in-2027"
-    }
-   ]
-  },
-  {
-   "id": "ubs-gwm-fed-hikes-eps-15pct-2026-11-30",
-   "date": "2026-11-30",
-   "bank": "UBS Global Wealth Management",
-   "topic": "Fed & economy",
-   "headline": "UBS expects Fed hikes in December and March but still sees about 15% earnings growth in 2027",
-   "summary": "UBS Global Wealth Management expects quarter-point Fed hikes in December 2026 and March 2027 and says the risk of back-to-back moves has grown, after October core inflation came in at 0.3% for the month. It still forecasts S&P 500 earnings growth of roughly 15% in 2027, helped by an economy that grew about 4.3% annualized in the third quarter.",
-   "why": "UBS advises staying invested but spreading exposure across regions and sectors and managing concentrated single-stock positions, while rating bonds attractive at current yields. The main uncertainty is whether inflation forces more tightening than expected, with the 10-year yield near 4.9%.",
-   "sources": [
-    {
-     "name": "UBS",
-     "url": "https://ubs.com/us/en/wealth-management/insights/market-news/article.4065167.html"
-    }
-   ]
-  },
-  {
-   "id": "bofa-2027-outlook-7800-2026-11-25",
-   "date": "2026-11-25",
-   "bank": "Bank of America",
-   "topic": "Market outlook",
-   "headline": "Bank of America sets the Street's lowest end-2027 S&P 500 target at 7,800",
-   "summary": "Savita Subramanian's team sees the S&P 500 at 7,800 by end-2027, about 8% above the 24 November close near 7,200 but only back to the early-October record, with a bear case of 6,600 and a bull case of 8,500. Rivals sit higher, with Goldman Sachs and Morgan Stanley at 8,700 and Deutsche Bank at 9,000.",
-   "why": "BofA expects a choppier 2027 as share issuance and new listings rise while buybacks fade, and it prefers communication services, financials, health care and consumer discretionary over consumer staples. The key uncertainty is whether heavy AI investment turns into the profits investors are counting on.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/25/bank-of-america-sp-500-outlook.html"
-    },
-    {
-     "name": "investingLive",
-     "url": "https://investinglive.com/stock-market-update/bofa-sees-s-p-500-at-7-800-by-end-2027-a-target-that-only-takes-it-back-to-october/"
     }
    ]
   },
@@ -245,6 +313,21 @@
    ]
   },
   {
+   "id": "ubs-gwm-fed-hikes-eps-15pct-2026-11-30",
+   "date": "2026-11-30",
+   "bank": "UBS Global Wealth Management",
+   "topic": "Fed & economy",
+   "headline": "UBS expects Fed hikes in December and March but still sees about 15% earnings growth in 2027",
+   "summary": "UBS Global Wealth Management expects quarter-point Fed hikes in December 2026 and March 2027 and says the risk of back-to-back moves has grown, after October core inflation came in at 0.3% for the month. It still forecasts S&P 500 earnings growth of roughly 15% in 2027, helped by an economy that grew about 4.3% annualized in the third quarter.",
+   "why": "UBS advises staying invested but spreading exposure across regions and sectors and managing concentrated single-stock positions, while rating bonds attractive at current yields. The main uncertainty is whether inflation forces more tightening than expected, with the 10-year yield near 4.9%.",
+   "sources": [
+    {
+     "name": "UBS",
+     "url": "https://ubs.com/us/en/wealth-management/insights/market-news/article.4065167.html"
+    }
+   ]
+  },
+  {
    "id": "hsbc-2027-outlook-three-peaks-2026-11-28",
    "date": "2026-11-28",
    "bank": "HSBC",
@@ -256,6 +339,40 @@
     {
      "name": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-identifies-three-potential-catalysts-144253907.html"
+    }
+   ]
+  },
+  {
+   "id": "db-sp500-9000-2026-11-28",
+   "date": "2026-11-28",
+   "bank": "Deutsche Bank",
+   "topic": "Market outlook",
+   "headline": "Deutsche Bank sets the Street's highest 2027 target: 9,000 for the S&P 500",
+   "summary": "Deutsche Bank's strategists expect the S&P 500 to reach about 9,000 by the end of 2027, using a framework that weighs investor demand against the supply of shares. That is 300 points above the cluster of 8,700 targets from Goldman Sachs, Morgan Stanley and Barclays.",
+   "why": "The gap with other banks comes mostly from earnings assumptions: Morgan Stanley pencils in about 14% EPS growth and Goldman about 11%. A faster slowdown in AI-driven profits is the main risk to the higher targets.",
+   "sources": [
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-makes-a-bold-call-on-the-sp-500-ahead-of-2027"
+    }
+   ]
+  },
+  {
+   "id": "bofa-2027-outlook-7800-2026-11-25",
+   "date": "2026-11-25",
+   "bank": "Bank of America",
+   "topic": "Market outlook",
+   "headline": "Bank of America sets the Street's lowest end-2027 S&P 500 target at 7,800",
+   "summary": "Savita Subramanian's team sees the S&P 500 at 7,800 by end-2027, about 8% above the 24 November close near 7,200 but only back to the early-October record, with a bear case of 6,600 and a bull case of 8,500. Rivals sit higher, with Goldman Sachs and Morgan Stanley at 8,700 and Deutsche Bank at 9,000.",
+   "why": "BofA expects a choppier 2027 as share issuance and new listings rise while buybacks fade, and it prefers communication services, financials, health care and consumer discretionary over consumer staples. The key uncertainty is whether heavy AI investment turns into the profits investors are counting on.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/25/bank-of-america-sp-500-outlook.html"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stock-market-update/bofa-sees-s-p-500-at-7-800-by-end-2027-a-target-that-only-takes-it-back-to-october/"
     }
    ]
   },
@@ -276,21 +393,6 @@
     {
      "name": "TokenPost",
      "url": "https://www.tokenpost.com/news/investing/63524"
-    }
-   ]
-  },
-  {
-   "id": "db-sp500-9000-2026-11-28",
-   "date": "2026-11-28",
-   "bank": "Deutsche Bank",
-   "topic": "Market outlook",
-   "headline": "Deutsche Bank sets the Street's highest 2027 target: 9,000 for the S&P 500",
-   "summary": "Deutsche Bank's strategists expect the S&P 500 to reach about 9,000 by the end of 2027, using a framework that weighs investor demand against the supply of shares. That is 300 points above the cluster of 8,700 targets from Goldman Sachs, Morgan Stanley and Barclays.",
-   "why": "The gap with other banks comes mostly from earnings assumptions: Morgan Stanley pencils in about 14% EPS growth and Goldman about 11%. A faster slowdown in AI-driven profits is the main risk to the higher targets.",
-   "sources": [
-    {
-     "name": "TheStreet",
-     "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-makes-a-bold-call-on-the-sp-500-ahead-of-2027"
     }
    ]
   },
@@ -325,40 +427,6 @@
     {
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/11/16/morgan-stanley-sp-500-target-2027.html"
-    }
-   ]
-  },
-  {
-   "id": "bofa-hartnett-defensive-no-capitulation-2026-12-04",
-   "date": "2026-12-04",
-   "bank": "Bank of America",
-   "topic": "Flows & positioning",
-   "headline": "$96 billion into money funds in a week, but BofA's Hartnett sees no stock capitulation yet",
-   "summary": "In the week to 2 December, money market funds took in $96.3 billion and global equity funds $22 billion, while bond funds lost $12 billion for a third straight week. Hartnett sketches 2027 S&P 500 paths of roughly 8,888 in a bubble, 7,777 in a soft landing and 6,666 in a hard landing, and says stocks still underprice economic risks.",
-   "why": "He stays defensive, favouring government bonds, real estate, top-rated stocks and gold, until Fed hikes end, AI-related credit worries fade and inflation cools without a recession. The open question is whether investors sell stocks hard enough to mark a low, since past big outflows lined up with bottoms in 2018, 2020 and 2022.",
-   "sources": [
-    {
-     "name": "Financial Advisor (Bloomberg)",
-     "url": "https://www.fa-mag.com/news/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy-89450.html"
-    },
-    {
-     "name": "ROIC.ai",
-     "url": "https://www.roic.ai/news/bofas-hartnett-stocks-underprice-recession-risk-no-capitulation-yet-12-04-2026"
-    }
-   ]
-  },
-  {
-   "id": "gs-systematic-rewind-80bn-2026-12-03",
-   "date": "2026-12-03",
-   "bank": "Goldman Sachs",
-   "topic": "Flows & positioning",
-   "headline": "Goldman models up to $80 billion of systematic stock buying in a week if markets keep rising",
-   "summary": "Goldman's futures models estimate rules-based funds sold about $273 billion of equities over three months, $206 billion of it from trend-following CTAs, which now hold a net short of about $65 billion, the lowest in a year. In a moderately rising market, these funds could buy about $80 billion in one week and $170 billion over a month, mostly from CTAs.",
-   "why": "With systematic funds this light, a steady market could bring mechanical buying into year-end. These are model estimates, not reported flows, and a renewed sell-off would delay or reverse the buying.",
-   "sources": [
-    {
-     "name": "Tickmill (Goldman Sachs desk note)",
-     "url": "https://www.tickmill.com/blog/institutional-insights-goldman-sachs-chart-of-the-day-systematic-unwind-meets-systematic-rewind"
     }
    ]
   }
