@@ -19,5 +19,19 @@
   "line": "$CRWV sold Jane Street $3B of stock at $60, a 25% premium to Friday's ~$48 close, plus warrants at $95. Shares still fell 10%+ premarket.",
   "image": "social/news-crwv-jane-street-3b-stock-warrants-2026-12-07.png",
   "added": "2026-12-07T20:48:16.410951+00:00"
+ },
+ {
+  "id": "alert-0e9a0a199ca2",
+  "title": "Downgrade: $MU",
+  "line": "🔴 Downgrade: Bernstein (Mark Li) downgrades $MU to Market Perform from Outperform; PT $1,300 → $760.",
+  "image": "social/alert-0e9a0a199ca2.png",
+  "added": "2026-12-07T21:52:49.733099+00:00"
+ },
+ {
+  "id": "alert-631a4c2194a9",
+  "title": "Cuts target: $MU",
+  "line": "📉 Cuts target: Mizuho (Vijay Rakesh) cuts target on $MU — Outperform; PT $1,400 → $1,100.",
+  "image": "social/alert-631a4c2194a9.png",
+  "added": "2026-12-07T21:53:38.747132+00:00"
  }
 ]
