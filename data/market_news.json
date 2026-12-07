@@ -1,5 +1,35 @@
 [
  {
+  "id": "semis-nvidia-taiwan-shipment-review-taiex-2026-12-07",
+  "date": "2026-12-07 01:30 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Nvidia's Taiwan shipment review sinks Taiwan's chip chain; Taiex falls as much as 5%",
+  "summary": "Taiwan's Taiex fell as much as 5% on Monday in its first session since Nvidia said in its late-filing notice that it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules, alongside material weaknesses in its internal controls. Dow Jones reported the index last down 3.9% in early trade, with TSMC off 3.5%, ASE Technology down 5.2% and Nan Ya PCB, Unimicron and King Yuan Electronics each down more than 9%, while Bloomberg said Nvidia fell as much as 2.7% in US overnight trading and Nasdaq 100 futures were down 0.4%.",
+  "why": "Affected group: the Taiwan-linked AI chip supply chain, including Nvidia (NVDA), Taiwan Semiconductor ADRs (TSM), ASE Technology (ASX), UMC and the iShares MSCI Taiwan ETF (EWT), which react at Monday's US open. Nvidia has not said which products or customers the review covers, so the key open question is whether it leads to halted shipments or regulatory action beyond Nvidia itself.",
+  "tickers": [
+   "NVDA",
+   "TSM",
+   "ASX",
+   "UMC",
+   "EWT"
+  ],
+  "sources": [
+   {
+    "name": "Dow Jones via MarketScreener",
+    "url": "https://www.marketscreener.com/news/taiwan-stocks-fall-after-nvidia-says-re-evaluating-shipments-ce7851d2d08ef225"
+   },
+   {
+    "name": "Bloomberg via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"
+   },
+   {
+    "name": "Bloomberg Markets Wrap via swissinfo",
+    "url": "https://www.swissinfo.ch/eng/stocks-slip-as-ai-trade-faces-scrutiny,-bonds-fall:-markets-wrap/92497430"
+   }
+  ]
+ },
+ {
   "id": "crypto-openai-pbqp-rumor-btc-42k-2026-12-04",
   "date": "2026-12-04 22:45 UTC",
   "impact": "high",
