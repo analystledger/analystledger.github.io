@@ -1,13 +1,148 @@
 [
  {
   "t": "a",
-  "n": "Morgan Stanley (research team)",
-  "u": "analysts/morgan-stanley-research.html"
+  "n": "Mizuho (research team)",
+  "u": "analysts/mizuho-research.html"
  },
  {
   "t": "a",
   "n": "JPMorgan (research team)",
   "u": "analysts/jpmorgan-research.html"
+ },
+ {
+  "t": "a",
+  "n": "UBS (research team)",
+  "u": "analysts/ubs-research.html"
+ },
+ {
+  "t": "a",
+  "n": "BofA Securities (research team)",
+  "u": "analysts/bofa-securities-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Wells Fargo (research team)",
+  "u": "analysts/wells-fargo-research.html"
+ },
+ {
+  "t": "a",
+  "n": "RBC Capital (research team)",
+  "u": "analysts/rbc-capital-research.html"
+ },
+ {
+  "t": "a",
+  "n": "BMO Capital (research team)",
+  "u": "analysts/bmo-capital-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Goldman Sachs (research team)",
+  "u": "analysts/goldman-sachs-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Julian Mitchell",
+  "u": "analysts/julian-mitchell-jpmorgan.html"
+ },
+ {
+  "t": "a",
+  "n": "Canaccord Genuity (research team)",
+  "u": "analysts/canaccord-genuity-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Ike Boruchow",
+  "u": "analysts/ike-boruchow-wells-fargo.html"
+ },
+ {
+  "t": "a",
+  "n": "Susquehanna (research team)",
+  "u": "analysts/susquehanna-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Leerink Partners (research team)",
+  "u": "analysts/leerink-partners-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Gabe Daoud",
+  "u": "analysts/gabe-daoud-truist-securities.html"
+ },
+ {
+  "t": "a",
+  "n": "Erik Woodring",
+  "u": "analysts/erik-woodring-morgan-stanley.html"
+ },
+ {
+  "t": "a",
+  "n": "Vijay Rakesh",
+  "u": "analysts/vijay-rakesh-mizuho.html"
+ },
+ {
+  "t": "a",
+  "n": "Steve Sakwa",
+  "u": "analysts/steve-sakwa-evercore-isi.html"
+ },
+ {
+  "t": "a",
+  "n": "Juan Sanabria",
+  "u": "analysts/juan-sanabria-bmo-capital.html"
+ },
+ {
+  "t": "a",
+  "n": "Seaport Global (research team)",
+  "u": "analysts/seaport-global-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Matthew Cost",
+  "u": "analysts/matthew-cost-morgan-stanley.html"
+ },
+ {
+  "t": "a",
+  "n": "Omar Dessouky",
+  "u": "analysts/omar-dessouky-bofa-securities.html"
+ },
+ {
+  "t": "a",
+  "n": "Mark Li",
+  "u": "analysts/mark-li-bernstein.html"
+ },
+ {
+  "t": "a",
+  "n": "Andy Hsieh",
+  "u": "analysts/andy-hsieh-william-blair.html"
+ },
+ {
+  "t": "a",
+  "n": "Buck Horne",
+  "u": "analysts/buck-horne-raymond-james.html"
+ },
+ {
+  "t": "a",
+  "n": "Gregg Moskowitz",
+  "u": "analysts/gregg-moskowitz-mizuho.html"
+ },
+ {
+  "t": "a",
+  "n": "Matthew Boss",
+  "u": "analysts/matthew-boss-jpmorgan.html"
+ },
+ {
+  "t": "a",
+  "n": "John Blackledge",
+  "u": "analysts/john-blackledge-td-cowen.html"
+ },
+ {
+  "t": "a",
+  "n": "Ryan Tunis",
+  "u": "analysts/ryan-tunis-cantor-fitzgerald.html"
+ },
+ {
+  "t": "a",
+  "n": "Morgan Stanley (research team)",
+  "u": "analysts/morgan-stanley-research.html"
  },
  {
   "t": "a",
@@ -31,11 +166,6 @@
  },
  {
   "t": "a",
-  "n": "RBC Capital (research team)",
-  "u": "analysts/rbc-capital-research.html"
- },
- {
-  "t": "a",
   "n": "Citigroup (research team)",
   "u": "analysts/citigroup-research.html"
  },
@@ -43,11 +173,6 @@
   "t": "a",
   "n": "Deutsche Bank (research team)",
   "u": "analysts/deutsche-bank-research.html"
- },
- {
-  "t": "a",
-  "n": "BMO Capital (research team)",
-  "u": "analysts/bmo-capital-research.html"
  },
  {
   "t": "a",
@@ -121,11 +246,6 @@
  },
  {
   "t": "a",
-  "n": "Ike Boruchow",
-  "u": "analysts/ike-boruchow-wells-fargo.html"
- },
- {
-  "t": "a",
   "n": "Ken Hoexter",
   "u": "analysts/ken-hoexter-bofa-securities.html"
  },
@@ -146,11 +266,6 @@
  },
  {
   "t": "a",
-  "n": "Leerink Partners (research team)",
-  "u": "analysts/leerink-partners-research.html"
- },
- {
-  "t": "a",
   "n": "Brian Abrahams",
   "u": "analysts/brian-abrahams-rbc-capital.html"
  },
@@ -163,11 +278,6 @@
   "t": "a",
   "n": "Stephen Bersey",
   "u": "analysts/stephen-bersey-hsbc.html"
- },
- {
-  "t": "a",
-  "n": "BofA Securities (research team)",
-  "u": "analysts/bofa-securities-research.html"
  },
  {
   "t": "a",
@@ -306,16 +416,6 @@
  },
  {
   "t": "a",
-  "n": "Wells Fargo (research team)",
-  "u": "analysts/wells-fargo-research.html"
- },
- {
-  "t": "a",
-  "n": "Goldman Sachs (research team)",
-  "u": "analysts/goldman-sachs-research.html"
- },
- {
-  "t": "a",
   "n": "Citi (research team)",
   "u": "analysts/citi-research.html"
  },
@@ -396,11 +496,6 @@
  },
  {
   "t": "a",
-  "n": "UBS (research team)",
-  "u": "analysts/ubs-research.html"
- },
- {
-  "t": "a",
   "n": "Stifel (research team)",
   "u": "analysts/stifel-research.html"
  },
@@ -433,11 +528,6 @@
   "t": "a",
   "n": "StoneX (research team)",
   "u": "analysts/stonex-research.html"
- },
- {
-  "t": "a",
-  "n": "Susquehanna (research team)",
-  "u": "analysts/susquehanna-research.html"
  },
  {
   "t": "a",
@@ -581,11 +671,6 @@
  },
  {
   "t": "a",
-  "n": "Mizuho (research team)",
-  "u": "analysts/mizuho-research.html"
- },
- {
-  "t": "a",
   "n": "Wedbush (research team)",
   "u": "analysts/wedbush-research.html"
  },
@@ -611,11 +696,6 @@
  },
  {
   "t": "a",
-  "n": "Vijay Rakesh",
-  "u": "analysts/vijay-rakesh-mizuho.html"
- },
- {
-  "t": "a",
   "n": "Wamsi Mohan",
   "u": "analysts/wamsi-mohan-bofa-securities.html"
  },
@@ -638,11 +718,6 @@
   "t": "a",
   "n": "James Fish",
   "u": "analysts/james-fish-piper-sandler.html"
- },
- {
-  "t": "a",
-  "n": "Erik Woodring",
-  "u": "analysts/erik-woodring-morgan-stanley.html"
  },
  {
   "t": "a",
@@ -731,11 +806,6 @@
  },
  {
   "t": "a",
-  "n": "Steve Sakwa",
-  "u": "analysts/steve-sakwa-evercore-isi.html"
- },
- {
-  "t": "a",
   "n": "Brian Essex",
   "u": "analysts/brian-essex-jpmorgan.html"
  },
@@ -748,11 +818,6 @@
   "t": "a",
   "n": "William Blair (research team)",
   "u": "analysts/william-blair-research.html"
- },
- {
-  "t": "a",
-  "n": "Canaccord Genuity (research team)",
-  "u": "analysts/canaccord-genuity-research.html"
  },
  {
   "t": "a",
@@ -986,6 +1051,191 @@
  },
  {
   "t": "s",
+  "n": "ZS Zscaler",
+  "u": "stocks/zs.html"
+ },
+ {
+  "t": "s",
+  "n": "CRWD CrowdStrike",
+  "u": "stocks/crwd.html"
+ },
+ {
+  "t": "s",
+  "n": "RBLX Roblox",
+  "u": "stocks/rblx.html"
+ },
+ {
+  "t": "s",
+  "n": "MU Micron Technology",
+  "u": "stocks/mu.html"
+ },
+ {
+  "t": "s",
+  "n": "GDRX GoodRx",
+  "u": "stocks/gdrx.html"
+ },
+ {
+  "t": "s",
+  "n": "GEV GE Vernova",
+  "u": "stocks/gev.html"
+ },
+ {
+  "t": "s",
+  "n": "VRT Vertiv Holdings Co",
+  "u": "stocks/vrt.html"
+ },
+ {
+  "t": "s",
+  "n": "STX Seagate Technology",
+  "u": "stocks/stx.html"
+ },
+ {
+  "t": "s",
+  "n": "PANW Palo Alto Networks",
+  "u": "stocks/panw.html"
+ },
+ {
+  "t": "s",
+  "n": "IR Ingersoll Rand",
+  "u": "stocks/ir.html"
+ },
+ {
+  "t": "s",
+  "n": "HUBB Hubbell",
+  "u": "stocks/hubb.html"
+ },
+ {
+  "t": "s",
+  "n": "FIX Comfort Systems USA",
+  "u": "stocks/fix.html"
+ },
+ {
+  "t": "s",
+  "n": "CSIQ Canadian Solar",
+  "u": "stocks/csiq.html"
+ },
+ {
+  "t": "s",
+  "n": "ARE Alexandria Real Estate",
+  "u": "stocks/are.html"
+ },
+ {
+  "t": "s",
+  "n": "ZVRA Zevra Therapeutics",
+  "u": "stocks/zvra.html"
+ },
+ {
+  "t": "s",
+  "n": "XRN Chiron Real Estate",
+  "u": "stocks/xrn.html"
+ },
+ {
+  "t": "s",
+  "n": "WPM Wheaton Precious Metals",
+  "u": "stocks/wpm.html"
+ },
+ {
+  "t": "s",
+  "n": "WMB Williams Companies",
+  "u": "stocks/wmb.html"
+ },
+ {
+  "t": "s",
+  "n": "VERA Vera Therapeutics",
+  "u": "stocks/vera.html"
+ },
+ {
+  "t": "s",
+  "n": "TJX TJX Companies",
+  "u": "stocks/tjx.html"
+ },
+ {
+  "t": "s",
+  "n": "TDUP ThredUp",
+  "u": "stocks/tdup.html"
+ },
+ {
+  "t": "s",
+  "n": "SHEL Shell",
+  "u": "stocks/shel.html"
+ },
+ {
+  "t": "s",
+  "n": "ROK Rockwell Automation",
+  "u": "stocks/rok.html"
+ },
+ {
+  "t": "s",
+  "n": "RNW ReNew Energy Global",
+  "u": "stocks/rnw.html"
+ },
+ {
+  "t": "s",
+  "n": "RMBS Rambus",
+  "u": "stocks/rmbs.html"
+ },
+ {
+  "t": "s",
+  "n": "LLY Eli Lilly",
+  "u": "stocks/lly.html"
+ },
+ {
+  "t": "s",
+  "n": "ITT ITT Inc.",
+  "u": "stocks/itt.html"
+ },
+ {
+  "t": "s",
+  "n": "INR Infinity Natural Resources",
+  "u": "stocks/inr.html"
+ },
+ {
+  "t": "s",
+  "n": "HEI HEICO",
+  "u": "stocks/hei.html"
+ },
+ {
+  "t": "s",
+  "n": "FPI Farmland Partners",
+  "u": "stocks/fpi.html"
+ },
+ {
+  "t": "s",
+  "n": "EW Edwards Lifesciences",
+  "u": "stocks/ew.html"
+ },
+ {
+  "t": "s",
+  "n": "CRI Carter's",
+  "u": "stocks/cri.html"
+ },
+ {
+  "t": "s",
+  "n": "CHRD Chord Energy",
+  "u": "stocks/chrd.html"
+ },
+ {
+  "t": "s",
+  "n": "CHKP Check Point Software",
+  "u": "stocks/chkp.html"
+ },
+ {
+  "t": "s",
+  "n": "BBWI Bath & Body Works",
+  "u": "stocks/bbwi.html"
+ },
+ {
+  "t": "s",
+  "n": "AMZN Amazon.com",
+  "u": "stocks/amzn.html"
+ },
+ {
+  "t": "s",
+  "n": "ALL Allstate",
+  "u": "stocks/all.html"
+ },
+ {
+  "t": "s",
   "n": "SNY Sanofi",
   "u": "stocks/sny.html"
  },
@@ -1048,11 +1298,6 @@
   "t": "s",
   "n": "GMED Globus Medical",
   "u": "stocks/gmed.html"
- },
- {
-  "t": "s",
-  "n": "GEV GE Vernova",
-  "u": "stocks/gev.html"
  },
  {
   "t": "s",
@@ -1186,16 +1431,6 @@
  },
  {
   "t": "s",
-  "n": "FIX Comfort Systems USA",
-  "u": "stocks/fix.html"
- },
- {
-  "t": "s",
-  "n": "CSIQ Canadian Solar",
-  "u": "stocks/csiq.html"
- },
- {
-  "t": "s",
   "n": "CHD Church & Dwight",
   "u": "stocks/chd.html"
  },
@@ -1246,11 +1481,6 @@
  },
  {
   "t": "s",
-  "n": "MU Micron Technology",
-  "u": "stocks/mu.html"
- },
- {
-  "t": "s",
   "n": "KGS Kodiak Gas Services",
   "u": "stocks/kgs.html"
  },
@@ -1283,11 +1513,6 @@
   "t": "s",
   "n": "TCOM Trip.com Group",
   "u": "stocks/tcom.html"
- },
- {
-  "t": "s",
-  "n": "STX Seagate Technology",
-  "u": "stocks/stx.html"
  },
  {
   "t": "s",
@@ -1481,11 +1706,6 @@
  },
  {
   "t": "s",
-  "n": "HUBB Hubbell",
-  "u": "stocks/hubb.html"
- },
- {
-  "t": "s",
   "n": "GTES Gates Industrial",
   "u": "stocks/gtes.html"
  },
@@ -1526,18 +1746,8 @@
  },
  {
   "t": "s",
-  "n": "ZS Zscaler",
-  "u": "stocks/zs.html"
- },
- {
-  "t": "s",
   "n": "ASH Ashland",
   "u": "stocks/ash.html"
- },
- {
-  "t": "s",
-  "n": "GDRX GoodRx",
-  "u": "stocks/gdrx.html"
  },
  {
   "t": "s",
@@ -1678,11 +1888,6 @@
   "t": "s",
   "n": "ASTS AST SpaceMobile Inc.",
   "u": "stocks/asts.html"
- },
- {
-  "t": "s",
-  "n": "RBLX Roblox",
-  "u": "stocks/rblx.html"
  },
  {
   "t": "s",
@@ -2076,11 +2281,6 @@
  },
  {
   "t": "s",
-  "n": "CRWD CrowdStrike",
-  "u": "stocks/crwd.html"
- },
- {
-  "t": "s",
   "n": "TIGO Millicom",
   "u": "stocks/tigo.html"
  },
@@ -2321,11 +2521,6 @@
  },
  {
   "t": "s",
-  "n": "VRT Vertiv Holdings Co",
-  "u": "stocks/vrt.html"
- },
- {
-  "t": "s",
   "n": "VOD Vodafone",
   "u": "stocks/vod.html"
  },
@@ -2368,11 +2563,6 @@
   "t": "s",
   "n": "PNFP Pinnacle Financial",
   "u": "stocks/pnfp.html"
- },
- {
-  "t": "s",
-  "n": "PANW Palo Alto Networks",
-  "u": "stocks/panw.html"
  },
  {
   "t": "s",
@@ -2463,11 +2653,6 @@
   "t": "s",
   "n": "AVAH Aveanna",
   "u": "stocks/avah.html"
- },
- {
-  "t": "s",
-  "n": "ARE Alexandria Real Estate",
-  "u": "stocks/are.html"
  },
  {
   "t": "s",
@@ -2983,11 +3168,6 @@
   "t": "s",
   "n": "LEU Centrus Energy",
   "u": "stocks/leu.html"
- },
- {
-  "t": "s",
-  "n": "IR Ingersoll Rand",
-  "u": "stocks/ir.html"
  },
  {
   "t": "s",
