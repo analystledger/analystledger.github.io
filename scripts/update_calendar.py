@@ -61,7 +61,34 @@ def load(path, default):
 
 def tracked_tickers():
     events = load(os.path.join(DATA, "events.json"), [])
-    return {e["ticker"].upper() for e in events if e.get("ticker")}
+    cfg = load(os.path.join(ROOT, "config.json"), {})
+    extra = {t.upper() for t in cfg.get("calendar_watch", [])}
+    return {e["ticker"].upper() for e in events if e.get("ticker")} | extra
+
+
+def fetch_nasdaq(start, end, tickers):
+    """Keyless fallback: Nasdaq's public earnings calendar, one request per weekday."""
+    hours = {"time-pre-market": "bmo", "time-after-hours": "amc"}
+    out, d = [], start
+    while d <= end:
+        if d.weekday() < 5:
+            url = "https://api.nasdaq.com/api/calendar/earnings?date=" + d.isoformat()
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (analystledger calendar)",
+                                                       "Accept": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    rows = ((json.load(r).get("data") or {}).get("rows")) or []
+            except Exception as ex:
+                log(f"nasdaq {d}: {ex}")
+                rows = []
+            for x in rows:
+                sym = (x.get("symbol") or "").upper()
+                if sym in tickers:
+                    out.append({"date": d.isoformat(), "ticker": sym, "hour": hours.get(x.get("time"), ""),
+                                "quarter": None, "year": None})
+            time.sleep(0.6)
+        d += timedelta(days=1)
+    return out
 
 
 def fetch_earnings(key, start, end, tickers):
@@ -96,15 +123,23 @@ def main():
     earnings = [e for e in old.get("earnings", []) if e["date"] >= today.isoformat()]
     source_ok = old.get("earnings_updated")
     key = os.environ.get("FINNHUB_API_KEY", "").strip()
+    tickers = tracked_tickers()
+    fetched = None
     if key:
         try:
-            earnings = fetch_earnings(key, today, end, tracked_tickers())
-            source_ok = today.isoformat()
-            log(f"{len(earnings)} earnings dates for tracked stocks")
+            fetched = fetch_earnings(key, today, end, tickers)
         except Exception as ex:
-            log(f"earnings fetch failed, keeping previous: {ex}")
+            log(f"finnhub failed: {ex}")
+    if fetched is None:
+        log("using Nasdaq earnings calendar")
+        fetched = fetch_nasdaq(today, end, tickers)
+    if fetched:
+        manual = [e for e in earnings if e.get("manual") and (e["date"], e["ticker"]) not in {(f["date"], f["ticker"]) for f in fetched}]
+        earnings = sorted(fetched + manual, key=lambda e: (e["date"], e["ticker"]))
+        source_ok = today.isoformat()
+        log(f"{len(earnings)} earnings dates for {len(tickers)} tickers")
     else:
-        log("no FINNHUB_API_KEY - keeping previous earnings")
+        log("no earnings fetched - keeping previous")
     macro = [{"date": d, "kind": k, "note": n} for d, k, n in MACRO if today.isoformat() <= d <= end.isoformat()]
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": today.isoformat(), "earnings_updated": source_ok,
