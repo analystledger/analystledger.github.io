@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -427,6 +427,25 @@
     {
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/11/16/morgan-stanley-sp-500-target-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "gs-cta-bid-shrinks-santa-delay-2026-12-08",
+   "date": "2026-12-08",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "$1.2 billion: Goldman's desk slashes its estimate of CTA buying in the S&P 500 this week",
+   "summary": "Goldman's trading desk cut its estimate of trend-following (CTA) buying in the S&P 500 this week to about $1.2 billion from $10.6 billion, with most of the roughly $60 billion of global buying in a flat market now expected outside the US. Its one-month estimate of global CTA demand fell to $57 billion from $97 billion, while potential selling in a falling market more than doubled to over $28 billion.",
+   "why": "A smaller mechanical bid from rules-based funds means US stocks have less automatic support into year-end, and the desk thinks a holiday rally may slip into next year. A good outcome still depends on several events this week, including the Fed meeting, Nvidia's quarterly filing and November inflation data.",
+   "sources": [
+    {
+     "name": "Longbridge (Wallstreetcn)",
+     "url": "https://longbridge.com/en/news/308051186"
+    },
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/goldman-sachs-strong-fund-outflows-from-u-s-stocks-santa-rally-may-be-delayed-to-2027"
     }
    ]
   }
