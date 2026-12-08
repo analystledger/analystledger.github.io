@@ -759,7 +759,7 @@
  },
  {
   "id": "news-tol-q4-fy26-eps-miss-fy27-delivery-guide-2026-12-07",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Toll Brothers misses; FY27 guide below Street",
   "card_lines": [
@@ -768,6 +768,7 @@
    "FY27 deliveries 8,500-9,500 vs ~10,650 est."
   ],
   "short": "Luxury builder $TOL earned $4.11/share vs ~$4.85 expected; FY27 delivery guide of 8,500-9,500 homes trails the ~10,650 consensus. Shares fell ~7.5% after hours. https://analystledger.github.io/news.html #Housing #Earnings",
-  "long": "Toll Brothers' fiscal Q4 offers an early read on whether higher mortgage rates are reaching affluent homebuyers.\n\n• EPS of $4.11 vs ~$4.85 expected, with $119.5M of pre-tax impairments\n• Net signed contracts fell ~17% in value to $2.11B; adjusted gross margin 25.3% vs 27.1%\n• FY27 deliveries guided to 8,500-9,500 homes vs ~10,650 consensus; shares down ~7.5% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#TOL #Housing #Earnings"
+  "long": "Toll Brothers' fiscal Q4 offers an early read on whether higher mortgage rates are reaching affluent homebuyers.\n\n• EPS of $4.11 vs ~$4.85 expected, with $119.5M of pre-tax impairments\n• Net signed contracts fell ~17% in value to $2.11B; adjusted gross margin 25.3% vs 27.1%\n• FY27 deliveries guided to 8,500-9,500 homes vs ~10,650 consensus; shares down ~7.5% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#TOL #Housing #Earnings",
+  "posted_utc": "2026-12-08 12:51"
  }
 ]
