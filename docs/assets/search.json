@@ -1,13 +1,118 @@
 [
  {
   "t": "a",
-  "n": "Mizuho (research team)",
-  "u": "analysts/mizuho-research.html"
+  "n": "JPMorgan (research team)",
+  "u": "analysts/jpmorgan-research.html"
  },
  {
   "t": "a",
-  "n": "JPMorgan (research team)",
-  "u": "analysts/jpmorgan-research.html"
+  "n": "Jefferies (research team)",
+  "u": "analysts/jefferies-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Baird (research team)",
+  "u": "analysts/baird-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Piper Sandler (research team)",
+  "u": "analysts/piper-sandler-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Cory Carpenter",
+  "u": "analysts/cory-carpenter-stifel.html"
+ },
+ {
+  "t": "a",
+  "n": "Stephanie Moore",
+  "u": "analysts/stephanie-moore-jefferies.html"
+ },
+ {
+  "t": "a",
+  "n": "Michael Morton",
+  "u": "analysts/michael-morton-moffettnathanson.html"
+ },
+ {
+  "t": "a",
+  "n": "Daniel Politzer",
+  "u": "analysts/daniel-politzer-jpmorgan.html"
+ },
+ {
+  "t": "a",
+  "n": "Bill Carcache",
+  "u": "analysts/bill-carcache-piper-sandler.html"
+ },
+ {
+  "t": "a",
+  "n": "Judah Frommer",
+  "u": "analysts/judah-frommer-morgan-stanley.html"
+ },
+ {
+  "t": "a",
+  "n": "Dylan Carden",
+  "u": "analysts/dylan-carden-william-blair.html"
+ },
+ {
+  "t": "a",
+  "n": "Richard Shane",
+  "u": "analysts/richard-shane-jpmorgan.html"
+ },
+ {
+  "t": "a",
+  "n": "Richard Eastman",
+  "u": "analysts/richard-eastman-baird.html"
+ },
+ {
+  "t": "a",
+  "n": "John Franzreb",
+  "u": "analysts/john-franzreb-sidoti-co.html"
+ },
+ {
+  "t": "a",
+  "n": "Matthew Niknam",
+  "u": "analysts/matthew-niknam-truist-securities.html"
+ },
+ {
+  "t": "a",
+  "n": "Myles Minter",
+  "u": "analysts/myles-minter-william-blair.html"
+ },
+ {
+  "t": "a",
+  "n": "Yatin Suneja",
+  "u": "analysts/yatin-suneja-guggenheim.html"
+ },
+ {
+  "t": "a",
+  "n": "Erin Wright",
+  "u": "analysts/erin-wright-morgan-stanley.html"
+ },
+ {
+  "t": "a",
+  "n": "Steven Wahrhaftig",
+  "u": "analysts/steven-wahrhaftig-wedbush.html"
+ },
+ {
+  "t": "a",
+  "n": "Quinn Fredrickson",
+  "u": "analysts/quinn-fredrickson-baird.html"
+ },
+ {
+  "t": "a",
+  "n": "Gautam Khanna",
+  "u": "analysts/gautam-khanna-td-cowen.html"
+ },
+ {
+  "t": "a",
+  "n": "Robert Mason",
+  "u": "analysts/robert-mason-baird.html"
+ },
+ {
+  "t": "a",
+  "n": "Mizuho (research team)",
+  "u": "analysts/mizuho-research.html"
  },
  {
   "t": "a",
@@ -146,23 +251,8 @@
  },
  {
   "t": "a",
-  "n": "Jefferies (research team)",
-  "u": "analysts/jefferies-research.html"
- },
- {
-  "t": "a",
   "n": "Barclays (research team)",
   "u": "analysts/barclays-research.html"
- },
- {
-  "t": "a",
-  "n": "Baird (research team)",
-  "u": "analysts/baird-research.html"
- },
- {
-  "t": "a",
-  "n": "Piper Sandler (research team)",
-  "u": "analysts/piper-sandler-research.html"
  },
  {
   "t": "a",
@@ -323,11 +413,6 @@
   "t": "a",
   "n": "Vik Chopra",
   "u": "analysts/vik-chopra-bmo-capital.html"
- },
- {
-  "t": "a",
-  "n": "Daniel Politzer",
-  "u": "analysts/daniel-politzer-jpmorgan.html"
  },
  {
   "t": "a",
@@ -1051,13 +1136,138 @@
  },
  {
   "t": "s",
-  "n": "ZS Zscaler",
-  "u": "stocks/zs.html"
+  "n": "CRWD CrowdStrike",
+  "u": "stocks/crwd.html"
  },
  {
   "t": "s",
-  "n": "CRWD CrowdStrike",
-  "u": "stocks/crwd.html"
+  "n": "ULTA Ulta Beauty",
+  "u": "stocks/ulta.html"
+ },
+ {
+  "t": "s",
+  "n": "U Unity Software",
+  "u": "stocks/u.html"
+ },
+ {
+  "t": "s",
+  "n": "UBER Uber Technologies",
+  "u": "stocks/uber.html"
+ },
+ {
+  "t": "s",
+  "n": "SYF Synchrony",
+  "u": "stocks/syf.html"
+ },
+ {
+  "t": "s",
+  "n": "SPOT Spotify",
+  "u": "stocks/spot.html"
+ },
+ {
+  "t": "s",
+  "n": "MSA MSA Safety",
+  "u": "stocks/msa.html"
+ },
+ {
+  "t": "s",
+  "n": "META Meta Platforms",
+  "u": "stocks/meta.html"
+ },
+ {
+  "t": "s",
+  "n": "KEYS Keysight Technologies",
+  "u": "stocks/keys.html"
+ },
+ {
+  "t": "s",
+  "n": "IMUX Immunic",
+  "u": "stocks/imux.html"
+ },
+ {
+  "t": "s",
+  "n": "ZBIO Zenas BioPharma",
+  "u": "stocks/zbio.html"
+ },
+ {
+  "t": "s",
+  "n": "RKT Rocket Companies",
+  "u": "stocks/rkt.html"
+ },
+ {
+  "t": "s",
+  "n": "MEI Methode Electronics",
+  "u": "stocks/mei.html"
+ },
+ {
+  "t": "s",
+  "n": "LYFT Lyft",
+  "u": "stocks/lyft.html"
+ },
+ {
+  "t": "s",
+  "n": "LSTR Landstar System",
+  "u": "stocks/lstr.html"
+ },
+ {
+  "t": "s",
+  "n": "KRYS Krystal Biotech",
+  "u": "stocks/krys.html"
+ },
+ {
+  "t": "s",
+  "n": "HGV Hilton Grand Vacations",
+  "u": "stocks/hgv.html"
+ },
+ {
+  "t": "s",
+  "n": "HE Hawaiian Electric Industries",
+  "u": "stocks/he.html"
+ },
+ {
+  "t": "s",
+  "n": "ELAN Elanco Animal Health",
+  "u": "stocks/elan.html"
+ },
+ {
+  "t": "s",
+  "n": "CSX CSX",
+  "u": "stocks/csx.html"
+ },
+ {
+  "t": "s",
+  "n": "CPAY Corpay",
+  "u": "stocks/cpay.html"
+ },
+ {
+  "t": "s",
+  "n": "CP Canadian Pacific Kansas City",
+  "u": "stocks/cp.html"
+ },
+ {
+  "t": "s",
+  "n": "COHU Cohu",
+  "u": "stocks/cohu.html"
+ },
+ {
+  "t": "s",
+  "n": "BAH Booz Allen Hamilton",
+  "u": "stocks/bah.html"
+ },
+ {
+  "t": "s",
+  "n": "ALLY Ally Financial",
+  "u": "stocks/ally.html"
+ },
+ {
+  "t": "s",
+  "n": "AEIS Advanced Energy Industries",
+  "u": "stocks/aeis.html"
+ },
+ {
+  "t": "s",
+  "n": "ZS Zscaler",
+  "u": "stocks/zs.html"
  },
  {
   "t": "s",
@@ -1253,16 +1463,6 @@
   "t": "s",
   "n": "VC Visteon",
   "u": "stocks/vc.html"
- },
- {
-  "t": "s",
-  "n": "ULTA Ulta Beauty",
-  "u": "stocks/ulta.html"
- },
- {
-  "t": "s",
-  "n": "U Unity Software",
-  "u": "stocks/u.html"
  },
  {
   "t": "s",
@@ -1681,11 +1881,6 @@
  },
  {
   "t": "s",
-  "n": "MSA MSA Safety",
-  "u": "stocks/msa.html"
- },
- {
-  "t": "s",
   "n": "MRVL Marvell Technology",
   "u": "stocks/mrvl.html"
  },
@@ -1831,11 +2026,6 @@
  },
  {
   "t": "s",
-  "n": "META Meta Platforms",
-  "u": "stocks/meta.html"
- },
- {
-  "t": "s",
   "n": "MCO Moody's",
   "u": "stocks/mco.html"
  },
@@ -1936,11 +2126,6 @@
  },
  {
   "t": "s",
-  "n": "SYF Synchrony",
-  "u": "stocks/syf.html"
- },
- {
-  "t": "s",
   "n": "SHOP Shopify",
   "u": "stocks/shop.html"
  },
@@ -2038,11 +2223,6 @@
   "t": "s",
   "n": "WYY WidePoint",
   "u": "stocks/wyy.html"
- },
- {
-  "t": "s",
-  "n": "SPOT Spotify",
-  "u": "stocks/spot.html"
  },
  {
   "t": "s",

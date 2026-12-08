@@ -2776,5 +2776,119 @@
   "date": "2026-12-07",
   "checked": "2026-12-08",
   "source": "Yahoo/Stooq"
+ },
+ "AEIS": {
+  "price": 209.42,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "ALLY": {
+  "price": 36.82,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "BAH": {
+  "price": 109.2,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "COHU": {
+  "price": 41.84,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "CP": {
+  "price": 92.22,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "CPAY": {
+  "price": 462.34,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "CSX": {
+  "price": 50.78,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "ELAN": {
+  "price": 28.29,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "HE": {
+  "price": 7.84,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "HGV": {
+  "price": 42.53,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "IMUX": {
+  "price": 1.08,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "KEYS": {
+  "price": 295.17,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "KRYS": {
+  "price": 355.8,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "LSTR": {
+  "price": 157.83,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "LYFT": {
+  "price": 15.41,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "MEI": {
+  "price": 10.07,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "RKT": {
+  "price": 15.26,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "UBER": {
+  "price": 62.38,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
+ },
+ "ZBIO": {
+  "price": 25.96,
+  "date": "2026-12-08",
+  "checked": "2026-12-08",
+  "source": "Yahoo/Stooq"
  }
 }
