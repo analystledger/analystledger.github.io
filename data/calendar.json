@@ -3,12 +3,599 @@
  "earnings_updated": "2026-12-08",
  "earnings": [
   {
+   "date": "2026-12-08",
+   "ticker": "ASO",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "AVAV",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "BHP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "CASY",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "DAVA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "GME",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "UNFI",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2026-12-09",
    "ticker": "AVGO",
    "hour": "amc",
-   "quarter": 4,
-   "year": 2026,
-   "manual": true
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "COST",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "ORCL",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "ACN",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "GIS",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "HEI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "MU",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "NKE",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "DRI",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "PAYX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-06",
+   "ticker": "JEF",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-06",
+   "ticker": "MSM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-06",
+   "ticker": "UNF",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-13",
+   "ticker": "C",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-13",
+   "ticker": "INFY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-14",
+   "ticker": "JPM",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-15",
+   "ticker": "BAC",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-15",
+   "ticker": "WIT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-19",
+   "ticker": "FAST",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-19",
+   "ticker": "SPCX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
+   "ticker": "BANR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
+   "ticker": "CFG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
+   "ticker": "JNJ",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
+   "ticker": "PNFP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
+   "ticker": "TDY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
+   "ticker": "TFC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-21",
+   "ticker": "GS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "ARE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "BMRC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "BRO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "NUE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "PRK",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "AAL",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "BA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "BXP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "FBP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "GM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "HCA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "JBLU",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "LOGI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "MANH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "NBHC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "NOC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "PCAR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "STX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "SYF",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "TXN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "UNH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "ADP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "APH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "ELV",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "GEV",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "HLI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "IBM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "LFUS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "META",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "MSCI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "MSFT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "NFG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "PGR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "T",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "TEVA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "TSLA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "FCX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "INTC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "MBLY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "OFG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "PG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "AON",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "BEPC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "CHD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "CL",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "COFS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "CVX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "IESC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "MOG.A",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "VZ",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "XOM",
+   "hour": "",
+   "quarter": null,
+   "year": null
   }
  ],
  "macro": [
