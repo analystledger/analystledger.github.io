@@ -1,5 +1,74 @@
 [
  {
+  "id": "t-fiber-slowdown-cable-rally-2026-12-08",
+  "date": "2026-12-08 13:30 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "AT&T flags a weak fiber quarter, and cable rivals Charter and Comcast rally on the read",
+  "summary": "At a UBS investor conference, AT&T CEO John Stankey said fourth-quarter fiber net additions will slow and that fiber revenue per user will fall year on year again after a 4.3% decline in the third quarter, even as AT&T lifted its 2026 adjusted EBITDA growth outlook to 4% or better from the upper half of 3% to 4%. AT&T shares fell more than 3% in morning trading, while Charter jumped about 13% and Comcast about 7% as investors read slower fiber momentum as relief for cable broadband.",
+  "why": "The comments reframe the broadband share battle that has weighed on Charter and Comcast, which lost 233,000 and 144,000 internet customers respectively in the third quarter, and also touch fixed-wireless players such as T-Mobile, which slipped about 2%. Stankey attributed part of the softness to seasonality and said fiber pricing should improve sequentially in the first quarter, so it is unclear how lasting the cable relief will be once AT&T's build pace of over 4 million locations a year resumes adding subscribers.",
+  "tickers": [
+   "T",
+   "CHTR",
+   "CMCSA",
+   "TMUS"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/charter-soars-13-comcast-7-170511878.html"
+   },
+   {
+    "name": "Proactive Investors (Yahoo Finance)",
+    "url": "https://ca.finance.yahoo.com/news/t-shares-fall-over-3-155700407.html"
+   }
+  ]
+ },
+ {
+  "id": "cmcsa-nbcu-sky-split-mid-2027-rally-2026-12-08",
+  "date": "2026-12-08 15:00 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Comcast posts best day in a year on NBCUniversal-Sky split plan and Wolfe upgrade",
+  "summary": "Comcast CFO Jason Armstrong told investors the company plans to separate NBCUniversal and Sky into two standalone, investment-grade public companies by mid-2027, with Form 10 filings and rating-agency talks already underway, and flagged more than $1 billion of fourth-quarter transformation charges aimed at longer-term savings. Wolfe Research upgraded the stock to Outperform from Peer Perform, and shares rose about 8% to roughly $27.26 by early afternoon, the largest daily gain in at least a year.",
+  "why": "A cleaner split between cable connectivity and media assets gives investors a fresh valuation lens for Comcast and a template for other media conglomerates such as Warner Bros. Discovery and Paramount Skydance weighing structural moves. Execution remains the open question: the separation still needs filings, financing and ratings to come together by mid-2027, and the size and timing of savings from the $1 billion-plus charges have not been quantified.",
+  "tickers": [
+   "CMCSA"
+  ],
+  "sources": [
+   {
+    "name": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/comcast-stock-jumps-nbcuniversal-sky-split-plan-2026-12-08"
+   },
+   {
+    "name": "MoneyCheck",
+    "url": "https://moneycheck.com/comcast-cmcsa-stock-three-catalysts-behind-tuesdays-7-jump/"
+   }
+  ]
+ },
+ {
+  "id": "jnj-2027-eps-guide-below-street-2026-12-08",
+  "date": "2026-12-08 11:25 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "J&J guides 2027 profit below Street even as it lifts long-term growth targets to 7-9%",
+  "summary": "Johnson & Johnson guided 2027 adjusted EPS to $10.90-$11.10, about 7.8% growth at the midpoint but short of the roughly $11.56 analysts expected, with revenue of $105-$106 billion versus about $107.5 billion consensus; the outlook absorbs about $1.43 a share of dilution from the Firefly Bio, Sail Biomedicines and Ollin Biosciences deals. At its Enterprise Business Review the company raised its operational sales growth target to 7-9% a year through 2029 and forecast double-digit growth and about $30 billion of free cash flow in 2029, but shares slipped about 1-3% in early trading.",
+  "why": "The trade-off between near-term deal dilution and longer-term growth is a read-through for big pharma peers such as Merck, AbbVie and Pfizer that are also buying pipeline assets ahead of patent cliffs. Investors still need to see whether launches such as Icotyde and the four assets J&J pegs at over $15 billion in peak sales can deliver the promised acceleration, and how much currency and Stelara biosimilar erosion weigh on 2027.",
+  "tickers": [
+   "JNJ"
+  ],
+  "sources": [
+   {
+    "name": "Johnson & Johnson",
+    "url": "https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026"
+   },
+   {
+    "name": "MoneyCheck",
+    "url": "https://moneycheck.com/johnson-johnson-jnj-stock-slips-as-2027-outlook-misses-long-term-goals-rise/"
+   }
+  ]
+ },
+ {
   "id": "tol-q4-fy26-eps-miss-fy27-delivery-guide-2026-12-07",
   "date": "2026-12-07 21:30 UTC",
   "impact": "high",
