@@ -38,7 +38,7 @@
       {% elif it.kind == "cpi" %}<b>{{ _("CPI inflation report") }}</b> ({{ it.note }}) — {{ _("8:30 am New York time") }}{% endif %}
       </span>
     {% else %}
-      <span><a href="{{ root }}stocks/{{ it.ticker|slug }}.html"><b>{{ it.ticker }}</b></a> {{ _("earnings") }}{% if it.hour == "bmo" %} — {{ _("before the open") }}{% elif it.hour == "amc" %} — {{ _("after the close") }}{% endif %}</span>
+      <span>{% if it.ticker in tracked %}<a href="{{ root }}stocks/{{ it.ticker|slug }}.html"><b>{{ it.ticker }}</b></a>{% else %}<b>{{ it.ticker }}</b>{% endif %} {{ _("earnings") }}{% if it.hour == "bmo" %} — {{ _("before the open") }}{% elif it.hour == "amc" %} — {{ _("after the close") }}{% endif %}</span>
     {% endif %}
     </li>
   {% endfor %}

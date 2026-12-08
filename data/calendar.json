@@ -1,7 +1,16 @@
 {
  "updated": "2026-12-08",
- "earnings_updated": null,
- "earnings": [],
+ "earnings_updated": "2026-12-08",
+ "earnings": [
+  {
+   "date": "2026-12-09",
+   "ticker": "AVGO",
+   "hour": "amc",
+   "quarter": 4,
+   "year": 2026,
+   "manual": true
+  }
+ ],
  "macro": [
   {
    "date": "2026-12-09",

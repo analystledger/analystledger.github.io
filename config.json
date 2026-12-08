@@ -115,5 +115,22 @@
     "max_items": 8,
     "max_age_hours": 36,
     "note": "These platforms get one merged post (carousel) from .github/workflows/digest.yml instead of every post. Sector alerts and videos still go out at once."
-  }
+  },
+  "calendar_watch": [
+    "AVGO",
+    "CRWV",
+    "NVDA",
+    "INTC",
+    "NBIS",
+    "COHR",
+    "MSFT",
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "TSLA",
+    "AMD",
+    "ORCL",
+    "MU"
+  ]
 }
