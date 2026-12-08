@@ -773,7 +773,7 @@
  },
  {
   "id": "news-t-fiber-slowdown-cable-rally-2026-12-08",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "AT&T fiber slowdown sends cable stocks higher",
   "card_lines": [
@@ -782,11 +782,12 @@
    "$T lifts 2026 EBITDA growth view to 4%+"
   ],
   "short": "AT&T warned Q4 fiber adds will slow and fiber ARPU will fall again; Charter jumped ~13% and Comcast ~7% as investors saw relief for cable. $T $CHTR $CMCSA https://analystledger.github.io/news.html #stocks #telecom",
-  "long": "AT&T's comments at a UBS conference shifted the broadband debate in cable's favor on Tuesday.\n\n• CEO John Stankey said Q4 fiber net additions will slow and fiber revenue per user will fall year on year again, after a 4.3% drop in Q3.\n• AT&T still raised its 2026 adjusted EBITDA growth outlook to 4% or better; its shares fell more than 3%.\n• Charter rose about 13% and Comcast about 7%; T-Mobile slipped about 2%.\n\nSources: https://analystledger.github.io/news.html\n\n#stocks #telecom"
+  "long": "AT&T's comments at a UBS conference shifted the broadband debate in cable's favor on Tuesday.\n\n• CEO John Stankey said Q4 fiber net additions will slow and fiber revenue per user will fall year on year again, after a 4.3% drop in Q3.\n• AT&T still raised its 2026 adjusted EBITDA growth outlook to 4% or better; its shares fell more than 3%.\n• Charter rose about 13% and Comcast about 7%; T-Mobile slipped about 2%.\n\nSources: https://analystledger.github.io/news.html\n\n#stocks #telecom",
+  "posted_utc": "2026-12-08 20:50"
  },
  {
   "id": "news-cmcsa-nbcu-sky-split-mid-2027-rally-2026-12-08",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Comcast jumps ~8% on NBCU-Sky split plan",
   "card_lines": [
@@ -795,6 +796,7 @@
    "Wolfe upgrade; best day for shares in a year"
   ],
   "short": "Comcast rose ~8%, its best day in at least a year, after its CFO laid out plans to split NBCUniversal and Sky into two public companies by mid-2027. $CMCSA https://analystledger.github.io/news.html #stocks #media",
-  "long": "Comcast gave investors a clearer separation timeline, and the stock posted its biggest daily gain in at least a year.\n\n• CFO Jason Armstrong said NBCUniversal and Sky are set to become two standalone, investment-grade public companies by mid-2027, with Form 10 filings underway.\n• Comcast expects more than $1 billion of Q4 transformation charges aimed at longer-term savings.\n• Wolfe Research upgraded the stock to Outperform; shares rose about 8% to roughly $27.\n\nSources: https://analystledger.github.io/news.html\n\n#stocks #media"
+  "long": "Comcast gave investors a clearer separation timeline, and the stock posted its biggest daily gain in at least a year.\n\n• CFO Jason Armstrong said NBCUniversal and Sky are set to become two standalone, investment-grade public companies by mid-2027, with Form 10 filings underway.\n• Comcast expects more than $1 billion of Q4 transformation charges aimed at longer-term savings.\n• Wolfe Research upgraded the stock to Outperform; shares rose about 8% to roughly $27.\n\nSources: https://analystledger.github.io/news.html\n\n#stocks #media",
+  "posted_utc": "2026-12-08 20:50"
  }
 ]
