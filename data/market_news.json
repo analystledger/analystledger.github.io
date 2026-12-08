@@ -1,5 +1,131 @@
 [
  {
+  "id": "tol-q4-fy26-eps-miss-fy27-delivery-guide-2026-12-07",
+  "date": "2026-12-07 21:30 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Toll Brothers misses on profit and guides 2027 deliveries far below Street as demand cools",
+  "summary": "Toll Brothers earned $4.11 a share in its fiscal fourth quarter, down from $4.58 a year earlier and about 74 cents below the roughly $4.85 analysts expected, as $119.5 million of pre-tax impairments and a 25.3% adjusted home-sales gross margin (27.1% a year ago) offset home-sales revenue of $3.55 billion that edged past estimates. Net signed contracts fell about 17% in value to $2.11 billion, and fiscal 2027 delivery guidance of 8,500 to 9,500 homes trails the roughly 10,650 consensus, sending shares down about 7.5% after hours.",
+  "why": "As the main luxury homebuilder, Toll offers an early read on whether rising mortgage rates are reaching affluent buyers, which matters for peers such as Lennar, D.R. Horton and PulteGroup ahead of Wednesday's Fed decision. Management cited a meaningful slowdown in buyer demand, and whether the guided 25% margin holds depends on how much more pricing support and impairments a weaker spring season requires.",
+  "tickers": [
+   "TOL",
+   "LEN",
+   "DHI",
+   "PHM"
+  ],
+  "sources": [
+   {
+    "name": "Toll Brothers (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416863/1924/en/toll-brothers-reports-fy-2026-fourth-quarter-results.html"
+   },
+   {
+    "name": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9243230/toll-brothers-tol-shares-fall-after-q4-miss-and-weak-2027-delivery-guidance"
+   },
+   {
+    "name": "WiseVoter",
+    "url": "https://wisevoter.com/world/us/2026/12/07/toll-brothers-q4-earnings-miss"
+   }
+  ]
+ },
+ {
+  "id": "cogt-fda-rems-bezuclastinib-delay-2026-12-07",
+  "date": "2026-12-07 21:30 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "FDA demands liver-safety program for Cogent drug, delaying decision; shares sink 25%",
+  "summary": "Cogent Biosciences said the FDA will require a Risk Evaluation and Mitigation Strategy with elements to assure safe use as a condition of any approval of bezuclastinib in non-advanced systemic mastocytosis, citing the risk of severe liver injury in a population with near-normal life expectancy. The company expects the December 30 action date to be pushed back, and the stock fell about 25% after hours from its $29.01 close.",
+  "why": "A restricted-distribution program typically adds prescriber burden that can slow uptake, which bears on bezuclastinib's commercial potential against Ayvakit, the Blueprint Medicines drug now owned by Sanofi, in the same disease. How strict the final monitoring requirements are and how long the review is extended remain unknown; Cogent noted no severe liver injury cases have been seen so far.",
+  "tickers": [
+   "COGT",
+   "SNY"
+  ],
+  "sources": [
+   {
+    "name": "Cogent Biosciences (Stock Titan)",
+    "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+   },
+   {
+    "name": "MarketScreener",
+    "url": "https://www.marketscreener.com/news/cogent-says-fda-requires-risk-evaluation-and-mitigation-strategy-in-bezuclastinib-nda-review-cycle-ce7851d3df80f32d"
+   }
+  ]
+ },
+ {
+  "id": "azo-q1-fy27-eps-beat-comps-3-7pct-2026-12-08",
+  "date": "2026-12-08 12:00 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "AutoZone tops profit estimates by $2.27 a share as same-store sales accelerate",
+  "summary": "AutoZone earned $37.51 a share in its fiscal first quarter, up about 21% from $31.04 a year earlier and above the $35.24 consensus, on net sales of $4.96 billion, up 7.2% and slightly ahead of the $4.94 billion expected. Same-store sales rose 3.7% in constant currency, with domestic up 3.5% and international up 5.1%; the company bought back $877 million of stock and shares rose about 1.7% premarket.",
+  "why": "The results inform the auto-parts trade, including O'Reilly Automotive and Advance Auto Parts, where an ageing US vehicle fleet has supported demand for repairs. Gross margin rose 170 basis points, but the company attributed that rise to a 167-basis-point non-cash LIFO effect, so underlying margin improvement was modest.",
+  "tickers": [
+   "AZO",
+   "ORLY",
+   "AAP"
+  ],
+  "sources": [
+   {
+    "name": "AutoZone 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/earnings/autozone-stock-rises-premarket-after-q1-beat-5073320"
+   }
+  ]
+ },
+ {
+  "id": "lly-30b-buyback-dividend-raise-15pct-2026-12-07",
+  "date": "2026-12-07 18:50 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Eli Lilly authorizes $30 billion buyback and lifts dividend 15% on obesity-drug cash",
+  "summary": "Eli Lilly approved a new $30 billion share repurchase program, double the $15 billion plan authorized in December 2024, which will start once the roughly $6 billion left under the existing authorization is used. The quarterly dividend rises 15% to $1.99 a share from $1.73, payable March 10, 2027, and the stock barely moved on Monday after a rally of about 33%.",
+  "why": "The size of the return signals how much cash Mounjaro and Zepbound now generate, a benchmark for obesity-drug rival Novo Nordisk and for large-cap pharma capital allocation more broadly. The program has no expiry or minimum, so the pace of purchases, and how it balances against manufacturing and pipeline spending, is not yet defined.",
+  "tickers": [
+   "LLY",
+   "NVO"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-launches-30b-buyback-185352733.html"
+   },
+   {
+    "name": "Quiver Quantitative",
+    "url": "https://www.quiverquant.com/news/Eli+Lilly+Authorizes+$30+Billion+Buyback,+Raises+Quarterly+Dividend+15%25"
+   }
+  ]
+ },
+ {
+  "id": "mat-authentic-brands-zuru-takeover-report-2026-12-07",
+  "date": "2026-12-07 17:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Mattel jumps more than 6% on report Authentic Brands may enlist Zuru for a takeover",
+  "summary": "Bloomberg reported that Authentic Brands Group is weighing an acquisition of Mattel and has held talks with toymaker Zuru and other partners about running parts of the business if a deal proceeds. Under the structure discussed, Authentic would keep and license the brands while Zuru could handle manufacturing, shipping and sales, and Mattel shares rose more than 6% on Monday.",
+  "why": "A brand-licensing buyer splitting off operations would be a new template for consumer-products M&A and could draw attention to Hasbro and other owners of valuable intellectual property. No offer price or formal bid has been disclosed, and financing, Mattel board support and antitrust review are all unresolved.",
+  "tickers": [
+   "MAT",
+   "HAS"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/authentic-said-to-weigh-zuru-as-partner-if-it-acquires-mattel"
+   },
+   {
+    "name": "Finimize",
+    "url": "https://finimize.com/content/mattel-jumped-as-authentic-brands-weighed-a-deal"
+   }
+  ]
+ },
+ {
   "id": "memory-bernstein-micron-downgrade-sandisk-selloff-2026-12-07",
   "date": "2026-12-07 12:00 UTC",
   "impact": "high",

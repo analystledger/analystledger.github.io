@@ -756,5 +756,18 @@
   "short": "$CRWV sold Jane Street $3B of stock at $60, a 25% premium to Friday's ~$48 close, plus warrants at $95. Shares still fell 10%+ premarket. https://analystledger.github.io/news.html #AI #stocks",
   "long": "CoreWeave secured fresh capital for its AI cloud build-out on a day when the case for neocloud spending came under pressure.\n\n• Jane Street buys about $3B of $CRWV stock and pre-funded warrants at $60, a 25% premium to Friday's close\n• Each unit carries a detachable warrant exercisable at $95 through 2031\n• CoreWeave says the funding, with a ~$4.3B loan, covers existing contracts through 2027\n\nShares fell more than 10% premarket.\n\nSources: https://analystledger.github.io/news.html\n\n#AI #stocks",
   "posted_utc": "2026-12-07 20:48"
+ },
+ {
+  "id": "news-tol-q4-fy26-eps-miss-fy27-delivery-guide-2026-12-07",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Toll Brothers misses; FY27 guide below Street",
+  "card_lines": [
+   "$TOL Q4 EPS $4.11 vs ~$4.85 expected",
+   "Signed contracts down ~17% to $2.11B",
+   "FY27 deliveries 8,500-9,500 vs ~10,650 est."
+  ],
+  "short": "Luxury builder $TOL earned $4.11/share vs ~$4.85 expected; FY27 delivery guide of 8,500-9,500 homes trails the ~10,650 consensus. Shares fell ~7.5% after hours. https://analystledger.github.io/news.html #Housing #Earnings",
+  "long": "Toll Brothers' fiscal Q4 offers an early read on whether higher mortgage rates are reaching affluent homebuyers.\n\n• EPS of $4.11 vs ~$4.85 expected, with $119.5M of pre-tax impairments\n• Net signed contracts fell ~17% in value to $2.11B; adjusted gross margin 25.3% vs 27.1%\n• FY27 deliveries guided to 8,500-9,500 homes vs ~10,650 consensus; shares down ~7.5% after hours\n\nSources: https://analystledger.github.io/news.html\n\n#TOL #Housing #Earnings"
  }
 ]
