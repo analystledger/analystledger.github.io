@@ -40,7 +40,7 @@
   {
    "date": "2026-12-08",
    "ticker": "GME",
-   "hour": "",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -593,6 +593,69 @@
   {
    "date": "2027-01-29",
    "ticker": "XOM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "APTV",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "ASH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "DIS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "NXPI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "PLTR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "RMBS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "SPG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "TSN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-01",
+   "ticker": "WWD",
    "hour": "",
    "quarter": null,
    "year": null
