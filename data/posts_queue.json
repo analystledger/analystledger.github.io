@@ -843,7 +843,7 @@
  },
  {
   "id": "news-crypto-google-quantum-paper-btc-50k-rally-2026-12-09",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Bitcoin back above $50K; crypto stocks jump",
   "card_lines": [
@@ -852,6 +852,7 @@
    "Google paper: 13 quantum PCs, 21-second key hack"
   ],
   "short": "Sector alert: a Google quantum paper calling key-cracking machines theoretical lifted crypto. Bitcoin +6.5% above $50K; $COIN +10%, $MSTR +9%, $CRCL +8%. https://analystledger.com/news.html #crypto #stocks",
-  "long": "Sector alert for crypto-linked stocks.\n\nA Google Quantum AI and KTH paper estimated 13 networked quantum computers could crack a bitcoin key in about 21 seconds, but no such machine is known to exist.\n\n• Bitcoin rose about 6.5% to above $50,000, first time since December 4 (CNBC)\n• $COIN +10%, $MSTR +9%, $CRCL and Galaxy more than +8%\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNot known: whether the rebound holds through today's Fed decision.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger"
+  "long": "Sector alert for crypto-linked stocks.\n\nA Google Quantum AI and KTH paper estimated 13 networked quantum computers could crack a bitcoin key in about 21 seconds, but no such machine is known to exist.\n\n• Bitcoin rose about 6.5% to above $50,000, first time since December 4 (CNBC)\n• $COIN +10%, $MSTR +9%, $CRCL and Galaxy more than +8%\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNot known: whether the rebound holds through today's Fed decision.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger",
+  "posted_utc": "2026-12-09 18:14"
  }
 ]
