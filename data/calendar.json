@@ -1,56 +1,7 @@
 {
- "updated": "2026-12-08",
- "earnings_updated": "2026-12-08",
+ "updated": "2026-12-09",
+ "earnings_updated": "2026-12-09",
  "earnings": [
-  {
-   "date": "2026-12-08",
-   "ticker": "ASO",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "AVAV",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "BHP",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "CASY",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "DAVA",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "GME",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "UNFI",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-09",
    "ticker": "AVGO",
