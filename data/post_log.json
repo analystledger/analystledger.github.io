@@ -715,5 +715,23 @@
  "digest-2026-12-09-05": {
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm"
+ },
+ "news-mod-samsung-14-5b-definitive-deal-2026-12-08": {
+  "bluesky": "ok",
+  "mastodon": "error: \n      <!DOCTYPE html>\n      <html lang=\"en\">\n        <head>\n          <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n          <meta charset=\"utf-8\" />\n          <title>This pa",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-lulu-q3-fy26-footwear-exit-guide-cut-2026-12-08": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-snps-q4-fy26-beat-fy27-guide-above-street-2026-12-08": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
