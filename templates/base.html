@@ -66,5 +66,6 @@
   <p>{{ _("{n} rating changes", n=total) }} · {{ _("{n} analysts", n=n_analysts) }} · {{ _("{n} stocks", n=n_stocks) }} · {{ _("Updated") }} {{ updated or _("daily") }} · <a href="{{ aroot }}feed.xml">RSS</a> · <a href="{{ root }}terms.html">{{ _("Terms") }}</a> · <a href="{{ root }}privacy.html">{{ _("Privacy") }}</a></p>
 </footer>
 <script src="{{ aroot }}assets/app.js"></script>
+{% if CFG.cf_analytics_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ CFG.cf_analytics_token }}"}'></script>{% endif %}
 </body>
 </html>
