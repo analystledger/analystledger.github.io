@@ -857,7 +857,7 @@
  },
  {
   "id": "news-macro-fed-hikes-to-4-25-two-more-2027-2026-12-09",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Fed hikes to 4.25%, sees two more in 2027",
   "card_lines": [
@@ -866,11 +866,12 @@
    "2026 GDP forecast raised to 2.9% from 2.3%"
   ],
   "short": "The Fed raised rates 25bp to 4.00%-4.25% in a 12-0 vote and its median now sees 4.6% by end-2027, implying two more hikes. $SPY fell ~0.8%; 10-yr yield -8bp to 4.93%. https://analystledger.com/news.html #Fed #stocks",
-  "long": "The Fed's final 2026 decision resets the expected path for borrowing costs into next year.\n\n• Rate raised 25bp to 4.00%-4.25%, unanimous 12-0 vote\n• Median 2027 projection 4.6% (September: 4.1%); 9 officials see two hikes, 8 see three\n• S&P 500 down about 0.8% after the decision; 2-yr yield 4.77%, 10-yr 4.93%\n\nNot known: how Thursday's inflation data shifts the 2027 path.\n\nSources: https://analystledger.com/news.html\n\n#Fed #stocks #AnalystLedger"
+  "long": "The Fed's final 2026 decision resets the expected path for borrowing costs into next year.\n\n• Rate raised 25bp to 4.00%-4.25%, unanimous 12-0 vote\n• Median 2027 projection 4.6% (September: 4.1%); 9 officials see two hikes, 8 see three\n• S&P 500 down about 0.8% after the decision; 2-yr yield 4.77%, 10-yr 4.93%\n\nNot known: how Thursday's inflation data shifts the 2027 path.\n\nSources: https://analystledger.com/news.html\n\n#Fed #stocks #AnalystLedger",
+  "posted_utc": "2026-12-09 20:51"
  },
  {
   "id": "news-mu-chips-act-buyback-limit-expires-2026-12-09",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Micron +10% as $35B buyback is unlocked",
   "card_lines": [
@@ -879,11 +880,12 @@
    "$35.16B authorization; Q1 results Dec 17"
   ],
   "short": "$MU rose about 10% to near $727 as a two-year CHIPS Act limit on buybacks expired, freeing a $35.16B authorization. Timing of any repurchases is not disclosed; results due Dec 17. https://analystledger.com/news.html #Micron #stocks",
-  "long": "Micron's two-year CHIPS Act restriction on share repurchases expired on Wednesday, and the stock reacted sharply.\n\n• $MU up roughly 9-10% to about $727 from a $665.05 close\n• $35.16B repurchase authorization now potentially usable\n• Fiscal Q1 results scheduled for December 17\n\nNot known: when, or how fast, Micron will actually buy back stock.\n\nSources: https://analystledger.com/news.html\n\n#Micron #stocks #AnalystLedger"
+  "long": "Micron's two-year CHIPS Act restriction on share repurchases expired on Wednesday, and the stock reacted sharply.\n\n• $MU up roughly 9-10% to about $727 from a $665.05 close\n• $35.16B repurchase authorization now potentially usable\n• Fiscal Q1 results scheduled for December 17\n\nNot known: when, or how fast, Micron will actually buy back stock.\n\nSources: https://analystledger.com/news.html\n\n#Micron #stocks #AnalystLedger",
+  "posted_utc": "2026-12-09 20:51"
  },
  {
   "id": "news-chwy-q3-fy26-beat-raise-1-25b-buyback-2026-12-09",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Chewy beats, raises, adds $1.25B buyback",
   "card_lines": [
@@ -892,6 +894,7 @@
    "$CHWY up ~29% midday; $WOOF down 20%+"
   ],
   "short": "$CHWY Q3 sales rose 8.3% to $3.38B vs $3.34B expected; it raised FY guidance and added a $1.25B buyback. Shares up ~29% midday while $WOOF fell 20%+ on a miss. https://analystledger.com/news.html #Chewy #earnings",
-  "long": "Chewy's quarter stood out in pet retail on a day when rival Petco missed and cut its outlook.\n\n• Q3 net sales +8.3% to $3.38B vs $3.34B consensus; adj. EPS $0.39 vs $0.385\n• FY sales guide raised to $13.56B-$13.59B; adj. EBITDA margin 6.8%\n• Board added $1.25B to the buyback; $CHWY up about 29% midday\n\nSources: https://analystledger.com/news.html\n\n#Chewy #earnings #AnalystLedger"
+  "long": "Chewy's quarter stood out in pet retail on a day when rival Petco missed and cut its outlook.\n\n• Q3 net sales +8.3% to $3.38B vs $3.34B consensus; adj. EPS $0.39 vs $0.385\n• FY sales guide raised to $13.56B-$13.59B; adj. EBITDA margin 6.8%\n• Board added $1.25B to the buyback; $CHWY up about 29% midday\n\nSources: https://analystledger.com/news.html\n\n#Chewy #earnings #AnalystLedger",
+  "posted_utc": "2026-12-09 20:51"
  }
 ]
