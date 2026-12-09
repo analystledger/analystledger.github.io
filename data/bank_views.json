@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -120,9 +120,63 @@
     "name": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-cross-8-000-033758970.html"
    }
+  },
+  {
+   "bank": "Wells Fargo Investment Institute",
+   "strategist": "",
+   "target": 8300,
+   "horizon": "end-2027",
+   "date": "2026-12-09",
+   "note": "Midpoint of an 8,200–8,400 range; sees a selective 'prove it' year with the 10-year yield at 5.00–5.50% by end-2027.",
+   "source": {
+    "name": "Stock Titan (Wells Fargo release)",
+    "url": "https://www.stocktitan.net/news/WFC/wells-fargo-investment-institute-the-2027-market-will-make-investors-tbm3p1hh04pn.html"
+   }
   }
  ],
  "notes": [
+  {
+   "id": "wfii-2027-outlook-8200-8400-2026-12-09",
+   "date": "2026-12-09",
+   "bank": "Wells Fargo Investment Institute",
+   "topic": "Market outlook",
+   "headline": "8,200–8,400: Wells Fargo Investment Institute trims targets and sees a harder 2027 for investors",
+   "summary": "Wells Fargo Investment Institute expects the S&P 500 to end 2027 between 8,200 and 8,400 after cutting its equity targets, with US growth of 2.2%, CPI inflation of 3.0% and the Fed funds rate at 4.75–5.00% by year-end. It sees the 10-year Treasury yield at 5.00–5.50% and expects a fairly small group of companies to deliver an outsized share of 2027 earnings growth.",
+   "why": "The institute calls its stance selective rather than bearish: it expects markets to reward companies that show real revenue, durable margins and cash flow, not just AI spending. The main uncertainty is how far rates rise, since its forecast already assumes further Fed tightening and yields above 5%.",
+   "sources": [
+    {
+     "name": "Stock Titan (Wells Fargo release)",
+     "url": "https://www.stocktitan.net/news/WFC/wells-fargo-investment-institute-the-2027-market-will-make-investors-tbm3p1hh04pn.html"
+    },
+    {
+     "name": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-2027-outlook-morgan-stanley-sees-8-700-wells-fargo-says-earnings-must-justify-stock-valuations/cN5jjZTR9vg"
+    },
+    {
+     "name": "MarketScreener",
+     "url": "https://www.marketscreener.com/news/wells-fargo-investment-institute-adjusts-equity-index-targets-guidance-as-2027-expected-to-be-chall-ce7850dadc89f527"
+    }
+   ]
+  },
+  {
+   "id": "gs-fed-preview-one-more-hike-2026-12-09",
+   "date": "2026-12-09",
+   "bank": "Goldman Sachs",
+   "topic": "Fed & economy",
+   "headline": "4.375%: Goldman sees one more Fed hike in 2027, while JPMorgan and BofA expect two",
+   "summary": "Ahead of this week's decision, Goldman expects a 0.25-point hike to 4.00–4.25% and a 2027 median dot implying one more increase, to 4.375%, with a pause in January and a final hike in March; it thinks eight of 18 officials will pencil in at least two. JPMorgan and Bank of America instead see hikes in both January and March, putting the 2027 median at 4.625%.",
+   "why": "How many more hikes the Fed signals matters for stocks because several banks name Fed tightening as the main risk to their 2027 targets. Goldman itself calls the one-versus-two question a close call, so the dot plot and upcoming inflation data could move expectations either way.",
+   "sources": [
+    {
+     "name": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-09#update-wp:37501"
+    },
+    {
+     "name": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/126193"
+    }
+   ]
+  },
   {
    "id": "gs-hedge-funds-net-buyers-2026-12-07",
    "date": "2026-12-07",
