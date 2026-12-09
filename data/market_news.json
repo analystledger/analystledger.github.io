@@ -1,5 +1,104 @@
 [
  {
+  "id": "macro-fed-hikes-to-4-25-two-more-2027-2026-12-09",
+  "date": "2026-12-09 19:00 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "Fed lifts rates to 4.00%-4.25% in unanimous vote and pencils in two more hikes for 2027",
+  "summary": "The Federal Reserve raised the federal funds target by 25 basis points to a 4.00% to 4.25% range in a 12-0 vote, its second increase since September, and the median projection now puts the rate at 4.6% at the end of 2027 versus 4.1% in September, with nine officials seeing two hikes next year and eight seeing three. Officials also raised their 2026 growth forecast to 2.9% from 2.3% and see core PCE inflation at 2.7% in 2027, and in the afternoon the S&P 500 and Dow were down about 0.8% while the 2-year and 10-year Treasury yields fell 6 and 8 basis points to 4.77% and 4.93%.",
+  "why": "A higher projected path for borrowing costs bears on rate-sensitive groups such as homebuilders, regional banks, small caps and consumer lenders, and the flattest 2-10 Treasury curve in two years matters for bank margins. Chair Kevin Warsh said inflation is elevated but not worsening, so Thursday's inflation data and the narrow 9-8 split on the 2027 path leave the number of further hikes open.",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "IWM",
+   "TLT",
+   "KRE"
+  ],
+  "sources": [
+   {
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+   },
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   }
+  ]
+ },
+ {
+  "id": "mu-chips-act-buyback-limit-expires-2026-12-09",
+  "date": "2026-12-09 14:30 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Micron jumps about 10% as CHIPS Act curb lapses, freeing a $35 billion buyback",
+  "summary": "Micron shares rose roughly 9% to 10% on Wednesday, to about $727 from Tuesday's $665.05 close and a market value near $927 billion, as a two-year restriction on share repurchases tied to its CHIPS Act funding expired. The memory maker holds a $35.16 billion repurchase authorization it can now potentially use, though it has not said when or how fast it will buy, and it reports fiscal first-quarter results on December 17.",
+  "why": "The move follows a sharp memory-sector selloff earlier in the week, and Sandisk also rebounded on the day, so the read-through extends to memory peers and chip-equipment suppliers exposed to AI memory demand. Whether Micron actually deploys the authorization, and what it says about high-bandwidth memory supply and pricing on December 17, remain the open questions.",
+  "tickers": [
+   "MU",
+   "SNDK"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-soars-major-buyback-192128005.html"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+   }
+  ]
+ },
+ {
+  "id": "chwy-q3-fy26-beat-raise-1-25b-buyback-2026-12-09",
+  "date": "2026-12-09 12:00 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Chewy beats and raises, adding a $1.25 billion buyback as shares jump nearly 30%",
+  "summary": "Chewy's third-quarter net sales rose 8.3% year on year to $3.38 billion, above the $3.34 billion consensus, while adjusted EPS of $0.39 edged past the $0.385 estimate and the adjusted EBITDA margin widened a full point to 6.8%. The company lifted its full-year sales outlook to $13.56 billion to $13.59 billion from $13.46 billion to $13.57 billion and its board added $1.25 billion to the buyback, and shares rose about 18.5% premarket before trading up roughly 29% at midday.",
+  "why": "The results contrast sharply with Petco's same-day miss, pointing to share shifts within pet retail toward online consumables and autoship rather than a uniform industry slowdown. Part of the growth came from the SmartPak and Modern Animal acquisitions (sales ex-acquisitions grew 6.4%), and the low end of fourth-quarter sales guidance only matched consensus.",
+  "tickers": [
+   "CHWY",
+   "WOOF"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/chwy-q3-fy2026-earnings-raises-outlook/"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+   }
+  ]
+ },
+ {
+  "id": "woof-q3-fy26-miss-ebitda-guide-cut-2026-12-09",
+  "date": "2026-12-09 12:00 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Petco slides more than 20% after a revenue miss and a trimmed EBITDA outlook",
+  "summary": "Petco's third-quarter net revenue slipped 0.3% to $1.46 billion, about $10 million short of estimates, with comparable sales up just 0.2% and diluted EPS of zero versus $0.03 expected. It cut the top of its full-year adjusted EBITDA guidance to $415 million to $419 million from $415 million to $430 million and sees fourth-quarter sales down 1% to 2%, and shares fell about 19% premarket and more than 20% during the session.",
+  "why": "CEO Joel Anderson cited an October slowdown in discretionary categories, a signal relevant to specialty retailers and pet-product suppliers heading into the holiday quarter. Whether the weakness is industry-wide or specific to Petco is unclear given Chewy's same-day beat and raise.",
+  "tickers": [
+   "WOOF",
+   "CHWY"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/petco-shares-fall-19-third-143000105.html"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://fool.com/investing/2026/12/09/petco-stock-is-in-the-doghouse-dropping-24-on-wednesday"
+   }
+  ]
+ },
+ {
   "id": "crypto-google-quantum-paper-btc-50k-rally-2026-12-09",
   "date": "2026-12-09 16:45 UTC",
   "impact": "high",
