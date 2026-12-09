@@ -759,5 +759,23 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "ok"
+ },
+ "alert-fd258a49f13e": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "alert-42c2b746f1fc": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "alert-877396df1c79": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
