@@ -1,5 +1,35 @@
 [
  {
+  "id": "crypto-google-quantum-paper-btc-50k-rally-2026-12-09",
+  "date": "2026-12-09 16:45 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Bitcoin retakes $50,000 and crypto stocks jump 8-11% as Google quantum paper calms fears",
+  "summary": "A paper published late Tuesday by Google Quantum AI and Sweden's KTH Royal Institute of Technology estimated that up to 13 networked quantum computers could recover a bitcoin private key in about 21 seconds, but stressed such machines are theoretical, and CNBC reported the analysis eased near-term quantum fears; a Bloomberg report that Anthropic will bar its models from being used to break cryptography was also cited by Schwab as a support. Bitcoin rose about 6.5% on Wednesday to above $50,000 for the first time since December 4, while Strive gained about 11%, Coinbase about 10%, Strategy about 9% and Circle and Galaxy more than 8% in US trading, per CNBC as cited by BigGo Finance.",
+  "why": "Affected group: crypto exchanges and brokers (COIN, HOOD), bitcoin treasury companies (MSTR, ASST), stablecoin issuer CRCL, Galaxy (GLXY), miners such as MARA and RIOT, and spot bitcoin ETFs such as IBIT. The open question is whether the rebound holds through the Fed rate decision due at 2:00 p.m. ET today and as bitcoin developers debate a post-quantum upgrade path, after last week's encryption scares drove bitcoin to near two-year lows.",
+  "tickers": [
+   "COIN",
+   "MSTR",
+   "CRCL",
+   "GLXY",
+   "IBIT"
+  ],
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+   },
+   {
+    "name": "BigGo Finance (citing CNBC, Google Quantum AI)",
+    "url": "https://finance.biggo.com/news/03d67b78-620c-4d04-8e12-432552f54281"
+   },
+   {
+    "name": "Charles Schwab",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+   }
+  ]
+ },
+ {
   "id": "mod-samsung-14-5b-definitive-deal-2026-12-08",
   "date": "2026-12-08 22:56 UTC",
   "impact": "high",
