@@ -3214,6 +3214,11 @@
    "de": "Sektor-Warnung",
    "sq": "Paralajmërim sektori",
    "sr": "Upozorenje za sektor"
+  },
+  "To count visits we use Cloudflare Web Analytics, which sets no cookies and does not track you across websites. It records anonymous page views (page, referring site, country, browser type) so we can see which pages are useful.": {
+   "sq": "Për të numëruar vizitat përdorim Cloudflare Web Analytics, i cili nuk vendos cookies dhe nuk ju ndjek nëpër faqe të tjera. Regjistron shikime anonime të faqeve (faqja, faqja nga vini, shteti, lloji i shfletuesit) që të shohim cilat faqe janë të dobishme.",
+   "de": "Zur Zählung der Besuche nutzen wir Cloudflare Web Analytics. Es setzt keine Cookies und verfolgt Sie nicht über andere Websites hinweg. Erfasst werden anonyme Seitenaufrufe (Seite, verweisende Website, Land, Browsertyp), damit wir sehen, welche Seiten nützlich sind.",
+   "sr": "Za brojanje poseta koristimo Cloudflare Web Analytics, koji ne postavlja kolačiće i ne prati vas na drugim sajtovima. Beleži anonimne preglede stranica (stranica, sajt sa kog dolazite, zemlja, vrsta pregledača) da bismo videli koje stranice su korisne."
   }
  },
  "js": {
