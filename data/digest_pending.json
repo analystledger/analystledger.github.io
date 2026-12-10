@@ -103,5 +103,26 @@
   "line": "$NVDA's delayed 10-Q says fines over some Taiwan chip shipments are reasonably possible; Taiwan buyers made up ~$30.3B, over a quarter of revenue. CEO Huang's salary drops to $1.",
   "image": "social/news-nvda-10q-taiwan-export-fines-huang-pay-2026-12-09.png",
   "added": "2026-12-10T13:21:13.966334+00:00"
+ },
+ {
+  "id": "news-macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10",
+  "title": "Dow sheds 1,400 points despite in-line CPI",
+  "line": "Inflation came in as expected, stocks still slid: Dow -1,440 pts, S&P 500 -2.6% by midafternoon as a hawkish Fed and AI funding fears weighed. Core CPI held at 2.9%.",
+  "image": "social/news-macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10.png",
+  "added": "2026-12-10T20:49:17.478470+00:00"
+ },
+ {
+  "id": "news-nvda-huang-retain-ownership-regional-cloud-2026-12-10",
+  "title": "Nvidia to own systems sent to regional clouds",
+  "line": "$NVDA will keep ownership of AI systems it supplies to regional cloud providers and require end-user disclosure, Jensen Huang told House lawmakers. Shares fell over 5% to a 2026 low.",
+  "image": "social/news-nvda-huang-retain-ownership-regional-cloud-2026-12-10.png",
+  "added": "2026-12-10T20:50:07.871873+00:00"
+ },
+ {
+  "id": "news-cat-nscale-pause-generator-backlog-2026-12-10",
+  "title": "Caterpillar -6% on Nscale data center pause",
+  "line": "$CAT fell about 6% after Nscale paused its $45B Anthropic data center campus. A $3.4B Caterpillar generator order tied to the build is about 4% of its record $78B backlog.",
+  "image": "social/news-cat-nscale-pause-generator-backlog-2026-12-10.png",
+  "added": "2026-12-10T20:50:27.186624+00:00"
  }
 ]
