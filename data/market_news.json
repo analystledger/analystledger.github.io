@@ -1,5 +1,134 @@
 [
  {
+  "id": "macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10",
+  "date": "2026-12-10 13:30 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "Dow sheds 1,400 points as hawkish Fed and AI funding fears drown out in-line CPI",
+  "summary": "November consumer prices fell 0.1% on the month and rose 3.7% from a year earlier, while core CPI rose 0.2% on the month and 2.9% on the year, in line with forecasts as an 8.6% drop in gasoline offset sticky underlying inflation. Stocks slid anyway: by mid-afternoon Thursday the Dow was down about 1,440 points, or 2.8%, the S&P 500 had lost 2.6% to about 7,066 and more than $1 trillion in value, the Nasdaq was off 2.7% and the VIX had jumped more than 20% to around 25.",
+  "why": "The sell-off was broad, with Nvidia, Apple and Alphabet each losing more than $100 billion in value, AI infrastructure names hit by the Nscale pause, the dollar index at its highest since March 2025 and bitcoin back below $48,000. The open question is whether core inflation stuck near 2.9% keeps the Fed on the path its new dot plot implies, at least two more hikes in 2027, after traders raised bets on a January move.",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "DIA",
+   "NVDA",
+   "AAPL"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+   },
+   {
+    "name": "AP via BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/"
+   }
+  ]
+ },
+ {
+  "id": "nvda-huang-retain-ownership-regional-cloud-2026-12-10",
+  "date": "2026-12-10 17:00 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Nvidia to keep ownership of AI systems sold to regional clouds as shares hit 2026 low",
+  "summary": "In written remarks to the House Intelligence Committee ahead of a classified session Thursday, CEO Jensen Huang said Nvidia will supply regional cloud providers with complete systems that it owns for their useful life, require them to name end users, and inspect equipment, with next-generation Vera Rubin chips available to that group only under the new framework. Huang acknowledged reports that Nvidia chips were diverted to China, and shares fell more than 5% in the afternoon to about $124.50, the lowest level of the year and roughly 24% below where they stood when he was reinstated as CEO on November 23.",
+  "why": "Owning rather than selling hardware to smaller clouds could change how Nvidia books revenue and capital from those customers and adds compliance demands for GPU-renting neoclouds such as CoreWeave and Nebius. Still unclear are the financial terms of the model and the outcome of the SEC, Justice Department and Commerce investigations disclosed in Nvidia's delayed quarterly filing a day earlier.",
+  "tickers": [
+   "NVDA",
+   "CRWV",
+   "NBIS"
+  ],
+  "sources": [
+   {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-tighten-grip-ai-hardware-201002856.html"
+   }
+  ]
+ },
+ {
+  "id": "cat-nscale-pause-generator-backlog-2026-12-10",
+  "date": "2026-12-10 14:30 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Caterpillar drops about 6% as Nscale pause puts $3.4 billion generator order in focus",
+  "summary": "Caterpillar shares fell roughly 6% Thursday morning after Nscale halted construction of its West Virginia campus serving a $45 billion Anthropic compute contract until financing closes, expected in the first quarter of 2027. A $3.4 billion Caterpillar generator order tied to that Anthropic build equals about 4% of the company's record $78 billion backlog, and Applied Digital, which also has a data center build to finance, fell about 6% to 7%.",
+  "why": "Power generation for AI data centers has been a core growth story for Caterpillar, which aims to more than triple that business by 2030, so the pause is a read-through for other suppliers of on-site power and for developers relying on project debt. Caterpillar does not disclose how much of its backlog comes from builders that depend on outside financing, and the order's status hinges on whether Nscale's funding closes on time.",
+  "tickers": [
+   "CAT",
+   "APLD"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
+   }
+  ]
+ },
+ {
+  "id": "birk-q4-fy26-beat-fy27-us-flat-guide-2026-12-10",
+  "date": "2026-12-10 10:49 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Birkenstock sinks over 20% as U.S. inventory glut drags fiscal 2027 growth to 5%-6%",
+  "summary": "Birkenstock's fiscal fourth-quarter revenue rose 16% to €610.3 million and adjusted EPS of €0.52 edged past estimates, capping a year of 15% constant-currency growth. But it guided fiscal 2027 constant-currency growth to just 5% to 6%, with the Americas flat after a soft start to the U.S. holiday season and elevated inventory concentrated in one clog colorway, and the shares were down more than 22% in afternoon trading, below their prior 52-week low.",
+  "why": "The warning adds to signs of promotional pressure in U.S. footwear and wholesale channels, relevant for brands such as Deckers, Nike and On. Management expects inventory at the company and its wholesale partners to take several quarters to normalize, and it remains unclear how much margin it will give up clearing stock, though it still guides adjusted EBITDA margin of 31.2% to 31.7% and up to $200 million of buybacks.",
+  "tickers": [
+   "BIRK",
+   "DECK",
+   "NKE",
+   "ONON"
+  ],
+  "sources": [
+   {
+    "name": "Birkenstock 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001977102/000119312526492602/birk-ex99_1.htm"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/birkenstock-fy26-slides-beats-estimates-shares-tumble-on-us-warning-93CH-5079689"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+   }
+  ]
+ },
+ {
+  "id": "vnda-bausch-7-bid-rejected-poison-pill-2026-12-10",
+  "date": "2026-12-10 13:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Vanda rejects Bausch Health's $7-a-share cash bid and adopts a poison pill",
+  "summary": "Bausch Health made public a non-binding, all-cash offer of $7 per share for Vanda Pharmaceuticals, about a 64% premium to the prior close, saying it had sought private talks for roughly a year and sees the newly approved antipsychotic Bysanti as the main attraction. Vanda's board unanimously rejected the proposal as undervaluing the company and adopted a rights plan triggered at 10% ownership, yet the shares still rose about 27% to 34% Thursday, to roughly $5.75.",
+  "why": "The approach is a test of how buyers value newly launched specialty drugs as Vanda's Fanapt faces loss of exclusivity next year, and it marks Vanda's third rebuffed suitor after bids from Cycle Pharmaceuticals and Future Pak in 2024. Whether Bausch raises its offer, goes to shareholders directly or walks away is unknown, and the stock trading well below $7 shows doubt that a deal gets done.",
+  "tickers": [
+   "VNDA",
+   "BHC"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://investing.com/news/stock-market-news/vanda-rejects-bausch-health-takeover-bid-adopts-poison-pill-5080212"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+   }
+  ]
+ },
+ {
   "id": "nscale-anthropic-data-center-pause-2026-12-10",
   "date": "2026-12-10 02:00 UTC",
   "impact": "high",
