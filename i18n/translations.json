@@ -3219,6 +3219,66 @@
    "sq": "Për të numëruar vizitat përdorim Cloudflare Web Analytics, i cili nuk vendos cookies dhe nuk ju ndjek nëpër faqe të tjera. Regjistron shikime anonime të faqeve (faqja, faqja nga vini, shteti, lloji i shfletuesit) që të shohim cilat faqe janë të dobishme.",
    "de": "Zur Zählung der Besuche nutzen wir Cloudflare Web Analytics. Es setzt keine Cookies und verfolgt Sie nicht über andere Websites hinweg. Erfasst werden anonyme Seitenaufrufe (Seite, verweisende Website, Land, Browsertyp), damit wir sehen, welche Seiten nützlich sind.",
    "sr": "Za brojanje poseta koristimo Cloudflare Web Analytics, koji ne postavlja kolačiće i ne prati vas na drugim sajtovima. Beleži anonimne preglede stranica (stranica, sajt sa kog dolazite, zemlja, vrsta pregledača) da bismo videli koje stranice su korisne."
+  },
+  "Company factors": {
+   "de": "Unternehmensfaktoren",
+   "sq": "Faktorët e kompanisë",
+   "sr": "Faktori kompanije"
+  },
+  "Each factor shows its direction and strength, scored from our news feed, analyst ratings, prices and the event calendar.": {
+   "de": "Jeder Faktor zeigt Richtung und Stärke, bewertet aus unserem Nachrichtenfeed, Analystenbewertungen, Kursen und dem Terminkalender.",
+   "sq": "Çdo faktor tregon drejtimin dhe forcën, i vlerësuar nga lajmet tona, vlerësimet e analistëve, çmimet dhe kalendari i ngjarjeve.",
+   "sr": "Svaki faktor pokazuje smer i jačinu, ocenjen iz naših vesti, ocena analitičara, cena i kalendara događaja."
+  },
+  "Event calendar": {
+   "de": "Terminkalender",
+   "sq": "Kalendari i ngjarjeve",
+   "sr": "Kalendar događaja"
+  },
+  "Every update collects our market news, sector alerts, analyst ratings, prices and the earnings and macro calendar; tags each item to a stock and factor; and weighs them: High counts 3, Medium 2, Low 1. Interest-rate scores use how each sector moved after past Fed hikes and cuts. News tone is read from headline wording, so treat it as a guide.": {
+   "de": "Jede Aktualisierung sammelt unsere Marktnachrichten, Sektorwarnungen, Analystenbewertungen, Kurse sowie den Quartalszahlen- und Makrokalender, ordnet jeden Eintrag einer Aktie und einem Faktor zu und gewichtet: Hoch zählt 3, Mittel 2, Niedrig 1. Die Zinsbewertung nutzt, wie sich jeder Sektor nach früheren Zinserhöhungen und -senkungen der Fed entwickelt hat. Der Ton der Nachrichten wird aus den Schlagzeilen gelesen; nur als Orientierung.",
+   "sq": "Çdo përditësim mbledh lajmet tona të tregut, paralajmërimet e sektorëve, vlerësimet e analistëve, çmimet dhe kalendarin e fitimeve e makro; lidh çdo element me një aksion dhe faktor; dhe i pesh: E lartë vlen 3, Mesatare 2, E ulët 1. Vlerësimi i normave të interesit përdor si lëvizi çdo sektor pas rritjeve dhe uljeve të mëparshme të Fed. Toni i lajmeve lexohet nga titujt, prandaj merreni si orientim.",
+   "sr": "Svako ažuriranje prikuplja naše tržišne vesti, upozorenja za sektore, ocene analitičara, cene i kalendar rezultata i makro događaja; povezuje svaku stavku sa akcijom i faktorom; i meri ih: Visoko vredi 3, Srednje 2, Nisko 1. Ocena kamatnih stopa koristi kako se svaki sektor kretao posle ranijih povećanja i smanjenja Fed-a. Ton vesti se čita iz naslova, pa ga uzmite kao orijentir."
+  },
+  "For information only, not investment advice.": {
+   "de": "Nur zur Information, keine Anlageberatung.",
+   "sq": "Vetëm për informim, jo këshillë investimi.",
+   "sr": "Samo informativno, nije investicioni savet."
+  },
+  "How this page is fed": {
+   "de": "Woher die Daten kommen",
+   "sq": "Si ushqehet kjo faqe",
+   "sr": "Odakle dolaze podaci"
+  },
+  "Market & economy": {
+   "de": "Markt & Wirtschaft",
+   "sq": "Tregu dhe ekonomia",
+   "sr": "Tržište i ekonomija"
+  },
+  "See what pushes a stock up or down: interest rates, its sector, the price trend, market mood, analyst ratings, earnings and company news, from our news feed and calendar.": {
+   "de": "Sehen Sie, was eine Aktie bewegt: Zinsen, Sektor, Kurstrend, Marktstimmung, Analystenbewertungen, Quartalszahlen und Unternehmensnachrichten.",
+   "sq": "Shihni çfarë e shtyn një aksion lart ose poshtë: normat e interesit, sektori, trendi i çmimit, disponimi i tregut, vlerësimet e analistëve, fitimet dhe lajmet e kompanisë.",
+   "sr": "Pogledajte šta pomera akciju gore ili dole: kamatne stope, sektor, trend cene, raspoloženje tržišta, ocene analitičara, rezultati i vesti o kompaniji."
+  },
+  "Stock drivers": {
+   "de": "Kurstreiber",
+   "sq": "Faktorët e aksionit",
+   "sr": "Pokretači akcije"
+  },
+  "Stock drivers: what is moving this stock?": {
+   "de": "Kurstreiber: Was bewegt diese Aktie?",
+   "sq": "Faktorët e aksionit: çfarë e lëviz këtë aksion?",
+   "sr": "Pokretači akcije: šta pomera ovu akciju?"
+  },
+  "What is moving this stock?": {
+   "de": "Was bewegt diese Aktie?",
+   "sq": "Çfarë e lëviz këtë aksion?",
+   "sr": "Šta pomera ovu akciju?"
+  },
+  "What is pushing a stock up or down": {
+   "de": "Was eine Aktie nach oben oder unten treibt",
+   "sq": "Çfarë e shtyn një aksion lart ose poshtë",
+   "sr": "Šta gura akciju gore ili dole"
   }
  },
  "js": {
@@ -3976,6 +4036,221 @@
    "sq": "Kopjo",
    "de": "Kopieren",
    "sr": "Kopiraj"
+  },
+  "Positive": {
+   "de": "Positiv",
+   "sq": "Pozitiv",
+   "sr": "Pozitivno"
+  },
+  "Negative": {
+   "de": "Negativ",
+   "sq": "Negativ",
+   "sr": "Negativno"
+  },
+  "Neutral": {
+   "de": "Neutral",
+   "sq": "Neutral",
+   "sr": "Neutralno"
+  },
+  "Awaiting data": {
+   "de": "Daten folgen",
+   "sq": "Në pritje të të dhënave",
+   "sr": "Čeka se na podatke"
+  },
+  "Low": {
+   "de": "Niedrig",
+   "sq": "E ulët",
+   "sr": "Nisko"
+  },
+  "Earnings surprise": {
+   "de": "Ergebnisüberraschung",
+   "sq": "Surpriza e fitimeve",
+   "sr": "Iznenađenje u rezultatima"
+  },
+  "Guidance (outlook)": {
+   "de": "Prognose",
+   "sq": "Parashikimi",
+   "sr": "Prognoza"
+  },
+  "Company news": {
+   "de": "Unternehmensnachrichten",
+   "sq": "Lajmet e kompanisë",
+   "sr": "Vesti o kompaniji"
+  },
+  "Analyst ratings": {
+   "de": "Analystenbewertungen",
+   "sq": "Vlerësimet e analistëve",
+   "sr": "Ocene analitičara"
+  },
+  "Interest rates": {
+   "de": "Zinsen",
+   "sq": "Normat e interesit",
+   "sr": "Kamatne stope"
+  },
+  "Sector trend": {
+   "de": "Sektortrend",
+   "sq": "Trendi i sektorit",
+   "sr": "Trend sektora"
+  },
+  "Price trend": {
+   "de": "Kurstrend",
+   "sq": "Trendi i çmimit",
+   "sr": "Trend cene"
+  },
+  "Market mood": {
+   "de": "Marktstimmung",
+   "sq": "Disponimi i tregut",
+   "sr": "Raspoloženje tržišta"
+  },
+  "Price over about 3 months against the 50-day average": {
+   "de": "Kurs der letzten ca. 3 Monate gegenüber dem 50-Tage-Durchschnitt",
+   "sq": "Çmimi në rreth 3 muaj kundrejt mesatares 50-ditore",
+   "sr": "Cena u poslednja oko 3 meseca u odnosu na 50-dnevni prosek"
+  },
+  "above its 50-day average": {
+   "de": "über dem 50-Tage-Durchschnitt",
+   "sq": "mbi mesataren 50-ditore",
+   "sr": "iznad 50-dnevnog proseka"
+  },
+  "below its 50-day average": {
+   "de": "unter dem 50-Tage-Durchschnitt",
+   "sq": "nën mesataren 50-ditore",
+   "sr": "ispod 50-dnevnog proseka"
+  },
+  "price": {
+   "de": "Kurs",
+   "sq": "çmimi",
+   "sr": "cena"
+  },
+  "50-day average": {
+   "de": "50-Tage-Durchschnitt",
+   "sq": "mesatarja 50-ditore",
+   "sr": "50-dnevni prosek"
+  },
+  "Close of": {
+   "de": "Schlusskurs vom",
+   "sq": "Mbyllja e",
+   "sr": "Zatvaranje"
+  },
+  "Overall pressure": {
+   "de": "Gesamtdruck",
+   "sq": "Presioni i përgjithshëm",
+   "sr": "Ukupni pritisak"
+  },
+  "Pressure is mostly negative": {
+   "de": "Der Druck ist überwiegend negativ",
+   "sq": "Presioni është kryesisht negativ",
+   "sr": "Pritisak je uglavnom negativan"
+  },
+  "Pressure is mostly positive": {
+   "de": "Der Druck ist überwiegend positiv",
+   "sq": "Presioni është kryesisht pozitiv",
+   "sr": "Pritisak je uglavnom pozitivan"
+  },
+  "Pressure is mixed": {
+   "de": "Der Druck ist gemischt",
+   "sq": "Presioni është i përzier",
+   "sr": "Pritisak je mešovit"
+  },
+  "Next earnings": {
+   "de": "Nächste Quartalszahlen",
+   "sq": "Fitimet e ardhshme",
+   "sr": "Sledeći rezultati"
+  },
+  "date not announced yet": {
+   "de": "Termin noch nicht bekannt",
+   "sq": "data ende e pa njoftuar",
+   "sr": "datum još nije objavljen"
+  },
+  "Ratings and history for": {
+   "de": "Bewertungen und Verlauf für",
+   "sq": "Vlerësimet dhe historia për",
+   "sr": "Ocene i istorija za"
+  },
+  "Latest news affecting": {
+   "de": "Neueste Nachrichten zu",
+   "sq": "Lajmet e fundit që ndikojnë",
+   "sr": "Najnovije vesti za"
+  },
+  "No stories about this stock in the last 45 days.": {
+   "de": "Keine Meldungen zu dieser Aktie in den letzten 45 Tagen.",
+   "sq": "Asnjë lajm për këtë aksion në 45 ditët e fundit.",
+   "sr": "Nema vesti o ovoj akciji u poslednjih 45 dana."
+  },
+  "Fed": {
+   "de": "Fed",
+   "sq": "Fed",
+   "sr": "Fed"
+  },
+  "affects all sectors": {
+   "de": "betrifft alle Sektoren",
+   "sq": "ndikon në të gjithë sektorët",
+   "sr": "utiče na sve sektore"
+  },
+  "Consumer inflation (CPI)": {
+   "de": "Verbraucherpreise (CPI)",
+   "sq": "Inflacioni i konsumit (CPI)",
+   "sr": "Potrošačka inflacija (CPI)"
+  },
+  "Fed rate decision": {
+   "de": "Zinsentscheid der Fed",
+   "sq": "Vendimi i Fed për normat",
+   "sr": "Odluka Fed-a o stopama"
+  },
+  "earnings": {
+   "de": "Quartalszahlen",
+   "sq": "fitimet",
+   "sr": "rezultati"
+  },
+  "Results and outlook": {
+   "de": "Ergebnisse und Prognose",
+   "sq": "Rezultatet dhe parashikimi",
+   "sr": "Rezultati i prognoza"
+  },
+  "earnings date not announced yet": {
+   "de": "Termin der Quartalszahlen noch nicht bekannt",
+   "sq": "data e fitimeve ende e pa njoftuar",
+   "sr": "datum rezultata još nije objavljen"
+  },
+  "Earnings": {
+   "de": "Gewinne",
+   "sq": "Fitimet",
+   "sr": "Zarade"
+  },
+  "Mergers & acquisitions": {
+   "de": "Fusionen & Übernahmen",
+   "sq": "Bashkime & blerje",
+   "sr": "Spajanja i preuzimanja"
+  },
+  "Macro & Fed": {
+   "de": "Makro & Fed",
+   "sq": "Makro & Fed",
+   "sr": "Makro i Fed"
+  },
+  "Products & contracts": {
+   "de": "Produkte & Aufträge",
+   "sq": "Produkte & kontrata",
+   "sr": "Proizvodi i ugovori"
+  },
+  "Regulation & legal": {
+   "de": "Regulierung & Recht",
+   "sq": "Rregullimi & ligjore",
+   "sr": "Regulativa i pravo"
+  },
+  "Sector alert": {
+   "de": "Sektor-Warnung",
+   "sq": "Paralajmërim sektori",
+   "sr": "Upozorenje za sektor"
+  },
+  "Leadership": {
+   "de": "Führung",
+   "sq": "Udhëheqja",
+   "sr": "Rukovodstvo"
+  },
+  "Brokers & fintech": {
+   "de": "Broker & Fintech",
+   "sq": "Brokerë & fintech",
+   "sr": "Brokeri i fintech"
   }
  }
 }

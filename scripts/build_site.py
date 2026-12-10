@@ -208,6 +208,12 @@ def main():
         render(f"articles/{a['slug']}.html", "article.html", 1, a=a, tracked=set(stocks), **common)
     render("learn.html", "learn.html", 0, **common)
     render("tools.html", "tools.html", 0, **common)
+    drivers = load_json(os.path.join(DATA, "drivers.json"), {"stocks": {}, "macro": [], "updated": ""})
+    tracked_slugs = {slugify(s["ticker"]) for s in s_list}
+    for t, d in drivers.get("stocks", {}).items():
+        d["page"] = slugify(t) in tracked_slugs
+    render("drivers.html", "drivers.html", 0, drivers=drivers,
+           drivers_json=json.dumps(drivers, ensure_ascii=False).replace("</", "<\\/"), **common)
     render("calendar.html", "calendar.html", 0, cal=load_json(os.path.join(DATA, "calendar.json"), {}),
            weeks=calendar_weeks(load_json(os.path.join(DATA, "calendar.json"), {})), tracked=set(stocks), **common)
     render("glossary.html", "glossary.html", 0, G=load_json(os.path.join(DATA, "glossary.json"), {"cats": {}, "terms": []}), **common)
@@ -227,7 +233,7 @@ def main():
 
     # sitemap, robots, RSS
     base = CFG["base_url"].rstrip("/") + CFG.get("base_path", "")
-    urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "strategies.html", "tools.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
+    urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "strategies.html", "tools.html", "drivers.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
            [f"analysts/{a['slug']}.html" for a in a_list] + [f"stocks/{slugify(s['ticker'])}.html" for s in s_list] + \
            [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html"]
     urls = [("" if L["code"] == "en" else L["code"] + "/") + u for L in LANGS for u in urls]
