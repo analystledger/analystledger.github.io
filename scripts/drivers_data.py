@@ -184,7 +184,7 @@ def flip_score(t, f, sec_key, today):
         cash, debt, fcf, eb = f.get("cash") or 0, f.get("debt") or 0, f.get("fcf"), f.get("ebitda")
         lev = debt / eb if eb and eb > 0 else None
         strong = fcf is not None and fcf > 0 and (cash >= debt or (lev is not None and lev < 2.5))
-        weak = (fcf is None or fcf <= 0) and debt > cash
+        weak = (fcf is None or fcf <= 0) and debt > cash and (lev is None or lev >= 3)
         out["F"] = {"s": "pass" if strong else "fail" if weak else "mixed",
                     "text": f"Cash {bn(cash)}, debt {bn(debt)}, free cash flow {bn(fcf)} over the last 12 months"
                             + (f"; debt is {lev:.1f}x yearly earnings (EBITDA)." if lev is not None else ".")}
