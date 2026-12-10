@@ -1,5 +1,148 @@
 [
  {
+  "id": "nscale-anthropic-data-center-pause-2026-12-10",
+  "date": "2026-12-10 02:00 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Nscale halts $45 billion Anthropic data center build pending financing, hitting AI stocks",
+  "summary": "UK-based, Nvidia-backed Nscale said late Wednesday it is pausing construction of its Monarch Compute campus in West Virginia, which serves a $45 billion, six-year Anthropic contract, until project financing closes, now expected in the first quarter of 2027. The same day it scrapped a $1.65 billion all-stock purchase of Anyscale after postponing its IPO, and Nasdaq 100 futures fell roughly 1% to 1.5% overnight, with CoreWeave and Nebius down more than 2% and IREN down 2.5% premarket Thursday.",
+  "why": "The pause tests the financing chain behind neocloud capacity, with read-through to Nvidia, CoreWeave, Nebius, IREN and the lenders backing GPU-heavy builds, and Nvidia's own filing the same night warned that data center partners are struggling to raise capital and secure land and power. Anthropic can exit the contract if capacity arrives late, Bloomberg puts the cost of finishing the campus at $30 billion or more, and Nscale's talks with Nvidia over bridge-loan guarantees have taken longer than expected.",
+  "tickers": [
+   "NVDA",
+   "CRWV",
+   "NBIS",
+   "IREN"
+  ],
+  "sources": [
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+   },
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+   },
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+   }
+  ]
+ },
+ {
+  "id": "avgo-q4-fy26-ai-guide-125b-2026-12-09",
+  "date": "2026-12-09 21:10 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Broadcom raises fiscal 2027 AI chip outlook to $125 billion as sales nearly double",
+  "summary": "Broadcom's fiscal fourth-quarter revenue rose 97% from a year earlier to $35.4 billion, ahead of the roughly $34.9 billion consensus, as AI semiconductor sales jumped 245% to $22.3 billion and adjusted EPS of $3.91 topped the $3.83 estimate. It guided first-quarter revenue to about $38.7 billion, including $26 billion from AI chips, raised its fiscal 2027 AI revenue outlook to $125 billion from $115 billion, lifted the dividend 11% to $0.72 and authorized a $20 billion buyback; shares rose about 4% after hours and roughly 2% premarket Thursday.",
+  "why": "The custom-accelerator outlook is a read-through for Nvidia, Marvell and AMD and for the hyperscalers designing their own chips, arriving just as the Nscale pause revives questions about how AI data centers get funded. Management flagged gross-margin pressure from a richer AI and memory mix, and vendor financing to two customers that includes residual value guarantees which could reach about $50 billion by the end of fiscal 2027.",
+  "tickers": [
+   "AVGO",
+   "NVDA",
+   "MRVL",
+   "AMD"
+  ],
+  "sources": [
+   {
+    "name": "Broadcom 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5005558"
+   },
+   {
+    "name": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9249090/broadcom-inc-avgo-q4-2026-earnings-call-highlights-record-354-billion-revenue-ai-semiconductor-sales-surge-245-and-fy2027-ai-guidance-raised-to-125-billion"
+   }
+  ]
+ },
+ {
+  "id": "nvda-10q-taiwan-export-fines-huang-pay-2026-12-09",
+  "date": "2026-12-09 23:00 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Nvidia warns of possibly material fines over Taiwan chip shipments in delayed filing",
+  "summary": "Nvidia's delayed quarterly report, filed Wednesday, discloses a review of specific shipments of regulated chips to one Taiwan customer and says fines are reasonably possible but cannot yet be estimated, while the SEC, the Justice and Commerce departments and state authorities examine export-control compliance, Megaspeed and CEO Jensen Huang's conduct. Huang's base salary drops to $1 from $1.5 million with no bonuses or stock awards through fiscal 2028 and the company again cited material weaknesses in its reporting controls; shares, 44% below their October record, rose 1% to 2.5% after hours and about 0.6% premarket.",
+  "why": "Taiwan-billed buyers generated about $30.3 billion, more than a quarter of Nvidia's revenue last quarter, so any curbs or penalties would ripple to server builders and cloud customers that route orders through the island. Nvidia gave no loss range or timeline for the probes and warned that customer audits could suspend or cancel sales; Huang is due before the House Intelligence Committee on Thursday.",
+  "tickers": [
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "SEC 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   },
+   {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html"
+   }
+  ]
+ },
+ {
+  "id": "adbe-q4-fy26-beat-fy27-revenue-guide-miss-2026-12-09",
+  "date": "2026-12-09 21:05 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Adobe tops estimates, but its fiscal 2027 sales outlook lands about $1 billion short",
+  "summary": "Adobe's fiscal fourth-quarter revenue rose 11% to $6.87 billion and adjusted EPS climbed 16% to $6.38, slightly ahead of the $6.83 billion and $6.33 consensus, in the first report under new CEO Anil Chakravarthy. Its fiscal 2027 revenue forecast of $27.90 billion to $28.10 billion trailed the roughly $29 billion Street view even as adjusted EPS guidance of $28.00 to $28.20 topped estimates near $27.60, and the shares fell about 5.6% after hours and close to 6% premarket Thursday.",
+  "why": "The outlook feeds the debate over whether generative AI tools erode demand for seat-based creative and document software, a question also hanging over application-software peers such as Figma, Salesforce and Autodesk. Annual recurring revenue grew 9.5% in fiscal 2026, short of the 10.2% target, and the gap between soft sales guidance and above-consensus profit guidance leaves open how much of the earnings outlook rests on cost control rather than growth.",
+  "tickers": [
+   "ADBE",
+   "FIG",
+   "CRM",
+   "ADSK"
+  ],
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64022837/ciena-adobe-and-3-stocks-to-watch-heading-into-thursday"
+   },
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+   }
+  ]
+ },
+ {
+  "id": "cien-q4-fy26-eps-miss-fy27-guide-5b-buyback-2026-12-10",
+  "date": "2026-12-10 11:00 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Ciena slides as EPS misses despite 33% sales growth and an above-consensus 2027 guide",
+  "summary": "Ciena's fiscal fourth-quarter revenue rose 33% to $1.80 billion, beating the $1.76 billion consensus and its own $1.75 billion midpoint, but adjusted EPS of $1.89 missed the $2.08 estimate as adjusted gross margin came in at 41.5%. It guided fiscal 2027 revenue to $8.6 billion, plus or minus $200 million, above the $8.43 billion Street view, targeted a 27% adjusted operating margin and authorized a $5 billion buyback, yet the shares fell about 5% to 6.5% premarket.",
+  "why": "As the largest pure-play optical systems vendor, Ciena is a read-through for AI networking names such as Lumentum, Coherent, Arista and Corning that depend on hyperscaler data-center interconnect spending. The open questions are whether gross margin can climb from 41.5% to the 46% midpoint guided for fiscal 2027 and whether financing strains like Nscale's pause slow the build-outs behind the order book.",
+  "tickers": [
+   "CIEN",
+   "LITE",
+   "COHR",
+   "ANET",
+   "GLW"
+  ],
+  "sources": [
+   {
+    "name": "Ciena 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5079053"
+   },
+   {
+    "name": "CoinCentral",
+    "url": "https://coincentral.com/ciena-cien-stock-drops-5-after-earnings-miss-despite-higher-2027-targets/"
+   }
+  ]
+ },
+ {
   "id": "macro-fed-hikes-to-4-25-two-more-2027-2026-12-09",
   "date": "2026-12-09 19:00 UTC",
   "impact": "high",
