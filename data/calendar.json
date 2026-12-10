@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-09",
- "earnings_updated": "2026-12-09",
+ "updated": "2026-12-10",
+ "earnings_updated": "2026-12-10",
  "earnings": [
-  {
-   "date": "2026-12-09",
-   "ticker": "AVGO",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-09",
-   "ticker": "MEI",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-10",
    "ticker": "COST",
@@ -802,11 +788,6 @@
   }
  ],
  "macro": [
-  {
-   "date": "2026-12-09",
-   "kind": "fomc_decision",
-   "note": ""
-  },
   {
    "date": "2026-12-10",
    "kind": "cpi",
