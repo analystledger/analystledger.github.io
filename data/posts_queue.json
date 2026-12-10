@@ -896,5 +896,44 @@
   "short": "$CHWY Q3 sales rose 8.3% to $3.38B vs $3.34B expected; it raised FY guidance and added a $1.25B buyback. Shares up ~29% midday while $WOOF fell 20%+ on a miss. https://analystledger.com/news.html #Chewy #earnings",
   "long": "Chewy's quarter stood out in pet retail on a day when rival Petco missed and cut its outlook.\n\n• Q3 net sales +8.3% to $3.38B vs $3.34B consensus; adj. EPS $0.39 vs $0.385\n• FY sales guide raised to $13.56B-$13.59B; adj. EBITDA margin 6.8%\n• Board added $1.25B to the buyback; $CHWY up about 29% midday\n\nSources: https://analystledger.com/news.html\n\n#Chewy #earnings #AnalystLedger",
   "posted_utc": "2026-12-09 20:51"
+ },
+ {
+  "id": "news-nscale-anthropic-data-center-pause-2026-12-10",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Nscale pauses $45B Anthropic build",
+  "card_lines": [
+   "Financing now seen closing in Q1 2027",
+   "$1.65B Anyscale deal scrapped, IPO delayed",
+   "$CRWV, $NBIS down 2%+ premarket"
+  ],
+  "short": "Nscale paused its West Virginia campus for a $45B, six-year Anthropic contract until financing closes, now seen in Q1 2027. $CRWV and $NBIS fell 2%+ premarket. https://analystledger.com/news.html #AI #DataCenters",
+  "long": "A pause at one of the largest AI data center projects puts the financing behind neocloud capacity under the spotlight.\n\n• Nvidia-backed Nscale halted its Monarch Compute campus, tied to a $45B, six-year Anthropic deal, until financing closes, expected Q1 2027\n• It also scrapped a $1.65B all-stock Anyscale deal and pushed back its IPO\n• Nasdaq 100 futures fell roughly 1% to 1.5%; $CRWV and $NBIS dropped 2%+ premarket\n\nSources: https://analystledger.com/news.html\n\n#AI #DataCenters #AnalystLedger"
+ },
+ {
+  "id": "news-avgo-q4-fy26-ai-guide-125b-2026-12-09",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Broadcom lifts FY27 AI outlook to $125B",
+  "card_lines": [
+   "Q4 revenue +97% to $35.4B vs ~$34.9B est.",
+   "AI chip sales +245% to $22.3B",
+   "Q1 guide ~$38.7B; $20B buyback for $AVGO"
+  ],
+  "short": "$AVGO Q4 revenue rose 97% to $35.4B, beating ~$34.9B estimates, as AI chip sales jumped 245%. It raised its FY27 AI outlook to $125B from $115B. https://analystledger.com/news.html #Broadcom #earnings",
+  "long": "Broadcom's quarter offered a fresh read on custom AI chip demand on a night when AI financing worries hit futures.\n\n• Q4 revenue +97% to $35.4B vs ~$34.9B consensus; adj. EPS $3.91 vs $3.83\n• AI semiconductor revenue +245% to $22.3B; Q1 guide ~$38.7B incl. $26B AI\n• FY27 AI outlook raised to $125B from $115B; dividend +11%, $20B buyback\n\nSources: https://analystledger.com/news.html\n\n#Broadcom #earnings #AnalystLedger"
+ },
+ {
+  "id": "news-nvda-10q-taiwan-export-fines-huang-pay-2026-12-09",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Nvidia flags possible fines over Taiwan sales",
+  "card_lines": [
+   "Taiwan buyers: ~$30.3B, over 1/4 of revenue",
+   "Huang base salary cut to $1 from $1.5M",
+   "$NVDA still 44% below its October record"
+  ],
+  "short": "$NVDA's delayed 10-Q says fines over some Taiwan chip shipments are reasonably possible; Taiwan buyers made up ~$30.3B, over a quarter of revenue. CEO Huang's salary drops to $1. https://analystledger.com/news.html #Nvidia #ExportControls",
+  "long": "Nvidia's long-delayed quarterly filing puts numbers around the legal overhang facing the world's best-known AI chipmaker.\n\n• Review of regulated-chip shipments to one Taiwan customer; fines called reasonably possible, no estimate given\n• SEC, DOJ, Commerce and state authorities are examining export compliance and CEO conduct\n• Huang's base salary falls to $1 from $1.5M, with no bonuses or stock awards through FY2028\n\nSources: https://analystledger.com/news.html\n\n#Nvidia #ExportControls #AnalystLedger"
  }
 ]
