@@ -941,7 +941,7 @@
  },
  {
   "id": "news-macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Dow sheds 1,400 points despite in-line CPI",
   "card_lines": [
@@ -950,11 +950,12 @@
    "Fed dots: at least two more hikes in 2027"
   ],
   "short": "Inflation came in as expected, stocks still slid: Dow -1,440 pts, S&P 500 -2.6% by midafternoon as a hawkish Fed and AI funding fears weighed. Core CPI held at 2.9%. https://analystledger.github.io/news.html #stocks #CPI",
-  "long": "An in-line inflation print did little to calm markets a day after the Fed hiked and signalled more to come.\n\n• November CPI fell 0.1% on the month and rose 3.7% year over year; core rose 0.2% and 2.9%, matching forecasts.\n• By mid-afternoon the Dow was down about 1,440 points (2.8%), the S&P 500 2.6% and the Nasdaq 2.7%, with the VIX near 25.\n• The Fed's dot plot shows at least two more hikes in 2027, and the dollar index hit its highest level since March 2025.\n\nSources: https://analystledger.github.io/news.html\n\n#stocks #CPI #Fed"
+  "long": "An in-line inflation print did little to calm markets a day after the Fed hiked and signalled more to come.\n\n• November CPI fell 0.1% on the month and rose 3.7% year over year; core rose 0.2% and 2.9%, matching forecasts.\n• By mid-afternoon the Dow was down about 1,440 points (2.8%), the S&P 500 2.6% and the Nasdaq 2.7%, with the VIX near 25.\n• The Fed's dot plot shows at least two more hikes in 2027, and the dollar index hit its highest level since March 2025.\n\nSources: https://analystledger.github.io/news.html\n\n#stocks #CPI #Fed",
+  "posted_utc": "2026-12-10 20:50"
  },
  {
   "id": "news-nvda-huang-retain-ownership-regional-cloud-2026-12-10",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Nvidia to own systems sent to regional clouds",
   "card_lines": [
@@ -963,11 +964,12 @@
    "Shares -5% to about $124.50, a 2026 low"
   ],
   "short": "$NVDA will keep ownership of AI systems it supplies to regional cloud providers and require end-user disclosure, Jensen Huang told House lawmakers. Shares fell over 5% to a 2026 low. https://analystledger.github.io/news.html #Nvidia #AI",
-  "long": "Nvidia is changing how it supplies smaller cloud customers as it tries to stop chips from being diverted to China.\n\n• In remarks to the House Intelligence Committee, CEO Jensen Huang said Nvidia will own systems supplied to regional cloud providers for their useful life and inspect them.\n• Providers must name end users; Vera Rubin chips go to that group only under the new framework.\n• Shares fell more than 5% to about $124.50, the lowest of the year, a day after Nvidia disclosed SEC, DOJ and Commerce probes.\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AI #semiconductors"
+  "long": "Nvidia is changing how it supplies smaller cloud customers as it tries to stop chips from being diverted to China.\n\n• In remarks to the House Intelligence Committee, CEO Jensen Huang said Nvidia will own systems supplied to regional cloud providers for their useful life and inspect them.\n• Providers must name end users; Vera Rubin chips go to that group only under the new framework.\n• Shares fell more than 5% to about $124.50, the lowest of the year, a day after Nvidia disclosed SEC, DOJ and Commerce probes.\n\nSources: https://analystledger.github.io/news.html\n\n#Nvidia #AI #semiconductors",
+  "posted_utc": "2026-12-10 20:50"
  },
  {
   "id": "news-cat-nscale-pause-generator-backlog-2026-12-10",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Caterpillar -6% on Nscale data center pause",
   "card_lines": [
@@ -976,6 +978,7 @@
    "Nscale expects financing to close in Q1 2027"
   ],
   "short": "$CAT fell about 6% after Nscale paused its $45B Anthropic data center campus. A $3.4B Caterpillar generator order tied to the build is about 4% of its record $78B backlog. https://analystledger.github.io/news.html #Caterpillar #AI",
-  "long": "The pause at Nscale's West Virginia campus is spreading beyond chip stocks to the suppliers that power AI data centers.\n\n• Caterpillar shares fell roughly 6% Thursday morning; Applied Digital dropped about 6% to 7%.\n• A $3.4 billion Caterpillar generator order tied to the Anthropic build equals about 4% of its record $78 billion backlog.\n• Nscale expects project financing to close in the first quarter of 2027.\n\nSources: https://analystledger.github.io/news.html\n\n#Caterpillar #AI #datacenters"
+  "long": "The pause at Nscale's West Virginia campus is spreading beyond chip stocks to the suppliers that power AI data centers.\n\n• Caterpillar shares fell roughly 6% Thursday morning; Applied Digital dropped about 6% to 7%.\n• A $3.4 billion Caterpillar generator order tied to the Anthropic build equals about 4% of its record $78 billion backlog.\n• Nscale expects project financing to close in the first quarter of 2027.\n\nSources: https://analystledger.github.io/news.html\n\n#Caterpillar #AI #datacenters",
+  "posted_utc": "2026-12-10 20:50"
  }
 ]
