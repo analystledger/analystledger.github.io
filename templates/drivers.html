@@ -32,6 +32,14 @@
 .dv-date{min-width:56px;text-align:center;background:var(--bg);border-radius:8px;padding:4px 0;font-size:12px;color:var(--muted)}
 .dv-date b{display:block;font-size:17px;color:var(--ink)}
 .dv-sign{margin-left:auto;font-weight:700}
+.dv-flip{margin-top:18px}
+.dv-flip .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}
+.dv-fl{background:var(--bg);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.dv-fl .k{display:flex;align-items:center;gap:10px;font-weight:700}
+.dv-fl .L{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;color:#fff;background:var(--navy)}
+.dv-fl p{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
+.s-pass{background:#dce8f7;color:#1e4e86}.s-mixed{background:#fdf3d0;color:#6b5200}.s-fail{background:#fdebd3;color:#8a3e06}.s-na{background:#e6eaf0;color:#3a4656}
+.dv-score{font-size:15px;font-weight:700}
 </style>
 <div class="dv-top">
   <section class="hero small">
@@ -45,6 +53,14 @@
   <div class="dv-hub" id="dv-hub" aria-live="polite"></div>
   <div class="dv-col"><div class="dv-h">{{ _("Market & economy") }}</div><div class="dv-col" id="dv-right"></div></div>
 </div>
+<section class="card dv-flip" aria-labelledby="dv-fh">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline">
+    <h2 style="margin:0;font-size:17px" id="dv-fh">{{ _("FLIP checklist: a quality check before buying") }}</h2>
+    <span class="dv-score" id="dv-fs"></span>
+  </div>
+  <p class="muted" style="margin:6px 0 0;font-size:13px">{{ _("Financials, Leadership, Industry, Positioning & profitability. Figures are from the company's latest reported results (last 12 months).") }}</p>
+  <div class="grid4" id="dv-fg"></div>
+</section>
 <div class="dv-two">
   <section class="card"><h2 style="margin-top:0;font-size:17px" id="dv-nh"></h2><ul class="dv-list" id="dv-news"></ul></section>
   <section class="card"><h2 style="margin-top:0;font-size:17px">{{ _("Event calendar") }}</h2><ul class="dv-list" id="dv-ev"></ul></section>
@@ -90,6 +106,16 @@
       '<div class="dv-row" style="font-size:13px;font-weight:600"><span style="color:#b4530a">' + esc(T("Negative")) + " " + np + '%</span><span style="color:#1e4e86">' + esc(T("Positive")) + " " + pp + "%</span></div>" +
       '<p style="margin:0;font-size:13px" class="muted">' + esc(mood) + ". " + esc(T("Next earnings")) + ": " + esc(s.next_earnings || T("date not announced yet")) + ".</p></div>" +
       (s.page ? '<a class="btn" href="' + window.ROOT + "stocks/" + t.toLowerCase() + '.html">' + esc(T("Ratings and history for")) + " " + esc(t) + "</a>" : "");
+    var F = s.flip, NM = { F: T("Financials"), L: T("Leadership"), I: T("Industry"), P: T("Positioning & profitability") },
+        SL = { pass: T("Pass"), mixed: T("Mixed"), fail: T("Fail") };
+    if (F) {
+      document.getElementById("dv-fs").textContent = F.passes + " / 4 " + T("boxes checked") + (F.quarter ? " · " + T("latest quarter") + " " + F.quarter : "");
+      document.getElementById("dv-fg").innerHTML = ["F", "L", "I", "P"].map(function (k) {
+        var x = F[k], st = x.s || "na";
+        return '<div class="dv-fl"><div class="k"><span class="L">' + k + "</span>" + esc(NM[k]) + '<span class="dv-tag s-' + st + '" style="margin-left:auto">' +
+          esc(x.s ? SL[x.s] : T("Awaiting data")) + "</span></div><p>" + esc(x.text) + "</p></div>";
+      }).join("");
+    } else { document.getElementById("dv-fs").textContent = ""; document.getElementById("dv-fg").innerHTML = '<p class="muted">' + esc(T("Awaiting data")) + "</p>"; }
     document.getElementById("dv-nh").textContent = T("Latest news affecting") + " " + t;
     var news = s.news.length ? s.news.map(function (n) {
       var c = n.tone > 0 ? ["+", "#1e4e86"] : n.tone < 0 ? ["−", "#b4530a"] : ["·", "#5b6b80"];

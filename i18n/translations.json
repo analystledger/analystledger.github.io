@@ -3279,6 +3279,16 @@
    "de": "Was eine Aktie nach oben oder unten treibt",
    "sq": "Çfarë e shtyn një aksion lart ose poshtë",
    "sr": "Šta gura akciju gore ili dole"
+  },
+  "FLIP checklist: a quality check before buying": {
+   "de": "FLIP-Checkliste: Qualitätsprüfung vor dem Kauf",
+   "sq": "Lista FLIP: kontroll cilësie para blerjes",
+   "sr": "FLIP lista: provera kvaliteta pre kupovine"
+  },
+  "Financials, Leadership, Industry, Positioning & profitability. Figures are from the company's latest reported results (last 12 months).": {
+   "de": "Finanzen, Führung, Branche, Marktstellung & Profitabilität. Zahlen aus den zuletzt gemeldeten Ergebnissen (letzte 12 Monate).",
+   "sq": "Financat, Udhëheqja, Industria, Pozicionimi dhe fitimi. Shifrat janë nga rezultatet e fundit të raportuara (12 muajt e fundit).",
+   "sr": "Finansije, Rukovodstvo, Industrija, Pozicija i profitabilnost. Brojke su iz poslednjih objavljenih rezultata (poslednjih 12 meseci)."
   }
  },
  "js": {
@@ -4251,6 +4261,46 @@
    "de": "Broker & Fintech",
    "sq": "Brokerë & fintech",
    "sr": "Brokeri i fintech"
+  },
+  "Financials": {
+   "de": "Finanzen",
+   "sq": "Financat",
+   "sr": "Finansije"
+  },
+  "Industry": {
+   "de": "Branche",
+   "sq": "Industria",
+   "sr": "Industrija"
+  },
+  "Positioning & profitability": {
+   "de": "Marktstellung & Profitabilität",
+   "sq": "Pozicionimi dhe fitimi",
+   "sr": "Pozicija i profitabilnost"
+  },
+  "Pass": {
+   "de": "Erfüllt",
+   "sq": "Kalon",
+   "sr": "Ispunjava"
+  },
+  "Mixed": {
+   "de": "Teilweise",
+   "sq": "Pjesërisht",
+   "sr": "Delimično"
+  },
+  "Fail": {
+   "de": "Nicht erfüllt",
+   "sq": "Nuk kalon",
+   "sr": "Ne ispunjava"
+  },
+  "boxes checked": {
+   "de": "Punkte erfüllt",
+   "sq": "kritere të plotësuara",
+   "sr": "kriterijuma ispunjeno"
+  },
+  "latest quarter": {
+   "de": "letztes Quartal",
+   "sq": "tremujori i fundit",
+   "sr": "poslednji kvartal"
   }
  }
 }

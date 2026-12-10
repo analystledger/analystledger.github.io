@@ -270,17 +270,41 @@
      "tone": -1,
      "id": "nvda-10q-filing-delay-report-selloff-2026-12-04"
     }
-   ]
+   ],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Jensen Huang, CEO since 1993 and founder."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Chips power data centres, AI, phones and cars. Prices still swing with rates (-11.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "Leading AI chips plus its CUDA software, which most AI developers build on."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "INTC": {
    "name": "Intel",
    "group": "Chips",
    "sector": "Technology",
-   "price": 57.55,
-   "asof": "2026-12-09",
-   "ma50": 76.93,
-   "diff": -25.2,
+   "price": 58.51,
+   "asof": "2026-12-04",
+   "ma50": 80.66,
+   "diff": -27.5,
    "spark": [
+    104.47,
+    106.24,
+    100.32,
     102.94,
     97.19,
     97.14,
@@ -340,12 +364,12 @@
     62.54,
     60.5,
     63.06,
-    58.51,
-    55.64,
-    55.35,
-    57.55
+    58.51
    ],
    "ma_spark": [
+    100.13,
+    99.62,
+    98.83,
     98.35,
     97.89,
     97.39,
@@ -405,10 +429,7 @@
     84.49,
     83.23,
     82.04,
-    80.66,
-    79.31,
-    78.1,
-    76.93
+    80.66
    ],
    "left": [
     {
@@ -431,9 +452,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": "neg",
-     "str": "High",
-     "text": "29% of 48 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "dir": null,
+     "str": null,
+     "text": "Rating data for this stock is being added."
     }
    ],
    "right": [
@@ -453,7 +474,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "High",
-     "text": "INTC is 25% below its 50-day average ($76.93)."
+     "text": "INTC is 28% below its 50-day average ($80.66)."
     },
     {
      "name": "Market mood",
@@ -462,10 +483,31 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 14,
+   "neg": 11,
    "pos": 0,
    "next_earnings": "2027-01-28",
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "mixed",
+     "text": "Lip-Bu Tan, CEO since 2025; new in the role (1 year)."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Chips power data centres, AI, phones and cars. Prices still swing with rates (-11.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "Large chip factories, but it has lost its manufacturing lead and market share."
+    },
+    "passes": 1,
+    "quarter": null
+   }
   },
   "NBIS": {
    "name": "Nebius",
@@ -682,17 +724,41 @@
      "tone": 1,
      "id": "nvda-huang-reinstated-2026-11-23"
     }
-   ]
+   ],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Arkady Volozh, CEO since 2024 and founder."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Cloud computing for AI is core infrastructure for the digital economy. Prices still swing with rates (-11.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "One of several fast-growing AI cloud providers; no clear lasting edge yet."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "COHR": {
    "name": "Coherent",
    "group": "AI optics",
    "sector": "Technology",
-   "price": 240.76,
-   "asof": "2026-12-09",
-   "ma50": 241.96,
-   "diff": -0.5,
+   "price": 244.3,
+   "asof": "2026-12-04",
+   "ma50": 245.16,
+   "diff": -0.4,
    "spark": [
+    301.88,
+    303.48,
+    293.17,
     305.37,
     266.5,
     271.17,
@@ -752,12 +818,12 @@
     265.86,
     260.64,
     270.04,
-    244.3,
-    238.95,
-    230.5,
-    240.76
+    244.3
    ],
    "ma_spark": [
+    305.55,
+    303.79,
+    301.76,
     300.5,
     299.16,
     297.87,
@@ -817,10 +883,7 @@
     247.7,
     246.7,
     246.09,
-    245.16,
-    244.03,
-    242.99,
-    241.96
+    245.16
    ],
    "left": [
     {
@@ -843,9 +906,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": "pos",
-     "str": "High",
-     "text": "81% of 27 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "dir": null,
+     "str": null,
+     "text": "Rating data for this stock is being added."
     }
    ],
    "right": [
@@ -865,7 +928,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "COHR is 0% below its 50-day average ($241.96)."
+     "text": "COHR is 0% below its 50-day average ($245.16)."
     },
     {
      "name": "Market mood",
@@ -875,7 +938,7 @@
     }
    ],
    "neg": 11,
-   "pos": 3,
+   "pos": 0,
    "next_earnings": "2027-02-03",
    "news": [
     {
@@ -885,7 +948,28 @@
      "tone": -1,
      "id": "cien-q4-fy26-eps-miss-fy27-guide-5b-buyback-2026-12-10"
     }
-   ]
+   ],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "mixed",
+     "text": "Jim Anderson, CEO since 2024; new in the role (2 years)."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Optical networking carries the data behind cloud and AI. Prices still swing with rates (-11.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "A top maker of laser and optical parts used in data-centre networks."
+    },
+    "passes": 1,
+    "quarter": null
+   }
   },
   "CRWV": {
    "name": "CoreWeave",
@@ -1116,7 +1200,28 @@
      "tone": 1,
      "id": "nvda-huang-reinstated-2026-11-23"
     }
-   ]
+   ],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Michael Intrator, CEO since 2017 and founder."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Cloud computing for AI is core infrastructure for the digital economy. Prices still swing with rates (-11.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "The largest specialist AI cloud, with long contracts; rivals include the big clouds."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "GOOGL": {
    "name": "Alphabet (Google)",
@@ -1127,7 +1232,6 @@
    "ma50": 307.9,
    "diff": -8.2,
    "spark": [
-    338.5,
     349.39,
     344.98,
     342.87,
@@ -1192,56 +1296,55 @@
     282.54
    ],
    "ma_spark": [
-    347.18,
-    346.97,
-    346.54,
-    346.06,
-    345.76,
-    345.58,
-    345.53,
-    345.51,
-    345.07,
-    344.5,
-    344.29,
-    344.21,
-    343.99,
-    343.93,
-    343.85,
-    344.37,
-    344.9,
-    345.32,
-    345.66,
-    345.89,
-    346.25,
-    346.18,
-    345.79,
-    345.19,
+    349.39,
+    347.19,
+    345.75,
+    346.14,
+    346.82,
+    348.18,
+    348.61,
+    347.26,
+    346.71,
+    346.44,
+    346.1,
+    345.67,
+    345.55,
+    345.02,
     344.92,
-    344.58,
-    344.38,
-    344.03,
-    343.85,
-    343.47,
-    342.94,
-    342.36,
-    341.89,
-    341.51,
-    340.29,
-    339.07,
-    337.76,
-    336.39,
-    335.23,
-    334.05,
-    332.93,
-    331.76,
-    330.72,
-    329.89,
-    329.12,
-    328.19,
-    327.09,
-    325.93,
-    324.96,
-    323.76,
+    345.02,
+    345.18,
+    345.47,
+    345.62,
+    345.92,
+    346.25,
+    346.59,
+    346.63,
+    346.74,
+    346.5,
+    346.41,
+    346.18,
+    345.77,
+    345.03,
+    344.2,
+    343.32,
+    342.61,
+    342.07,
+    340.36,
+    338.63,
+    336.97,
+    335.43,
+    334.21,
+    332.88,
+    331.68,
+    330.62,
+    329.59,
+    328.75,
+    328.07,
+    327.35,
+    326.4,
+    325.42,
+    324.52,
+    323.46,
     322.3,
     320.95,
     319.64,
@@ -1277,9 +1380,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": "pos",
-     "str": "High",
-     "text": "88% of 60 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "dir": null,
+     "str": null,
+     "text": "Rating data for this stock is being added."
     }
    ],
    "right": [
@@ -1309,9 +1412,30 @@
     }
    ],
    "neg": 6,
-   "pos": 3,
+   "pos": 0,
    "next_earnings": "2027-02-03",
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Sundar Pichai, CEO since 2015."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Search, advertising and cloud are core to the digital economy. Prices still swing with rates (-6.1% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "Search, YouTube and Android reach billions of users; its own AI chips and models."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "AMZN": {
    "name": "Amazon",
@@ -1514,7 +1638,28 @@
      "tone": 1,
      "id": "amzn-13b-convertible-notes-2026-12-01"
     }
-   ]
+   ],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Andy Jassy, CEO since 2021."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Online retail and cloud computing are core to the digital economy. Prices still swing with rates (-6.4% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "Largest online retailer and largest cloud provider (AWS); huge delivery network."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "LLY": {
    "name": "Eli Lilly",
@@ -1717,17 +1862,41 @@
      "tone": 1,
      "id": "lly-30b-buyback-dividend-raise-15pct-2026-12-07"
     }
-   ]
+   ],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "David Ricks, CEO since 2017."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Medicines are needed in every economy."
+    },
+    "P": {
+     "s": null,
+     "text": "Leader in weight-loss and diabetes drugs, protected by patents."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "BMY": {
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 62.35,
-   "asof": "2026-12-09",
-   "ma50": 61.33,
-   "diff": 1.7,
+   "price": 64.88,
+   "asof": "2026-12-04",
+   "ma50": 61.34,
+   "diff": 5.8,
    "spark": [
+    64.69,
+    64.41,
+    63.75,
     63.64,
     64.1,
     63.73,
@@ -1787,12 +1956,12 @@
     61.67,
     63.08,
     63.13,
-    64.88,
-    64.69,
-    62.08,
-    62.35
+    64.88
    ],
    "ma_spark": [
+    63.04,
+    63.16,
+    63.28,
     63.43,
     63.55,
     63.69,
@@ -1852,10 +2021,7 @@
     61.22,
     61.24,
     61.28,
-    61.34,
-    61.38,
-    61.34,
-    61.33
+    61.34
    ],
    "left": [
     {
@@ -1878,9 +2044,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": "neg",
-     "str": "Medium",
-     "text": "36% of 28 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "dir": null,
+     "str": null,
+     "text": "Rating data for this stock is being added."
     }
    ],
    "right": [
@@ -1899,8 +2065,8 @@
     {
      "name": "Price trend",
      "dir": "pos",
-     "str": "Low",
-     "text": "BMY is 2% above its 50-day average ($61.33)."
+     "str": "Medium",
+     "text": "BMY is 6% above its 50-day average ($61.34)."
     },
     {
      "name": "Market mood",
@@ -1909,10 +2075,31 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 4,
-   "pos": 6,
+   "neg": 2,
+   "pos": 7,
    "next_earnings": null,
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "mixed",
+     "text": "Christopher Boerner, CEO since 2023; new in the role (3 years)."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Medicines are needed in every economy."
+    },
+    "P": {
+     "s": null,
+     "text": "Strong in cancer and heart drugs, but key patents expire around 2028."
+    },
+    "passes": 1,
+    "quarter": null
+   }
   },
   "GILD": {
    "name": "Gilead",
@@ -2107,7 +2294,28 @@
    "neg": 2,
    "pos": 10,
    "next_earnings": null,
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Daniel O'Day, CEO since 2019."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Medicines are needed in every economy."
+    },
+    "P": {
+     "s": null,
+     "text": "Leader in HIV treatment and prevention, protected by patents."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "JPM": {
    "name": "JPMorgan",
@@ -2302,17 +2510,41 @@
    "neg": 6,
    "pos": 0,
    "next_earnings": "2027-01-14",
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Jamie Dimon, CEO since 2005."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Banks fund the whole economy. Prices still swing with rates (-5.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "Largest US bank, with a cheap deposit base and scale in every business line."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "CB": {
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 372.12,
-   "asof": "2026-12-09",
-   "ma50": 361.78,
-   "diff": 2.9,
+   "price": 377.29,
+   "asof": "2026-12-04",
+   "ma50": 359.13,
+   "diff": 5.1,
    "spark": [
+    336.64,
+    337.62,
+    338.67,
     338.25,
     341.85,
     341.86,
@@ -2372,12 +2604,12 @@
     373.67,
     376.83,
     373.87,
-    377.29,
-    378.46,
-    378.93,
-    372.12
+    377.29
    ],
    "ma_spark": [
+    347.84,
+    347.72,
+    347.68,
     347.41,
     347.03,
     346.73,
@@ -2437,10 +2669,7 @@
     356.68,
     357.51,
     358.28,
-    359.13,
-    360.03,
-    360.98,
-    361.78
+    359.13
    ],
    "left": [
     {
@@ -2463,9 +2692,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": "neg",
-     "str": "Medium",
-     "text": "36% of 25 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "dir": null,
+     "str": null,
+     "text": "Rating data for this stock is being added."
     }
    ],
    "right": [
@@ -2484,8 +2713,8 @@
     {
      "name": "Price trend",
      "dir": "pos",
-     "str": "Low",
-     "text": "CB is 3% above its 50-day average ($361.78)."
+     "str": "Medium",
+     "text": "CB is 5% above its 50-day average ($359.13)."
     },
     {
      "name": "Market mood",
@@ -2494,10 +2723,31 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 6,
-   "pos": 1,
+   "neg": 4,
+   "pos": 2,
    "next_earnings": null,
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "pass",
+     "text": "Evan Greenberg, CEO since 2011."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Insurance is required for business, property and trade. Prices still swing with rates (-5.3% after past hike starts)."
+    },
+    "P": {
+     "s": null,
+     "text": "One of the largest listed property and casualty insurers, with strict underwriting."
+    },
+    "passes": 2,
+    "quarter": null
+   }
   },
   "PG": {
    "name": "Procter & Gamble",
@@ -2692,7 +2942,28 @@
    "neg": 2,
    "pos": 9,
    "next_earnings": "2027-01-28",
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "mixed",
+     "text": "Shailesh Jejurikar, CEO since 2025; new in the role (1 year)."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Everyday household goods are bought in any economy."
+    },
+    "P": {
+     "s": null,
+     "text": "Top household brands (Tide, Pampers, Gillette) and the shelf space that comes with them."
+    },
+    "passes": 1,
+    "quarter": null
+   }
   },
   "KO": {
    "name": "Coca-Cola",
@@ -2887,7 +3158,28 @@
    "neg": 2,
    "pos": 9,
    "next_earnings": null,
-   "news": []
+   "news": [],
+   "fundamentals": null,
+   "flip": {
+    "F": {
+     "s": null,
+     "text": "Waiting for the latest financial figures."
+    },
+    "L": {
+     "s": "mixed",
+     "text": "Henrique Braun, CEO since 2026; new in the role (0 years)."
+    },
+    "I": {
+     "s": "pass",
+     "text": "Everyday drinks are bought in any economy."
+    },
+    "P": {
+     "s": null,
+     "text": "The world's best-known drinks brand and a global bottling network."
+    },
+    "passes": 1,
+    "quarter": null
+   }
   }
  }
 }
