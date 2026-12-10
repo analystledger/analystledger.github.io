@@ -271,11 +271,24 @@
      "id": "nvda-10q-filing-delay-report-selloff-2026-12-04"
     }
    ],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 97731002368,
+    "debt": 38148001792,
+    "fcf": 99241377792,
+    "ocf": 158862999552,
+    "ebitda": 243280003072,
+    "revenue": 361808003072,
+    "rev_growth": 1.032,
+    "profit_margin": 0.62535,
+    "op_margin": 0.66082,
+    "current_ratio": 4.084,
+    "ceo_yahoo": "Mr. Jen-Hsun  Huang",
+    "quarter": "2026-10-25"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $97.7B, debt $38.1B, free cash flow $99.2B over the last 12 months; debt is 0.2x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -286,25 +299,22 @@
      "text": "Chips power data centres, AI, phones and cars. Prices still swing with rates (-11.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "Leading AI chips plus its CUDA software, which most AI developers build on."
+     "s": "pass",
+     "text": "Leading AI chips plus its CUDA software, which most AI developers build on. Profit margin 63%, sales up 103% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 4,
+    "quarter": "2026-10-25"
    }
   },
   "INTC": {
    "name": "Intel",
    "group": "Chips",
    "sector": "Technology",
-   "price": 58.51,
-   "asof": "2026-12-04",
-   "ma50": 80.66,
-   "diff": -27.5,
+   "price": 57.55,
+   "asof": "2026-12-09",
+   "ma50": 76.93,
+   "diff": -25.2,
    "spark": [
-    104.47,
-    106.24,
-    100.32,
     102.94,
     97.19,
     97.14,
@@ -364,12 +374,12 @@
     62.54,
     60.5,
     63.06,
-    58.51
+    58.51,
+    55.64,
+    55.35,
+    57.55
    ],
    "ma_spark": [
-    100.13,
-    99.62,
-    98.83,
     98.35,
     97.89,
     97.39,
@@ -429,7 +439,10 @@
     84.49,
     83.23,
     82.04,
-    80.66
+    80.66,
+    79.31,
+    78.1,
+    76.93
    ],
    "left": [
     {
@@ -452,9 +465,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "neg",
+     "str": "High",
+     "text": "29% of 48 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -474,7 +487,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "High",
-     "text": "INTC is 28% below its 50-day average ($80.66)."
+     "text": "INTC is 25% below its 50-day average ($76.93)."
     },
     {
      "name": "Market mood",
@@ -483,15 +496,28 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 11,
+   "neg": 14,
    "pos": 0,
    "next_earnings": "2027-01-28",
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 54004998144,
+    "debt": 50133999616,
+    "fcf": 806499968,
+    "ocf": 17472000000,
+    "ebitda": 19135000576,
+    "revenue": 59891998720,
+    "rev_growth": 0.209,
+    "profit_margin": -0.20089,
+    "op_margin": 0.10317001,
+    "current_ratio": 2.208,
+    "ceo_yahoo": "Mr. Lip-Bu  Tan",
+    "quarter": "2026-09-26"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $54.0B, debt $50.1B, free cash flow $806M over the last 12 months; debt is 2.6x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "mixed",
@@ -502,11 +528,11 @@
      "text": "Chips power data centres, AI, phones and cars. Prices still swing with rates (-11.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "Large chip factories, but it has lost its manufacturing lead and market share."
+     "s": "fail",
+     "text": "Large chip factories, but it has lost its manufacturing lead and market share. Profit margin -20%, sales up 21% on a year earlier."
     },
-    "passes": 1,
-    "quarter": null
+    "passes": 2,
+    "quarter": "2026-09-26"
    }
   },
   "NBIS": {
@@ -725,11 +751,24 @@
      "id": "nvda-huang-reinstated-2026-11-23"
     }
    ],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 7425600000,
+    "debt": 16096600064,
+    "fcf": -20390912000,
+    "ocf": 5065399808,
+    "ebitda": 612200000,
+    "revenue": 2189799936,
+    "rev_growth": 5.713,
+    "profit_margin": 0.05685,
+    "op_margin": -0.18667999,
+    "current_ratio": 5.306,
+    "ceo_yahoo": "Mr. Arkady  Volozh",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "fail",
+     "text": "Cash $7.4B, debt $16.1B, free cash flow $-20.4B over the last 12 months; debt is 26.3x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -740,25 +779,22 @@
      "text": "Cloud computing for AI is core infrastructure for the digital economy. Prices still swing with rates (-11.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "One of several fast-growing AI cloud providers; no clear lasting edge yet."
+     "s": "mixed",
+     "text": "One of several fast-growing AI cloud providers; no clear lasting edge yet. Profit margin 6%, sales up 571% on a year earlier."
     },
     "passes": 2,
-    "quarter": null
+    "quarter": "2026-09-30"
    }
   },
   "COHR": {
    "name": "Coherent",
    "group": "AI optics",
    "sector": "Technology",
-   "price": 244.3,
-   "asof": "2026-12-04",
-   "ma50": 245.16,
-   "diff": -0.4,
+   "price": 240.76,
+   "asof": "2026-12-09",
+   "ma50": 241.96,
+   "diff": -0.5,
    "spark": [
-    301.88,
-    303.48,
-    293.17,
     305.37,
     266.5,
     271.17,
@@ -818,12 +854,12 @@
     265.86,
     260.64,
     270.04,
-    244.3
+    244.3,
+    238.95,
+    230.5,
+    240.76
    ],
    "ma_spark": [
-    305.55,
-    303.79,
-    301.76,
     300.5,
     299.16,
     297.87,
@@ -883,7 +919,10 @@
     247.7,
     246.7,
     246.09,
-    245.16
+    245.16,
+    244.03,
+    242.99,
+    241.96
    ],
    "left": [
     {
@@ -906,9 +945,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "pos",
+     "str": "High",
+     "text": "81% of 27 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -928,7 +967,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "COHR is 0% below its 50-day average ($245.16)."
+     "text": "COHR is 0% below its 50-day average ($241.96)."
     },
     {
      "name": "Market mood",
@@ -938,7 +977,7 @@
     }
    ],
    "neg": 11,
-   "pos": 0,
+   "pos": 3,
    "next_earnings": "2027-02-03",
    "news": [
     {
@@ -949,11 +988,24 @@
      "id": "cien-q4-fy26-eps-miss-fy27-guide-5b-buyback-2026-12-10"
     }
    ],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 1754929024,
+    "debt": 4346979840,
+    "fcf": -1684611840,
+    "ocf": -59122000,
+    "ebitda": 1662311040,
+    "revenue": 7907126784,
+    "rev_growth": 0.499,
+    "profit_margin": 0.121829994,
+    "op_margin": 0.14109999,
+    "current_ratio": 2.292,
+    "ceo_yahoo": "Mr. James Robert Anderson",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "fail",
+     "text": "Cash $1.8B, debt $4.3B, free cash flow $-1.7B over the last 12 months; debt is 2.6x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "mixed",
@@ -964,11 +1016,11 @@
      "text": "Optical networking carries the data behind cloud and AI. Prices still swing with rates (-11.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "A top maker of laser and optical parts used in data-centre networks."
+     "s": "pass",
+     "text": "A top maker of laser and optical parts used in data-centre networks. Profit margin 12%, sales up 50% on a year earlier."
     },
-    "passes": 1,
-    "quarter": null
+    "passes": 2,
+    "quarter": "2026-09-30"
    }
   },
   "CRWV": {
@@ -1201,11 +1253,24 @@
      "id": "nvda-huang-reinstated-2026-11-23"
     }
    ],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 4228000000,
+    "debt": 66220998656,
+    "fcf": -19649423360,
+    "ocf": 7197000192,
+    "ebitda": 5202999808,
+    "revenue": 9886000128,
+    "rev_growth": 1.682,
+    "profit_margin": -0.25561002,
+    "op_margin": -0.00475,
+    "current_ratio": 0.443,
+    "ceo_yahoo": "Mr. Michael N. Intrator",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "fail",
+     "text": "Cash $4.2B, debt $66.2B, free cash flow $-19.6B over the last 12 months; debt is 12.7x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -1216,11 +1281,11 @@
      "text": "Cloud computing for AI is core infrastructure for the digital economy. Prices still swing with rates (-11.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "The largest specialist AI cloud, with long contracts; rivals include the big clouds."
+     "s": "mixed",
+     "text": "The largest specialist AI cloud, with long contracts; rivals include the big clouds. Profit margin -26%, sales up 168% on a year earlier."
     },
     "passes": 2,
-    "quarter": null
+    "quarter": "2026-09-30"
    }
   },
   "GOOGL": {
@@ -1232,6 +1297,7 @@
    "ma50": 307.9,
    "diff": -8.2,
    "spark": [
+    338.5,
     349.39,
     344.98,
     342.87,
@@ -1296,55 +1362,56 @@
     282.54
    ],
    "ma_spark": [
-    349.39,
-    347.19,
-    345.75,
-    346.14,
-    346.82,
-    348.18,
-    348.61,
-    347.26,
-    346.71,
-    346.44,
-    346.1,
-    345.67,
-    345.55,
-    345.02,
-    344.92,
-    345.02,
-    345.18,
-    345.47,
-    345.62,
-    345.92,
+    347.18,
+    346.97,
+    346.54,
+    346.06,
+    345.76,
+    345.58,
+    345.53,
+    345.51,
+    345.07,
+    344.5,
+    344.29,
+    344.21,
+    343.99,
+    343.93,
+    343.85,
+    344.37,
+    344.9,
+    345.32,
+    345.66,
+    345.89,
     346.25,
-    346.59,
-    346.63,
-    346.74,
-    346.5,
-    346.41,
     346.18,
-    345.77,
-    345.03,
-    344.2,
-    343.32,
-    342.61,
-    342.07,
-    340.36,
-    338.63,
-    336.97,
-    335.43,
-    334.21,
-    332.88,
-    331.68,
-    330.62,
-    329.59,
-    328.75,
-    328.07,
-    327.35,
-    326.4,
-    325.42,
-    324.52,
-    323.46,
+    345.79,
+    345.19,
+    344.92,
+    344.58,
+    344.38,
+    344.03,
+    343.85,
+    343.47,
+    342.94,
+    342.36,
+    341.89,
+    341.51,
+    340.29,
+    339.07,
+    337.76,
+    336.39,
+    335.23,
+    334.05,
+    332.93,
+    331.76,
+    330.72,
+    329.89,
+    329.12,
+    328.19,
+    327.09,
+    325.93,
+    324.96,
+    323.76,
     322.3,
     320.95,
     319.64,
@@ -1380,9 +1447,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "pos",
+     "str": "High",
+     "text": "88% of 60 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -1412,14 +1479,27 @@
     }
    ],
    "neg": 6,
-   "pos": 0,
+   "pos": 3,
    "next_earnings": "2027-02-03",
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 265098002432,
+    "debt": 150330998784,
+    "fcf": -1162499968,
+    "ocf": 179550994432,
+    "ebitda": 185515999232,
+    "revenue": 471097999360,
+    "rev_growth": 0.247,
+    "profit_margin": 0.50031,
+    "op_margin": 0.33321,
+    "current_ratio": 2.786,
+    "ceo_yahoo": "Mr. Sundar  Pichai",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "mixed",
+     "text": "Cash $265.1B, debt $150.3B, free cash flow $-1.2B over the last 12 months; debt is 0.8x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -1430,11 +1510,11 @@
      "text": "Search, advertising and cloud are core to the digital economy. Prices still swing with rates (-6.1% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "Search, YouTube and Android reach billions of users; its own AI chips and models."
+     "s": "pass",
+     "text": "Search, YouTube and Android reach billions of users; its own AI chips and models. Profit margin 50%, sales up 25% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 3,
+    "quarter": "2026-09-30"
    }
   },
   "AMZN": {
@@ -1639,11 +1719,24 @@
      "id": "amzn-13b-convertible-notes-2026-12-01"
     }
    ],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 114226003968,
+    "debt": 304840998912,
+    "fcf": -34731749376,
+    "ocf": 168300003328,
+    "ebitda": 183719002112,
+    "revenue": 797455024128,
+    "rev_growth": 0.121,
+    "profit_margin": 0.16900998,
+    "op_margin": 0.13087,
+    "current_ratio": 0.989,
+    "ceo_yahoo": "Mr. Andrew R. Jassy",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "fail",
+     "text": "Cash $114.2B, debt $304.8B, free cash flow $-34.7B over the last 12 months; debt is 1.7x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -1654,11 +1747,11 @@
      "text": "Online retail and cloud computing are core to the digital economy. Prices still swing with rates (-6.4% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "Largest online retailer and largest cloud provider (AWS); huge delivery network."
+     "s": "pass",
+     "text": "Largest online retailer and largest cloud provider (AWS); huge delivery network. Profit margin 17%, sales up 12% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 3,
+    "quarter": "2026-09-30"
    }
   },
   "LLY": {
@@ -1863,11 +1956,24 @@
      "id": "lly-30b-buyback-dividend-raise-15pct-2026-12-07"
     }
    ],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 4885000192,
+    "debt": 49502998528,
+    "fcf": 9343699968,
+    "ocf": 30645000192,
+    "ebitda": 46489001984,
+    "revenue": 86461997056,
+    "rev_growth": 0.386,
+    "profit_margin": 0.31898,
+    "op_margin": 0.51254004,
+    "current_ratio": 1.389,
+    "ceo_yahoo": "Mr. David A. Ricks",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $4.9B, debt $49.5B, free cash flow $9.3B over the last 12 months; debt is 1.1x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -1878,25 +1984,22 @@
      "text": "Medicines are needed in every economy."
     },
     "P": {
-     "s": null,
-     "text": "Leader in weight-loss and diabetes drugs, protected by patents."
+     "s": "pass",
+     "text": "Leader in weight-loss and diabetes drugs, protected by patents. Profit margin 32%, sales up 39% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 4,
+    "quarter": "2026-09-30"
    }
   },
   "BMY": {
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 64.88,
-   "asof": "2026-12-04",
-   "ma50": 61.34,
-   "diff": 5.8,
+   "price": 62.35,
+   "asof": "2026-12-09",
+   "ma50": 61.33,
+   "diff": 1.7,
    "spark": [
-    64.69,
-    64.41,
-    63.75,
     63.64,
     64.1,
     63.73,
@@ -1956,12 +2059,12 @@
     61.67,
     63.08,
     63.13,
-    64.88
+    64.88,
+    64.69,
+    62.08,
+    62.35
    ],
    "ma_spark": [
-    63.04,
-    63.16,
-    63.28,
     63.43,
     63.55,
     63.69,
@@ -2021,7 +2124,10 @@
     61.22,
     61.24,
     61.28,
-    61.34
+    61.34,
+    61.38,
+    61.34,
+    61.33
    ],
    "left": [
     {
@@ -2044,9 +2150,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "36% of 28 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -2065,8 +2171,8 @@
     {
      "name": "Price trend",
      "dir": "pos",
-     "str": "Medium",
-     "text": "BMY is 6% above its 50-day average ($61.34)."
+     "str": "Low",
+     "text": "BMY is 2% above its 50-day average ($61.33)."
     },
     {
      "name": "Market mood",
@@ -2075,15 +2181,28 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 2,
-   "pos": 7,
+   "neg": 4,
+   "pos": 6,
    "next_earnings": null,
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 12581000192,
+    "debt": 44809998336,
+    "fcf": 6364624896,
+    "ocf": 10652000256,
+    "ebitda": 18242000896,
+    "revenue": 50033000448,
+    "rev_growth": 0.069,
+    "profit_margin": 0.18474,
+    "op_margin": 0.32365,
+    "current_ratio": 1.587,
+    "ceo_yahoo": "Dr. Christopher S. Boerner Ph.D.",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $12.6B, debt $44.8B, free cash flow $6.4B over the last 12 months; debt is 2.5x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "mixed",
@@ -2094,11 +2213,11 @@
      "text": "Medicines are needed in every economy."
     },
     "P": {
-     "s": null,
-     "text": "Strong in cancer and heart drugs, but key patents expire around 2028."
+     "s": "mixed",
+     "text": "Strong in cancer and heart drugs, but key patents expire around 2028. Profit margin 18%, sales up 7% on a year earlier."
     },
-    "passes": 1,
-    "quarter": null
+    "passes": 2,
+    "quarter": "2026-09-30"
    }
   },
   "GILD": {
@@ -2295,11 +2414,24 @@
    "pos": 10,
    "next_earnings": null,
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 7952000000,
+    "debt": 26230999040,
+    "fcf": 10676875264,
+    "ocf": 14478999552,
+    "ebitda": 14659999744,
+    "revenue": 30987999232,
+    "rev_growth": 0.068,
+    "profit_margin": -0.124630004,
+    "op_margin": 0.38228,
+    "current_ratio": 1.379,
+    "ceo_yahoo": "Mr. Daniel Patrick  O'Day",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $8.0B, debt $26.2B, free cash flow $10.7B over the last 12 months; debt is 1.8x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
@@ -2310,11 +2442,11 @@
      "text": "Medicines are needed in every economy."
     },
     "P": {
-     "s": null,
-     "text": "Leader in HIV treatment and prevention, protected by patents."
+     "s": "mixed",
+     "text": "Leader in HIV treatment and prevention, protected by patents. Profit margin -12%, sales up 7% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 3,
+    "quarter": "2026-09-30"
    }
   },
   "JPM": {
@@ -2511,11 +2643,24 @@
    "pos": 0,
    "next_earnings": "2027-01-14",
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 1591950966784,
+    "debt": 1335691968512,
+    "fcf": null,
+    "ocf": -84158996480,
+    "ebitda": null,
+    "revenue": 190732992512,
+    "rev_growth": 0.102,
+    "profit_margin": 0.34592,
+    "op_margin": 0.44787997,
+    "current_ratio": null,
+    "ceo_yahoo": "Mr. James  Dimon",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Banks and insurers are judged on steady profits: 35% profit margin."
     },
     "L": {
      "s": "pass",
@@ -2526,25 +2671,22 @@
      "text": "Banks fund the whole economy. Prices still swing with rates (-5.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "Largest US bank, with a cheap deposit base and scale in every business line."
+     "s": "pass",
+     "text": "Largest US bank, with a cheap deposit base and scale in every business line. Profit margin 35%, sales up 10% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 4,
+    "quarter": "2026-09-30"
    }
   },
   "CB": {
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 377.29,
-   "asof": "2026-12-04",
-   "ma50": 359.13,
-   "diff": 5.1,
+   "price": 372.12,
+   "asof": "2026-12-09",
+   "ma50": 361.78,
+   "diff": 2.9,
    "spark": [
-    336.64,
-    337.62,
-    338.67,
     338.25,
     341.85,
     341.86,
@@ -2604,12 +2746,12 @@
     373.67,
     376.83,
     373.87,
-    377.29
+    377.29,
+    378.46,
+    378.93,
+    372.12
    ],
    "ma_spark": [
-    347.84,
-    347.72,
-    347.68,
     347.41,
     347.03,
     346.73,
@@ -2669,7 +2811,10 @@
     356.68,
     357.51,
     358.28,
-    359.13
+    359.13,
+    360.03,
+    360.98,
+    361.78
    ],
    "left": [
     {
@@ -2692,9 +2837,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "36% of 25 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -2713,8 +2858,8 @@
     {
      "name": "Price trend",
      "dir": "pos",
-     "str": "Medium",
-     "text": "CB is 5% above its 50-day average ($359.13)."
+     "str": "Low",
+     "text": "CB is 3% above its 50-day average ($361.78)."
     },
     {
      "name": "Market mood",
@@ -2723,15 +2868,28 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 4,
-   "pos": 2,
+   "neg": 6,
+   "pos": 1,
    "next_earnings": null,
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 8053000192,
+    "debt": 25866000384,
+    "fcf": 11234750464,
+    "ocf": 17807998976,
+    "ebitda": 14062999552,
+    "revenue": 61939998720,
+    "rev_growth": 0.003,
+    "profit_margin": 0.18127,
+    "op_margin": 0.22223,
+    "current_ratio": 0.395,
+    "ceo_yahoo": "Mr. Evan G. Greenberg",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Banks and insurers are judged on steady profits: 18% profit margin."
     },
     "L": {
      "s": "pass",
@@ -2742,11 +2900,11 @@
      "text": "Insurance is required for business, property and trade. Prices still swing with rates (-5.3% after past hike starts)."
     },
     "P": {
-     "s": null,
-     "text": "One of the largest listed property and casualty insurers, with strict underwriting."
+     "s": "pass",
+     "text": "One of the largest listed property and casualty insurers, with strict underwriting. Profit margin 18%, sales up 0% on a year earlier."
     },
-    "passes": 2,
-    "quarter": null
+    "passes": 4,
+    "quarter": "2026-09-30"
    }
   },
   "PG": {
@@ -2943,11 +3101,24 @@
    "pos": 9,
    "next_earnings": "2027-01-28",
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 15365000192,
+    "debt": 38925000704,
+    "fcf": 12652999680,
+    "ocf": 19914999808,
+    "ebitda": 25088000000,
+    "revenue": 87921999872,
+    "rev_growth": 0.04,
+    "profit_margin": 0.18229,
+    "op_margin": 0.24885,
+    "current_ratio": 0.722,
+    "ceo_yahoo": "Mr. Shailesh G. Jejurikar",
+    "quarter": "2026-09-30"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $15.4B, debt $38.9B, free cash flow $12.7B over the last 12 months; debt is 1.6x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "mixed",
@@ -2958,11 +3129,11 @@
      "text": "Everyday household goods are bought in any economy."
     },
     "P": {
-     "s": null,
-     "text": "Top household brands (Tide, Pampers, Gillette) and the shelf space that comes with them."
+     "s": "pass",
+     "text": "Top household brands (Tide, Pampers, Gillette) and the shelf space that comes with them. Profit margin 18%, sales up 4% on a year earlier."
     },
-    "passes": 1,
-    "quarter": null
+    "passes": 3,
+    "quarter": "2026-09-30"
    }
   },
   "KO": {
@@ -3159,11 +3330,24 @@
    "pos": 9,
    "next_earnings": null,
    "news": [],
-   "fundamentals": null,
+   "fundamentals": {
+    "cash": 16595000320,
+    "debt": 42477998080,
+    "fcf": 4349000192,
+    "ocf": 16227000320,
+    "ebitda": 17443999744,
+    "revenue": 51053998080,
+    "rev_growth": 0.074,
+    "profit_margin": 0.28654,
+    "op_margin": 0.32172,
+    "current_ratio": 1.377,
+    "ceo_yahoo": "Mr. Henrique  Braun",
+    "quarter": "2026-10-02"
+   },
    "flip": {
     "F": {
-     "s": null,
-     "text": "Waiting for the latest financial figures."
+     "s": "pass",
+     "text": "Cash $16.6B, debt $42.5B, free cash flow $4.3B over the last 12 months; debt is 2.4x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "mixed",
@@ -3174,11 +3358,11 @@
      "text": "Everyday drinks are bought in any economy."
     },
     "P": {
-     "s": null,
-     "text": "The world's best-known drinks brand and a global bottling network."
+     "s": "pass",
+     "text": "The world's best-known drinks brand and a global bottling network. Profit margin 29%, sales up 7% on a year earlier."
     },
-    "passes": 1,
-    "quarter": null
+    "passes": 3,
+    "quarter": "2026-10-02"
    }
   }
  }
