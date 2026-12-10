@@ -1,40 +1,5 @@
 [
  {
-  "id": "news-memory-bernstein-micron-downgrade-sandisk-selloff-2026-12-07",
-  "title": "Memory peak call hits Sandisk, Micron",
-  "line": "Bernstein downgraded $MU, arguing memory prices peak in 2027 as Chinese cloud demand cools. $SNDK fell 11.8% and $MU 7.7% by 1:05 p.m. ET.",
-  "image": "social/news-memory-bernstein-micron-downgrade-sandisk-selloff-2026-12-07.png",
-  "added": "2026-12-07T20:47:14.449406+00:00"
- },
- {
-  "id": "news-crwv-jane-street-3b-stock-warrants-2026-12-07",
-  "title": "CoreWeave takes $3B from Jane Street at $60",
-  "line": "$CRWV sold Jane Street $3B of stock at $60, a 25% premium to Friday's ~$48 close, plus warrants at $95. Shares still fell 10%+ premarket.",
-  "image": "social/news-crwv-jane-street-3b-stock-warrants-2026-12-07.png",
-  "added": "2026-12-07T20:48:16.410951+00:00"
- },
- {
-  "id": "alert-0e9a0a199ca2",
-  "title": "Downgrade: $MU",
-  "line": "🔴 Downgrade: Bernstein (Mark Li) downgrades $MU to Market Perform from Outperform; PT $1,300 → $760.",
-  "image": "social/alert-0e9a0a199ca2.png",
-  "added": "2026-12-07T21:52:49.733099+00:00"
- },
- {
-  "id": "alert-631a4c2194a9",
-  "title": "Cuts target: $MU",
-  "line": "📉 Cuts target: Mizuho (Vijay Rakesh) cuts target on $MU — Outperform; PT $1,400 → $1,100.",
-  "image": "social/alert-631a4c2194a9.png",
-  "added": "2026-12-07T21:53:38.747132+00:00"
- },
- {
-  "id": "news-tol-q4-fy26-eps-miss-fy27-delivery-guide-2026-12-07",
-  "title": "Toll Brothers misses; FY27 guide below Street",
-  "line": "Luxury builder $TOL earned $4.11/share vs ~$4.85 expected; FY27 delivery guide of 8,500-9,500 homes trails the ~10,650 consensus. Shares fell ~7.5% after hours.",
-  "image": "social/news-tol-q4-fy26-eps-miss-fy27-delivery-guide-2026-12-07.png",
-  "added": "2026-12-08T12:50:18.533209+00:00"
- },
- {
   "id": "news-t-fiber-slowdown-cable-rally-2026-12-08",
   "title": "AT&T fiber slowdown sends cable stocks higher",
   "line": "AT&T warned Q4 fiber adds will slow and fiber ARPU will fall again; Charter jumped ~13% and Comcast ~7% as investors saw relief for cable. $T $CHTR $CMCSA",
