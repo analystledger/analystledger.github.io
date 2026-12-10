@@ -74,6 +74,13 @@
   },
   {
    "date": "2026-12-22",
+   "ticker": "KBH",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-22",
    "ticker": "PAYX",
    "hour": "bmo",
    "quarter": null,
@@ -144,6 +151,13 @@
   },
   {
    "date": "2027-01-19",
+   "ticker": "FNB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-19",
    "ticker": "SPCX",
    "hour": "",
    "quarter": null,
@@ -200,6 +214,13 @@
   },
   {
    "date": "2027-01-21",
+   "ticker": "FHN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-21",
    "ticker": "GS",
    "hour": "",
    "quarter": null,
@@ -208,6 +229,13 @@
   {
    "date": "2027-01-22",
    "ticker": "BAH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "AGNC",
    "hour": "",
    "quarter": null,
    "year": null
@@ -243,6 +271,13 @@
   {
    "date": "2027-01-25",
    "ticker": "PRK",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-25",
+   "ticker": "WSFS",
    "hour": "",
    "quarter": null,
    "year": null
@@ -360,6 +395,13 @@
    "year": null
   },
   {
+   "date": "2027-01-26",
+   "ticker": "UPS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2027-01-27",
    "ticker": "ADP",
    "hour": "",
@@ -369,6 +411,13 @@
   {
    "date": "2027-01-27",
    "ticker": "APH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
+   "ticker": "BMI",
    "hour": "",
    "quarter": null,
    "year": null
@@ -466,6 +515,13 @@
   },
   {
    "date": "2027-01-27",
+   "ticker": "SCCO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
    "ticker": "T",
    "hour": "bmo",
    "quarter": null,
@@ -481,6 +537,13 @@
   {
    "date": "2027-01-27",
    "ticker": "TSLA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "AA",
    "hour": "",
    "quarter": null,
    "year": null
@@ -593,6 +656,13 @@
   {
    "date": "2027-01-29",
    "ticker": "MOG.A",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "SOFI",
    "hour": "",
    "quarter": null,
    "year": null
@@ -768,6 +838,13 @@
   {
    "date": "2027-02-02",
    "ticker": "PEP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
+   "ticker": "PFE",
    "hour": "",
    "quarter": null,
    "year": null
