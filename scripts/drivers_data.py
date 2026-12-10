@@ -38,6 +38,53 @@ STOCKS = {
     "PG": ("Procter & Gamble", "Household goods", "staples"), "KO": ("Coca-Cola", "Drinks", "staples"),
 }
 
+# FLIP context that financial data cannot give: who runs the company and its place in the industry.
+# The CEO name is checked against Yahoo's officer list on every run; a mismatch is flagged for review.
+FLIP = {
+    "NVDA": {"ceo": "Jensen Huang", "since": 1993, "founder": True, "leader": True,
+             "moat": "Leading AI chips plus its CUDA software, which most AI developers build on.",
+             "industry": "Chips power data centres, AI, phones and cars."},
+    "INTC": {"ceo": "Lip-Bu Tan", "since": 2025, "founder": False, "leader": False,
+             "moat": "Large chip factories, but it has lost its manufacturing lead and market share.",
+             "industry": "Chips power data centres, AI, phones and cars."},
+    "NBIS": {"ceo": "Arkady Volozh", "since": 2024, "founder": True, "leader": False,
+             "moat": "One of several fast-growing AI cloud providers; no clear lasting edge yet.",
+             "industry": "Cloud computing for AI is core infrastructure for the digital economy."},
+    "COHR": {"ceo": "Jim Anderson", "since": 2024, "founder": False, "leader": True,
+             "moat": "A top maker of laser and optical parts used in data-centre networks.",
+             "industry": "Optical networking carries the data behind cloud and AI."},
+    "CRWV": {"ceo": "Michael Intrator", "since": 2017, "founder": True, "leader": True,
+             "moat": "The largest specialist AI cloud, with long contracts; rivals include the big clouds.",
+             "industry": "Cloud computing for AI is core infrastructure for the digital economy."},
+    "GOOGL": {"ceo": "Sundar Pichai", "since": 2015, "founder": False, "leader": True,
+              "moat": "Search, YouTube and Android reach billions of users; its own AI chips and models.",
+              "industry": "Search, advertising and cloud are core to the digital economy."},
+    "AMZN": {"ceo": "Andy Jassy", "since": 2021, "founder": False, "leader": True,
+             "moat": "Largest online retailer and largest cloud provider (AWS); huge delivery network.",
+             "industry": "Online retail and cloud computing are core to the digital economy."},
+    "LLY": {"ceo": "David Ricks", "since": 2017, "founder": False, "leader": True,
+            "moat": "Leader in weight-loss and diabetes drugs, protected by patents.",
+            "industry": "Medicines are needed in every economy."},
+    "BMY": {"ceo": "Christopher Boerner", "since": 2023, "founder": False, "leader": False,
+            "moat": "Strong in cancer and heart drugs, but key patents expire around 2028.",
+            "industry": "Medicines are needed in every economy."},
+    "GILD": {"ceo": "Daniel O'Day", "since": 2019, "founder": False, "leader": True,
+             "moat": "Leader in HIV treatment and prevention, protected by patents.",
+             "industry": "Medicines are needed in every economy."},
+    "JPM": {"ceo": "Jamie Dimon", "since": 2005, "founder": False, "leader": True,
+            "moat": "Largest US bank, with a cheap deposit base and scale in every business line.",
+            "industry": "Banks fund the whole economy."},
+    "CB": {"ceo": "Evan Greenberg", "since": 2011, "founder": False, "leader": True,
+           "moat": "One of the largest listed property and casualty insurers, with strict underwriting.",
+           "industry": "Insurance is required for business, property and trade."},
+    "PG": {"ceo": "Shailesh Jejurikar", "since": 2025, "founder": False, "leader": True,
+           "moat": "Top household brands (Tide, Pampers, Gillette) and the shelf space that comes with them.",
+           "industry": "Everyday household goods are bought in any economy."},
+    "KO": {"ceo": "Henrique Braun", "since": 2026, "founder": False, "leader": True,
+           "moat": "The world's best-known drinks brand and a global bottling network.",
+           "industry": "Everyday drinks are bought in any economy."},
+}
+
 # Average sector move over the first ~3-4 months of past Fed episodes (sector SPDR funds, IBKR monthly closes).
 SECTORS = {
     "tech": {"label": "Technology", "etf": "XLK", "hike": -11.3, "cut": 7.6},
@@ -82,6 +129,93 @@ def yahoo(t, ratings=True):
     except Exception as e:  # noqa: BLE001
         print(f"  {t}: Yahoo ratings failed ({e})")
     return px, rec
+
+
+def raw(v):
+    return v.get("raw") if isinstance(v, dict) else v
+
+
+def fundamentals(t):
+    """Trailing figures from the latest reported results (Yahoo quoteSummary) and the CEO's name."""
+    try:
+        import history_data as hd
+        if not hd.crumb():
+            return None
+        r = hd.S.get(f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{hd.ysym(t)}",
+                     params={"modules": "financialData,defaultKeyStatistics,assetProfile", "crumb": hd.CRUMB}, timeout=20)
+        if r.status_code != 200:
+            raise RuntimeError(f"HTTP {r.status_code}")
+        q = (r.json()["quoteSummary"]["result"] or [{}])[0]
+    except Exception as e:  # noqa: BLE001
+        print(f"  {t}: Yahoo fundamentals failed ({e})")
+        return None
+    fd, ks = q.get("financialData") or {}, q.get("defaultKeyStatistics") or {}
+    officers = (q.get("assetProfile") or {}).get("companyOfficers") or []
+    ceo = next((o.get("name", "") for o in officers if "ceo" in (o.get("title") or "").lower()
+                or "chief executive" in (o.get("title") or "").lower()), "")
+    mrq = raw(ks.get("mostRecentQuarter"))
+    return {
+        "cash": raw(fd.get("totalCash")), "debt": raw(fd.get("totalDebt")), "fcf": raw(fd.get("freeCashflow")),
+        "ocf": raw(fd.get("operatingCashflow")), "ebitda": raw(fd.get("ebitda")), "revenue": raw(fd.get("totalRevenue")),
+        "rev_growth": raw(fd.get("revenueGrowth")), "profit_margin": raw(fd.get("profitMargins")),
+        "op_margin": raw(fd.get("operatingMargins")), "current_ratio": raw(fd.get("currentRatio")),
+        "ceo_yahoo": ceo, "quarter": datetime.utcfromtimestamp(mrq).date().isoformat() if mrq else None,
+    }
+
+
+def bn(v):
+    return "n/a" if v is None else f"${v / 1e9:,.1f}B" if abs(v) >= 1e9 else f"${v / 1e6:,.0f}M"
+
+
+def flip_score(t, f, sec_key, today):
+    c = FLIP[t]
+    out = {}
+    banks = sec_key == "fin"
+    # F - can they stay in the game?
+    if not f:
+        out["F"] = {"s": None, "text": "Waiting for the latest financial figures."}
+    elif banks:
+        pm = f.get("profit_margin")
+        ok = pm is not None and pm > 0.10
+        out["F"] = {"s": "pass" if ok else "mixed",
+                    "text": f"Banks and insurers are judged on steady profits: {pm * 100:.0f}% profit margin." if pm is not None
+                    else "Banks and insurers are judged on steady profits; margin not reported."}
+    else:
+        cash, debt, fcf, eb = f.get("cash") or 0, f.get("debt") or 0, f.get("fcf"), f.get("ebitda")
+        lev = debt / eb if eb and eb > 0 else None
+        strong = fcf is not None and fcf > 0 and (cash >= debt or (lev is not None and lev < 2.5))
+        weak = (fcf is None or fcf <= 0) and debt > cash
+        out["F"] = {"s": "pass" if strong else "fail" if weak else "mixed",
+                    "text": f"Cash {bn(cash)}, debt {bn(debt)}, free cash flow {bn(fcf)} over the last 12 months"
+                            + (f"; debt is {lev:.1f}x yearly earnings (EBITDA)." if lev is not None else ".")}
+    # L - proven leadership
+    yrs = today.year - c["since"]
+    yahoo_ceo = (f or {}).get("ceo_yahoo") or ""
+    changed = yahoo_ceo and c["ceo"].split()[-1].lower() not in yahoo_ceo.lower()
+    if changed:
+        out["L"] = {"s": "mixed", "text": f"CEO listed as {yahoo_ceo}; leadership may have changed, review."}
+    else:
+        s_ = "pass" if c["founder"] or yrs >= 5 else "mixed"
+        out["L"] = {"s": s_, "text": f"{c['ceo']}, CEO since {c['since']}" + (" and founder." if c["founder"] else
+                    ("." if yrs >= 5 else f"; new in the role ({yrs} year{'s' if yrs != 1 else ''})."))}
+    # I - mission-critical industry
+    sens = SECTORS[sec_key]["hike"]
+    out["I"] = {"s": "pass", "text": c["industry"] + (f" Prices still swing with rates ({sens:+.1f}% after past hike starts)."
+                                                       if sens < -3 else "")}
+    # P - positioning and profitability
+    if not f:
+        out["P"] = {"s": None, "text": c["moat"]}
+    else:
+        pm, g = f.get("profit_margin"), f.get("rev_growth")
+        profitable = pm is not None and pm > 0.05
+        path = pm is not None and pm <= 0.05 and (g or 0) > 0.25
+        s_ = ("pass" if c["leader"] and profitable else "fail" if not c["leader"] and not profitable and not path else "mixed")
+        detail = (f" Profit margin {pm * 100:.0f}%" if pm is not None else " Profit margin n/a") + \
+                 (f", sales {'up' if g >= 0 else 'down'} {abs(g) * 100:.0f}% on a year earlier." if g is not None else ".")
+        out["P"] = {"s": s_, "text": c["moat"] + detail}
+    out["passes"] = sum(1 for k in "FLIP" if out[k]["s"] == "pass")
+    out["quarter"] = (f or {}).get("quarter")
+    return out
 
 
 def stock_data(t, seed):
@@ -212,6 +346,9 @@ def main():
             "news": [{"date": n["date"][:10], "cat": n.get("category", ""), "headline": n["headline"], "tone": tone(n["headline"]),
                       "id": n.get("id")} for n in mine[:5]],
         }
+        fu = fundamentals(t) or (((prev.get("stocks") or {}).get(t) or {}).get("fundamentals"))
+        stocks[t]["fundamentals"] = fu
+        stocks[t]["flip"] = flip_score(t, fu, sk, today)
         print(f"{t}: {last} vs 50d {ma} ({diff:+.1f}%), news {len(mine)}, ratings {'yes' if rec else 'no'}")
 
     out = {"updated": today.isoformat(), "cycle": cycle, "sector_move": sec_move,
