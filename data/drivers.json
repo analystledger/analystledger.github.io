@@ -196,7 +196,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "6 positive and 7 negative of 15 NVDA stories in the last 45 days."
+     "text": "7 positive and 9 negative of 18 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -236,6 +236,27 @@
    "next_earnings": null,
    "news": [
     {
+     "date": "2026-12-10",
+     "cat": "Other",
+     "headline": "Nscale halts $45 billion Anthropic data center build pending financing, hitting AI stocks",
+     "tone": -1,
+     "id": "nscale-anthropic-data-center-pause-2026-12-10"
+    },
+    {
+     "date": "2026-12-09",
+     "cat": "Earnings",
+     "headline": "Broadcom raises fiscal 2027 AI chip outlook to $125 billion as sales nearly double",
+     "tone": 1,
+     "id": "avgo-q4-fy26-ai-guide-125b-2026-12-09"
+    },
+    {
+     "date": "2026-12-09",
+     "cat": "Regulation & legal",
+     "headline": "Nvidia warns of possibly material fines over Taiwan chip shipments in delayed filing",
+     "tone": -1,
+     "id": "nvda-10q-taiwan-export-fines-huang-pay-2026-12-09"
+    },
+    {
      "date": "2026-12-07",
      "cat": "Sector alert",
      "headline": "Nvidia's Taiwan shipment review sinks Taiwan's chip chain; Taiex falls as much as 5%",
@@ -248,27 +269,6 @@
      "headline": "Nvidia drops about 7.5% on report it will miss Friday's 10-Q filing deadline",
      "tone": -1,
      "id": "nvda-10q-filing-delay-report-selloff-2026-12-04"
-    },
-    {
-     "date": "2026-12-04",
-     "cat": "Other",
-     "headline": "Anthropic gets fast-track Nasdaq-100 entry, with $12.7 billion of index buying seen",
-     "tone": 0,
-     "id": "ant-nasdaq-100-fast-entry-december-21-2026-12-04"
-    },
-    {
-     "date": "2026-12-04",
-     "cat": "Sector alert",
-     "headline": "OpenAI revenue shortfall report hits AI trade; Nasdaq 100 futures fall 2.2%",
-     "tone": -1,
-     "id": "ai-openai-revenue-target-miss-selloff-2026-12-04"
-    },
-    {
-     "date": "2026-12-02",
-     "cat": "Regulation & legal",
-     "headline": "Nasdaq futures drop 1.1% as Huang's 11-hour testimony fails to reassure lawmakers",
-     "tone": -1,
-     "id": "market-ai-selloff-huang-testimony-futures-2026-12-02"
     }
    ]
   },
@@ -622,7 +622,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "Medium",
-     "text": "2 positive and 0 negative of 2 NBIS stories in the last 45 days."
+     "text": "2 positive and 1 negative of 3 NBIS stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -661,6 +661,13 @@
    "pos": 5,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-10",
+     "cat": "Other",
+     "headline": "Nscale halts $45 billion Anthropic data center build pending financing, hitting AI stocks",
+     "tone": -1,
+     "id": "nscale-anthropic-data-center-pause-2026-12-10"
+    },
     {
      "date": "2026-12-07",
      "cat": "Products & contracts",
@@ -830,9 +837,9 @@
     },
     {
      "name": "Company news",
-     "dir": null,
-     "str": null,
-     "text": "No COHR stories in our news feed in the last 45 days."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "0 positive and 1 negative of 1 COHR stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -867,10 +874,18 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 9,
+   "neg": 11,
    "pos": 3,
    "next_earnings": "2027-02-03",
-   "news": []
+   "news": [
+    {
+     "date": "2026-12-10",
+     "cat": "Earnings",
+     "headline": "Ciena slides as EPS misses despite 33% sales growth and an above-consensus 2027 guide",
+     "tone": -1,
+     "id": "cien-q4-fy26-eps-miss-fy27-guide-5b-buyback-2026-12-10"
+    }
+   ]
   },
   "CRWV": {
    "name": "CoreWeave",
@@ -1025,9 +1040,9 @@
     },
     {
      "name": "Company news",
-     "dir": "neu",
-     "str": "Low",
-     "text": "2 positive and 2 negative of 4 CRWV stories in the last 45 days."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "2 positive and 3 negative of 5 CRWV stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1062,10 +1077,17 @@
      "text": "S&P 500 down 4.4% over about 3 months."
     }
    ],
-   "neg": 11,
+   "neg": 13,
    "pos": 3,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-10",
+     "cat": "Other",
+     "headline": "Nscale halts $45 billion Anthropic data center build pending financing, hitting AI stocks",
+     "tone": -1,
+     "id": "nscale-anthropic-data-center-pause-2026-12-10"
+    },
     {
      "date": "2026-12-07",
      "cat": "Products & contracts",
