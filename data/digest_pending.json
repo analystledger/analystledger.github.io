@@ -82,5 +82,19 @@
   "line": "🟢 Upgrade: President Capital Management upgrades $MSFT to Buy from Neutral; PT $570.",
   "image": "social/alert-877396df1c79.png",
   "added": "2026-12-09T21:54:29.061402+00:00"
+ },
+ {
+  "id": "alert-6ea994fc8b80",
+  "title": "Cuts target: $MU",
+  "line": "📉 Cuts target: RBC Capital cuts target on $MU — Outperform; PT $1,500 → $1,000.",
+  "image": "social/alert-6ea994fc8b80.png",
+  "added": "2026-12-10T03:54:49.822653+00:00"
+ },
+ {
+  "id": "alert-df9b7e55c82a",
+  "title": "Downgrade: $CRC",
+  "line": "🔴 Downgrade: JPMorgan downgrades $CRC to Underweight from Overweight; PT $50.",
+  "image": "social/alert-df9b7e55c82a.png",
+  "added": "2026-12-10T03:55:38.968243+00:00"
  }
 ]
