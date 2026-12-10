@@ -1004,7 +1004,7 @@
    },
    "flip": {
     "F": {
-     "s": "fail",
+     "s": "mixed",
      "text": "Cash $1.8B, debt $4.3B, free cash flow $-1.7B over the last 12 months; debt is 2.6x yearly earnings (EBITDA)."
     },
     "L": {
@@ -1735,7 +1735,7 @@
    },
    "flip": {
     "F": {
-     "s": "fail",
+     "s": "mixed",
      "text": "Cash $114.2B, debt $304.8B, free cash flow $-34.7B over the last 12 months; debt is 1.7x yearly earnings (EBITDA)."
     },
     "L": {
