@@ -8,15 +8,15 @@
  "sector_move": {
   "tech": -17.3,
   "comm": -2.8,
-  "disc": 1.2,
-  "fin": -4.0,
-  "health": 9.0,
+  "disc": 1.3,
+  "fin": -4.3,
+  "health": 8.7,
   "staples": 7.7,
-  "spy": -7.6
+  "spy": -7.7
  },
  "fed": {
-  "date": "2026-12-09",
-  "headline": "Fed lifts rates to 4.00%-4.25% in unanimous vote and pencils in two more hikes for 2027"
+  "date": "2026-12-10",
+  "headline": "Dow sheds 1,400 points as hawkish Fed and AI funding fears drown out in-line CPI"
  },
  "macro": [
   {
@@ -196,7 +196,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "7 positive and 9 negative of 18 NVDA stories in the last 45 days."
+     "text": "7 positive and 9 negative of 20 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -228,13 +228,27 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 16,
    "pos": 0,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-10",
+     "cat": "Macro & Fed",
+     "headline": "Dow sheds 1,400 points as hawkish Fed and AI funding fears drown out in-line CPI",
+     "tone": 0,
+     "id": "macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10"
+    },
+    {
+     "date": "2026-12-10",
+     "cat": "Regulation & legal",
+     "headline": "Nvidia to keep ownership of AI systems sold to regional clouds as shares hit 2026 low",
+     "tone": 0,
+     "id": "nvda-huang-retain-ownership-regional-cloud-2026-12-10"
+    },
     {
      "date": "2026-12-10",
      "cat": "Other",
@@ -255,20 +269,6 @@
      "headline": "Nvidia warns of possibly material fines over Taiwan chip shipments in delayed filing",
      "tone": -1,
      "id": "nvda-10q-taiwan-export-fines-huang-pay-2026-12-09"
-    },
-    {
-     "date": "2026-12-07",
-     "cat": "Sector alert",
-     "headline": "Nvidia's Taiwan shipment review sinks Taiwan's chip chain; Taiex falls as much as 5%",
-     "tone": -1,
-     "id": "semis-nvidia-taiwan-shipment-review-taiex-2026-12-07"
-    },
-    {
-     "date": "2026-12-04",
-     "cat": "Regulation & legal",
-     "headline": "Nvidia drops about 7.5% on report it will miss Friday's 10-Q filing deadline",
-     "tone": -1,
-     "id": "nvda-10q-filing-delay-report-selloff-2026-12-04"
     }
    ],
    "fundamentals": {
@@ -310,10 +310,10 @@
    "name": "Intel",
    "group": "Chips",
    "sector": "Technology",
-   "price": 53.71,
+   "price": 54.26,
    "asof": "2026-12-10",
-   "ma50": 75.6,
-   "diff": -29.0,
+   "ma50": 75.61,
+   "diff": -28.2,
    "spark": [
     97.19,
     97.14,
@@ -377,7 +377,7 @@
     55.64,
     55.35,
     57.55,
-    53.71
+    54.26
    ],
    "ma_spark": [
     97.89,
@@ -442,7 +442,7 @@
     79.31,
     78.1,
     76.93,
-    75.6
+    75.61
    ],
    "left": [
     {
@@ -487,13 +487,13 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "High",
-     "text": "INTC is 29% below its 50-day average ($75.60)."
+     "text": "INTC is 28% below its 50-day average ($75.61)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 14,
@@ -690,7 +690,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "Medium",
-     "text": "2 positive and 1 negative of 3 NBIS stories in the last 45 days."
+     "text": "2 positive and 1 negative of 4 NBIS stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -722,13 +722,20 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 11,
    "pos": 5,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-10",
+     "cat": "Regulation & legal",
+     "headline": "Nvidia to keep ownership of AI systems sold to regional clouds as shares hit 2026 low",
+     "tone": 0,
+     "id": "nvda-huang-retain-ownership-regional-cloud-2026-12-10"
+    },
     {
      "date": "2026-12-10",
      "cat": "Other",
@@ -790,10 +797,10 @@
    "name": "Coherent",
    "group": "AI optics",
    "sector": "Technology",
-   "price": 238.54,
+   "price": 239.68,
    "asof": "2026-12-10",
-   "ma50": 240.97,
-   "diff": -1.0,
+   "ma50": 241.0,
+   "diff": -0.5,
    "spark": [
     266.5,
     271.17,
@@ -857,7 +864,7 @@
     238.95,
     230.5,
     240.76,
-    238.54
+    239.68
    ],
    "ma_spark": [
     299.16,
@@ -922,7 +929,7 @@
     244.03,
     242.99,
     241.96,
-    240.97
+    241.0
    ],
    "left": [
     {
@@ -967,13 +974,13 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "COHR is 1% below its 50-day average ($240.97)."
+     "text": "COHR is 0% below its 50-day average ($241.00)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 11,
@@ -1178,7 +1185,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "2 positive and 3 negative of 5 CRWV stories in the last 45 days."
+     "text": "2 positive and 3 negative of 6 CRWV stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1210,13 +1217,20 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 13,
    "pos": 3,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-10",
+     "cat": "Regulation & legal",
+     "headline": "Nvidia to keep ownership of AI systems sold to regional clouds as shares hit 2026 low",
+     "tone": 0,
+     "id": "nvda-huang-retain-ownership-regional-cloud-2026-12-10"
+    },
     {
      "date": "2026-12-10",
      "cat": "Other",
@@ -1244,13 +1258,6 @@
      "headline": "Nasdaq futures drop 1.1% as Huang's 11-hour testimony fails to reassure lawmakers",
      "tone": -1,
      "id": "market-ai-selloff-huang-testimony-futures-2026-12-02"
-    },
-    {
-     "date": "2026-11-23",
-     "cat": "Leadership",
-     "headline": "Nvidia reinstates Jensen Huang as CEO; shares jump about 30%",
-     "tone": 1,
-     "id": "nvda-huang-reinstated-2026-11-23"
     }
    ],
    "fundamentals": {
@@ -1292,10 +1299,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 272.33,
+   "price": 271.72,
    "asof": "2026-12-10",
-   "ma50": 306.46,
-   "diff": -11.1,
+   "ma50": 306.45,
+   "diff": -11.3,
    "spark": [
     349.39,
     344.98,
@@ -1359,7 +1366,7 @@
     287.75,
     284.55,
     282.54,
-    272.33
+    271.72
    ],
    "ma_spark": [
     346.97,
@@ -1424,7 +1431,7 @@
     310.23,
     309.07,
     307.9,
-    306.46
+    306.45
    ],
    "left": [
     {
@@ -1469,13 +1476,13 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "GOOGL is 11% below its 50-day average ($306.46)."
+     "text": "GOOGL is 11% below its 50-day average ($306.45)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 8,
@@ -1692,7 +1699,7 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Consumer discretionary sector up 1.2% over about 3 months."
+     "text": "Consumer discretionary sector up 1.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1704,7 +1711,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 4,
@@ -1929,7 +1936,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Health care sector up 9.0% over about 3 months."
+     "text": "Health care sector up 8.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1941,7 +1948,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 2,
@@ -1995,10 +2002,10 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 61.58,
+   "price": 61.12,
    "asof": "2026-12-10",
-   "ma50": 61.32,
-   "diff": 0.4,
+   "ma50": 61.31,
+   "diff": -0.3,
    "spark": [
     64.1,
     63.73,
@@ -2062,7 +2069,7 @@
     64.69,
     62.08,
     62.35,
-    61.58
+    61.12
    ],
    "ma_spark": [
     63.55,
@@ -2127,7 +2134,7 @@
     61.38,
     61.34,
     61.33,
-    61.32
+    61.31
    ],
    "left": [
     {
@@ -2166,23 +2173,23 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Health care sector up 9.0% over about 3 months."
+     "text": "Health care sector up 8.7% over about 3 months."
     },
     {
      "name": "Price trend",
-     "dir": "pos",
+     "dir": "neg",
      "str": "Low",
-     "text": "BMY is 0% above its 50-day average ($61.32)."
+     "text": "BMY is 0% below its 50-day average ($61.31)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
-   "neg": 4,
-   "pos": 6,
+   "neg": 5,
+   "pos": 5,
    "next_earnings": null,
    "news": [],
    "fundamentals": {
@@ -2395,7 +2402,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Health care sector up 9.0% over about 3 months."
+     "text": "Health care sector up 8.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2407,7 +2414,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 2,
@@ -2624,7 +2631,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "Financials sector down 4.0% over about 3 months."
+     "text": "Financials sector down 4.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2636,7 +2643,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 8,
@@ -2682,10 +2689,10 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 367.69,
+   "price": 366.0,
    "asof": "2026-12-10",
-   "ma50": 362.63,
-   "diff": 1.4,
+   "ma50": 362.6,
+   "diff": 0.9,
    "spark": [
     341.85,
     341.86,
@@ -2749,7 +2756,7 @@
     378.46,
     378.93,
     372.12,
-    367.69
+    366.0
    ],
    "ma_spark": [
     347.03,
@@ -2814,7 +2821,7 @@
     360.03,
     360.98,
     361.78,
-    362.63
+    362.6
    ],
    "left": [
     {
@@ -2853,19 +2860,19 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "Financials sector down 4.0% over about 3 months."
+     "text": "Financials sector down 4.3% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "pos",
      "str": "Low",
-     "text": "CB is 1% above its 50-day average ($362.63)."
+     "text": "CB is 1% above its 50-day average ($362.60)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 8,
@@ -3094,7 +3101,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 2,
@@ -3323,7 +3330,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 7.6% over about 3 months."
+     "text": "S&P 500 down 7.7% over about 3 months."
     }
    ],
    "neg": 2,
