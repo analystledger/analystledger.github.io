@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Stock drivers: what is moving this stock?") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("See what pushes a stock up or down: interest rates, its sector, the price trend, market mood, analyst ratings, earnings and company news, from our news feed and calendar.") }}{% endblock %}
+{% block body %}
+<style>
+.dv-top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 20px;margin-bottom:18px}
+.dv-top .hero{flex:1 1 420px;margin:0}
+.dv-pick{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
+.dv-pick select{height:44px;min-width:260px;padding:0 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:#fff;color:var(--ink)}
+.dv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;align-items:start}
+.dv-col{display:flex;flex-direction:column;gap:12px}
+.dv-h{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.dv-f{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:7px}
+.dv-f h3{margin:0;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.dv-f p{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
+.dv-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.t-neg{background:#fdebd3;color:#8a3e06}.t-pos{background:#dce8f7;color:#1e4e86}.t-neu,.t-na{background:#e6eaf0;color:#3a4656}
+.dv-bar{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.dv-bar i{flex:1;height:6px;background:#e6eaf0;border-radius:3px;position:relative;overflow:hidden}
+.dv-bar i b{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.b-neg{background:#e8a33d}.b-pos{background:#2f6db5}.b-neu,.b-na{background:#8a97a8}
+.dv-hub{background:var(--card);border:2px solid var(--navy);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 4px 16px rgba(16,32,46,.10)}
+.dv-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dv-tk{font-size:32px;font-weight:800;line-height:1.1}.dv-px{font-size:28px;font-weight:700;text-align:right}
+.dv-press{background:var(--bg);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.dv-pbar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:#e6eaf0}
+.dv-legend{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.dv-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin-top:18px}
+.dv-list{list-style:none;margin:0;padding:0}
+.dv-list li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.dv-list small{display:block;color:var(--muted);font-size:12px}
+.dv-date{min-width:56px;text-align:center;background:var(--bg);border-radius:8px;padding:4px 0;font-size:12px;color:var(--muted)}
+.dv-date b{display:block;font-size:17px;color:var(--ink)}
+.dv-sign{margin-left:auto;font-weight:700}
+</style>
+<div class="dv-top">
+  <section class="hero small">
+    <h1>{{ _("What is moving this stock?") }}</h1>
+    <p>{{ _("Each factor shows its direction and strength, scored from our news feed, analyst ratings, prices and the event calendar.") }}</p>
+  </section>
+  <label class="dv-pick">{{ _("Stock") }}<select id="dv-s">{% for t, s in drivers.stocks.items() %}<option value="{{ t }}">{{ t }} – {{ s.name }}</option>{% endfor %}</select></label>
+</div>
+<div class="dv-grid">
+  <div class="dv-col"><div class="dv-h">{{ _("Company factors") }}</div><div class="dv-col" id="dv-left"></div></div>
+  <div class="dv-hub" id="dv-hub" aria-live="polite"></div>
+  <div class="dv-col"><div class="dv-h">{{ _("Market & economy") }}</div><div class="dv-col" id="dv-right"></div></div>
+</div>
+<div class="dv-two">
+  <section class="card"><h2 style="margin-top:0;font-size:17px" id="dv-nh"></h2><ul class="dv-list" id="dv-news"></ul></section>
+  <section class="card"><h2 style="margin-top:0;font-size:17px">{{ _("Event calendar") }}</h2><ul class="dv-list" id="dv-ev"></ul></section>
+</div>
+<section class="card" style="margin-top:18px">
+  <h2 style="margin-top:0;font-size:17px">{{ _("How this page is fed") }}</h2>
+  <p class="muted" style="margin:0">{{ _("Every update collects our market news, sector alerts, analyst ratings, prices and the earnings and macro calendar; tags each item to a stock and factor; and weighs them: High counts 3, Medium 2, Low 1. Interest-rate scores use how each sector moved after past Fed hikes and cuts. News tone is read from headline wording, so treat it as a guide.") }}</p>
+</section>
+<p class="note">{{ _("Updated") }} {{ drivers.updated }}. {{ _("For information only, not investment advice.") }}</p>
+<script type="application/json" id="dv-data">{{ drivers_json|safe }}</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById("dv-data").textContent), T = window.T;
+  var sel = document.getElementById("dv-s");
+  var W = { High: "85%", Medium: "55%", Low: "30%" };
+  var LBL = { pos: T("Positive"), neg: T("Negative"), neu: T("Neutral") };
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function card(f) {
+    var d = f.dir || "na";
+    return '<article class="dv-f"><h3>' + esc(T(f.name)) + '<span class="dv-tag t-' + d + '">' + esc(f.dir ? LBL[f.dir] : T("Awaiting data")) + "</span></h3><p>" + esc(f.text) +
+      '</p><div class="dv-bar"><i><b class="b-' + d + '" style="width:' + (f.str ? W[f.str] : "0") + '"></b></i><span>' + esc(f.str ? T(f.str) : "–") + "</span></div></article>";
+  }
+  function spark(s) {
+    var all = s.spark.concat(s.ma_spark), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), n = s.spark.length;
+    function pts(a) { return a.map(function (v, i) { return (i * 320 / (n - 1)).toFixed(1) + "," + (110 - (v - lo) / ((hi - lo) || 1) * 100).toFixed(1); }).join(" "); }
+    return '<svg viewBox="0 0 320 120" role="img" aria-label="' + esc(T("Price over about 3 months against the 50-day average")) + '" style="width:100%;height:auto">' +
+      '<polyline points="' + pts(s.ma_spark) + '" fill="none" stroke="#8a97a8" stroke-width="2" stroke-dasharray="6 5"></polyline>' +
+      '<polyline points="' + pts(s.spark) + '" fill="none" stroke="#0b1730" stroke-width="3"></polyline></svg>';
+  }
+  function fmt(v) { return "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function show(t) {
+    var s = D.stocks[t]; if (!s) return;
+    document.getElementById("dv-left").innerHTML = s.left.map(card).join("");
+    document.getElementById("dv-right").innerHTML = s.right.map(card).join("");
+    var tot = s.neg + s.pos, np = tot ? Math.round(s.neg / tot * 100) : 50, pp = 100 - np;
+    var mood = np >= 60 ? T("Pressure is mostly negative") : np <= 40 ? T("Pressure is mostly positive") : T("Pressure is mixed");
+    var up = s.diff >= 0;
+    document.getElementById("dv-hub").innerHTML =
+      '<div class="dv-row"><div><div class="dv-tk">' + esc(t) + '</div><div class="muted">' + esc(s.name) + " · " + esc(s.group) + '</div></div><div><div class="dv-px">' + fmt(s.price) +
+      '</div><div style="font-weight:600;color:' + (up ? "#1e4e86" : "#b4530a") + '">' + (up ? "+" : "−") + Math.abs(s.diff).toFixed(0) + "% " + esc(up ? T("above its 50-day average") : T("below its 50-day average")) + "</div></div></div>" +
+      spark(s) + '<div class="dv-legend"><span>── ' + esc(T("price")) + "</span><span>- - " + esc(T("50-day average")) + "</span><span>" + esc(T("Close of")) + " " + esc(s.asof) + "</span></div>" +
+      '<div class="dv-press"><div class="dv-h">' + esc(T("Overall pressure")) + '</div><div class="dv-pbar"><div class="b-neg" style="width:' + np + '%"></div><div class="b-pos" style="width:' + pp + '%"></div></div>' +
+      '<div class="dv-row" style="font-size:13px;font-weight:600"><span style="color:#b4530a">' + esc(T("Negative")) + " " + np + '%</span><span style="color:#1e4e86">' + esc(T("Positive")) + " " + pp + "%</span></div>" +
+      '<p style="margin:0;font-size:13px" class="muted">' + esc(mood) + ". " + esc(T("Next earnings")) + ": " + esc(s.next_earnings || T("date not announced yet")) + ".</p></div>" +
+      (s.page ? '<a class="btn" href="' + window.ROOT + "stocks/" + t.toLowerCase() + '.html">' + esc(T("Ratings and history for")) + " " + esc(t) + "</a>" : "");
+    document.getElementById("dv-nh").textContent = T("Latest news affecting") + " " + t;
+    var news = s.news.length ? s.news.map(function (n) {
+      var c = n.tone > 0 ? ["+", "#1e4e86"] : n.tone < 0 ? ["−", "#b4530a"] : ["·", "#5b6b80"];
+      return '<li><span class="dv-tag t-' + (n.tone > 0 ? "pos" : n.tone < 0 ? "neg" : "neu") + '">' + esc(T(n.cat)) + "</span><div>" + esc(n.headline) + "<small>" + esc(n.date) + '</small></div><span class="dv-sign" style="color:' + c[1] + '">' + c[0] + "</span></li>";
+    }).join("") : '<li class="muted">' + esc(T("No stories about this stock in the last 45 days.")) + "</li>";
+    if (D.fed) news = '<li><span class="dv-tag t-neg">' + esc(T("Fed")) + "</span><div>" + esc(D.fed.headline) + "<small>" + esc(D.fed.date) + " · " + esc(T("affects all sectors")) + "</small></div></li>" + news;
+    document.getElementById("dv-news").innerHTML = news;
+    var KIND = { cpi: T("Consumer inflation (CPI)"), fomc_decision: T("Fed rate decision") };
+    var ev = D.macro.map(function (m) { return [m.date, KIND[m.kind] || m.kind, m.note]; });
+    if (s.next_earnings) ev.push([s.next_earnings, t + " " + T("earnings"), T("Results and outlook")]);
+    ev.sort(function (a, b) { return a[0] < b[0] ? -1 : 1; });
+    var MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+    document.getElementById("dv-ev").innerHTML = ev.map(function (e) {
+      var p = e[0].split("-");
+      return '<li><div class="dv-date">' + MON[+p[1] - 1] + "<b>" + (+p[2]) + "</b></div><div>" + esc(e[1]) + "<small>" + esc(e[2] || "") + "</small></div></li>";
+    }).join("") + (s.next_earnings ? "" : '<li class="muted">' + esc(t + " " + T("earnings date not announced yet")) + "</li>");
+    try { history.replaceState(null, "", "#" + t); } catch (e) {}
+  }
+  var start = (location.hash || "").slice(1).toUpperCase();
+  if (D.stocks[start]) sel.value = start;
+  sel.addEventListener("change", function () { show(sel.value); });
+  show(sel.value);
+})();
+</script>
+{% endblock %}
