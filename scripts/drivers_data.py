@@ -60,7 +60,7 @@ def tone(text):
     return 1 if p > n else -1 if n > p else 0
 
 
-def yahoo(t):
+def yahoo(t, ratings=True):
     try:
         from history_data import closes, summary
     except Exception:  # noqa: BLE001
@@ -71,6 +71,8 @@ def yahoo(t):
         px = sorted(out.items()) or None
     except Exception as e:  # noqa: BLE001
         print(f"  {t}: Yahoo prices failed ({e})")
+    if not ratings:
+        return px, None
     try:
         tr = (summary(t).get("recommendationTrend") or {}).get("trend") or []
         now = next((x for x in tr if x.get("period") == "0m"), None)
@@ -120,7 +122,7 @@ def main():
     # Sector funds and the S&P 500: about 3 months (63 trading days).
     sec_move = {}
     for key, s in list(SECTORS.items()) + [("spy", {"etf": "SPY"})]:
-        px, _ = yahoo(s["etf"])
+        px, _ = yahoo(s["etf"], ratings=False)
         ch = pct_change(px, 63) if px else None
         if ch is None:
             ch = (prev.get("sector_move") or {}).get(key)
