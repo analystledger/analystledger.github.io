@@ -1,6 +1,5 @@
-{"t":"AR","src":"Yahoo Finance","updated":"2026-12-09",
+{"t":"AR","src":"Yahoo Finance","updated":"2026-12-10",
 "p":[
-["2021-12-09", 17.24],
 ["2021-12-10", 17.41],
 ["2021-12-13", 16.6],
 ["2021-12-14", 16.32],
@@ -1253,7 +1252,8 @@
 ["2026-12-03", 37.6],
 ["2026-12-04", 36.5],
 ["2026-12-07", 36.18],
-["2026-12-08", 36.53]],
+["2026-12-08", 36.53],
+["2026-12-09", 36.49]],
 "a":[
 ["2026-10-30", "Citigroup", "Buy", "Buy", "pt_change", 50.0, 45.0],
 ["2026-10-30", "Wells Fargo", "Overweight", "Overweight", "pt_change", 58.0, 57.0],
@@ -1461,6 +1461,5 @@
 ["2021-03-11", "Morgan Stanley", "Underweight", "Equal-Weight", "upgrade", 11.0, 6.0],
 ["2021-03-09", "Wells Fargo", "Underweight", "Equal-Weight", "upgrade", 12.0, null],
 ["2021-01-26", "Raymond James", "Market Perform", "Outperform", "upgrade", 9.0, null],
-["2021-01-15", "Morgan Stanley", "", "Underweight", "pt_change", 6.0, 3.75],
-["2020-12-08", "JP Morgan", "Underweight", "Overweight", "upgrade", 6.0, null]],
-"r":[["2026-09", 2, 12, 7, 0, 0], ["2026-10", 3, 12, 7, 0, 0], ["2026-11", 3, 13, 6, 0, 0], ["2026-12", 3, 14, 6, 0, 0]]}
+["2021-01-15", "Morgan Stanley", "", "Underweight", "pt_change", 6.0, 3.75]],
+"r":[["2026-09", 2, 12, 7, 0, 0], ["2026-10", 3, 12, 7, 0, 0], ["2026-11", 3, 13, 6, 0, 0], ["2026-12", 4, 15, 5, 0, 0]]}

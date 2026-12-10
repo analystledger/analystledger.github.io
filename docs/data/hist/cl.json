@@ -1,6 +1,5 @@
-{"t":"CL","src":"Yahoo Finance","updated":"2026-12-09",
+{"t":"CL","src":"Yahoo Finance","updated":"2026-12-10",
 "p":[
-["2021-12-09", 78.0],
 ["2021-12-10", 79.47],
 ["2021-12-13", 81.14],
 ["2021-12-14", 82.13],
@@ -1253,7 +1252,8 @@
 ["2026-12-03", 98.46],
 ["2026-12-04", 99.08],
 ["2026-12-07", 98.69],
-["2026-12-08", 99.05]],
+["2026-12-08", 99.05],
+["2026-12-09", 99.47]],
 "a":[
 ["2026-11-03", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 95.0, 87.0],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 112.0, 106.0],
@@ -1463,6 +1463,5 @@
 ["2021-01-28", "Stifel", "Buy", "Hold", "downgrade", 83.0, null],
 ["2021-01-26", "Berenberg", "Sell", "Hold", "upgrade", 76.0, null],
 ["2021-01-20", "Bernstein", "", "Underperform", "initiate", 77.0, null],
-["2021-01-04", "RBC Capital", "Outperform", "Sector Perform", "downgrade", null, null],
-["2020-12-08", "Wells Fargo", "", "Underweight", "initiate", 80.0, null]],
+["2021-01-04", "RBC Capital", "Outperform", "Sector Perform", "downgrade", null, null]],
 "r":[["2026-09", 6, 7, 8, 0, 0], ["2026-10", 6, 7, 7, 0, 1], ["2026-11", 6, 8, 6, 0, 1], ["2026-12", 6, 8, 6, 0, 1]]}

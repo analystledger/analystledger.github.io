@@ -1,6 +1,5 @@
-{"t":"MSTR","src":"Yahoo Finance","updated":"2026-12-09",
+{"t":"MSTR","src":"Yahoo Finance","updated":"2026-12-10",
 "p":[
-["2021-12-09", 59.19],
 ["2021-12-10", 60.08],
 ["2021-12-13", 57.16],
 ["2021-12-14", 58.04],
@@ -1253,7 +1252,8 @@
 ["2026-12-03", 70.96],
 ["2026-12-04", 64.4],
 ["2026-12-07", 65.07],
-["2026-12-08", 64.4]],
+["2026-12-08", 64.4],
+["2026-12-09", 70.1]],
 "a":[
 ["2026-11-09", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 208.0, 208.0],
 ["2026-11-03", "B. Riley Securities", "Buy", "Buy", "pt_change", 180.0, 195.0],
@@ -1268,6 +1268,7 @@
 ["2026-09-02", "Alliance Global Partners", "", "Buy", "initiate", 217.0, null],
 ["2026-08-26", "Bernstein", "Outperform", "Outperform", "pt_change", 350.0, 450.0],
 ["2026-08-25", "Canaccord Genuity", "Buy", "Buy", "pt_change", 175.0, 130.0],
+["2026-08-10", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 186.0, 186.0],
 ["2026-08-03", "B. Riley Securities", "Buy", "Buy", "pt_change", 155.0, 215.0],
 ["2026-08-03", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 186.0, 212.0],
 ["2026-08-03", "Barclays", "Overweight", "Overweight", "pt_change", 125.0, 130.0],
@@ -1391,6 +1392,5 @@
 ["2021-04-09", "Canaccord Genuity", "", "Buy", "initiate", 92.0, null],
 ["2021-04-01", "BTIG", "", "Buy", "initiate", 85.0, null],
 ["2021-04-01", "Jefferies", "", "Hold", "initiate", 70.0, null],
-["2021-01-29", "Citigroup", "", "Sell", "pt_change", 32.5, 25.0],
-["2020-12-08", "Citigroup", "Neutral", "Sell", "downgrade", 25.0, 20.0]],
+["2021-01-29", "Citigroup", "", "Sell", "pt_change", 32.5, 25.0]],
 "r":[["2026-09", 2, 13, 1, 0, 0], ["2026-10", 2, 13, 1, 0, 0], ["2026-11", 2, 13, 0, 1, 0], ["2026-12", 2, 13, 1, 0, 0]]}
