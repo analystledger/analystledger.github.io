@@ -1008,5 +1008,18 @@
   "short": "GameStop fell ~13% after hours after filing to sell up to 600M new shares, more than its 504.9M outstanding, with a possible eBay deal among uses. $GME $EBAY https://analystledger.github.io/news.html #stocks",
   "long": "GameStop's plan to sell more shares than it currently has outstanding puts its interest in eBay back in focus.\n\n- $GME filed for an at-the-market program of up to 600M new shares vs. 504.9M outstanding.\n- Uses include a possible $EBAY acquisition; GameStop holds 9.9% of eBay and says it has no binding agreement.\n- GME fell about 13% after hours to near $22; eBay rose 2.9%.\n\nSources: https://analystledger.github.io/news.html\n#stocks #GameStop",
   "posted_utc": "2026-12-11 12:56"
+ },
+ {
+  "id": "options-2026-12-11",
+  "status": "pending",
+  "kicker": "Weekly options watch",
+  "title": "Options price big moves for $ORCL, $MU, $LEN",
+  "card_lines": [
+   "$ORCL: ~16% implied vs ~10.1% avg; reports Dec 14",
+   "$MU: ~13.6% implied vs ~8.8% avg; reports Dec 17",
+   "$LEN: ~8.8% implied vs ~5.9% avg; reports Dec 16"
+  ],
+  "short": "Options watch: $ORCL prices ~16% vs ~10.1% avg (Dec 14), $MU ~13.6% vs ~8.8% (Dec 17), $LEN ~8.8% vs ~5.9% (Dec 16). https://analystledger.github.io #options #stocks",
+  "long": "Weekly options watch: hedging demand is still elevated heading into year-end. Cboe noted SPX 1-month skew at its 90th percentile with VIX near 22 to start the week, and next week's earnings carry some of the widest premiums to history among large caps.\n\n• $ORCL — reports Mon Dec 14 after the close. Options imply a move near ±16% versus a ~10.1% historical average. On our tracker this week, Jefferies cut its target to $225 from $290 (still Buy) and Truist initiated at Buy.\n\n• $MU — reports Thu Dec 17 after the close, with an implied move near ±13.6% against a ~8.8% average. Bernstein downgraded to Market Perform on Dec 7, and Mizuho and RBC trimmed targets.\n\n• $LEN — reports Wed Dec 16 after the close. The ~8.8% implied move is well above its ~5.9% average, and the homebuilder group saw split calls this week: Barclays downgraded $KBH, Citi upgraded $PHM, Evercore cut its $TOL target.\n\nAlso on deck: $NKE (±9.5%), $ACN (±10.1%), $JBL (±11.0%). Implied moves are as of Dec 10 and change with option prices.\n\nTrack every rating change free at https://analystledger.github.io\n\nEducational only — not investment advice.\n#options #stocks"
  }
 ]
