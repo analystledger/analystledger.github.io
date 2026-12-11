@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -135,6 +135,59 @@
   }
  ],
  "notes": [
+  {
+   "id": "gs-cta-trigger-7164-thin-liquidity-2026-12-11",
+   "date": "2026-12-11",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "7,164: Goldman's desk warns CTAs could turn sellers if the S&P 500 stays below this level",
+   "summary": "Goldman's trading desk puts the trend level for rules-based CTA funds at 7,164 on the S&P 500, above the index's 7,046 close on December 10 after a broad sell-off, so funds expected to buy could switch to selling. The desk said asset managers and hedge funds were both slight net sellers, and S&P 500 futures order-book depth was under a third of its year-to-date average.",
+   "why": "Thin liquidity and mechanical selling can make price swings larger than the news alone would justify, so short-term moves may be exaggerated in both directions. Whether the index climbs back above the trigger level largely decides if systematic funds add to or ease the pressure.",
+   "sources": [
+    {
+     "name": "Longbridge (Wallstreetcn)",
+     "url": "https://longbridge.com/en/news/308444632"
+    }
+   ]
+  },
+  {
+   "id": "bofa-hartnett-100bn-outflows-bottom-2026-12-10",
+   "date": "2026-12-10",
+   "bank": "Bank of America",
+   "topic": "Flows & positioning",
+   "headline": "$100 billion: BofA's Hartnett says equity funds need big outflows before stocks can bottom",
+   "summary": "Bank of America's Michael Hartnett says a market low likely needs about $100 billion pulled from equity funds over the next month or two, plus around $50 billion out of investment-grade bond funds, which have lost $19 billion in four weeks. In the week to December 9, money market funds took in $19.3 billion and equity funds $9.9 billion, while BofA's Bull & Bear Indicator slipped to a neutral 6.1 from 6.5.",
+   "why": "Hartnett stays risk-off and would wait for the Fed to move from hikes to cuts, warning that crowded defensive large caps, up 19% since early October while the S&P 500 fell 9%, could drop if money rotates into bonds. The call hinges on whether data weaken enough to ease financial conditions; he cites jobless claims above 240,000 as one signal.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (Stocktwits)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bofas-hartnett-says-wait-fed-145736539.html"
+    },
+    {
+     "name": "Longbridge (Wallstreetcn)",
+     "url": "https://longbridge.com/en/news/308467155"
+    }
+   ]
+  },
+  {
+   "id": "ms-three-more-fed-hikes-5pct-2026-12-10",
+   "date": "2026-12-10",
+   "bank": "Morgan Stanley",
+   "topic": "Fed & economy",
+   "headline": "4.75%–5.00%: Morgan Stanley now sees three more Fed hikes by spring 2027",
+   "summary": "After the Fed's quarter-point hike to 4.00%–4.25% on December 9, Morgan Stanley's economists now expect further 25 basis point increases in January, March and April, up from a single March hike before the meeting. Barclays and UBS each see two more hikes, in January and March, while HSBC now expects one in March after previously forecasting no change.",
+   "why": "A higher peak rate raises borrowing costs and makes it harder for stock valuations to expand, which matters for banks whose 2027 targets rely on earnings growth. Morgan Stanley is more confident in two of the hikes than the third, and much depends on whether inflation, at 3.7% in November, keeps cooling.",
+   "sources": [
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/central-banks/morgan-stanley-now-sees-3-back-to-back-fed-hikes-outpacing-bofa-and-barclays/"
+    },
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/news/2026/12/10/wall-street-banks-turn-hawkish-after-latest-fed-rate-hike-how-many-more-are-coming/"
+    }
+   ]
+  },
   {
    "id": "wfii-2027-outlook-8200-8400-2026-12-09",
    "date": "2026-12-09",
