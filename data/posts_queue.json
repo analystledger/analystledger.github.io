@@ -1022,5 +1022,44 @@
   "short": "Options watch: $ORCL prices ~16% vs ~10.1% avg (Dec 14), $MU ~13.6% vs ~8.8% (Dec 17), $LEN ~8.8% vs ~5.9% (Dec 16). https://analystledger.github.io #options #stocks",
   "long": "Weekly options watch: hedging demand is still elevated heading into year-end. Cboe noted SPX 1-month skew at its 90th percentile with VIX near 22 to start the week, and next week's earnings carry some of the widest premiums to history among large caps.\n\n• $ORCL — reports Mon Dec 14 after the close. Options imply a move near ±16% versus a ~10.1% historical average. On our tracker this week, Jefferies cut its target to $225 from $290 (still Buy) and Truist initiated at Buy.\n\n• $MU — reports Thu Dec 17 after the close, with an implied move near ±13.6% against a ~8.8% average. Bernstein downgraded to Market Perform on Dec 7, and Mizuho and RBC trimmed targets.\n\n• $LEN — reports Wed Dec 16 after the close. The ~8.8% implied move is well above its ~5.9% average, and the homebuilder group saw split calls this week: Barclays downgraded $KBH, Citi upgraded $PHM, Evercore cut its $TOL target.\n\nAlso on deck: $NKE (±9.5%), $ACN (±10.1%), $JBL (±11.0%). Implied moves are as of Dec 10 and change with option prices.\n\nTrack every rating change free at https://analystledger.github.io\n\nEducational only — not investment advice.\n#options #stocks",
   "posted_utc": "2026-12-11 20:25"
+ },
+ {
+  "id": "news-pfg-401k-outage-shares-extend-slide-2026-12-11",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Principal slides as 401(k) lockout drags on",
+  "card_lines": [
+   "$PFG down ~5% Friday after a 9% drop Thursday",
+   "Customer systems offline since Dec. 3",
+   "Proposed ERISA class action filed Dec. 9"
+  ],
+  "short": "Principal Financial fell ~5% Friday after a 9% Thursday drop as a security incident kept 401(k) systems offline for a ninth day, with no restoration date. $PFG https://analystledger.github.io/news.html #stocks #cybersecurity",
+  "long": "A security incident at one of the largest US retirement record-keepers is now weighing on its shares and on clients' employees.\n\n- $PFG fell about 5% Friday after a 9% drop Thursday as clients such as $AXP and $MKC disclosed 401(k) blackouts.\n- Principal took customer-facing systems offline on Dec. 3 and has not given a restoration date.\n- A proposed ERISA class action was filed Dec. 9 in federal court in Iowa.\n\nSources: https://analystledger.github.io/news.html\n#stocks #cybersecurity"
+ },
+ {
+  "id": "news-mu-auto-lpddr6-samples-chip-rally-2026-12-11",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Micron +7% on first auto LPDDR6 samples",
+  "card_lines": [
+   "$MU up more than 7% as chip stocks rebound",
+   "Ships first automotive-grade LPDDR6 samples",
+   "~80% more capable than LPDDR5X; results Dec. 17"
+  ],
+  "short": "Micron rose more than 7% after shipping the first qualified samples of automotive-grade LPDDR6 memory, as chip stocks rebounded and $AVGO gained almost 9%. $MU https://analystledger.github.io/news.html #stocks #semiconductors",
+  "long": "Micron is extending its AI memory push from data centers into cars and robots, and the stock joined a broad chip rebound.\n\n- $MU rose more than 7% Friday after shipping the first qualified samples of automotive-grade LPDDR6.\n- Micron rates the part about 80% more capable than LPDDR5X; volume production has not started.\n- Peers rallied too: $AVGO almost +9%, $AMD more than +3%. Results are due Dec. 17.\n\nSources: https://analystledger.github.io/news.html\n#stocks #semiconductors"
+ },
+ {
+  "id": "news-meta-jpmorgan-top-pick-muse-eu-2026-12-11",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Meta +5% on JPMorgan top-pick call",
+  "card_lines": [
+   "$META up 5%+ to around $685 on Friday",
+   "JPMorgan: top-3 internet pick for 2027",
+   "Muse hit No. 1 iPhone app in all 27 EU countries"
+  ],
+  "short": "Meta rose more than 5% after JPMorgan named it a top-3 internet pick for 2027 (Overweight, $775 target) and its Muse AI agent topped iPhone charts in all 27 EU countries. $META https://analystledger.github.io/news.html #stocks #AI",
+  "long": "Meta led the megacap rebound on Friday as a major broker backed its AI spending story.\n\n- $META rose more than 5% to around $685.\n- JPMorgan named it among its top three internet picks for 2027, with an Overweight rating and a $775 target (cut from $940).\n- Meta's Muse AI agent reached No. 1 among free iPhone apps in all 27 EU countries within three days of its Dec. 7 launch.\n\nSources: https://analystledger.github.io/news.html\n#stocks #AI"
  }
 ]

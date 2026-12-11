@@ -1,5 +1,105 @@
 [
  {
+  "id": "pfg-401k-outage-shares-extend-slide-2026-12-11",
+  "date": "2026-12-11 13:00 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Principal Financial extends slide as 401(k) lockout from security incident hits ninth day",
+  "summary": "Principal Financial shares fell about 5% on Friday to near $93 after a 9% drop on Thursday, as clients including American Express and McCormick disclosed retirement-plan blackouts tied to the insurer's security incident. Principal detected suspicious activity on December 2 and took customer-facing systems offline the next day, has given no restoration date, and faces a proposed ERISA class action filed December 9 in federal court in Iowa.",
+  "why": "The outage tests confidence in a retirement-services business that covers more than 42,000 defined-contribution plans, and the episode may sharpen scrutiny of cyber resilience across record-keepers and life insurers. Principal has not disclosed the cause, scope or cost of the incident, so potential remediation expenses, legal liability and client attrition remain unknown.",
+  "tickers": [
+   "PFG",
+   "AXP",
+   "MKC"
+  ],
+  "sources": [
+   {
+    "name": "Insurance Journal",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/11/895503.htm"
+   },
+   {
+    "name": "Bloomberg Law",
+    "url": "https://news.bloomberglaw.com/employee-benefits/principal-financial-sued-by-401k-investors-over-ongoing-outage"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64081131/principal-financial-stock-slips-whats-going-on"
+   }
+  ]
+ },
+ {
+  "id": "mu-auto-lpddr6-samples-chip-rally-2026-12-11",
+  "date": "2026-12-11 14:30 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "Micron jumps about 7% as first automotive LPDDR6 samples ship and chip stocks rebound",
+  "summary": "Micron rose more than 7% on Friday after saying it is the first to ship qualified samples of automotive-grade LPDDR6 memory, a part it rates as about 80% more capable than the prior LPDDR5X generation, aimed at driver-assistance, in-cabin computing and robotics. The gain came as semiconductors broadly recovered from Thursday's sell-off, with Broadcom up almost 9% and AMD more than 3%.",
+  "why": "The launch extends Micron's AI memory push from data centers into vehicles and robots, a market also contested by Samsung and SK Hynix. The chips are still at the sample stage rather than volume production, and investors will look to fiscal first-quarter results due December 17 for evidence on pricing and demand.",
+  "tickers": [
+   "MU",
+   "AVGO",
+   "AMD"
+  ],
+  "sources": [
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-popped-again-today/"
+   },
+   {
+    "name": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9253137/micron-mu-jumps-7-as-first-automotive-lpddr6-samples-ship-and-chip-stocks-rally"
+   }
+  ]
+ },
+ {
+  "id": "meta-jpmorgan-top-pick-muse-eu-2026-12-11",
+  "date": "2026-12-11 14:30 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Meta climbs over 5% as JPMorgan names it a top 2027 internet pick and Muse leads EU charts",
+  "summary": "Meta Platforms rose more than 5% to around $685 on Friday after JPMorgan placed it among its top three internet picks for 2027, keeping an Overweight rating while having cut its target to $775 from $940 on higher investment costs. JPMorgan forecasts 23% revenue growth next year before counting newer AI products, as Meta's Muse personal AI agent reached No. 1 among free iPhone apps in all 27 EU countries within three days of its December 7 launch.",
+  "why": "The call adds support for megacap AI spenders after a broad tech sell-off and frames how investors weigh Meta's capital spending against new AI revenue lines, a debate shared with Alphabet and Amazon. Muse's monetization is untested and app-chart rankings may not translate into revenue, while part of Friday's gain reflected a market-wide tech rebound.",
+  "tickers": [
+   "META"
+  ],
+  "sources": [
+   {
+    "name": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+   }
+  ]
+ },
+ {
+  "id": "sfix-q1-fy27-beat-q2-guide-shares-jump-2026-12-10",
+  "date": "2026-12-10 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Stitch Fix leaps about 47% as revenue tops its own plan and Q2 outlook beats estimates",
+  "summary": "Stitch Fix reported fiscal first-quarter revenue of $329.4 million, down 3.7% from a year earlier but above both its own expectations and analysts' forecasts, as revenue per active client rose 5.2% to $588 and the net loss narrowed to 3 cents a share. It guided second-quarter revenue to $340 million to $345 million, roughly flat year over year and above Street estimates, kept its full-year range of $1.31 billion to $1.36 billion, and its shares rose about 47% to near $3.26 by early Friday afternoon.",
+  "why": "The results suggest higher spending per client can offset a still-shrinking customer base, a read-through for subscription and personalized-retail models in a soft consumer apparel market. Active clients still fell 1.6% year over year to 2.27 million, and the full-year outlook ranges from a 2.8% decline to 0.9% growth, leaving the return to sustained growth unproven.",
+  "tickers": [
+   "SFIX"
+  ],
+  "sources": [
+   {
+    "name": "Stitch Fix (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001576942/000162828026078398/exhibit991-q127.htm"
+   },
+   {
+    "name": "AP via CP24",
+    "url": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+   },
+   {
+    "name": "MLQ.ai",
+    "url": "https://mlq.ai/news/stitch-fix-jumps-47-as-revenue-per-client-rises-5-and-results-top-its-plan/"
+   }
+  ]
+ },
+ {
   "id": "gme-600m-share-atm-ebay-bid-2026-12-11",
   "date": "2026-12-10 23:00 UTC",
   "impact": "high",
