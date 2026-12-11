@@ -1,33 +1,5 @@
 [
  {
-  "id": "alert-5146752d4ed7",
-  "title": "Downgrade: $UBER",
-  "line": "🔴 Downgrade: MoffettNathanson (Michael Morton) downgrades $UBER to Neutral from Buy; PT $97 → $82.",
-  "image": "social/alert-5146752d4ed7.png",
-  "added": "2026-12-08T21:57:43.495397+00:00"
- },
- {
-  "id": "news-mod-samsung-14-5b-definitive-deal-2026-12-08",
-  "title": "Samsung signs $14.5B deal for Modexus",
-  "line": "Samsung agreed to buy AI data-center cooling maker Modexus (ex-Modine) for $267.35/share in cash, ~$14.5B and its largest deal ever. $MOD rose ~23% after hours.",
-  "image": "social/news-mod-samsung-14-5b-definitive-deal-2026-12-08.png",
-  "added": "2026-12-09T12:50:19.371492+00:00"
- },
- {
-  "id": "news-lulu-q3-fy26-footwear-exit-guide-cut-2026-12-08",
-  "title": "Lululemon quits footwear, cuts outlook",
-  "line": "Lululemon now sees FY sales down 7-8% (prior: -5% to -7%) after a soft Cyber Five, and will exit footwear in H1 2027. Americas comps fell 19% in Q3. $LULU -7% after hours.",
-  "image": "social/news-lulu-q3-fy26-footwear-exit-guide-cut-2026-12-08.png",
-  "added": "2026-12-09T12:51:05.774519+00:00"
- },
- {
-  "id": "news-snps-q4-fy26-beat-fy27-guide-above-street-2026-12-08",
-  "title": "Synopsys guides above Street; stock up 7%",
-  "line": "Synopsys guided Q1 revenue to ~$2.85B vs $2.64B expected and FY27 to $11.1-11.2B after a Q4 beat, with backlog at a record ~$14B. $SNPS rose ~7% after the close.",
-  "image": "social/news-snps-q4-fy26-beat-fy27-guide-above-street-2026-12-08.png",
-  "added": "2026-12-09T12:51:26.178033+00:00"
- },
- {
   "id": "news-macro-fed-hikes-to-4-25-two-more-2027-2026-12-09",
   "title": "Fed hikes to 4.25%, sees two more in 2027",
   "line": "The Fed raised rates 25bp to 4.00%-4.25% in a 12-0 vote and its median now sees 4.6% by end-2027, implying two more hikes. $SPY fell ~0.8%; 10-yr yield -8bp to 4.93%.",
