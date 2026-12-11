@@ -983,7 +983,7 @@
  },
  {
   "id": "news-oil-netanyahu-ouster-iran-vote-slide-2026-12-11",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Oil slides 4% on Iran de-escalation bets",
   "card_lines": [
@@ -992,6 +992,7 @@
    "$XOM $CVX $XLE: oil heads for ~3% weekly drop"
   ],
   "short": "Sector alert: Oil falls about 4% after Israel's Knesset ousts Netanyahu and the US House votes to curb the Iran war. Brent $86.57, WTI near $78.6. $XOM $CVX $XLE in focus. https://analystledger.com/news.html #energy #stocks",
-  "long": "Sector alert for oil and energy stocks.\n\n- Israel's Knesset approved Gadi Eisenkot's minority government 58-50, ousting Benjamin Netanyahu, per Reuters.\n- The US House narrowly passed a non-binding resolution saying military action against Iran must stop without congressional approval.\n- Brent fell about 4% to $86.57 and WTI about 4% to near $78.6 on Friday.\n- Affected group: $XOM $CVX $COP $OXY $XLE.\n\nNot yet known: whether attacks on shipping actually ease; the new Israeli coalition rests on a narrow margin.\n\nSources: https://analystledger.com/news.html\n#energy #oil #stocks"
+  "long": "Sector alert for oil and energy stocks.\n\n- Israel's Knesset approved Gadi Eisenkot's minority government 58-50, ousting Benjamin Netanyahu, per Reuters.\n- The US House narrowly passed a non-binding resolution saying military action against Iran must stop without congressional approval.\n- Brent fell about 4% to $86.57 and WTI about 4% to near $78.6 on Friday.\n- Affected group: $XOM $CVX $COP $OXY $XLE.\n\nNot yet known: whether attacks on shipping actually ease; the new Israeli coalition rests on a narrow margin.\n\nSources: https://analystledger.com/news.html\n#energy #oil #stocks",
+  "posted_utc": "2026-12-11 10:13"
  }
 ]
