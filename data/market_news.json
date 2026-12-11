@@ -1,5 +1,35 @@
 [
  {
+  "id": "oil-netanyahu-ouster-iran-vote-slide-2026-12-11",
+  "date": "2026-12-11 07:49 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Oil slides about 4% as Netanyahu ouster and House Iran war vote fuel de-escalation bets",
+  "summary": "Israel's Knesset approved former army chief Gadi Eisenkot's minority government 58-50 on Thursday, ousting Benjamin Netanyahu, per Reuters, while the US House narrowly passed a non-binding resolution saying military action against Iran must stop unless Congress approves it. Brent fell about 4% to $86.57 a barrel and WTI about 4% to near $78.6 in Friday's Asian and European trading, with both benchmarks on track for weekly declines of roughly 3%.",
+  "why": "Affected group: oil producers and energy stocks such as XOM, CVX, COP and OXY and the XLE energy ETF, along with the crude benchmarks themselves. The open question is whether ship attacks, which ANZ says have spread beyond the Strait of Hormuz since late September, actually ease; one analyst said markets are pricing the possibility of peace rather than peace itself.",
+  "tickers": [
+   "XOM",
+   "CVX",
+   "COP",
+   "OXY",
+   "XLE"
+  ],
+  "sources": [
+   {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/"
+   },
+   {
+    "name": "OnInvest (citing Reuters)",
+    "url": "https://en.oninvest.com/article/oil-prices-fell-4-following-netanyahu-s-ouster-and-an-anti-war-resolution-in-the-u-s"
+   },
+   {
+    "name": "TMGM (citing Reuters)",
+    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/gadi-eisenkot-replaces-netanyahu-as-israels-prime-minister-202612102349"
+   }
+  ]
+ },
+ {
   "id": "macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10",
   "date": "2026-12-10 13:30 UTC",
   "impact": "high",
