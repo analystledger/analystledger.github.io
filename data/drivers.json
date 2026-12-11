@@ -268,8 +268,8 @@
    ],
    "fundamentals": {
     "cash": 97731002368,
-    "debt": 38148001792,
-    "fcf": 99241377792,
+    "debt": 38712999936,
+    "fcf": 98337628160,
     "ocf": 158862999552,
     "ebitda": 243280003072,
     "revenue": 361808003072,
@@ -283,7 +283,7 @@
    "flip": {
     "F": {
      "s": "pass",
-     "text": "Cash $97.7B, debt $38.1B, free cash flow $99.2B over the last 12 months; debt is 0.2x yearly earnings (EBITDA)."
+     "text": "Cash $97.7B, debt $38.7B, free cash flow $98.3B over the last 12 months; debt is 0.2x yearly earnings (EBITDA)."
     },
     "L": {
      "s": "pass",
