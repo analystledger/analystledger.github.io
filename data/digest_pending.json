@@ -89,5 +89,26 @@
   "line": "Meta rose more than 5% after JPMorgan named it a top-3 internet pick for 2027 (Overweight, $775 target) and its Muse AI agent topped iPhone charts in all 27 EU countries. $META",
   "image": "social/news-meta-jpmorgan-top-pick-muse-eu-2026-12-11.png",
   "added": "2026-12-11T20:58:34.263895+00:00"
+ },
+ {
+  "id": "alert-fa7b13ea00d8",
+  "title": "Downgrade: $UBER",
+  "line": "🔴 Downgrade: Wells Fargo (Ken Gawrelski) downgrades $UBER to Equal-Weight from Overweight; PT $87 → $64.",
+  "image": "social/alert-fa7b13ea00d8.png",
+  "added": "2026-12-11T21:59:36.372932+00:00"
+ },
+ {
+  "id": "alert-5fe31e8aaf2e",
+  "title": "Downgrade: $NFLX",
+  "line": "🔴 Downgrade: Piper Sandler downgrades $NFLX to Neutral from Overweight; PT $78 → $70.",
+  "image": "social/alert-5fe31e8aaf2e.png",
+  "added": "2026-12-11T22:01:01.173016+00:00"
+ },
+ {
+  "id": "alert-7356b5545c3e",
+  "title": "Cuts target: $ORCL",
+  "line": "📉 Cuts target: Mizuho cuts target on $ORCL — Outperform; PT $320 → $250.",
+  "image": "social/alert-7356b5545c3e.png",
+  "added": "2026-12-11T22:01:51.149561+00:00"
  }
 ]
