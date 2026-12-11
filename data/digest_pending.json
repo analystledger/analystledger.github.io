@@ -68,5 +68,26 @@
   "line": "Options watch: $ORCL prices ~16% vs ~10.1% avg (Dec 14), $MU ~13.6% vs ~8.8% (Dec 17), $LEN ~8.8% vs ~5.9% (Dec 16).",
   "image": "social/options-2026-12-11.png",
   "added": "2026-12-11T20:24:15.293518+00:00"
+ },
+ {
+  "id": "news-pfg-401k-outage-shares-extend-slide-2026-12-11",
+  "title": "Principal slides as 401(k) lockout drags on",
+  "line": "Principal Financial fell ~5% Friday after a 9% Thursday drop as a security incident kept 401(k) systems offline for a ninth day, with no restoration date. $PFG",
+  "image": "social/news-pfg-401k-outage-shares-extend-slide-2026-12-11.png",
+  "added": "2026-12-11T20:57:12.155399+00:00"
+ },
+ {
+  "id": "news-mu-auto-lpddr6-samples-chip-rally-2026-12-11",
+  "title": "Micron +7% on first auto LPDDR6 samples",
+  "line": "Micron rose more than 7% after shipping the first qualified samples of automotive-grade LPDDR6 memory, as chip stocks rebounded and $AVGO gained almost 9%. $MU",
+  "image": "social/news-mu-auto-lpddr6-samples-chip-rally-2026-12-11.png",
+  "added": "2026-12-11T20:58:16.775017+00:00"
+ },
+ {
+  "id": "news-meta-jpmorgan-top-pick-muse-eu-2026-12-11",
+  "title": "Meta +5% on JPMorgan top-pick call",
+  "line": "Meta rose more than 5% after JPMorgan named it a top-3 internet pick for 2027 (Overweight, $775 target) and its Muse AI agent topped iPhone charts in all 27 EU countries. $META",
+  "image": "social/news-meta-jpmorgan-top-pick-muse-eu-2026-12-11.png",
+  "added": "2026-12-11T20:58:34.263895+00:00"
  }
 ]
