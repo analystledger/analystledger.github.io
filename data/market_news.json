@@ -1,5 +1,124 @@
 [
  {
+  "id": "gme-600m-share-atm-ebay-bid-2026-12-11",
+  "date": "2026-12-10 23:00 UTC",
+  "impact": "high",
+  "category": "Mergers & acquisitions",
+  "headline": "GameStop slides 13% after filing to sell up to 600 million shares as it eyes eBay",
+  "summary": "GameStop filed a prospectus supplement and 8-K after Thursday's close for an at-the-market program of up to 600 million new shares, more than its 504.9 million shares outstanding as of December 3, with Jefferies as sales agent on a commission of up to 1.5%. The company listed general corporate purposes including a possible eBay acquisition, where it holds a 9.9% stake and saw a $125-a-share cash-and-stock offer rejected in May; GME fell about 13% after hours to near $22, while eBay rose 2.9%.",
+  "why": "The filing revives focus on eBay as a potential target and on how GameStop would fund a cash component beyond its roughly $5.2 billion of cash and securities at October 31. GameStop says it has no binding agreement and may not pursue a deal, and it has not said how many shares it will sell or when, leaving the scale of dilution open.",
+  "tickers": [
+   "GME",
+   "EBAY"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/gamestop-600-million-share-offering-ebay-bid/"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64064469/gamestop-shares-plunge-overnight-trading-600-million-share-offering"
+   }
+  ]
+ },
+ {
+  "id": "rh-q3-fy26-miss-guide-cut-housing-2026-12-10",
+  "date": "2026-12-10 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "RH posts surprise loss and slashes full-year outlook, blaming a stalled housing market",
+  "summary": "RH reported a fiscal third-quarter adjusted loss of $0.16 a share against expectations for a profit of about $0.66-$0.69, as revenue rose 2.9% to $909 million versus roughly $932 million expected. It cut full-year revenue growth guidance to 2.7%-3.2% from 5.5%-7.0% and its adjusted EBITDA margin outlook to 12.7%-13.2% from 15.0%-16.2%, and the stock fell about 11% premarket Friday to a 52-week low near $74.",
+  "why": "The miss is a fresh read on high-end home furnishings and housing-linked retailers such as WSM and HD as mortgage rates stay elevated. CEO Gary Friedman said RH is planning without a housing recovery, and the company plans to cut 2027 capex to $100 million-$120 million and sell property to reduce debt, but extra discounting could weigh on margins.",
+  "tickers": [
+   "RH",
+   "WSM",
+   "HD"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64066112/rh-stock-sinks-to-52-week-low-heres-why"
+   }
+  ]
+ },
+ {
+  "id": "cost-q1-fy27-beat-comps-11pct-tariff-refunds-2026-12-10",
+  "date": "2026-12-10 21:15 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Costco tops estimates with 11% comps, though tax items and tariff refunds lift EPS",
+  "summary": "Costco's fiscal first-quarter EPS rose to $5.66 from $4.50 a year earlier, above the roughly $4.94 consensus, as revenue grew 12.6% to $75.77 billion versus about $74.98 billion expected and total comparable sales rose 11.0% (7.7% excluding gas prices and currency). The figure includes $0.47 a share of tax benefits and $0.26 from IEEPA tariff refunds net of price reinvestment, membership fees rose to $1.41 billion from $1.33 billion, and shares edged up under 1% after hours.",
+  "why": "The results inform how warehouse clubs and big-box rivals such as WMT, BJ and TGT are faring with value-seeking shoppers, and how tariff refunds are flowing through retailer earnings. The open question is the quality of the beat, since one-off tax and refund benefits account for a large share of the year-on-year EPS gain.",
+  "tickers": [
+   "COST",
+   "WMT",
+   "BJ",
+   "TGT"
+  ],
+  "sources": [
+   {
+    "name": "Costco (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64062205/costco-posts-q1-double-beat-as-comparable-sales-jump-11"
+   }
+  ]
+ },
+ {
+  "id": "imxi-court-blocks-western-union-exit-2026-12-10",
+  "date": "2026-12-10 21:30 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Intermex jumps 12% as Delaware court bars Western Union from abandoning $16 deal",
+  "summary": "The Delaware Court of Chancery granted Intermex a temporary restraining order barring Western Union from terminating their August 2025 merger agreement at $16 a share in cash and from withdrawing pending regulatory applications. The court ordered an expedited schedule with trial set for the week of March 29, 2027, and Intermex shares rose about 12% after hours Thursday and in Friday premarket trading.",
+  "why": "The ruling keeps Western Union's balance sheet and remittance-sector consolidation in play, with read-through for peers such as Remitly and Euronet. Intermex itself called the order not a full decision on the merits, so whether Western Union must close remains uncertain until trial.",
+  "tickers": [
+   "IMXI",
+   "WU",
+   "RELY",
+   "EEFT"
+  ],
+  "sources": [
+   {
+    "name": "Intermex (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/intermex-stock-jumps-after-court-blocks-western-union-merger-exit-5080483"
+   }
+  ]
+ },
+ {
+  "id": "pl-q3-fy27-beat-q4-guide-below-2026-12-10",
+  "date": "2026-12-10 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Planet Labs beats on 32% growth, but a soft fourth-quarter guide sinks shares 17%",
+  "summary": "Planet Labs' fiscal third-quarter revenue rose 32% year over year to $107.1 million, above the roughly $104.3 million consensus, and adjusted EPS of $0.01 beat expectations for a $0.03 loss. Fourth-quarter revenue guidance of $113 million-$118 million fell short of about $123.5 million expected and the full-year range was narrowed to $430 million-$435 million, sending shares down about 17% premarket Friday.",
+  "why": "The guide tempers enthusiasm for space and satellite-data names that have rallied on defense and government demand. It is unclear whether the shortfall reflects contract timing or softer demand, which management commentary and backlog trends will need to clarify.",
+  "tickers": [
+   "PL"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html"
+   },
+   {
+    "name": "FirstFeed News",
+    "url": "https://firstfeednews.com/2026/12/10/market-after-hours-dec-10-2026/"
+   }
+  ]
+ },
+ {
   "id": "oil-netanyahu-ouster-iran-vote-slide-2026-12-11",
   "date": "2026-12-11 07:49 UTC",
   "impact": "high",
