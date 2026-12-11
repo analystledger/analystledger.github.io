@@ -994,5 +994,18 @@
   "short": "Sector alert: Oil falls about 4% after Israel's Knesset ousts Netanyahu and the US House votes to curb the Iran war. Brent $86.57, WTI near $78.6. $XOM $CVX $XLE in focus. https://analystledger.com/news.html #energy #stocks",
   "long": "Sector alert for oil and energy stocks.\n\n- Israel's Knesset approved Gadi Eisenkot's minority government 58-50, ousting Benjamin Netanyahu, per Reuters.\n- The US House narrowly passed a non-binding resolution saying military action against Iran must stop without congressional approval.\n- Brent fell about 4% to $86.57 and WTI about 4% to near $78.6 on Friday.\n- Affected group: $XOM $CVX $COP $OXY $XLE.\n\nNot yet known: whether attacks on shipping actually ease; the new Israeli coalition rests on a narrow margin.\n\nSources: https://analystledger.com/news.html\n#energy #oil #stocks",
   "posted_utc": "2026-12-11 10:13"
+ },
+ {
+  "id": "news-gme-600m-share-atm-ebay-bid-2026-12-11",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "GameStop -13% on 600M-share sale plan",
+  "card_lines": [
+   "$GME files ATM for up to 600M new shares",
+   "That tops its 504.9M shares outstanding",
+   "Holds 9.9% of $EBAY; $125 bid rejected in May"
+  ],
+  "short": "GameStop fell ~13% after hours after filing to sell up to 600M new shares, more than its 504.9M outstanding, with a possible eBay deal among uses. $GME $EBAY https://analystledger.github.io/news.html #stocks",
+  "long": "GameStop's plan to sell more shares than it currently has outstanding puts its interest in eBay back in focus.\n\n- $GME filed for an at-the-market program of up to 600M new shares vs. 504.9M outstanding.\n- Uses include a possible $EBAY acquisition; GameStop holds 9.9% of eBay and says it has no binding agreement.\n- GME fell about 13% after hours to near $22; eBay rose 2.9%.\n\nSources: https://analystledger.github.io/news.html\n#stocks #GameStop"
  }
 ]
