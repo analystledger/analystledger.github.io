@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-10",
- "earnings_updated": "2026-12-10",
+ "updated": "2026-12-11",
+ "earnings_updated": "2026-12-11",
  "earnings": [
-  {
-   "date": "2026-12-10",
-   "ticker": "COST",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-14",
    "ticker": "ORCL",
@@ -1096,11 +1089,6 @@
   }
  ],
  "macro": [
-  {
-   "date": "2026-12-10",
-   "kind": "cpi",
-   "note": "Nov 2026"
-  },
   {
    "date": "2027-01-13",
    "kind": "cpi",
