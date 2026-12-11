@@ -1,6 +1,5 @@
-{"t":"CHKP","src":"Yahoo Finance","updated":"2026-12-10",
+{"t":"CHKP","src":"Yahoo Finance","updated":"2026-12-11",
 "p":[
-["2021-12-10", 110.61],
 ["2021-12-13", 112.05],
 ["2021-12-14", 111.75],
 ["2021-12-15", 113.41],
@@ -1253,7 +1252,8 @@
 ["2026-12-04", 181.75],
 ["2026-12-07", 177.84],
 ["2026-12-08", 181.46],
-["2026-12-09", 175.39]],
+["2026-12-09", 175.39],
+["2026-12-10", 171.15]],
 "a":[
 ["2026-11-03", "Jefferies", "Buy", "Buy", "pt_change", 175.0, 185.0],
 ["2026-11-03", "Citigroup", "Neutral", "Neutral", "pt_change", 145.0, 130.0],
@@ -1511,6 +1511,5 @@
 ["2021-05-27", "Cowen & Co.", "", "Outperform", "initiate", 140.0, null],
 ["2021-04-27", "BMO Capital", "", "Market Perform", "pt_change", 135.0, 140.0],
 ["2021-04-09", "Oppenheimer", "Outperform", "Perform", "downgrade", null, null],
-["2021-03-31", "OTR Global", "Positive", "Mixed", "downgrade", null, null],
-["2020-12-09", "JP Morgan", "Neutral", "Underweight", "downgrade", 134.0, 141.0]],
+["2021-03-31", "OTR Global", "Positive", "Mixed", "downgrade", null, null]],
 "r":[["2026-09", 1, 12, 25, 0, 0], ["2026-10", 2, 11, 25, 0, 0], ["2026-11", 2, 11, 24, 0, 0], ["2026-12", 1, 11, 25, 0, 0]]}

@@ -1,6 +1,5 @@
-{"t":"FOXA","src":"Yahoo Finance","updated":"2026-12-10",
+{"t":"FOXA","src":"Yahoo Finance","updated":"2026-12-11",
 "p":[
-["2021-12-10", 36.82],
 ["2021-12-13", 36.31],
 ["2021-12-14", 35.98],
 ["2021-12-15", 36.25],
@@ -1253,7 +1252,8 @@
 ["2026-12-04", 68.37],
 ["2026-12-07", 69.8],
 ["2026-12-08", 71.03],
-["2026-12-09", 71.03]],
+["2026-12-09", 71.03],
+["2026-12-10", 70.79]],
 "a":[
 ["2026-11-09", "Seaport Global", "Neutral", "Buy", "upgrade", 76.0, null],
 ["2026-11-03", "JP Morgan", "Overweight", "Overweight", "pt_change", 83.0, 82.0],
@@ -1426,6 +1426,5 @@
 ["2021-04-07", "Wells Fargo", "Underweight", "Equal-Weight", "upgrade", 41.0, null],
 ["2021-02-10", "Rosenblatt", "", "Sell", "pt_change", 25.0, 22.0],
 ["2021-02-08", "Morgan Stanley", "", "Overweight", "pt_change", 36.0, 33.0],
-["2021-01-28", "Macquarie", "", "Neutral", "pt_change", 33.0, 27.0],
-["2020-12-09", "Keybanc", "", "Sector Weight", "initiate", 29.0, null]],
+["2021-01-28", "Macquarie", "", "Neutral", "pt_change", 33.0, 27.0]],
 "r":[["2026-10", 2, 9, 7, 0, 1], ["2026-11", 2, 10, 7, 0, 0], ["2026-12", 3, 11, 7, 0, 0]]}

@@ -1,6 +1,5 @@
-{"t":"TOL","src":"Yahoo Finance","updated":"2026-12-10",
+{"t":"TOL","src":"Yahoo Finance","updated":"2026-12-11",
 "p":[
-["2021-12-10", 74.61],
 ["2021-12-13", 72.09],
 ["2021-12-14", 70.16],
 ["2021-12-15", 71.14],
@@ -1253,7 +1252,8 @@
 ["2026-12-04", 145.56],
 ["2026-12-07", 144.64],
 ["2026-12-08", 136.71],
-["2026-12-09", 142.69]],
+["2026-12-09", 142.69],
+["2026-12-10", 138.51]],
 "a":[
 ["2026-11-03", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 170.0, 159.0],
 ["2026-10-16", "StoneX", "", "Buy", "initiate", 165.0, null],
@@ -1476,6 +1476,5 @@
 ["2021-03-16", "Wolfe Research", "", "Peer Perform", "initiate", null, null],
 ["2021-02-25", "Credit Suisse", "", "Neutral", "pt_change", 55.0, 45.0],
 ["2021-02-25", "Raymond James", "", "Outperform", "pt_change", 64.0, 55.0],
-["2021-01-28", "Wedbush", "Outperform", "Neutral", "downgrade", null, null],
-["2020-12-09", "UBS", "", "Buy", "initiate", 62.0, null]],
+["2021-01-28", "Wedbush", "Outperform", "Neutral", "downgrade", null, null]],
 "r":[["2026-09", 3, 10, 4, 0, 1], ["2026-10", 4, 12, 4, 0, 1], ["2026-11", 4, 12, 4, 0, 1], ["2026-12", 4, 12, 4, 0, 1]]}

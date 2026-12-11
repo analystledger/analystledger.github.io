@@ -1,6 +1,5 @@
-{"t":"FTNT","src":"Yahoo Finance","updated":"2026-12-10",
+{"t":"FTNT","src":"Yahoo Finance","updated":"2026-12-11",
 "p":[
-["2021-12-10", 66.53],
 ["2021-12-13", 66.32],
 ["2021-12-14", 63.16],
 ["2021-12-15", 67.36],
@@ -1253,7 +1252,8 @@
 ["2026-12-04", 178.25],
 ["2026-12-07", 168.39],
 ["2026-12-08", 184.56],
-["2026-12-09", 175.81]],
+["2026-12-09", 175.81],
+["2026-12-10", 171.39]],
 "a":[
 ["2026-11-02", "Amerx", "Overweight", "Overweight", "pt_change", 173.0, 240.0],
 ["2026-10-30", "Wells Fargo", "Underweight", "Underweight", "pt_change", 115.0, 160.0],
@@ -1717,6 +1717,5 @@
 ["2021-02-05", "Raymond James", "", "Outperform", "pt_change", 35.0, 31.0],
 ["2021-02-05", "Keybanc", "Sector Weight", "Overweight", "upgrade", 37.0, null],
 ["2021-01-22", "BTIG", "Neutral", "Buy", "upgrade", null, null],
-["2021-01-05", "Piper Sandler", "Overweight", "Neutral", "downgrade", null, null],
-["2020-12-09", "JP Morgan", "Neutral", "Underweight", "downgrade", 28.0, null]],
-"r":[["2026-09", 1, 8, 31, 3, 1], ["2026-10", 1, 6, 31, 4, 1], ["2026-11", 2, 6, 30, 4, 1], ["2026-12", 3, 6, 29, 4, 1]]}
+["2021-01-05", "Piper Sandler", "Overweight", "Neutral", "downgrade", null, null]],
+"r":[["2026-09", 1, 8, 31, 3, 1], ["2026-10", 1, 6, 31, 4, 1], ["2026-11", 2, 6, 30, 4, 1], ["2026-12", 3, 6, 28, 4, 2]]}
