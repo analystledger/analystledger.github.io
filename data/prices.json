@@ -1,3518 +1,3518 @@
 {
  "AAL": {
-  "price": 11.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.92,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AAPL": {
-  "price": 341.43,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 338.65,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AARD": {
-  "price": 0.92,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 0.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ABBV": {
-  "price": 293.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 290.78,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ABNB": {
-  "price": 184.07,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 189.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ACRS": {
-  "price": 3.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.6,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ADSK": {
-  "price": 230.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 229.44,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AIG": {
-  "price": 75.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 74.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AJG": {
-  "price": 278.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 276.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ALNY": {
-  "price": 173.52,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 170.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AMD": {
-  "price": 407.45,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 420.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AMRZ": {
-  "price": 41.75,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 42.81,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AON": {
-  "price": 321.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 321.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "APH": {
-  "price": 73.26,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 74.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "APP": {
-  "price": 438.37,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 448.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ARMK": {
-  "price": 57.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 58.65,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ASTS": {
-  "price": 24.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 23.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AXTI": {
-  "price": 32.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 33.66,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BABA": {
-  "price": 85.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 87.22,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BAM": {
-  "price": 50.98,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 51.21,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BBY": {
-  "price": 99.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 97.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BE": {
-  "price": 180.31,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 175.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BEPC": {
-  "price": 33.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 33.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BETA": {
-  "price": 16.78,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.45,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BHVN": {
-  "price": 13.83,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 13.45,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BILI": {
-  "price": 12.35,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.77,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BILL": {
-  "price": 61.7,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 61.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BOX": {
-  "price": 46.97,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 45.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BRO": {
-  "price": 73.75,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 73.1,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BTU": {
-  "price": 15.36,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CART": {
-  "price": 56.36,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 56.6,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CASY": {
-  "price": 741.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 739.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CDNL": {
-  "price": 5.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 5.57,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CI": {
-  "price": 265.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 258.95,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CLF": {
-  "price": 10.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.42,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CNNE": {
-  "price": 16.28,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.21,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COLD": {
-  "price": 15.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.59,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COP": {
-  "price": 135.2,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 128.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COR": {
-  "price": 358.71,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 361.72,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COST": {
-  "price": 1066.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1048.88,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRCL": {
-  "price": 45.88,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRH": {
-  "price": 89.52,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 90.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRWD": {
-  "price": 234.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 231.4,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CSCO": {
-  "price": 116.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 117.58,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BANR": {
-  "price": 66.25,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 64.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BMRC": {
-  "price": 24.27,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 23.77,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BORR": {
-  "price": 4.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 4.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BRK.B": {
-  "price": 563.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 560.72,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "APTV": {
-  "price": 35.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 36.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ARE": {
-  "price": 37.45,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 37.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AVAH": {
-  "price": 12.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.27,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ACRE": {
-  "price": 3.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.67,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AGRO": {
-  "price": 7.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AGX": {
-  "price": 290.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 306.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AMGN": {
-  "price": 471.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 472.32,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ASR": {
-  "price": 253.88,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 256.55,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AVAV": {
-  "price": 139.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 135.82,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BA": {
-  "price": 158.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 159.87,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ACN": {
-  "price": 240.05,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 238.93,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ADP": {
-  "price": 316.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 311.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AMBA": {
-  "price": 30.83,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 30.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ANF": {
-  "price": 178.24,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 178.66,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AMTM": {
-  "price": 24.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 25.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BKSY": {
-  "price": 16.54,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BLDR": {
-  "price": 53.09,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 54.09,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BUD": {
-  "price": 76.9,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 76.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BWA": {
-  "price": 48.56,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 48.97,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CAPR": {
-  "price": 1.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CCEP": {
-  "price": 119.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 117.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CF": {
-  "price": 115.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 107.03,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CFG": {
-  "price": 55.73,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 54.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CL": {
-  "price": 98.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 96.65,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CNO": {
-  "price": 52.1,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 50.48,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COFS": {
-  "price": 32.11,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 32.31,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COIN": {
-  "price": 100.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 97.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CPA": {
-  "price": 147.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 158.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CPRT": {
-  "price": 31.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 32.02,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRM": {
-  "price": 169.42,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 164.55,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CTSH": {
-  "price": 62.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 61.42,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CTVA": {
-  "price": 7.81,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CUBE": {
-  "price": 43.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 43.8,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CVI": {
-  "price": 28.77,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 27.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CWEN": {
-  "price": 31.17,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 30.79,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DAVA": {
-  "price": 1.3,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.22,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DDI": {
-  "price": 15.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.15,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DE": {
-  "price": 634.52,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 629.22,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DELL": {
-  "price": 329.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 300.8,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DG": {
-  "price": 134.83,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 138.26,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DIOD": {
-  "price": 75.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 77.87,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DIS": {
-  "price": 132.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 131.7,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DK": {
-  "price": 56.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 53.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DKNG": {
   "price": 16.54,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DKS": {
-  "price": 130.07,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 133.66,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DLTR": {
-  "price": 144.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 147.88,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DPZ": {
-  "price": 366.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 368.7,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DRI": {
-  "price": 233.13,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 231.92,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DTM": {
-  "price": 118.31,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 114.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EBMT": {
-  "price": 18.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 18.19,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ECL": {
-  "price": 300.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 303.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ELV": {
-  "price": 377.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 369.68,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EMN": {
-  "price": 56.36,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 56.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EMR": {
-  "price": 152.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 154.38,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ENVX": {
   "price": 1.07,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EPAM": {
-  "price": 157.71,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 155.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ESLT": {
-  "price": 762.2,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 791.51,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ETN": {
-  "price": 319.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 320.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EVGO": {
-  "price": 1.36,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.25,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EVH": {
-  "price": 4.13,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EVR": {
-  "price": 274.06,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 275.44,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EXLS": {
-  "price": 44.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.25,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EXPD": {
-  "price": 200.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 201.22,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "F": {
-  "price": 11.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 11.67,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FANG": {
-  "price": 180.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 170.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FAST": {
-  "price": 51.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 52.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FBP": {
-  "price": 22.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 22.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FCX": {
-  "price": 51.36,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 51.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FDX": {
-  "price": 300.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 297.66,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FLEX": {
-  "price": 66.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 70.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FLY": {
-  "price": 20.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 19.83,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FMC": {
-  "price": 3.86,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FOXA": {
-  "price": 70.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 70.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FRO": {
-  "price": 47.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FRT": {
-  "price": 110.27,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 109.67,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FTS": {
-  "price": 59.13,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 58.86,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GAIN": {
-  "price": 13.3,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 13.32,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GAP": {
-  "price": 19.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 20.25,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GDRX": {
-  "price": 1.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GEV": {
-  "price": 691.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 684.93,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GGB": {
-  "price": 4.28,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 4.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GIL": {
-  "price": 32.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GIS": {
-  "price": 31.91,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 31.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GLOB": {
-  "price": 43.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 43.87,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GM": {
-  "price": 81.73,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 84.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GMAB": {
-  "price": 56.31,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 55.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GME": {
-  "price": 25.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 20.8,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GT": {
-  "price": 3.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GTLB": {
-  "price": 50.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 48.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GWW": {
-  "price": 1428.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1425.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GXO": {
-  "price": 56.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 56.58,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HBM": {
-  "price": 18.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 18.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HCA": {
-  "price": 477.13,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 481.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HD": {
-  "price": 345.15,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 346.02,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HELP": {
-  "price": 7.7,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.86,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HLI": {
-  "price": 128.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 131.72,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HOOD": {
-  "price": 69.2,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 67.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HUBS": {
-  "price": 173.48,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 167.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HUM": {
-  "price": 425.25,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 414.77,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IBM": {
-  "price": 278.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 275.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IBP": {
-  "price": 227.01,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 228.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ICLR": {
-  "price": 199.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 198.55,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IDA": {
-  "price": 138.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 134.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "INFY": {
-  "price": 13.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.88,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "INSM": {
-  "price": 170.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 170.09,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "INTU": {
-  "price": 279.31,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 277.49,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "INVA": {
-  "price": 18.85,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 18.68,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IOVA": {
-  "price": 6.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 6.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IP": {
-  "price": 29.52,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 30.31,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IR": {
-  "price": 83.11,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 85.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IRTC": {
-  "price": 108.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 113.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IT": {
-  "price": 181.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 178.99,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "JBLU": {
-  "price": 3.2,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.67,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "JEF": {
   "price": 38.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "JNJ": {
-  "price": 257.19,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 258.48,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KC": {
-  "price": 6.91,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KGS": {
-  "price": 44.3,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 43.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KLAR": {
-  "price": 14.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.38,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KRMN": {
-  "price": 35.34,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KTOS": {
-  "price": 32.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 32.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LAZ": {
-  "price": 35.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.6,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LCID": {
-  "price": 2.97,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LEU": {
-  "price": 74.25,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 70.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LFUS": {
-  "price": 366.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 368.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LHX": {
-  "price": 265.06,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 265.89,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LI": {
-  "price": 10.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 11.49,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LIN": {
-  "price": 507.98,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 504.56,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LMT": {
-  "price": 618.35,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 610.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LNC": {
-  "price": 35.96,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.22,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LOW": {
-  "price": 228.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 228.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LTM": {
-  "price": 48.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 53.57,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LTRN": {
-  "price": 0.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 0.26,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LUNR": {
-  "price": 9.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 9.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LXEO": {
-  "price": 3.19,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MA": {
-  "price": 663.34,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 661.33,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MAA": {
-  "price": 115.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 115.14,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MANH": {
-  "price": 248.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 244.01,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MBLY": {
-  "price": 4.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 4.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MC": {
-  "price": 47.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 46.59,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MDB": {
-  "price": 260.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 252.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MDT": {
-  "price": 89.86,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 91.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MET": {
-  "price": 91.56,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 88.72,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MIST": {
   "price": 0.37,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MLCO": {
-  "price": 4.1,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 4.26,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MMED": {
-  "price": 19.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 19.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MPTI": {
-  "price": 65.01,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 66.7,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MRCY": {
-  "price": 91.21,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 91.1,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MSGR": {
-  "price": 291.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 296.52,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MSTR": {
-  "price": 64.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 60.16,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MTZ": {
-  "price": 165.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 168.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MU": {
-  "price": 709.77,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 756.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MUSA": {
-  "price": 504.03,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 488.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NATL": {
-  "price": 49.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 49.48,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NBHC": {
-  "price": 30.12,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 29.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NFG": {
-  "price": 72.43,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 70.35,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NKE": {
-  "price": 34.09,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.16,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NOC": {
-  "price": 573.97,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 568.49,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NTNX": {
-  "price": 46.25,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.78,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NUE": {
-  "price": 252.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 251.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NVDA": {
-  "price": 125.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 127.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OFG": {
-  "price": 44.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.48,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OHI": {
   "price": 47.68,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OKLO": {
-  "price": 18.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 18.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OMAB": {
-  "price": 98.21,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 100.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ORLY": {
-  "price": 90.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 90.59,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OVV": {
-  "price": 60.07,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 55.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OXY": {
-  "price": 52.58,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 50.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PAC": {
-  "price": 218.86,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 220.27,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PANW": {
-  "price": 439.12,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 439.82,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PAYX": {
-  "price": 112.68,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 110.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PBR": {
-  "price": 16.24,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.56,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PDD": {
-  "price": 87.46,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 91.52,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PEP": {
-  "price": 134.17,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 133.97,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PH": {
-  "price": 924.22,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 935.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PHAR": {
-  "price": 11.12,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PNFP": {
-  "price": 86.13,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 84.65,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PNNT": {
-  "price": 2.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.8,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PODD": {
-  "price": 133.89,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 134.8,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PRAX": {
-  "price": 368.11,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 385.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PRG": {
-  "price": 43.48,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PRIM": {
-  "price": 63.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 64.25,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PRU": {
-  "price": 109.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 105.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PWR": {
-  "price": 598.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 596.07,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PYXS": {
-  "price": 1.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.93,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "QXO": {
-  "price": 11.6,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 11.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RACE": {
-  "price": 399.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 409.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RBLX": {
-  "price": 69.66,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 71.58,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RDNT": {
-  "price": 68.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 69.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RDW": {
-  "price": 6.77,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 6.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "REAX": {
-  "price": 9.7,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 9.59,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RGEN": {
-  "price": 172.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 171.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RIVN": {
-  "price": 11.01,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 11.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RKLB": {
-  "price": 56.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 55.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ROL": {
-  "price": 36.46,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 37.26,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RPID": {
   "price": 0.75,
-  "date": "2026-12-08",
-  "checked": "2026-12-11",
+  "date": "2026-12-10",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RPRX": {
-  "price": 70.54,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 69.19,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RRR": {
-  "price": 46.49,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 46.88,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RWT": {
-  "price": 2.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RXRX": {
-  "price": 2.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.79,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "S": {
-  "price": 31.92,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 31.07,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SARO": {
-  "price": 28.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 29.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SBLK": {
-  "price": 27.73,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 27.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SEZL": {
-  "price": 137.85,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 151.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SFM": {
-  "price": 50.28,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 49.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SGHC": {
-  "price": 11.17,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 11.14,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SHLS": {
-  "price": 6.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 6.77,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SHOE": {
-  "price": 9.56,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.16,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SKYD": {
-  "price": 6.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SN": {
-  "price": 246.83,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 241.23,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SNY": {
-  "price": 52.22,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 52.83,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SPCX": {
-  "price": 139.22,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 144.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SPG": {
-  "price": 226.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 227.78,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SPOT": {
-  "price": 635.77,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 633.95,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SPXC": {
-  "price": 139.53,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 141.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "STIM": {
-  "price": 1.53,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "STM": {
-  "price": 39.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 41.29,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SUPN": {
-  "price": 29.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 28.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SWK": {
-  "price": 100.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 101.71,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TAP": {
-  "price": 37.94,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 37.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TDY": {
-  "price": 645.98,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 656.27,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TFC": {
-  "price": 42.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 42.15,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TIGO": {
-  "price": 80.28,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 81.7,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TIMB": {
-  "price": 18.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 18.56,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TM": {
-  "price": 206.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 209.44,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TNDM": {
-  "price": 15.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.72,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TOST": {
-  "price": 32.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 33.19,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TRIP": {
-  "price": 7.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TSCO": {
-  "price": 34.61,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 35.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TSLA": {
-  "price": 347.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 349.17,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TSN": {
-  "price": 63.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 62.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TU": {
-  "price": 9.94,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 9.81,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TXN": {
-  "price": 269.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 275.85,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TXRH": {
-  "price": 187.36,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 189.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TYL": {
-  "price": 418.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 413.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UGI": {
-  "price": 32.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 32.05,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UNFI": {
-  "price": 56.28,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 55.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UNH": {
-  "price": 346.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 341.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UNM": {
-  "price": 73.85,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 71.64,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UPBD": {
-  "price": 30.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 31.78,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "URBN": {
-  "price": 69.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 70.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "USAR": {
-  "price": 6.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 6.38,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "V": {
-  "price": 430.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 429.4,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VC": {
-  "price": 87.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 86.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VFF": {
-  "price": 2.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VIST": {
-  "price": 50.81,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 49.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VIV": {
-  "price": 11.96,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VNT": {
-  "price": 43.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 43.89,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VOD": {
-  "price": 14.25,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 14.79,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VRT": {
-  "price": 170.46,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 172.29,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VVV": {
-  "price": 37.61,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 38.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VVX": {
-  "price": 81.28,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 80.77,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WIT": {
-  "price": 2.17,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.19,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WMT": {
-  "price": 124.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 124.17,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WSM": {
-  "price": 183.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 182.39,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WWD": {
-  "price": 351.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 366.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WYY": {
-  "price": 8.26,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 8.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "XOM": {
-  "price": 161.01,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 152.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "XPEV": {
-  "price": 8.54,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 8.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "YETI": {
-  "price": 34.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "YUM": {
-  "price": 167.96,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 169.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ZBH": {
-  "price": 104.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 106.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ZG": {
-  "price": 28.81,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 29.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ZS": {
-  "price": 262.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 257.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AFRM": {
-  "price": 61.64,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 66.17,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ASH": {
-  "price": 71.64,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 71.7,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AXTA": {
-  "price": 37.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 38.05,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BHP": {
-  "price": 73.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 73.93,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "C": {
-  "price": 108.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 107.68,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CADL": {
-  "price": 2.52,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COMP": {
-  "price": 10.45,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DY": {
-  "price": 169.9,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 172.73,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GMED": {
-  "price": 73.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 78.14,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GS": {
-  "price": 790.64,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 792.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HPQ": {
-  "price": 29.35,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 28.39,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IRDM": {
-  "price": 45.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 45.68,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "JPM": {
-  "price": 303.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 302.9,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KIM": {
-  "price": 25.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 24.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KOF": {
-  "price": 110.8,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 111.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LOGI": {
-  "price": 94.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 93.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MAT": {
-  "price": 14.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 14.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "META": {
-  "price": 649.34,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 687.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MSM": {
-  "price": 113.68,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 114.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NVO": {
-  "price": 40.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 40.67,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OGS": {
-  "price": 85.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 83.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PG": {
-  "price": 173.73,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 173.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PGR": {
-  "price": 227.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 223.23,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PSA": {
-  "price": 330.53,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 330.56,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RIO": {
-  "price": 78.31,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 79.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SHOP": {
-  "price": 146.2,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 161.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SYF": {
-  "price": 63.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 62.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "T": {
-  "price": 22.47,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 22.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TEM": {
-  "price": 54.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 55.05,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VSAT": {
-  "price": 67.77,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 64.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VZ": {
-  "price": 48.01,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 47.93,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "YPF": {
-  "price": 33.35,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 32.97,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "Z": {
-  "price": 28.45,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 29.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AR": {
-  "price": 36.06,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 33.83,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ASO": {
-  "price": 59.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 58.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AVA": {
-  "price": 38.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 37.22,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BELFB": {
-  "price": 200.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 198.4,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BXP": {
-  "price": 62.21,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 63.02,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CX": {
-  "price": 9.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 9.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EXP": {
-  "price": 179.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 182.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FTAI": {
-  "price": 177.56,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 179.43,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "G": {
-  "price": 44.35,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 43.99,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GHM": {
-  "price": 76.1,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 76.72,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GILD": {
-  "price": 169.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 166.23,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GPN": {
-  "price": 86.48,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 86.78,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GPOR": {
-  "price": 156.43,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 145.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GSK": {
-  "price": 50.49,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 50.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GTES": {
-  "price": 23.09,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 23.05,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HUBB": {
-  "price": 418.48,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 429.44,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IRWD": {
-  "price": 5.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 5.85,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MCO": {
-  "price": 476.13,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 474.99,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MOG.A": {
-  "price": 329.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 331.23,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MPC": {
-  "price": 358.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 347.71,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MRVL": {
-  "price": 145.17,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 148.86,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MSA": {
-  "price": 182.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 185.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MSCI": {
-  "price": 647.19,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 640.46,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NEO": {
-  "price": 17.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 17.14,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NIO": {
-  "price": 2.48,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 2.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NWL": {
   "price": 5.6,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OPTU": {
-  "price": 0.81,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 0.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PLTR": {
-  "price": 180.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 179.83,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "POWL": {
-  "price": 147.35,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 148.78,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PRK": {
-  "price": 158.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 154.95,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RBA": {
-  "price": 92.12,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 92.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SMMT": {
-  "price": 24.77,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 23.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SPGI": {
-  "price": 460.61,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 459.89,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "STNE": {
-  "price": 6.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.36,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SYK": {
-  "price": 294.97,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 300.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TEVA": {
-  "price": 37.22,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 37.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TGT": {
-  "price": 164.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 164.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "U": {
-  "price": 52.49,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 52.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VSTS": {
-  "price": 15.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.52,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "XYZ": {
-  "price": 73.7,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 74.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AEO": {
-  "price": 19.49,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 19.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CAMT": {
-  "price": 83.3,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 84.89,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CE": {
-  "price": 43.34,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 41.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CVLG": {
   "price": 31.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CVX": {
-  "price": 210.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 198.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DSGX": {
-  "price": 88.38,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 87.45,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DXCM": {
-  "price": 76.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 77.64,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FIGR": {
-  "price": 23.71,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 25.51,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FIVE": {
-  "price": 192.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 192.58,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FLNC": {
-  "price": 5.04,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 5.0,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HON": {
-  "price": 227.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 227.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IESC": {
-  "price": 178.05,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 175.86,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LYEL": {
-  "price": 15.34,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.56,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MKSI": {
-  "price": 191.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 198.93,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MRNA": {
-  "price": 238.7,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 235.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NVS": {
-  "price": 152.09,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 151.71,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NXPI": {
-  "price": 251.26,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 252.0,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ODFL": {
-  "price": 168.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 169.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ON": {
-  "price": 61.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 63.77,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RSI": {
-  "price": 12.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.8,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SOLV": {
-  "price": 84.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 83.65,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "STLA": {
-  "price": 3.22,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "STX": {
-  "price": 504.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 509.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TCOM": {
-  "price": 42.61,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 44.26,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VTEX": {
-  "price": 3.26,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.21,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ZETA": {
-  "price": 34.09,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 34.2,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AKAM": {
-  "price": 107.94,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 109.33,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ALOY": {
-  "price": 3.79,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BAC": {
-  "price": 45.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 45.33,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BDX": {
-  "price": 205.3,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 209.73,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BF.B": {
-  "price": 28.97,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 28.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BIIB": {
-  "price": 301.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 301.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CENT": {
-  "price": 34.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 35.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CHD": {
-  "price": 111.66,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 111.59,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CSIQ": {
-  "price": 3.74,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FIX": {
-  "price": 1078.59,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1098.47,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FRPT": {
-  "price": 59.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 60.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FTNT": {
-  "price": 171.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 173.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KO": {
-  "price": 95.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 94.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KR": {
-  "price": 67.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 66.92,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MAIR": {
-  "price": 24.95,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 25.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MNST": {
-  "price": 42.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 42.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NWG": {
-  "price": 14.91,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 14.88,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PCAR": {
-  "price": 106.75,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 107.06,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PRMB": {
-  "price": 22.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 23.28,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PVH": {
-  "price": 93.78,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 94.23,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RAPP": {
-  "price": 22.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 22.79,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RCI": {
-  "price": 36.03,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 36.29,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SGP": {
-  "price": 30.68,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 31.23,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TFII": {
-  "price": 91.12,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 93.45,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ULTA": {
-  "price": 636.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 637.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UNF": {
-  "price": 190.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 191.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UPST": {
-  "price": 16.41,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.49,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VSXY": {
-  "price": 80.67,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 77.53,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WAB": {
-  "price": 281.82,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 285.99,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "XHR": {
-  "price": 21.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 21.68,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ALL": {
-  "price": 260.53,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 251.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AMZN": {
-  "price": 249.89,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 252.39,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BBWI": {
-  "price": 15.92,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.88,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CHKP": {
-  "price": 171.15,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 170.31,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CHRD": {
-  "price": 123.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 114.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRI": {
-  "price": 32.64,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 32.56,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "EW": {
-  "price": 105.06,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 105.83,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FPI": {
-  "price": 10.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.15,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HEI": {
-  "price": 353.9,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 363.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "INR": {
-  "price": 11.96,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.98,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ITT": {
-  "price": 221.07,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 224.82,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LLY": {
-  "price": 1369.98,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1374.86,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RMBS": {
-  "price": 77.88,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 82.71,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RNW": {
-  "price": 6.89,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 6.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ROK": {
-  "price": 384.37,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 386.16,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SHEL": {
-  "price": 97.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 92.55,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TDUP": {
-  "price": 1.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.3,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TJX": {
-  "price": 133.01,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 135.14,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VERA": {
-  "price": 29.58,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 29.14,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WMB": {
-  "price": 71.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 68.64,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WPM": {
-  "price": 132.85,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 133.46,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "XRN": {
-  "price": 32.16,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 35.09,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ZVRA": {
-  "price": 9.14,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 9.21,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AEIS": {
-  "price": 206.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 209.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ALLY": {
-  "price": 35.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 36.05,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BAH": {
-  "price": 109.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 107.48,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COHU": {
-  "price": 38.88,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 39.16,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CP": {
-  "price": 89.6,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 90.12,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CPAY": {
-  "price": 447.43,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 436.07,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CSX": {
-  "price": 48.21,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 48.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ELAN": {
-  "price": 28.03,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 28.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HE": {
-  "price": 7.83,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 7.66,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HGV": {
-  "price": 43.31,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 42.94,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IMUX": {
-  "price": 0.89,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 0.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KEYS": {
-  "price": 287.78,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 295.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KRYS": {
-  "price": 351.4,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 353.03,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LSTR": {
-  "price": 151.11,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 151.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LYFT": {
-  "price": 15.22,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 14.92,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MEI": {
-  "price": 4.33,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 5.46,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RKT": {
-  "price": 14.87,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UBER": {
-  "price": 60.55,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 60.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ZBIO": {
-  "price": 24.58,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 22.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "A": {
-  "price": 176.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 176.13,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ALAB": {
-  "price": 179.5,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 187.07,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AVTR": {
-  "price": 13.53,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 13.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BLCO": {
-  "price": 19.75,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 20.1,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CLX": {
-  "price": 112.37,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 113.39,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COO": {
-  "price": 60.52,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 60.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRC": {
-  "price": 43.34,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 39.84,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CRWV": {
-  "price": 43.93,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 40.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DEO": {
-  "price": 102.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 101.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DHR": {
-  "price": 222.15,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 222.37,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FIS": {
-  "price": 23.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 22.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GE": {
-  "price": 335.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 346.19,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "GEHC": {
-  "price": 77.84,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 78.41,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HRL": {
-  "price": 19.06,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 18.62,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "INVH": {
-  "price": 26.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 27.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IONQ": {
-  "price": 30.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 29.0,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IVA": {
-  "price": 0.56,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 0.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LULU": {
-  "price": 94.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 95.68,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MAS": {
-  "price": 82.6,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 83.09,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MOH": {
-  "price": 211.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 209.83,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MSFT": {
-  "price": 441.6,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 439.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NBIS": {
-  "price": 90.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 84.29,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OC": {
-  "price": 130.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 130.6,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ORCL": {
-  "price": 96.76,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 97.18,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PHM": {
-  "price": 123.69,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 123.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PNW": {
-  "price": 99.54,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 96.95,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RUM": {
-  "price": 3.99,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 4.01,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SM": {
-  "price": 29.73,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 27.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SYM": {
-  "price": 31.97,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 31.48,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TMO": {
-  "price": 673.88,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 671.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TOL": {
-  "price": 138.51,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 137.76,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UTHR": {
-  "price": 545.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 539.97,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VMC": {
-  "price": 281.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 288.11,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AA": {
-  "price": 34.96,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 35.73,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ADBE": {
-  "price": 204.02,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 207.89,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AEP": {
-  "price": 124.07,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 121.17,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AGNC": {
-  "price": 7.94,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 8.04,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ARDT": {
-  "price": 17.03,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 16.96,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AZN": {
-  "price": 183.92,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 184.69,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BMI": {
-  "price": 155.0,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 158.4,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CMI": {
-  "price": 422.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 425.55,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CNP": {
-  "price": 41.15,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 39.54,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "COTY": {
-  "price": 3.61,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 3.64,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DVN": {
-  "price": 43.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 40.91,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FBIN": {
-  "price": 46.57,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 47.79,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FHN": {
-  "price": 20.83,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 20.24,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FNB": {
-  "price": 15.54,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 15.34,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "JILL": {
-  "price": 11.96,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 11.32,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "KBH": {
-  "price": 43.63,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 43.89,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LAC": {
-  "price": 1.15,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 1.12,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MTDR": {
-  "price": 47.18,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 42.61,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PFE": {
-  "price": 28.05,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 27.82,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PHG": {
-  "price": 27.86,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 28.12,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PINS": {
-  "price": 20.39,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 20.5,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "PR": {
-  "price": 21.08,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 19.32,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SCCO": {
-  "price": 144.25,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 143.75,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SOFI": {
-  "price": 12.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 12.74,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SRE": {
-  "price": 78.89,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 76.66,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SWX": {
-  "price": 85.62,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 83.03,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "UPS": {
-  "price": 109.23,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 109.63,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VAC": {
-  "price": 125.32,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 127.36,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VALE": {
-  "price": 9.94,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 10.08,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VRSK": {
-  "price": 211.29,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 211.05,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WSFS": {
-  "price": 71.74,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 71.01,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "XPO": {
-  "price": 189.65,
-  "date": "2026-12-10",
-  "checked": "2026-12-11",
+  "price": 194.1,
+  "date": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ATMU": {
   "price": 53.75,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AXON": {
   "price": 394.08,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "AXS": {
   "price": 96.33,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BIRK": {
   "price": 25.23,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BKR": {
   "price": 46.39,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BMO": {
   "price": 149.99,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "BNS": {
   "price": 79.63,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CARR": {
   "price": 50.17,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CAT": {
   "price": 530.0,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CIEN": {
   "price": 243.01,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "CM": {
   "price": 103.22,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DOV": {
   "price": 195.6,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DOYU": {
   "price": 3.13,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "DUOL": {
   "price": 166.38,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "FWONA": {
   "price": 109.85,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HWM": {
   "price": 234.27,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "HXL": {
   "price": 75.98,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IHG": {
   "price": 180.14,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ILMN": {
   "price": 198.65,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "IOT": {
   "price": 40.85,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "ITW": {
   "price": 274.45,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "JBS": {
   "price": 12.5,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "LMND": {
   "price": 35.72,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "MAX": {
   "price": 13.42,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NDSN": {
   "price": 325.99,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NET": {
   "price": 309.43,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "NFLX": {
   "price": 61.89,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "OUT": {
   "price": 33.0,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "QSPC": {
   "price": 4.06,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RGNX": {
   "price": 7.33,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RH": {
   "price": 64.46,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "RY": {
   "price": 182.21,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SAFE": {
   "price": 8.88,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "SNN": {
   "price": 31.77,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "STUB": {
   "price": 5.07,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "TRV": {
   "price": 379.68,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "VLRS": {
   "price": 8.58,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WEX": {
   "price": 167.83,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  },
  "WSO": {
   "price": 310.16,
   "date": "2026-12-11",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "source": "Yahoo/Stooq"
  }
 }
