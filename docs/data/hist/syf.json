@@ -1,4 +1,4 @@
-{"t":"SYF","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"SYF","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 46.34],
 ["2021-12-14", 46.83],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 66.47],
 ["2026-12-08", 65.85],
 ["2026-12-09", 65.72],
-["2026-12-10", 63.32]],
+["2026-12-10", 63.32],
+["2026-12-11", 62.47]],
 "a":[
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 80.0, 81.0],
 ["2026-10-21", "JP Morgan", "Neutral", "Neutral", "pt_change", 77.0, 74.0],
@@ -1495,6 +1496,5 @@
 ["2021-03-15", "Wells Fargo", "", "Overweight", "pt_change", 48.0, 41.0],
 ["2021-02-01", "Deutsche Bank", "", "Buy", "pt_change", 54.0, 51.0],
 ["2021-02-01", "Morgan Stanley", "", "Overweight", "pt_change", 53.0, 51.0],
-["2021-01-19", "JP Morgan", "Neutral", "Overweight", "upgrade", 46.0, null],
-["2020-12-10", "Barclays", "Equal-Weight", "Overweight", "upgrade", 47.0, null]],
+["2021-01-19", "JP Morgan", "Neutral", "Overweight", "upgrade", 46.0, null]],
 "r":[["2026-09", 4, 12, 7, 0, 0], ["2026-10", 4, 10, 9, 0, 0], ["2026-11", 4, 10, 8, 1, 0], ["2026-12", 5, 10, 8, 1, 0]]}

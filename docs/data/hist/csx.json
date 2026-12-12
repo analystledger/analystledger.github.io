@@ -1,4 +1,4 @@
-{"t":"CSX","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"CSX","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 36.01],
 ["2021-12-14", 35.92],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 51.68],
 ["2026-12-08", 50.78],
 ["2026-12-09", 49.7],
-["2026-12-10", 48.21]],
+["2026-12-10", 48.21],
+["2026-12-11", 48.37]],
 "a":[
 ["2026-10-27", "Susquehanna", "Positive", "Positive", "pt_change", 60.0, 55.0],
 ["2026-10-23", "Citigroup", "Neutral", "Neutral", "pt_change", 54.0, 53.0],
@@ -1528,6 +1529,5 @@
 ["2021-01-22", "RBC Capital", "", "Outperform", "pt_change", 33.33, 34.0],
 ["2021-01-22", "UBS", "", "Buy", "pt_change", 34.0, 31.67],
 ["2021-01-22", "Stifel", "Buy", "Hold", "downgrade", 30.67, null],
-["2021-01-15", "Raymond James", "", "Outperform", "pt_change", 33.33, 29.0],
-["2020-12-10", "Morgan Stanley", "Equal-Weight", "Underweight", "downgrade", 20.0, null]],
+["2021-01-15", "Raymond James", "", "Outperform", "pt_change", 33.33, 29.0]],
 "r":[["2026-09", 4, 13, 6, 1, 1], ["2026-10", 4, 13, 6, 1, 1], ["2026-11", 4, 13, 6, 1, 1], ["2026-12", 4, 11, 8, 1, 1]]}

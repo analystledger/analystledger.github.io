@@ -1,4 +1,4 @@
-{"t":"DRI","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"DRI","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 147.79],
 ["2021-12-14", 149.13],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 238.34],
 ["2026-12-08", 239.6],
 ["2026-12-09", 233.89],
-["2026-12-10", 233.13]],
+["2026-12-10", 233.13],
+["2026-12-11", 231.92]],
 "a":[
 ["2026-09-25", "Citigroup", "Buy", "Buy", "pt_change", 247.0, 248.0],
 ["2026-09-25", "Guggenheim", "Buy", "Buy", "reiterate", 235.0, 235.0],
@@ -1652,6 +1653,5 @@
 ["2021-01-26", "Raymond James", "", "Outperform", "pt_change", 137.5, 130.0],
 ["2021-01-19", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 142.0, 122.0],
 ["2020-12-21", "Keybanc", "", "Overweight", "pt_change", 130.0, 124.0],
-["2020-12-17", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", null, null],
-["2020-12-10", "Raymond James", "", "Outperform", "pt_change", 130.0, 120.0]],
+["2020-12-17", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", null, null]],
 "r":[["2026-09", 2, 16, 9, 0, 1], ["2026-10", 2, 16, 9, 0, 1], ["2026-11", 3, 16, 9, 1, 0], ["2026-12", 3, 16, 9, 1, 0]]}

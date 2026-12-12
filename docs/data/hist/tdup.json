@@ -1,4 +1,4 @@
-{"t":"TDUP","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"TDUP","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 14.22],
 ["2021-12-14", 13.63],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 1.15],
 ["2026-12-08", 1.16],
 ["2026-12-09", 1.34],
-["2026-12-10", 1.29]],
+["2026-12-10", 1.29],
+["2026-12-11", 1.3]],
 "a":[
 ["2026-11-05", "Wells Fargo", "Overweight", "Overweight", "pt_change", 3.0, 8.0],
 ["2026-11-05", "William Blair", "Outperform", "Market Perform", "downgrade", null, null],

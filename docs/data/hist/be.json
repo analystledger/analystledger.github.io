@@ -1,4 +1,4 @@
-{"t":"BE","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"BE","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 22.9],
 ["2021-12-14", 21.49],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 195.27],
 ["2026-12-08", 188.74],
 ["2026-12-09", 193.59],
-["2026-12-10", 180.31]],
+["2026-12-10", 180.31],
+["2026-12-11", 175.94]],
 "a":[
 ["2026-11-09", "RBC Capital", "Outperform", "Outperform", "reiterate", 335.0, 335.0],
 ["2026-11-03", "Barclays", "Equal-Weight", "Overweight", "upgrade", 289.0, 316.0],
@@ -1270,7 +1271,6 @@
 ["2026-10-15", "Baird", "Outperform", "Outperform", "pt_change", 351.0, 310.0],
 ["2026-10-07", "UBS", "Buy", "Buy", "pt_change", 350.0, 325.0],
 ["2026-10-07", "Bernstein", "Market Perform", "Market Perform", "reiterate", 282.0, 282.0],
-["2026-10-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 308.0, 276.0],
 ["2026-10-01", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 308.0, 276.0],
 ["2026-09-29", "Jefferies", "Hold", "Hold", "pt_change", 264.0, 229.0],
 ["2026-09-28", "RBC Capital", "Outperform", "Outperform", "pt_change", 335.0, 335.0],
@@ -1506,6 +1506,5 @@
 ["2021-03-08", "Credit Suisse", "Neutral", "Outperform", "upgrade", 35.0, null],
 ["2021-03-04", "Raymond James", "Market Perform", "Outperform", "upgrade", 33.0, null],
 ["2021-01-20", "Credit Suisse", "Outperform", "Neutral", "downgrade", 32.0, 27.0],
-["2021-01-12", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 34.0, null],
-["2020-12-10", "Johnson Rice", "", "Accumulate", "initiate", 32.0, null]],
+["2021-01-12", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 34.0, null]],
 "r":[["2026-09", 5, 10, 12, 1, 1], ["2026-10", 5, 10, 12, 1, 1], ["2026-11", 6, 11, 11, 1, 0], ["2026-12", 6, 11, 11, 1, 0]]}

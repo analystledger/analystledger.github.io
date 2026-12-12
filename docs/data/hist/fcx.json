@@ -1,4 +1,4 @@
-{"t":"FCX","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"FCX","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 37.63],
 ["2021-12-14", 37.96],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 52.54],
 ["2026-12-08", 52.81],
 ["2026-12-09", 53.89],
-["2026-12-10", 51.36]],
+["2026-12-10", 51.36],
+["2026-12-11", 51.04]],
 "a":[
 ["2026-11-02", "Freedom Broker", "Hold", "Hold", "pt_change", 68.0, 75.0],
 ["2026-10-28", "UBS", "Buy", "Buy", "pt_change", 85.0, 88.0],
@@ -1422,6 +1423,5 @@
 ["2021-07-08", "Barclays", "Equal-Weight", "Underweight", "downgrade", 29.0, null],
 ["2021-04-21", "UBS", "Buy", "Neutral", "downgrade", 36.0, 30.0],
 ["2021-04-06", "Raymond James", "Market Perform", "Outperform", "upgrade", 41.0, null],
-["2021-03-24", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", null, null],
-["2020-12-10", "Morgan Stanley", "", "Overweight", "pt_change", 28.0, 19.0]],
+["2021-03-24", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", null, null]],
 "r":[["2026-09", 6, 12, 4, 1, 0], ["2026-10", 6, 12, 4, 1, 0], ["2026-11", 6, 12, 4, 0, 1], ["2026-12", 7, 12, 3, 1, 0]]}

@@ -1,4 +1,4 @@
-{"t":"VOD","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"VOD","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
 ["2021-12-13", 14.96],
 ["2021-12-14", 15.14],
@@ -1253,7 +1253,8 @@
 ["2026-12-07", 14.04],
 ["2026-12-08", 14.18],
 ["2026-12-09", 14.34],
-["2026-12-10", 14.25]],
+["2026-12-10", 14.25],
+["2026-12-11", 14.79]],
 "a":[
 ["2026-10-20", "Barclays", "Equal-Weight", "Underweight", "downgrade", null, null],
 ["2026-06-11", "Barclays", "Overweight", "Equal-Weight", "downgrade", null, null],

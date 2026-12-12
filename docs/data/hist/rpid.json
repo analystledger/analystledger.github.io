@@ -1,6 +1,7 @@
-{"t":"RPID","src":"Yahoo Finance","updated":"2026-12-11",
+{"t":"RPID","src":"Yahoo Finance","updated":"2026-12-12",
 "p":[
-["2026-12-10", 0.75]],
+["2026-12-10", 0.75],
+["2026-12-11", 0.75]],
 "a":[
 ["2026-09-29", "Roth Capital", "", "Buy", "initiate", 3.0, null],
 ["2026-05-29", "Keybanc", "Overweight", "Overweight", "pt_change", 5.0, 8.0],
