@@ -1,40 +1,5 @@
 [
  {
-  "id": "alert-6ea994fc8b80",
-  "title": "Cuts target: $MU",
-  "line": "📉 Cuts target: RBC Capital cuts target on $MU — Outperform; PT $1,500 → $1,000.",
-  "image": "social/alert-6ea994fc8b80.png",
-  "added": "2026-12-10T03:54:49.822653+00:00"
- },
- {
-  "id": "alert-df9b7e55c82a",
-  "title": "Downgrade: $CRC",
-  "line": "🔴 Downgrade: JPMorgan downgrades $CRC to Underweight from Overweight; PT $50.",
-  "image": "social/alert-df9b7e55c82a.png",
-  "added": "2026-12-10T03:55:38.968243+00:00"
- },
- {
-  "id": "news-nscale-anthropic-data-center-pause-2026-12-10",
-  "title": "Nscale pauses $45B Anthropic build",
-  "line": "Nscale paused its West Virginia campus for a $45B, six-year Anthropic contract until financing closes, now seen in Q1 2027. $CRWV and $NBIS fell 2%+ premarket.",
-  "image": "social/news-nscale-anthropic-data-center-pause-2026-12-10.png",
-  "added": "2026-12-10T13:20:08.576429+00:00"
- },
- {
-  "id": "news-avgo-q4-fy26-ai-guide-125b-2026-12-09",
-  "title": "Broadcom lifts FY27 AI outlook to $125B",
-  "line": "$AVGO Q4 revenue rose 97% to $35.4B, beating ~$34.9B estimates, as AI chip sales jumped 245%. It raised its FY27 AI outlook to $125B from $115B.",
-  "image": "social/news-avgo-q4-fy26-ai-guide-125b-2026-12-09.png",
-  "added": "2026-12-10T13:20:56.551640+00:00"
- },
- {
-  "id": "news-nvda-10q-taiwan-export-fines-huang-pay-2026-12-09",
-  "title": "Nvidia flags possible fines over Taiwan sales",
-  "line": "$NVDA's delayed 10-Q says fines over some Taiwan chip shipments are reasonably possible; Taiwan buyers made up ~$30.3B, over a quarter of revenue. CEO Huang's salary drops to $1.",
-  "image": "social/news-nvda-10q-taiwan-export-fines-huang-pay-2026-12-09.png",
-  "added": "2026-12-10T13:21:13.966334+00:00"
- },
- {
   "id": "news-macro-cpi-in-line-stocks-slide-hawkish-fed-2026-12-10",
   "title": "Dow sheds 1,400 points despite in-line CPI",
   "line": "Inflation came in as expected, stocks still slid: Dow -1,440 pts, S&P 500 -2.6% by midafternoon as a hawkish Fed and AI funding fears weighed. Core CPI held at 2.9%.",
