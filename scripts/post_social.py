@@ -148,6 +148,11 @@ def weekly_post(events):
     return {"id": pid, "short": short, "long": long, "image": img, "title": "Weekly analyst recap"}
 
 
+def fix_links(text):
+    """Posts must point to the site's own domain, never the old GitHub Pages address."""
+    return text.replace("https://analystledger.github.io", SITE.rstrip("/")).replace("analystledger.github.io", SITE.replace("https://", "").rstrip("/"))
+
+
 def queued_posts():
     q = load_json(os.path.join(DATA, "posts_queue.json"), [])
     out = []
@@ -158,10 +163,10 @@ def queued_posts():
             continue
         img = card(os.path.join(DOCS, "social", f"{p['id']}.png"), p.get("kicker", "Options watch"), p["title"],
                    [(ln, None) for ln in p.get("card_lines", [])], "More at " + SITE.replace("https://", ""))
-        short = p["short"].strip()
+        short = fix_links(p["short"].strip())
         if CFG["post_disclaimer"] not in short:
             short += f"\n{CFG['post_disclaimer']}"
-        long = p.get("long", p["short"]).strip()
+        long = fix_links(p.get("long", p["short"]).strip())
         if CFG["post_disclaimer"] not in long:
             long += f"\n\n{CFG['post_disclaimer']}"
         item = {"id": p["id"], "short": short, "long": long, "image": img, "title": p["title"], "kicker": p.get("kicker", "")}
