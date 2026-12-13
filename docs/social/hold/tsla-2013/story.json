@@ -3,10 +3,10 @@
  "name": "Tesla",
  "year": 2013,
  "start_day": "2013-01-02",
- "end_day": "2026-11-27",
- "final": 1696832.85880544,
- "multiple": 169.683285880544,
- "cagr": 0.4467880011489975,
+ "end_day": "2026-12-11",
+ "final": 1481207.8802342908,
+ "multiple": 148.12078802342907,
+ "cagr": 0.43129524297257893,
  "max_dd": 0.736322174421912,
  "episodes": [
   {
@@ -73,9 +73,9 @@
    }
   }
  ],
- "pct_below": 0.5239186479518763,
+ "pct_below": 0.5238503284775778,
  "longest_below_days": 778,
- "caption": "$10,000 in $TSLA in 2013 \u2192 $1.70 million today. Sounds easy. It meant sitting through a 74% drop ($1.74 million \u2192 $458,600) and more. Volatility is the price of long-term returns.\n\nTrack every analyst call on $TSLA: https://analystledger.com/stocks/tsla.html\n\nHypothetical, price only. Not investment advice. #TSLA #stocks #investing #longterminvesting",
+ "caption": "$10,000 in $TSLA in 2013 \u2192 $1.48 million today. Sounds easy. It meant sitting through a 74% drop ($1.74 million \u2192 $458,600) and more. Volatility is the price of long-term returns.\n\nTrack every analyst call on $TSLA: https://analystledger.com/stocks/tsla.html\n\nHypothetical, price only. Not investment advice. #TSLA #stocks #investing #longterminvesting",
  "slides": [
   "docs/social/hold/tsla-2013/1.png",
   "docs/social/hold/tsla-2013/2.png",
