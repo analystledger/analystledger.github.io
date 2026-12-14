@@ -935,5 +935,11 @@
  "digest-2026-12-14-09": {
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm"
+ },
+ "news-bmy-milvexian-librexia-stroke-miss-2026-12-14": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
