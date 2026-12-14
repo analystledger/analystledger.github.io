@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -135,6 +135,44 @@
   }
  ],
  "notes": [
+  {
+   "id": "barclays-no-santa-rally-defence-2026-12-11",
+   "date": "2026-12-11",
+   "bank": "Barclays",
+   "topic": "Fed & economy",
+   "headline": "Two more Fed hikes in Q1 2027: Barclays sees more downside for stocks and no Santa rally yet",
+   "summary": "Barclays strategists led by Emmanuel Cau say the Fed's quarter-point hike on December 9, with a dot plot showing another half point of tightening in 2027, has hurt hopes for a year-end rally and left equities exposed to further losses. The bank's economists expect two more hikes in the first quarter of 2027, in line with market pricing, before a pause for the rest of the year, and the strategists flag defence as a sector well placed for 2027.",
+   "why": "Barclays compares the setup with December 2018, when a hawkish Fed and slowing growth helped drive a drop of about 20%, so investors may face a bumpier end to the year than seasonal patterns suggest. The main uncertainty is whether the Fed really stops after the first quarter, since markets have swung from pricing two cuts early in the year to four hikes.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://ca.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5008715"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/no-santa-rally-yet-barclays-082924273.html"
+    }
+   ]
+  },
+  {
+   "id": "wf-cta-selling-7400-2026-12-11",
+   "date": "2026-12-11",
+   "bank": "Wells Fargo",
+   "topic": "Flows & positioning",
+   "headline": "7,400: Wells Fargo's Kwon says trend funds keep selling US stocks until the S&P 500 gets back there",
+   "summary": "Wells Fargo chief equity strategist Ohsung Kwon estimates that CTAs sold about $4 billion of US stocks last week, deepening their net short to about $16 billion from $11 billion, while they bought about $19 billion of European stocks. He sees trend signals negative across all major US indexes and expects the selling to continue unless the S&P 500 climbs back above 7,400, about 5% above its December 10 close of 7,047, compared with a 7,158 pivot in Goldman's model.",
+   "why": "Rules-based selling and dealer gamma near the lowest levels since 2016 can make US stock moves sharper in both directions in the near term. The key uncertainty is direction: a quick rebound through these levels would turn the same funds into buyers, while Wells Fargo also notes signs of fatigue among retail buyers of chip stocks.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400"
+    },
+    {
+     "name": "Blockonomi",
+     "url": "https://blockonomi.com/wells-fargo-warns-ctas-will-keep-selling-stocks-until-sp-500-reclaims-this-key-level/"
+    }
+   ]
+  },
   {
    "id": "gs-cta-trigger-7164-thin-liquidity-2026-12-11",
    "date": "2026-12-11",
