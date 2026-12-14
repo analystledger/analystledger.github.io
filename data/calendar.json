@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "earnings_updated": "2026-12-13",
+ "updated": "2026-12-14",
+ "earnings_updated": "2026-12-14",
  "earnings": [
   {
    "date": "2026-12-14",
@@ -193,6 +193,13 @@
   },
   {
    "date": "2027-01-20",
+   "ticker": "FHN",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-20",
    "ticker": "JNJ",
    "hour": "",
    "quarter": null,
@@ -215,20 +222,13 @@
   {
    "date": "2027-01-20",
    "ticker": "TFC",
-   "hour": "",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
   {
    "date": "2027-01-20",
    "ticker": "TRV",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-21",
-   "ticker": "FHN",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1461,6 +1461,48 @@
   {
    "date": "2027-02-04",
    "ticker": "XPO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-05",
+   "ticker": "BIIB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-05",
+   "ticker": "GHM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-05",
+   "ticker": "KIM",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-05",
+   "ticker": "MSGR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-05",
+   "ticker": "NWL",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-05",
+   "ticker": "TM",
    "hour": "",
    "quarter": null,
    "year": null
