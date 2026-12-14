@@ -1,5 +1,100 @@
 [
  {
+  "id": "bmy-milvexian-librexia-stroke-miss-2026-12-14",
+  "date": "2026-12-14 11:59 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "Bristol Myers sinks 8% as partnered blood thinner milvexian fails Phase 3 stroke trial",
+  "summary": "Bristol Myers Squibb and Johnson & Johnson said the Phase 3 LIBREXIA Stroke trial of milvexian 25 mg twice daily, added to antiplatelet therapy, failed its primary endpoint of time to first ischemic stroke, showing only a numerical reduction versus placebo, though bleeding and adverse-event rates were similar to placebo. Topline data from the separate LIBREXIA AF study, which tests a 100 mg dose against apixaban, are still due in the first quarter of 2027; BMY fell more than 8% and JNJ about 1.5% in Monday premarket trading.",
+  "why": "Milvexian was one of Bristol's main pipeline bets to offset falling Eliquis sales as that drug approaches patent expiry, so the miss also informs sentiment toward other Factor XI anticoagulant programs across the sector. The key open question is whether LIBREXIA AF, built on a different patient population and dose, can still deliver a commercially meaningful indication.",
+  "tickers": [
+   "BMY",
+   "JNJ"
+  ],
+  "sources": [
+   {
+    "name": "Business Wire (BMS/J&J release)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-14-update-on-phase-3-librexia-stroke-trial"
+   },
+   {
+    "name": "MLQ.ai",
+    "url": "https://mlq.ai/news/bristol-myers-slides-8-as-jj-partnered-blood-thinner-milvexian-fails-phase-3-stroke-trial/"
+   }
+  ]
+ },
+ {
+  "id": "rytm-astrazeneca-nears-10-5b-deal-2026-12-14",
+  "date": "2026-12-14 03:38 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "AstraZeneca nears $10.5 billion deal for Rhythm, lifting bid to about $130 a share",
+  "summary": "AstraZeneca is close to buying rare-obesity drugmaker Rhythm Pharmaceuticals for more than $10.5 billion, or about $130 per share in cash plus a milestone-linked contingent value right, up from a roughly $124-a-share offer in October, according to a WSJ report cited by Bloomberg; the cash price is about 50% above Rhythm's close on November 3, before the takeover interest first surfaced, but only about 3% above Friday's $125.67 close. A deal could be announced as soon as this week, and Rhythm shares rose about 3.5% in premarket trading on Monday after gaining as much as 7.3% overnight.",
+  "why": "The talks extend a run of large-pharma bets on obesity and rare-disease assets and keep attention on mid-cap biotechs with approved products, such as Rhythm's Imcivree, whose third-quarter sales rose to $92.1 million from $51.3 million. No agreement has been announced, and analysts note the final split between cash and milestones for the Prader-Willi program remains the main sticking point.",
+  "tickers": [
+   "RYTM",
+   "AZN"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg via Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/14/astrazeneca-eyes-obesity-market-push-with-us-10-5bil-rhythm-deal"
+   },
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/astrazeneca-nears-deal-rhythm-pharmaceuticals/"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097"
+   }
+  ]
+ },
+ {
+  "id": "bkr-sells-ssps-to-expro-3-5b-2026-12-14",
+  "date": "2026-12-14 01:30 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Baker Hughes sells subsea pressure unit to Expro for $3.5 billion, taking a 47% stake",
+  "summary": "Baker Hughes agreed to sell its Subsea & Surface Pressure Systems business to Expro for a $3.5 billion gross value, about 7 times 2026 estimated EBITDA, paid as $1.925 billion in cash, roughly 98.9 million new Expro shares worth $1.225 billion and $350 million of 9.5% redeemable preferred stock. Baker Hughes will own about 47% of the enlarged Expro, which targets $150 million of annual cost synergies, and its shares rose about 1.2% in Monday premarket trading.",
+  "why": "The sale continues Baker Hughes' pruning of its oilfield-equipment portfolio and gives Expro scale in offshore services, a read-through for subsea peers such as TechnipFMC and Oceaneering. Closing is not expected until the second half of 2027 and requires antitrust, foreign-investment and Expro shareholder approvals.",
+  "tickers": [
+   "BKR",
+   "XPRO"
+  ],
+  "sources": [
+   {
+    "name": "Baker Hughes 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-1.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/baker-hughes-sell-subsea-pressure-013312433.html"
+   }
+  ]
+ },
+ {
+  "id": "ant-303m-share-lockup-expiry-bmo-2026-12-14",
+  "date": "2026-12-14 10:59 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Anthropic slips 3% as $35 billion-plus share lockup expiry lands Tuesday",
+  "summary": "Anthropic shares fell about 3.3% in Monday premarket trading from Friday's $121.64 close as roughly 303 million shares held by pre-IPO holders, worth $35 billion to $37 billion at current prices, become eligible for sale on Tuesday, December 15. BMO Capital Markets, a bookrunner on the November IPO priced at $83, started coverage at Outperform with a $150 target, forecasting revenue of about $52 billion in 2026.",
+  "why": "The unlock tests demand for one of the largest recent AI listings days before it joins the Nasdaq-100 on December 21, with possible spillover to other AI-exposed names that index funds will rebalance. Holders are not required to sell, so the actual supply that reaches the market is unknown, and further lockup releases are scheduled into 2027.",
+  "tickers": [
+   "ANT"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097"
+   }
+  ]
+ },
+ {
   "id": "pfg-401k-outage-shares-extend-slide-2026-12-11",
   "date": "2026-12-11 13:00 UTC",
   "impact": "high",
