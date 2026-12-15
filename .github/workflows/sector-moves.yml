@@ -1,0 +1,52 @@
+name: Sector move alerts
+on:
+  schedule:
+    - cron: "47 14-20 * * 1-5"      # hourly during the US session (15:47-21:47 Tirane)
+    - cron: "47 9,15,21 * * 0,6"   # weekends: bitcoin only moves
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "Only print what would be posted", type: boolean, default: true }
+permissions:
+  contents: write
+concurrency: { group: site, cancel-in-progress: false }
+jobs:
+  moves:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Check sector moves
+        run: python scripts/sector_moves.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Commit and publish
+        if: ${{ !inputs.dry_run }}
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: |
+          git config user.name "analyst-ledger-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/posts_queue.json data/sector_moves_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Sector move $(date -u '+%F %H:%M')"
+            python scripts/post_social.py queue
+            git add -A data docs/social
+            git diff --cached --quiet || git commit -m "Post log $(date -u +%F)"
+            git pull --rebase -X ours || true
+            git push
+          fi
