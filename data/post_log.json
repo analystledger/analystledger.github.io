@@ -953,5 +953,23 @@
  "digest-2026-12-15-08": {
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm"
+ },
+ "news-orcl-q2-fy27-beat-q3-guide-rpo-below-2026-12-14": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-nvda-china-compliant-chip-shipments-halt-2026-12-15": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-net-8-6b-ai-compute-deal-guide-raise-2026-12-14": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
