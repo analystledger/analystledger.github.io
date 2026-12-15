@@ -190,8 +190,8 @@
     {
      "name": "Company news",
      "dir": "neg",
-     "str": "Medium",
-     "text": "7 positive and 9 negative of 20 NVDA stories in the last 45 days."
+     "str": "High",
+     "text": "7 positive and 10 negative of 21 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -226,10 +226,17 @@
      "text": "S&P 500 down 7.9% over about 3 months."
     }
    ],
-   "neg": 13,
+   "neg": 14,
    "pos": 3,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-15",
+     "cat": "Regulation & legal",
+     "headline": "Nvidia halts China shipments of export-compliant AI chips, sources tell Reuters",
+     "tone": -1,
+     "id": "nvda-china-compliant-chip-shipments-halt-2026-12-15"
+    },
     {
      "date": "2026-12-10",
      "cat": "Macro & Fed",
@@ -257,13 +264,6 @@
      "headline": "Broadcom raises fiscal 2027 AI chip outlook to $125 billion as sales nearly double",
      "tone": 1,
      "id": "avgo-q4-fy26-ai-guide-125b-2026-12-09"
-    },
-    {
-     "date": "2026-12-09",
-     "cat": "Regulation & legal",
-     "headline": "Nvidia warns of possibly material fines over Taiwan chip shipments in delayed filing",
-     "tone": -1,
-     "id": "nvda-10q-taiwan-export-fines-huang-pay-2026-12-09"
     }
    ],
    "fundamentals": {
@@ -454,9 +454,9 @@
     },
     {
      "name": "Company news",
-     "dir": null,
-     "str": null,
-     "text": "No INTC stories in our news feed in the last 45 days."
+     "dir": "pos",
+     "str": "Medium",
+     "text": "1 positive and 0 negative of 1 INTC stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -492,9 +492,17 @@
     }
    ],
    "neg": 14,
-   "pos": 0,
+   "pos": 2,
    "next_earnings": "2027-01-28",
-   "news": [],
+   "news": [
+    {
+     "date": "2026-12-14",
+     "cat": "Products & contracts",
+     "headline": "Cloudflare lands $8.6 billion AI compute deal and lifts Q4 sales guide to $875 million",
+     "tone": 1,
+     "id": "net-8-6b-ai-compute-deal-guide-raise-2026-12-14"
+    }
+   ],
    "fundamentals": {
     "cash": 54004998144,
     "debt": 50133999616,
@@ -1178,9 +1186,9 @@
     },
     {
      "name": "Company news",
-     "dir": "neg",
-     "str": "Medium",
-     "text": "2 positive and 3 negative of 6 CRWV stories in the last 45 days."
+     "dir": "neu",
+     "str": "Low",
+     "text": "3 positive and 3 negative of 7 CRWV stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1215,10 +1223,17 @@
      "text": "S&P 500 down 7.9% over about 3 months."
     }
    ],
-   "neg": 13,
+   "neg": 11,
    "pos": 3,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-14",
+     "cat": "Earnings",
+     "headline": "Oracle beats as cloud revenue jumps 80%, though its $638 billion backlog trails forecasts",
+     "tone": 1,
+     "id": "orcl-q2-fy27-beat-q3-guide-rpo-below-2026-12-14"
+    },
     {
      "date": "2026-12-10",
      "cat": "Regulation & legal",
@@ -1246,13 +1261,6 @@
      "headline": "OpenAI revenue shortfall report hits AI trade; Nasdaq 100 futures fall 2.2%",
      "tone": -1,
      "id": "ai-openai-revenue-target-miss-selloff-2026-12-04"
-    },
-    {
-     "date": "2026-12-02",
-     "cat": "Regulation & legal",
-     "headline": "Nasdaq futures drop 1.1% as Huang's 11-hour testimony fails to reassure lawmakers",
-     "tone": -1,
-     "id": "market-ai-selloff-huang-testimony-futures-2026-12-02"
     }
    ],
    "fundamentals": {
