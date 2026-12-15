@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-14",
- "earnings_updated": "2026-12-14",
+ "updated": "2026-12-15",
+ "earnings_updated": "2026-12-15",
  "earnings": [
-  {
-   "date": "2026-12-14",
-   "ticker": "ORCL",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-15",
    "ticker": "BHP",
