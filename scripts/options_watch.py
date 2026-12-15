@@ -131,7 +131,7 @@ def past_moves(t, key):
             moves.append(abs(closes[d] / closes[days[i - 1]] - 1))
         elif i + 1 < len(days):
             moves.append(abs(closes[days[i + 1]] / closes[d] - 1))
-    return sum(moves) / len(moves) if len(moves) >= 3 else past_moves_yahoo(t)
+    return sum(moves) / len(moves) if len(moves) >= 3 else past_moves_nasdaq(t)
 
 
 def main():
