@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run: { description: "Only print the post", type: boolean, default: true }
+      week_from: { description: "Test another week (Monday, YYYY-MM-DD)", type: string, default: "" }
 permissions:
   contents: write
 concurrency: { group: options-watch, cancel-in-progress: false }
@@ -19,7 +20,7 @@ jobs:
       - name: Build the post from option prices
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
-        run: python scripts/options_watch.py ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python scripts/options_watch.py ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.week_from && format('--from {0}', inputs.week_from) || '' }}
       - name: Commit
         if: ${{ !inputs.dry_run }}
         run: |
