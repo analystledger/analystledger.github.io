@@ -1,5 +1,149 @@
 [
  {
+  "id": "gm-anderson-president-reuss-vice-chair-2026-12-15",
+  "date": "2026-12-15 13:37 UTC",
+  "impact": "medium",
+  "category": "Leadership",
+  "headline": "GM elevates ex-Tesla executive Anderson to president as Barra succession looms",
+  "summary": "General Motors named product chief Sterling Anderson, 43, president and moved Mark Reuss, 63, who has held that post since 2019, to vice chair, with both changes effective January 11, 2027. Anderson adds planning, design, quality, purchasing and supply chain to his product and engineering duties, while Reuss keeps manufacturing, global markets and sales; both continue to report to CEO Mary Barra.",
+  "why": "The reshuffle puts a software and autonomy specialist in charge of GM's full product pipeline, at a time when Ford, Tesla and other automakers are competing on the same technologies. GM has not announced a CEO transition, and Barra, who turns 65 this month, has dismissed retirement talk despite a reported search for potential successors.",
+  "tickers": [
+   "GM"
+  ],
+  "sources": [
+   {
+    "name": "GM release (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001467858/000119312526496757/d172624dex991.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-promotes-anderson-reuss-145652541.html"
+   }
+  ]
+ },
+ {
+  "id": "macro-ppi-nov-core-hot-dow-slides-2026-12-15",
+  "date": "2026-12-15 13:30 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "Core wholesale inflation doubles forecasts at 0.4%, erasing an early stock rally",
+  "summary": "U.S. producer prices slipped 0.1% in November, a smaller drop than the 0.2% economists expected, while the gauge excluding food and energy rose 0.4% against a 0.2% forecast; the annual headline rate eased to 5.7%. Energy prices fell 6.8% but services climbed 0.5%, and the Dow was down about 1% by 11 a.m. ET Tuesday after opening higher, even as Oracle rose more than 10%.",
+  "why": "The report keeps attention on rate-sensitive sectors such as banks, homebuilders and highly valued technology less than a week after the Fed raised rates to 4.00%-4.25% and signaled two more increases for 2027. Fuel retailers' margins accounted for over 40% of the services gain, so it is unclear how much of the pressure will persist or feed into the Fed's preferred PCE gauge.",
+  "tickers": [
+   "SPY",
+   "DIA",
+   "QQQ"
+  ],
+  "sources": [
+   {
+    "name": "Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+   }
+  ]
+ },
+ {
+  "id": "pfe-2027-guide-below-street-loe-2026-12-15",
+  "date": "2026-12-15 11:45 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Pfizer guides 2027 profit below Street as patent losses cut $5 billion from sales",
+  "summary": "Pfizer forecast 2027 adjusted EPS of $2.70 to $2.90, below the $2.95 LSEG consensus and its own $2.95 to $3.05 outlook for 2026, on revenue of $58 billion to $61 billion versus the $60.82 billion analysts expected. Expiring exclusivity is set to remove about $5 billion of revenue, outweighing roughly 20% growth from launched and acquired products; the shares fell about 2% in premarket trading Tuesday before recovering to trade little changed.",
+  "why": "The outlook quantifies the patent-expiry pressure facing large drugmakers and raises the stakes for pipelines at Pfizer and peers such as Merck and Bristol Myers Squibb. Management points to growth resuming only toward the end of the decade, which depends on late-stage trials, including its obesity program, that have yet to read out.",
+  "tickers": [
+   "PFE"
+  ],
+  "sources": [
+   {
+    "name": "Pfizer release (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm"
+   },
+   {
+    "name": "Unusual Whales (LSEG consensus)",
+    "url": "https://unusualwhales.com/news/pfizer-2027-guidance-adjusted-eps-below-estimates-2026-12-15"
+   },
+   {
+    "name": "EverHint (premarket move)",
+    "url": "https://www.everhint.com/stock-market-news-december-15-2026-morning-update-last-12-hours-pacific-time/"
+   }
+  ]
+ },
+ {
+  "id": "mrk-tulisokibart-uc-phase-3-ra-miss-2026-12-15",
+  "date": "2026-12-15 11:45 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Merck's bowel-disease drug clears Phase 3 but misses in rheumatoid arthritis",
+  "summary": "Merck said tulisokibart met its main goals in two Phase 3 ulcerative colitis trials, with 24.9% of high-dose patients in the larger study in clinical remission at week 12 versus 8.1% on placebo, and 22% to 24% versus 7.5% at week 52. The company plans to seek approval but also disclosed that a Phase 2 rheumatoid arthritis study missed its primary endpoint; shares were up about 0.6% in Tuesday's premarket and slipped about 0.5% after the open.",
+  "why": "Merck calls this the first positive Phase 3 program in ulcerative colitis for a TL1A antibody, a class that rival drugmakers are also pursuing in bowel disease. Filing timing has not been given, a Phase 3 Crohn's disease readout is still pending, and the arthritis miss raises questions about how widely the drug can be used.",
+  "tickers": [
+   "MRK"
+  ],
+  "sources": [
+   {
+    "name": "Merck release (StockTitan)",
+    "url": "https://www.stocktitan.net/news/MRK/merck-s-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-ub7o02oy2v9o.html"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/biotech/26/12/64157575/merck-reports-phase-3-success-in-ulcerative-colitis-but-misses-rheumatoid-arthritis-goal"
+   }
+  ]
+ },
+ {
+  "id": "tsla-eu-vote-assisted-driving-2026-12-15",
+  "date": "2026-12-15 10:27 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Tesla wins EU vote on assisted driving, opening a path to 15 more countries",
+  "summary": "European Union member states voted by qualified majority to back bloc-wide approval of Tesla Assisted Driving, the supervised system formerly sold as FSD, extending it beyond the 12 countries that already recognize a Dutch approval from April. Rollout in the other 15, including Germany, France and Spain, must wait for a European Commission decision due in January; Tesla shares rose about 2.5% on Tuesday's news.",
+  "why": "The vote widens the market for Tesla's €99-a-month software and sets a regulatory marker for other makers of driver-assistance systems in Europe. The technology still requires an attentive driver, only vehicles with newer HW4 hardware qualify, and the rollout date and customer uptake are not yet known.",
+  "tickers": [
+   "TSLA"
+  ],
+  "sources": [
+   {
+    "name": "Electrek",
+    "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+   },
+   {
+    "name": "EVXL",
+    "url": "https://evxl.co/2026/12/15/eu-approves-tesla-assisted-driving-fsd-27-countries-january/"
+   }
+  ]
+ },
+ {
+  "id": "nvda-amazon-364-day-payment-terms-2026-12-15",
+  "date": "2026-12-15 06:55 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "Nvidia gives Amazon up to 364 days to pay for AI chips, FT says, as shares hit new low",
+  "summary": "Nvidia is allowing Amazon as long as 364 days to pay for tens of billions of dollars of its most advanced AI chips, and Meta 90 days under a separate deal, the Financial Times reported, citing people familiar with the terms. Nvidia's receivables reached $81 billion last quarter, with 64 days of sales outstanding versus 53 a year earlier; the shares fell more than 2% intraday Tuesday to a 52-week low of $119.76.",
+  "why": "Longer credit for the largest buyers bears on cash flow and revenue quality across the AI supply chain, including at Broadcom and AMD, as investors scrutinize how data centers are financed. Nvidia has disclosed extended terms for certain investment-grade customers without naming them, so the size and timing of the Amazon and Meta payments remain unconfirmed.",
+  "tickers": [
+   "NVDA",
+   "AMZN",
+   "META"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
+   },
+   {
+    "name": "CNBC via WOL",
+    "url": "https://www.wol.com/2026/12/15/stocks-moving-the-most-today-live-updates/"
+   }
+  ]
+ },
+ {
   "id": "rytm-astrazeneca-definitive-128-cvr-2026-12-15",
   "date": "2026-12-15 07:00 UTC",
   "impact": "medium",
