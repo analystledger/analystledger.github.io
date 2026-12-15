@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: { group: site, cancel-in-progress: false }
+concurrency: { group: sigma, cancel-in-progress: false }
 jobs:
   sigma:
     runs-on: ubuntu-latest
