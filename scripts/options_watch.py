@@ -18,7 +18,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, load_json  # noqa: E402
-from yahoo import chart, options, quarter_ends, quotes  # noqa: E402
+from yahoo import chart, options, quotes  # noqa: E402
 
 DRY = "--dry-run" in sys.argv
 SITE = "https://analystledger.com"
@@ -66,24 +66,47 @@ def implied_move(t, report_day, hour):
     return straddle / price, datetime.fromtimestamp(exp[0], timezone.utc).date()
 
 
-def past_moves_yahoo(t):
-    """Without report dates: the largest one-day move 10-80 days after each of the last 4 quarter ends
-    (almost always the earnings reaction), averaged."""
-    ends = quarter_ends(t)
+def past_moves_nasdaq(t):
+    """Report dates from Nasdaq's earnings-surprise table (last 4 quarters, no key needed). The time of day is
+    not given, so the reaction is the larger of the report-day and next-day moves."""
+    try:
+        r = requests.get(f"https://api.nasdaq.com/api/company/{t}/earnings-surprise", timeout=20,
+                         headers={"User-Agent": "Mozilla/5.0 (analystledger options watch)", "Accept": "application/json"})
+        rows = (((r.json().get("data") or {}).get("earningsSurpriseTable") or {}).get("rows")) or []
+    except (requests.RequestException, ValueError) as ex:
+        print(f"{t}: Nasdaq history failed ({ex})")
+        return None
+    dates = []
+    for x in rows:
+        try:
+            dates.append(datetime.strptime(x.get("dateReported", ""), "%m/%d/%Y").date().isoformat())
+        except ValueError:
+            pass
+    if len(dates) < 3:
+        print(f"{t}: Nasdaq gave {len(dates)} report dates")
+        return None
     bars, _ = chart(t, "2y")
+    days = [d for d, _ in bars]
+    closes = dict(bars)
     moves = []
-    for q in ends[:4]:
-        lo, hi = (q + timedelta(days=10)).isoformat(), (q + timedelta(days=80)).isoformat()
-        rets = [abs(bars[i][1] / bars[i - 1][1] - 1) for i in range(1, len(bars)) if lo <= bars[i][0] <= hi]
-        if rets:
-            moves.append(max(rets))
+    for d in dates:
+        if d not in closes:
+            continue
+        i = days.index(d)
+        cand = []
+        if i > 0:
+            cand.append(abs(closes[d] / closes[days[i - 1]] - 1))
+        if i + 1 < len(days):
+            cand.append(abs(closes[days[i + 1]] / closes[d] - 1))
+        if cand:
+            moves.append(max(cand))
     return sum(moves) / len(moves) if len(moves) >= 3 else None
 
 
 def past_moves(t, key):
     """Average absolute one-day move on the last (up to) 8 earnings reports."""
     if not key:
-        return past_moves_yahoo(t)
+        return past_moves_nasdaq(t)
     frm = (date.today() - timedelta(days=760)).isoformat()
     url = "https://finnhub.io/api/v1/calendar/earnings?" + urllib.parse.urlencode(
         {"from": frm, "to": (date.today() - timedelta(days=1)).isoformat(), "symbol": t, "token": key})
@@ -94,7 +117,7 @@ def past_moves(t, key):
         return None
     if not rows:
         print(f"{t}: Finnhub returned no past earnings dates")
-        return past_moves_yahoo(t)
+        return past_moves_nasdaq(t)
     bars, _ = chart(t, "3y")
     days = [d for d, _ in bars]
     closes = dict(bars)
