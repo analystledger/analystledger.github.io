@@ -56,7 +56,9 @@ def holdings(acc):
         name = f.get("nameOfIssuer", "?").title()
         if f.get("putCall"):
             name += f" ({f['putCall'].upper()})"
-        out[name] = out.get(name, 0) + float(f.get("value") or 0)
+        out[name] = out.get(name, 0) + float((f.get("value") or "0").replace(",", ""))
+    if 0 < sum(out.values()) < 1e8:        # some filers still report in $ thousands (13F minimum is $100M)
+        out = {k: v * 1000 for k, v in out.items()}
     return out
 
 

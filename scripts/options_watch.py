@@ -18,7 +18,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, load_json  # noqa: E402
-from yahoo import chart, options, quotes  # noqa: E402
+from yahoo import chart, options, quarter_ends, quotes  # noqa: E402
 
 DRY = "--dry-run" in sys.argv
 SITE = "https://analystledger.com"
@@ -66,10 +66,24 @@ def implied_move(t, report_day, hour):
     return straddle / price, datetime.fromtimestamp(exp[0], timezone.utc).date()
 
 
+def past_moves_yahoo(t):
+    """Without report dates: the largest one-day move 10-80 days after each of the last 4 quarter ends
+    (almost always the earnings reaction), averaged."""
+    ends = quarter_ends(t)
+    bars, _ = chart(t, "2y")
+    moves = []
+    for q in ends[:4]:
+        lo, hi = (q + timedelta(days=10)).isoformat(), (q + timedelta(days=80)).isoformat()
+        rets = [abs(bars[i][1] / bars[i - 1][1] - 1) for i in range(1, len(bars)) if lo <= bars[i][0] <= hi]
+        if rets:
+            moves.append(max(rets))
+    return sum(moves) / len(moves) if len(moves) >= 3 else None
+
+
 def past_moves(t, key):
     """Average absolute one-day move on the last (up to) 8 earnings reports."""
     if not key:
-        return None
+        return past_moves_yahoo(t)
     frm = (date.today() - timedelta(days=760)).isoformat()
     url = "https://finnhub.io/api/v1/calendar/earnings?" + urllib.parse.urlencode(
         {"from": frm, "to": (date.today() - timedelta(days=1)).isoformat(), "symbol": t, "token": key})
@@ -80,6 +94,7 @@ def past_moves(t, key):
         return None
     if not rows:
         print(f"{t}: Finnhub returned no past earnings dates")
+        return past_moves_yahoo(t)
     bars, _ = chart(t, "3y")
     days = [d for d, _ in bars]
     closes = dict(bars)
@@ -93,7 +108,7 @@ def past_moves(t, key):
             moves.append(abs(closes[d] / closes[days[i - 1]] - 1))
         elif i + 1 < len(days):
             moves.append(abs(closes[days[i + 1]] / closes[d] - 1))
-    return sum(moves) / len(moves) if len(moves) >= 3 else None
+    return sum(moves) / len(moves) if len(moves) >= 3 else past_moves_yahoo(t)
 
 
 def main():
@@ -175,8 +190,8 @@ def main():
             "for each company's earnings next week.\n\n" + "\n\n".join(bullet(r) for r in top))
     if rest:
         long += "\n\nAlso on deck: " + ", ".join(f"${r['t']} (±{r['im'] * 100:.1f}%)" for r in rest) + "."
-    long += (f"\n\nImplied moves are as of {today:%b} {today.day} and change with option prices. Averages cover up to "
-             f"the last 8 reports.\n\nTrack every rating change free at {SITE}\n\nEducational only — not investment advice.\n#options #stocks")
+    long += (f"\n\nImplied moves are as of {today:%b} {today.day} and change with option prices. Averages are the "
+             f"stock's typical one-day move after its recent reports.\n\nTrack every rating change free at {SITE}\n\nEducational only — not investment advice.\n#options #stocks")
     item = {"id": f"options-{today.isoformat()}", "status": "pending", "kicker": "Weekly options watch", "title": title,
             "card_lines": [card(r)[:60] for r in top], "short": short, "long": long, "source": "rules"}
     print(json.dumps(item, indent=1, ensure_ascii=False))
