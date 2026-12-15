@@ -45,13 +45,3 @@ def options(t, expiry_ts=None):
     res = r.json()["optionChain"]["result"]
     return res[0] if res else None
 
-
-def quarter_ends(t):
-    """Fiscal quarter-end dates of the last (up to 4) reported quarters, newest first."""
-    r = S.get(f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{ysym(t)}",
-              params={"modules": "earningsHistory", "crumb": crumb()}, timeout=20)
-    r.raise_for_status()
-    res = (r.json().get("quoteSummary") or {}).get("result") or []
-    hist = ((res[0] if res else {}).get("earningsHistory") or {}).get("history") or []
-    out = [datetime.fromtimestamp(h["quarter"]["raw"], timezone.utc).date() for h in hist if (h.get("quarter") or {}).get("raw")]
-    return sorted(out, reverse=True)
