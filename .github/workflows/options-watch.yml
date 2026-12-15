@@ -7,7 +7,7 @@ on:
       dry_run: { description: "Only print the post", type: boolean, default: true }
 permissions:
   contents: write
-concurrency: { group: site, cancel-in-progress: false }
+concurrency: { group: options-watch, cancel-in-progress: false }
 jobs:
   options:
     runs-on: ubuntu-latest
