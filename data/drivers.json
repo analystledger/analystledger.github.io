@@ -7,11 +7,11 @@
  },
  "sector_move": {
   "tech": -16.8,
-  "comm": -3.9,
-  "disc": 3.7,
+  "comm": -4.1,
+  "disc": 3.4,
   "fin": -5.3,
-  "health": 5.0,
-  "staples": 5.5,
+  "health": 5.2,
+  "staples": 5.7,
   "spy": -8.3
  },
  "fed": {
@@ -191,7 +191,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "7 positive and 10 negative of 21 NVDA stories in the last 45 days."
+     "text": "7 positive and 10 negative of 22 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -232,6 +232,13 @@
    "news": [
     {
      "date": "2026-12-15",
+     "cat": "Products & contracts",
+     "headline": "Nvidia gives Amazon up to 364 days to pay for AI chips, FT says, as shares hit new low",
+     "tone": 0,
+     "id": "nvda-amazon-364-day-payment-terms-2026-12-15"
+    },
+    {
+     "date": "2026-12-15",
      "cat": "Regulation & legal",
      "headline": "Nvidia halts China shipments of export-compliant AI chips, sources tell Reuters",
      "tone": -1,
@@ -257,13 +264,6 @@
      "headline": "Nscale halts $45 billion Anthropic data center build pending financing, hitting AI stocks",
      "tone": -1,
      "id": "nscale-anthropic-data-center-pause-2026-12-10"
-    },
-    {
-     "date": "2026-12-09",
-     "cat": "Earnings",
-     "headline": "Broadcom raises fiscal 2027 AI chip outlook to $125 billion as sales nearly double",
-     "tone": 1,
-     "id": "avgo-q4-fy26-ai-guide-125b-2026-12-09"
     }
    ],
    "fundamentals": {
@@ -305,10 +305,10 @@
    "name": "Intel",
    "group": "Chips",
    "sector": "Technology",
-   "price": 51.72,
+   "price": 52.06,
    "asof": "2026-12-15",
    "ma50": 71.65,
-   "diff": -27.8,
+   "diff": -27.3,
    "spark": [
     108.8,
     108.6,
@@ -372,7 +372,7 @@
     53.28,
     54.65,
     51.86,
-    51.72
+    52.06
    ],
    "ma_spark": [
     97.17,
@@ -482,7 +482,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "High",
-     "text": "INTC is 28% below its 50-day average ($71.65)."
+     "text": "INTC is 27% below its 50-day average ($71.65)."
     },
     {
      "name": "Market mood",
@@ -800,10 +800,10 @@
    "name": "Coherent",
    "group": "AI optics",
    "sector": "Technology",
-   "price": 249.81,
+   "price": 252.44,
    "asof": "2026-12-15",
-   "ma50": 236.34,
-   "diff": 5.7,
+   "ma50": 236.4,
+   "diff": 6.8,
    "spark": [
     295.98,
     317.36,
@@ -867,7 +867,7 @@
     239.19,
     255.83,
     252.12,
-    249.81
+    252.44
    ],
    "ma_spark": [
     296.97,
@@ -932,7 +932,7 @@
     240.99,
     239.72,
     238.02,
-    236.34
+    236.4
    ],
    "left": [
     {
@@ -977,7 +977,7 @@
      "name": "Price trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "COHR is 6% above its 50-day average ($236.34)."
+     "text": "COHR is 7% above its 50-day average ($236.40)."
     },
     {
      "name": "Market mood",
@@ -1302,10 +1302,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 263.77,
+   "price": 263.05,
    "asof": "2026-12-15",
-   "ma50": 301.88,
-   "diff": -12.6,
+   "ma50": 301.86,
+   "diff": -12.9,
    "spark": [
     347.33,
     349.54,
@@ -1369,7 +1369,7 @@
     271.98,
     268.85,
     266.59,
-    263.77
+    263.05
    ],
    "ma_spark": [
     345.76,
@@ -1434,7 +1434,7 @@
     306.46,
     305.07,
     303.53,
-    301.88
+    301.86
    ],
    "left": [
     {
@@ -1473,13 +1473,13 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "Communication sector down 3.9% over about 3 months."
+     "text": "Communication sector down 4.1% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "GOOGL is 13% below its 50-day average ($301.88)."
+     "text": "GOOGL is 13% below its 50-day average ($301.86)."
     },
     {
      "name": "Market mood",
@@ -1682,7 +1682,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "Medium",
-     "text": "1 positive and 0 negative of 1 AMZN stories in the last 45 days."
+     "text": "1 positive and 0 negative of 2 AMZN stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1702,7 +1702,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer discretionary sector up 3.7% over about 3 months."
+     "text": "Consumer discretionary sector up 3.4% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1721,6 +1721,13 @@
    "pos": 7,
    "next_earnings": "2027-02-04",
    "news": [
+    {
+     "date": "2026-12-15",
+     "cat": "Products & contracts",
+     "headline": "Nvidia gives Amazon up to 364 days to pay for AI chips, FT says, as shares hit new low",
+     "tone": 0,
+     "id": "nvda-amazon-364-day-payment-terms-2026-12-15"
+    },
     {
      "date": "2026-12-01",
      "cat": "Other",
@@ -1939,7 +1946,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 5.0% over about 3 months."
+     "text": "Health care sector up 5.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2005,10 +2012,10 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 53.49,
+   "price": 53.7,
    "asof": "2026-12-15",
-   "ma50": 61.04,
-   "diff": -12.4,
+   "ma50": 61.05,
+   "diff": -12.0,
    "spark": [
     62.84,
     63.06,
@@ -2072,7 +2079,7 @@
     61.0,
     59.9,
     54.87,
-    53.49
+    53.7
    ],
    "ma_spark": [
     63.91,
@@ -2137,7 +2144,7 @@
     61.31,
     61.27,
     61.15,
-    61.04
+    61.05
    ],
    "left": [
     {
@@ -2176,13 +2183,13 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 5.0% over about 3 months."
+     "text": "Health care sector up 5.2% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "BMY is 12% below its 50-day average ($61.04)."
+     "text": "BMY is 12% below its 50-day average ($61.05)."
     },
     {
      "name": "Market mood",
@@ -2413,7 +2420,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 5.0% over about 3 months."
+     "text": "Health care sector up 5.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2700,10 +2707,10 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 351.04,
+   "price": 350.17,
    "asof": "2026-12-15",
-   "ma50": 363.99,
-   "diff": -3.6,
+   "ma50": 363.98,
+   "diff": -3.8,
    "spark": [
     341.9,
     340.64,
@@ -2767,7 +2774,7 @@
     366.34,
     356.23,
     354.91,
-    351.04
+    350.17
    ],
    "ma_spark": [
     346.11,
@@ -2832,7 +2839,7 @@
     362.6,
     363.1,
     363.58,
-    363.99
+    363.98
    ],
    "left": [
     {
@@ -2877,7 +2884,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "CB is 4% below its 50-day average ($363.99)."
+     "text": "CB is 4% below its 50-day average ($363.98)."
     },
     {
      "name": "Market mood",
@@ -3100,7 +3107,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 5.5% over about 3 months."
+     "text": "Consumer staples sector up 5.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3329,7 +3336,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 5.5% over about 3 months."
+     "text": "Consumer staples sector up 5.7% over about 3 months."
     },
     {
      "name": "Price trend",
