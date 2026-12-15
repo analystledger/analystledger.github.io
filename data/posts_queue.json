@@ -1137,7 +1137,7 @@
  },
  {
   "id": "news-macro-ppi-nov-core-hot-dow-slides-2026-12-15",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Core wholesale inflation doubles forecasts",
   "card_lines": [
@@ -1146,11 +1146,12 @@
    "Dow down about 1% by 11 a.m. ET; $ORCL up over 10%"
   ],
   "short": "Core producer prices rose 0.4% in November, double the 0.2% forecast, even as cheaper energy pulled headline PPI down 0.1%. The Dow was off about 1% by 11 a.m. ET. https://analystledger.com/news.html #PPI #stocks",
-  "long": "November's producer price report matters because it landed less than a week after the Fed raised rates and signaled two more increases for 2027.\n\n- Prices excluding food and energy rose 0.4% on the month, versus a 0.2% forecast.\n- Headline PPI fell 0.1% as energy dropped 6.8%; the annual rate eased to 5.7%.\n- The Dow was down about 1% by 11 a.m. ET Tuesday, even as $ORCL gained more than 10%.\n\nSources: https://analystledger.com/news.html\n#PPI #stocks"
+  "long": "November's producer price report matters because it landed less than a week after the Fed raised rates and signaled two more increases for 2027.\n\n- Prices excluding food and energy rose 0.4% on the month, versus a 0.2% forecast.\n- Headline PPI fell 0.1% as energy dropped 6.8%; the annual rate eased to 5.7%.\n- The Dow was down about 1% by 11 a.m. ET Tuesday, even as $ORCL gained more than 10%.\n\nSources: https://analystledger.com/news.html\n#PPI #stocks",
+  "posted_utc": "2026-12-15 20:50"
  },
  {
   "id": "news-nvda-amazon-364-day-payment-terms-2026-12-15",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Nvidia gives Amazon 364 days to pay: FT",
   "card_lines": [
@@ -1159,6 +1160,7 @@
    "$NVDA receivables: $81B; shares hit $119.76 low"
   ],
   "short": "Nvidia is giving Amazon up to 364 days to pay for advanced AI chips, the FT reports. Receivables hit $81B last quarter. $NVDA touched a 52-week low of $119.76 Tuesday. https://analystledger.com/news.html #AI #stocks",
-  "long": "How the largest AI buyers pay for chips is becoming as closely watched as how many they order.\n\n- Nvidia is giving Amazon up to 364 days to pay for its most advanced chips, and Meta 90 days, the Financial Times reported, citing people familiar with the terms.\n- Nvidia's receivables reached $81 billion last quarter, with 64 days of sales outstanding versus 53 a year earlier.\n- $NVDA fell more than 2% intraday Tuesday to a 52-week low of $119.76.\n\nSources: https://analystledger.com/news.html\n#AI #stocks"
+  "long": "How the largest AI buyers pay for chips is becoming as closely watched as how many they order.\n\n- Nvidia is giving Amazon up to 364 days to pay for its most advanced chips, and Meta 90 days, the Financial Times reported, citing people familiar with the terms.\n- Nvidia's receivables reached $81 billion last quarter, with 64 days of sales outstanding versus 53 a year earlier.\n- $NVDA fell more than 2% intraday Tuesday to a 52-week low of $119.76.\n\nSources: https://analystledger.com/news.html\n#AI #stocks",
+  "posted_utc": "2026-12-15 20:50"
  }
 ]
