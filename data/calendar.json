@@ -130,6 +130,13 @@
   },
   {
    "date": "2027-01-15",
+   "ticker": "MTB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-15",
    "ticker": "WIT",
    "hour": "",
    "quarter": null,
@@ -501,6 +508,13 @@
   },
   {
    "date": "2027-01-27",
+   "ticker": "LII",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
    "ticker": "LSTR",
    "hour": "",
    "quarter": null,
@@ -614,6 +628,13 @@
   {
    "date": "2027-01-28",
    "ticker": "MBLY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "MKC",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1215,6 +1236,13 @@
   },
   {
    "date": "2027-02-04",
+   "ticker": "CMCSA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
    "ticker": "CMI",
    "hour": "",
    "quarter": null,
@@ -1251,6 +1279,13 @@
   {
    "date": "2027-02-04",
    "ticker": "CX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "DLR",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1300,6 +1335,13 @@
   {
    "date": "2027-02-04",
    "ticker": "IP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "IREN",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1391,6 +1433,13 @@
   {
    "date": "2027-02-04",
    "ticker": "SHEL",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "SHW",
    "hour": "",
    "quarter": null,
    "year": null
