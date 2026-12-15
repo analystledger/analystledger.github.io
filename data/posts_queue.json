@@ -1081,7 +1081,7 @@
  },
  {
   "id": "news-crypto-bitcoin-below-45k-dollar-rates-2026-12-14",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Bitcoin slips below $45K; miners at lows",
   "card_lines": [
@@ -1090,6 +1090,7 @@
    "$COIN -2.9%; $MSTR -1.85% to a 52-week low close"
   ],
   "short": "Sector alert: bitcoin fell about 5% to below $45,000 as a strong dollar and rate fears hit crypto. Monday's close, before the drop: $MARA -5.6%, $COIN -2.9%, $MSTR -1.85%. https://analystledger.com/news.html #crypto #stocks",
-  "long": "Sector alert for crypto-linked stocks.\n\nBitcoin fell about 5% to below $45,000 overnight, with a stronger dollar, rate-hike expectations and weak Chinese data cited.\n\n• Bitcoin traded near $44,700 early Tuesday UTC (CoinDesk)\n• Monday's close, before the evening drop: $CLSK -7.3%, $MARA -5.6%, $COIN -2.9%, $MSTR -1.85%\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNot known: no single trigger is confirmed, and US stocks have yet to trade a regular session on the latest leg.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger"
+  "long": "Sector alert for crypto-linked stocks.\n\nBitcoin fell about 5% to below $45,000 overnight, with a stronger dollar, rate-hike expectations and weak Chinese data cited.\n\n• Bitcoin traded near $44,700 early Tuesday UTC (CoinDesk)\n• Monday's close, before the evening drop: $CLSK -7.3%, $MARA -5.6%, $COIN -2.9%, $MSTR -1.85%\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNot known: no single trigger is confirmed, and US stocks have yet to trade a regular session on the latest leg.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger",
+  "posted_utc": "2026-12-15 06:16"
  }
 ]
