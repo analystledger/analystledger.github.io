@@ -1,0 +1,34 @@
+name: Druckenmiller filing alert
+on:
+  schedule:
+    - cron: "37 7 * * 1-5"   # weekdays 08:37 Tirane
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "Only print, send nothing", type: boolean, default: true }
+permissions:
+  contents: write
+  issues: write
+concurrency: { group: site, cancel-in-progress: false }
+jobs:
+  sec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Check SEC filings
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/duquesne_watch.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Commit state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "analyst-ledger-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/duquesne_state.json
+          git diff --cached --quiet || git commit -m "Duquesne filings checked $(date -u +%F)"
+          git pull --rebase -X ours || true
+          git push
