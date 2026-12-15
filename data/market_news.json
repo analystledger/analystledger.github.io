@@ -1,5 +1,144 @@
 [
  {
+  "id": "rytm-astrazeneca-definitive-128-cvr-2026-12-15",
+  "date": "2026-12-15 07:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "AstraZeneca seals $10.1 billion Rhythm deal at $128 a share plus a $14 milestone right",
+  "summary": "AstraZeneca agreed to buy rare-obesity drugmaker Rhythm Pharmaceuticals for $128 a share in cash, about $10.1 billion and 48% above the November 3 close, plus a contingent value right worth up to $14 a share, or about $1.1 billion in total. The debt-funded purchase is expected to close in the first half of 2027 and to trim AstraZeneca's core EPS by a low-to-mid single-digit percentage through 2029 before adding to it from 2030; Rhythm was little changed near $128 in premarket trading Tuesday.",
+  "why": "The agreement confirms large-pharma appetite for rare-disease and obesity assets with approved products, here Imcivree, and sets a reference point for other commercial-stage biotechs. The $14 right pays only if the FDA approves a qualifying Prader-Willi syndrome treatment by deadlines in 2030 or 2032, and the deal still needs a Rhythm shareholder vote and antitrust clearance.",
+  "tickers": [
+   "RYTM",
+   "AZN"
+  ],
+  "sources": [
+   {
+    "name": "AstraZeneca and Rhythm release (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421308/0/en/astrazeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-disease-platform-to-rare-obesity.html"
+   },
+   {
+    "name": "Rhythm 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_8k.htm"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/m-a/26/12/64151068/astrazeneca-charges-obesity-drug-race-with-10-billion-deal-to-acquire-rhythm-pharmaceuticals"
+   }
+  ]
+ },
+ {
+  "id": "nvda-china-compliant-chip-shipments-halt-2026-12-15",
+  "date": "2026-12-15 05:09 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Nvidia halts China shipments of export-compliant AI chips, sources tell Reuters",
+  "summary": "Nvidia has told Chinese customers it is suspending shipments of four AI chips that US export rules still allow, including the L20, RTX Pro 5000 and RTX Pro 6000D, and has cancelled small December deliveries of the new RTX Pro 5500, Reuters reported, citing two people familiar with the matter. Customers in China and Hong Kong generated $11.05 billion of revenue in the October quarter, up from $2.97 billion a year earlier; Nvidia shares were up about 0.5% early in Tuesday's premarket after falling 3.1% on Monday.",
+  "why": "The report puts a fast-growing revenue stream in question and bears on Chinese cloud buyers such as Alibaba, as well as rival AI chip suppliers including AMD. The sources gave no reason for the pause or its length, and Nvidia did not immediately comment to Reuters.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "BABA"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+   },
+   {
+    "name": "The Information",
+    "url": "https://theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips"
+   },
+   {
+    "name": "Stocktwits (premarket moves)",
+    "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rise-ahead-of-ppi-data-nvda-orcl-azn-zec-in-focus/cN5Uz1BRaGx"
+   }
+  ]
+ },
+ {
+  "id": "orcl-q2-fy27-beat-q3-guide-rpo-below-2026-12-14",
+  "date": "2026-12-14 21:05 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Oracle beats as cloud revenue jumps 80%, though its $638 billion backlog trails forecasts",
+  "summary": "Oracle posted fiscal second-quarter revenue of $22.1 billion, up 38% and ahead of the $21.32 billion LSEG consensus, with adjusted EPS of $2.04 versus $1.89 expected and cloud infrastructure sales up 146% to $10.0 billion. It guided third-quarter revenue growth to 36%-40% and adjusted EPS to $2.03-$2.11, at or above consensus of $2.03, while remaining performance obligations of $638 billion fell short of the $691.83 billion analysts expected; shares rose about 3.4% in premarket trading Tuesday.",
+  "why": "The results are a read on AI data center demand and financing for peers such as CoreWeave, Microsoft and Amazon, after a quarter-to-date slide of 28% in Oracle's shares through Monday. Free cash flow was negative $24.4 billion in the quarter, so the open question is whether about $110 billion of customer prepayments, customer-supplied hardware and vendor financing will cover the build-out until the cash flow turn Oracle targets for the second half of fiscal 2028.",
+  "tickers": [
+   "ORCL",
+   "CRWV",
+   "MSFT"
+  ],
+  "sources": [
+   {
+    "name": "Oracle earnings release",
+    "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   },
+   {
+    "name": "Benzinga (premarket moves)",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
+   }
+  ]
+ },
+ {
+  "id": "net-8-6b-ai-compute-deal-guide-raise-2026-12-14",
+  "date": "2026-12-14 21:45 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "Cloudflare lands $8.6 billion AI compute deal and lifts Q4 sales guide to $875 million",
+  "summary": "Cloudflare signed a seven-year agreement worth more than $8.6 billion with an unnamed US AI company, including $7.9 billion of CPU compute infrastructure, and averaging over $1.2 billion a year against guided 2026 revenue of about $2.99 billion. It raised its fourth-quarter revenue forecast to $875-$876 million from $845-$846 million and adjusted EPS to $0.49 from $0.43; shares were up about 5.6% in premarket trading Tuesday.",
+  "why": "The contract moves Cloudflare further into large-scale compute and suggests AI demand is spreading from GPUs to CPUs, a theme relevant to AMD, Intel and Akamai. It requires about $2.3 billion of added capital spending, the customer is undisclosed, and the first 45% or so of capacity is not due until the end of the second quarter of 2027.",
+  "tickers": [
+   "NET",
+   "AKAM",
+   "AMD",
+   "INTC"
+  ],
+  "sources": [
+   {
+    "name": "Cloudflare 8-K exhibit (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64146254/cloudflare-stock-climbs-after-the-close-heres-why"
+   },
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+   }
+  ]
+ },
+ {
+  "id": "ba-777x-ge9x-seal-fix-fails-2026-12-14",
+  "date": "2026-12-14 12:58 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Boeing hits 20-month low as failed GE engine fix clouds the 777X's 2027 debut",
+  "summary": "GE Aerospace said its redesigned mid-seal for the GE9X, the only engine on Boeing's 777X, fell short of its standards in testing and that it is pursuing a different solution. Boeing fell more than 6% intraday Monday to $150.06, its lowest since April 2025, before ending about 4% lower, while GE Aerospace was down 1.7% in early trading.",
+  "why": "The setback matters for Boeing's cash flow and for launch customers such as Emirates, Lufthansa and Qatar Airways, with the jet already about seven years late and more than $15 billion in charges booked. Neither company has changed the 2027 entry-into-service target; TD Cowen estimates a slip into 2028 would defer roughly $1 billion to $1.5 billion of cash inflows.",
+  "tickers": [
+   "BA",
+   "GE"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via KELO",
+    "url": "https://kelo.com/2026/12/14/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty/"
+   },
+   {
+    "name": "TradingKey",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262348248-boeing-20-month-low-777x-engine-cashflow-tradingkey"
+   },
+   {
+    "name": "FinScans (closing move)",
+    "url": "https://finscans.com/news/2026/12/14/dow-jones-slides-to-48500-as-bank-shares-and-boeing-weigh"
+   }
+  ]
+ },
+ {
   "id": "crypto-bitcoin-below-45k-dollar-rates-2026-12-14",
   "date": "2026-12-14 22:48 UTC",
   "impact": "high",

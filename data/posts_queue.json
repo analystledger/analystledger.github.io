@@ -1092,5 +1092,44 @@
   "short": "Sector alert: bitcoin fell about 5% to below $45,000 as a strong dollar and rate fears hit crypto. Monday's close, before the drop: $MARA -5.6%, $COIN -2.9%, $MSTR -1.85%. https://analystledger.com/news.html #crypto #stocks",
   "long": "Sector alert for crypto-linked stocks.\n\nBitcoin fell about 5% to below $45,000 overnight, with a stronger dollar, rate-hike expectations and weak Chinese data cited.\n\n• Bitcoin traded near $44,700 early Tuesday UTC (CoinDesk)\n• Monday's close, before the evening drop: $CLSK -7.3%, $MARA -5.6%, $COIN -2.9%, $MSTR -1.85%\n• Affected group: $COIN, $HOOD, $MSTR, $CRCL, miners and bitcoin ETFs such as $IBIT\n\nNot known: no single trigger is confirmed, and US stocks have yet to trade a regular session on the latest leg.\n\nSources: https://analystledger.com/news.html\n\n#crypto #stocks #AnalystLedger",
   "posted_utc": "2026-12-15 06:16"
+ },
+ {
+  "id": "news-orcl-q2-fy27-beat-q3-guide-rpo-below-2026-12-14",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Oracle beats, but backlog trails forecasts",
+  "card_lines": [
+   "$ORCL revenue +38% to $22.1B vs. $21.32B consensus",
+   "Cloud infrastructure sales +146% to $10.0B",
+   "Backlog $638B vs. $691.83B expected"
+  ],
+  "short": "Oracle's cloud revenue rose 80% and adjusted EPS of $2.04 topped the $1.89 consensus, but its $638B backlog trailed the $691.83B expected. $ORCL +3.4% premarket. https://analystledger.com/news.html #earnings #AI",
+  "long": "Oracle's quarter offers a fresh read on both the demand for AI data centers and the cost of building them.\n\n- Revenue rose 38% to $22.1 billion vs. $21.32 billion expected; adjusted EPS was $2.04 vs. $1.89.\n- Cloud infrastructure sales grew 146% to $10.0 billion, while the $638 billion backlog missed the $691.83 billion consensus.\n- Free cash flow was negative $24.4 billion; $ORCL rose about 3.4% premarket on Tuesday.\n\nSources: https://analystledger.com/news.html\n#earnings #AI"
+ },
+ {
+  "id": "news-nvda-china-compliant-chip-shipments-halt-2026-12-15",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Nvidia halts some China AI chip shipments",
+  "card_lines": [
+   "$NVDA pauses 4 export-compliant chips, per Reuters",
+   "List includes L20, RTX Pro 5000 and RTX Pro 6000D",
+   "China/HK sales were $11.05B in the October quarter"
+  ],
+  "short": "Nvidia has paused China shipments of four AI chips that US rules still allow, Reuters reports, citing sources. China and Hong Kong brought in $11.05B last quarter. $NVDA https://analystledger.com/news.html #AI #semiconductors",
+  "long": "A reported pause in Nvidia's China shipments puts a fast-growing revenue stream in question.\n\n- $NVDA told Chinese customers it is suspending four export-compliant AI chips, including the L20 and RTX Pro 6000D, Reuters reported, citing two people familiar with the matter.\n- China and Hong Kong revenue was $11.05 billion in the October quarter, up from $2.97 billion a year earlier.\n- The reason and duration are not known, and Nvidia did not immediately comment to Reuters.\n\nSources: https://analystledger.com/news.html\n#AI #semiconductors"
+ },
+ {
+  "id": "news-net-8-6b-ai-compute-deal-guide-raise-2026-12-14",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Cloudflare signs $8.6 billion AI deal",
+  "card_lines": [
+   "$NET lands 7-year AI compute deal worth over $8.6B",
+   "Q4 revenue guide: $875-$876M, from $845-$846M",
+   "Added capital spending: about $2.3B through Q3 2027"
+  ],
+  "short": "Cloudflare signed a 7-year, $8.6B+ deal with an unnamed US AI company, worth over $1.2B a year vs. about $2.99B of guided 2026 revenue. $NET +5.6% premarket. https://analystledger.com/news.html #AI #stocks",
+  "long": "Cloudflare's new contract suggests AI demand is reaching beyond GPUs to CPU computing.\n\n- The seven-year agreement with an unnamed US AI company is worth more than $8.6 billion, including $7.9 billion of CPU compute infrastructure.\n- Fourth-quarter revenue guidance rose to $875-$876 million from $845-$846 million.\n- The build needs about $2.3 billion of added capital spending; $NET rose about 5.6% premarket on Tuesday.\n\nSources: https://analystledger.com/news.html\n#AI #stocks"
  }
 ]
