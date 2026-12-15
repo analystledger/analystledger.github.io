@@ -460,9 +460,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "neg",
+     "str": "High",
+     "text": "29% of 48 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -491,7 +491,7 @@
      "text": "S&P 500 down 7.9% over about 3 months."
     }
    ],
-   "neg": 11,
+   "neg": 14,
    "pos": 0,
    "next_earnings": "2027-01-28",
    "news": [],
@@ -947,9 +947,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "pos",
+     "str": "High",
+     "text": "85% of 27 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -979,7 +979,7 @@
     }
    ],
    "neg": 10,
-   "pos": 2,
+   "pos": 5,
    "next_earnings": "2027-02-03",
    "news": [
     {
@@ -1449,9 +1449,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "pos",
+     "str": "High",
+     "text": "88% of 60 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -1481,7 +1481,7 @@
     }
    ],
    "neg": 8,
-   "pos": 0,
+   "pos": 3,
    "next_earnings": "2027-02-03",
    "news": [],
    "fundamentals": {
@@ -2152,9 +2152,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "33% of 27 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -2183,7 +2183,7 @@
      "text": "S&P 500 down 7.9% over about 3 months."
     }
    ],
-   "neg": 6,
+   "neg": 8,
    "pos": 4,
    "next_earnings": null,
    "news": [
@@ -2847,9 +2847,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": null,
-     "str": null,
-     "text": "Rating data for this stock is being added."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "36% of 25 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -2878,7 +2878,7 @@
      "text": "S&P 500 down 7.9% over about 3 months."
     }
    ],
-   "neg": 7,
+   "neg": 9,
    "pos": 0,
    "next_earnings": null,
    "news": [],
