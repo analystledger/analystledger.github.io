@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -64,13 +64,13 @@
   {
    "bank": "JPMorgan",
    "strategist": "Dubravko Lakos-Bujas",
-   "target": 8200,
+   "target": 7700,
    "horizon": "end-2027",
-   "date": "2026-11-24",
-   "note": "Earnings per share of about $430 in 2027; names Fed tightening as the main risk.",
+   "date": "2026-12-15",
+   "note": "Cut from 8,200, now the Street's lowest; sees $415 earnings per share in 2027 and names Fed tightening as the main risk.",
    "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-biggest-risk-stocks-162750501.html"
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/15/jpmorgan-cuts-its-sp-500-target-to-street-low-should-investors-worry/"
    }
   },
   {
@@ -79,7 +79,7 @@
    "target": 7800,
    "horizon": "end-2027",
    "date": "2026-11-25",
-   "note": "Lowest major target; bear case 6,600, bull case 8,500. Cites rising share issuance, fading buybacks and AI payoff doubts.",
+   "note": "Among the lowest targets; bear case 6,600, bull case 8,500. Cites rising share issuance, fading buybacks and AI payoff doubts.",
    "source": {
     "name": "CNBC",
     "url": "https://www.cnbc.com/2026/11/25/bank-of-america-sp-500-outlook.html"
@@ -131,6 +131,18 @@
    "source": {
     "name": "Stock Titan (Wells Fargo release)",
     "url": "https://www.stocktitan.net/news/WFC/wells-fargo-investment-institute-the-2027-market-will-make-investors-tbm3p1hh04pn.html"
+   }
+  },
+  {
+   "bank": "HSBC",
+   "strategist": "Nicole Inui",
+   "target": 8500,
+   "horizon": "end-2027",
+   "date": "2026-12-14",
+   "note": "Earnings per share up 16% to $425 in 2027; favours technology and industrials, cautious on financials.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/hsbc-sees-sp-500-reaching-8500-in-2027-93CH-5085196"
    }
   }
  ],
@@ -625,6 +637,82 @@
     {
      "name": "Oninvest",
      "url": "https://en.oninvest.com/article/ready-to-buy-on-the-dip-morgan-stanley-bets-on-a-rise-in-u-s-stocks-after-the-fed-meeting"
+    }
+   ]
+  },
+  {
+   "id": "jpm-sp500-cut-7700-2026-12-15",
+   "date": "2026-12-15",
+   "bank": "JPMorgan",
+   "topic": "Market outlook",
+   "headline": "7,700: JPMorgan cuts its end-2027 S&P 500 target from 8,200, now the lowest on Wall Street",
+   "summary": "JPMorgan's Dubravko Lakos-Bujas lowered his end-2027 target by about 6%, which still implies roughly 10% upside from the December 14 close of 6,984.58. He expects earnings per share to grow about 13% to $415, below the roughly 16% consensus, and does not rule out a mild earnings recession in 2028.",
+   "why": "The bank's worry is that the Fed puts inflation ahead of growth, so tighter financial conditions start to hurt the economy and the funding of AI investment. The main uncertainty is how many more hikes come: most other big banks still see the index at 8,200 to 9,000.",
+   "sources": [
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/news/2026/12/15/jpmorgan-cuts-its-sp-500-target-to-street-low-should-investors-worry/"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/f43c1142-c765-4bf2-bf2a-dbfa768da9b0"
+    }
+   ]
+  },
+  {
+   "id": "gs-2027-gdp-cut-recession-20pct-2026-12-15",
+   "date": "2026-12-15",
+   "bank": "Goldman Sachs",
+   "topic": "Fed & economy",
+   "headline": "20% recession risk: Goldman lifts its odds from 15% and cuts 2027 US growth to 2.0%",
+   "summary": "Goldman's economists lowered their 2027 US growth forecast to 2.0% from 2.3%, measured fourth quarter on fourth quarter, and now see a 20% chance of recession within 12 months. They estimate that tighter financial conditions will take about 0.5 percentage points off growth over the next few quarters, and expect one more quarter-point Fed hike in March rather than January.",
+   "why": "Slower growth would make it harder for companies to deliver the profit gains behind most 2027 index targets, although Goldman still regards recession odds as low. The March timing depends on the next two monthly inflation reports showing cooler prices.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/goldman-sachs-just-raised-its-recession-odds-warns-the-fed-could-push-the-economy-over-the-edge-130404633.html"
+    },
+    {
+     "name": "ROIC AI",
+     "url": "https://www.roic.ai/news/goldman-sachs-trims-2027-us-growth-forecast-on-ai-worries-tightening-financial-conditions-12-15-2026"
+    }
+   ]
+  },
+  {
+   "id": "bofa-fund-manager-survey-cash-3-5-2026-12-15",
+   "date": "2026-12-15",
+   "bank": "Bank of America",
+   "topic": "Flows & positioning",
+   "headline": "3.5% cash: BofA's December survey shows fund managers adding stocks despite AI worries",
+   "summary": "BofA's poll of 161 managers overseeing $464 billion, taken December 4–10, found cash down to 3.5% from 3.6% and a net 51% overweight equities, up from 41% in November. Some 59% expect a soft landing, while long-short funds' net equity exposure fell to its lowest since February 2009.",
+   "why": "BofA treats cash this low as a contrarian sell signal, because managers who are already invested have less money left to buy dips. The signal says little about timing, and the main risks managers named were an AI bubble (35%) and a credit event at a big AI spender (34%).",
+   "sources": [
+    {
+     "name": "Kitco (Reuters)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/bofa-fund-manager-survey-hedge-funds-have-capitulated-but-everyone-else-is-all-in/"
+    }
+   ]
+  },
+  {
+   "id": "hsbc-sp500-8500-2026-12-14",
+   "date": "2026-12-14",
+   "bank": "HSBC",
+   "topic": "Market outlook",
+   "headline": "8,500: HSBC sets its end-2027 S&P 500 target, about 20% above the December 11 close",
+   "summary": "HSBC's Nicole Inui expects S&P 500 earnings per share to grow 16% to $425 in 2027, slower than in 2026, with the target worth about 20 times those earnings versus roughly 16.6 times today. The target compares with an 8,301 average among 24 strategists polled by Bloomberg, and the December 11 close of 7,066.17.",
+   "why": "Much of the projected gain relies on investors paying a higher price for each dollar of profit, not only on profits growing. HSBC favours technology and industrials but sees a harder earnings backdrop for financials, and further Fed hikes or weak returns on AI spending could undercut the forecast.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/hsbc-sees-sp-500-reaching-8500-in-2027-93CH-5085196"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-drops-bold-p-500-174722631.html"
     }
    ]
   }
