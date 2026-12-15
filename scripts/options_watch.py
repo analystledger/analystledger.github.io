@@ -5,7 +5,7 @@ for the first expiry after the report (implied move = (call mid + put mid) / sha
 with the stock's average move on its last earnings reports (Finnhub earnings dates + Yahoo closes).
 Appends one pending item to data/posts_queue.json; the Saturday workflow publishes it.
 
-Usage: python scripts/options_watch.py [--dry-run]
+Usage: python scripts/options_watch.py [--dry-run] [--from YYYY-MM-DD]   (--from: test another week)
 """
 import json
 import os
@@ -75,8 +75,11 @@ def past_moves(t, key):
         {"from": frm, "to": (date.today() - timedelta(days=1)).isoformat(), "symbol": t, "token": key})
     try:
         rows = requests.get(url, timeout=20).json().get("earningsCalendar") or []
-    except (requests.RequestException, ValueError):
+    except (requests.RequestException, ValueError) as ex:
+        print(f"{t}: Finnhub history failed ({ex})")
         return None
+    if not rows:
+        print(f"{t}: Finnhub returned no past earnings dates")
     bars, _ = chart(t, "3y")
     days = [d for d, _ in bars]
     closes = dict(bars)
@@ -96,16 +99,24 @@ def past_moves(t, key):
 def main():
     today = date.today()
     mon, fri = next_week(today)
+    if "--from" in sys.argv:
+        mon = date.fromisoformat(sys.argv[sys.argv.index("--from") + 1])
+        fri = mon + timedelta(days=4)
     cal = load_json(os.path.join(DATA, "calendar.json"), {})
-    upcoming = [e for e in cal.get("earnings", []) if mon.isoformat() <= e["date"] <= fri.isoformat()]
-    if not upcoming:
-        sys.exit(f"No earnings for {mon}..{fri} in data/calendar.json")
-    q = quotes([e["ticker"] for e in upcoming])
+    upcoming = [e for e in cal.get("earnings", []) if max(mon, today).isoformat() <= e["date"] <= fri.isoformat()]
+    q = quotes([e["ticker"] for e in upcoming]) if upcoming else {}
     big = []
-    for e in upcoming:
-        qq = q.get(e["ticker"].replace(".", "-")) or {}
-        if (qq.get("marketCap") or 0) >= MIN_CAP and qq.get("quoteType") == "EQUITY":
-            big.append((qq["marketCap"], e, qq))
+    for cap_floor in (MIN_CAP, 5e9):                    # quiet weeks: allow mid-sized companies
+        big = []
+        for e in upcoming:
+            qq = q.get(e["ticker"].replace(".", "-")) or {}
+            if (qq.get("marketCap") or 0) >= cap_floor and qq.get("quoteType") == "EQUITY":
+                big.append((qq["marketCap"], e, qq))
+        if len(big) >= 3:
+            break
+    if len(big) < 3:
+        print(f"Only {len(big)} companies worth $5B+ report {mon}..{fri}; no options watch this week")
+        return
     big.sort(key=lambda x: -x[0])
     key = os.environ.get("FINNHUB_API_KEY", "")
     rows = []
@@ -128,7 +139,8 @@ def main():
         print(f"{t}: implied {im:.1%}, average {avg:.1%}" if avg else f"{t}: implied {im:.1%}, no history")
         time.sleep(0.5)
     if len(rows) < 3:
-        sys.exit(f"Only {len(rows)} names with usable option prices; no post this week")
+        print(f"Only {len(rows)} names with usable option prices; no options watch this week")
+        return
 
     # Lead with the widest premium to history (ratio), then the largest implied moves.
     with_hist = sorted([r for r in rows if r["avg"]], key=lambda r: -r["im"] / r["avg"])
