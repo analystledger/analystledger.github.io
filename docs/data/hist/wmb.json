@@ -1,7 +1,5 @@
-{"t":"WMB","src":"Yahoo Finance","updated":"2026-12-12",
+{"t":"WMB","src":"Yahoo Finance","updated":"2026-12-15",
 "p":[
-["2021-12-13", 26.24],
-["2021-12-14", 25.88],
 ["2021-12-15", 25.98],
 ["2021-12-16", 26.14],
 ["2021-12-17", 25.79],
@@ -1254,7 +1252,9 @@
 ["2026-12-08", 73.53],
 ["2026-12-09", 73.34],
 ["2026-12-10", 71.18],
-["2026-12-11", 68.64]],
+["2026-12-11", 68.64],
+["2026-12-14", 69.6],
+["2026-12-15", 68.97]],
 "a":[
 ["2026-10-22", "CIBC", "Outperformer", "Outperformer", "pt_change", 82.0, 85.0],
 ["2026-10-14", "Jefferies", "Buy", "Buy", "pt_change", 83.0, 85.0],
@@ -1419,6 +1419,5 @@
 ["2021-02-24", "TD Securities", "", "Buy", "pt_change", 25.0, 24.0],
 ["2021-01-20", "Mizuho", "Buy", "Buy", "pt_change", 26.0, 24.0],
 ["2021-01-14", "Raymond James", "", "Strong Buy", "pt_change", 25.0, 24.0],
-["2020-12-17", "Credit Suisse", "Neutral", "Outperform", "upgrade", null, null],
-["2020-12-11", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", null, null]],
+["2020-12-17", "Credit Suisse", "Neutral", "Outperform", "upgrade", null, null]],
 "r":[["2026-09", 5, 17, 2, 0, 0], ["2026-10", 6, 17, 2, 0, 0], ["2026-11", 6, 17, 2, 0, 0], ["2026-12", 6, 17, 2, 0, 0]]}

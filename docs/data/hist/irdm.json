@@ -1,7 +1,5 @@
-{"t":"IRDM","src":"Yahoo Finance","updated":"2026-12-12",
+{"t":"IRDM","src":"Yahoo Finance","updated":"2026-12-15",
 "p":[
-["2021-12-13", 40.53],
-["2021-12-14", 39.92],
 ["2021-12-15", 41.33],
 ["2021-12-16", 38.93],
 ["2021-12-17", 41.47],
@@ -1254,7 +1252,9 @@
 ["2026-12-08", 46.06],
 ["2026-12-09", 46.29],
 ["2026-12-10", 45.93],
-["2026-12-11", 45.68]],
+["2026-12-11", 45.68],
+["2026-12-14", 46.04],
+["2026-12-15", 46.59]],
 "a":[
 ["2026-06-30", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 54.0, 26.0],
 ["2026-06-03", "Oppenheimer", "Outperform", "Outperform", "pt_change", 60.0, 48.0],
@@ -1310,6 +1310,5 @@
 ["2021-03-03", "Raymond James", "Market Perform", "Outperform", "upgrade", 44.0, null],
 ["2021-02-12", "Barclays", "Overweight", "Underweight", "downgrade", 38.0, null],
 ["2021-02-08", "Raymond James", "Outperform", "Market Perform", "downgrade", null, null],
-["2021-01-20", "BWS Financial", "Buy", "Neutral", "downgrade", null, null],
-["2020-12-11", "Sidoti & Co.", "Buy", "Neutral", "downgrade", null, null]],
+["2021-01-20", "BWS Financial", "Buy", "Neutral", "downgrade", null, null]],
 "r":[["2026-10", 1, 1, 4, 0, 0], ["2026-11", 0, 1, 5, 0, 0], ["2026-12", 0, 1, 5, 0, 0]]}
