@@ -203,5 +203,20 @@
   "id": "1fe75c629531",
   "reason": "price target moved 36%",
   "queued": "2026-12-15"
+ },
+ {
+  "id": "e2eeb2f2b6b0",
+  "reason": "double upgrade/downgrade",
+  "queued": "2026-12-16"
+ },
+ {
+  "id": "66e0f86eec2c",
+  "reason": "downgrade on a major stock",
+  "queued": "2026-12-16"
+ },
+ {
+  "id": "22b179d884a9",
+  "reason": "price target moved 45%",
+  "queued": "2026-12-16"
  }
 ]
