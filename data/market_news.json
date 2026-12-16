@@ -1,5 +1,35 @@
 [
  {
+  "id": "semis-trump-xi-more-chip-exports-china-2026-12-16",
+  "date": "2026-12-16 04:07 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "China says Trump is open to selling it more chips; AMD gains about 5%, Micron 6%",
+  "summary": "China's Foreign Ministry said President Trump told Xi Jinping at a dinner in Miami on Tuesday night that the U.S. is willing to export more chips to China, and that both sides agreed to cooperate on semiconductors. Chip stocks rallied on Wednesday after a December slide, with Micron up more than 6%, AMD and Intel about 5%, Broadcom more than 4% and Nvidia more than 3%, according to Yahoo Finance; Investing.com separately linked Micron's gain to a memory supply deal with Apple.",
+  "why": "Affected group: chipmakers and memory makers (NVDA, AMD, AVGO, INTC, MU, SNDK), with chip-equipment suppliers (AMAT, LRCX, KLAC) and chip ETFs such as SMH and SOXX also exposed to China export policy. The account comes only from Beijing: it names no products or rule changes and the White House had not released its own version, so a U.S. statement and Commerce Secretary Lutnick's testimony on export controls on Thursday are the next tests.",
+  "tickers": [
+   "AMD",
+   "MU",
+   "NVDA",
+   "AVGO",
+   "INTC"
+  ],
+  "sources": [
+   {
+    "name": "Forbes",
+    "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+   },
+   {
+    "name": "Yahoo Finance (via AOL)",
+    "url": "https://www.aol.com/articles/semiconductor-stocks-rise-china-says-134537000.html"
+   },
+   {
+    "name": "Quartz",
+    "url": "https://qz.com/trump-xi-dinner-export-more-chips-china-121626"
+   }
+  ]
+ },
+ {
   "id": "jbl-q1-fy27-beat-raise-ai-27-6b-2026-12-16",
   "date": "2026-12-16 12:30 UTC",
   "impact": "high",
