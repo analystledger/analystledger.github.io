@@ -3604,5 +3604,113 @@
   "date": "2026-12-14",
   "checked": "2026-12-16",
   "source": "Yahoo/Stooq"
+ },
+ "ARCO": {
+  "price": 6.24,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "CDNA": {
+  "price": 87.45,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "CLH": {
+  "price": 283.41,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "DUK": {
+  "price": 123.92,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "GD": {
+  "price": 358.98,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "GLPI": {
+  "price": 37.27,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "HSY": {
+  "price": 167.28,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "INTC": {
+  "price": 53.65,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "MDLZ": {
+  "price": 62.59,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "NVTS": {
+  "price": 6.92,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "PK": {
+  "price": 15.73,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "RSG": {
+  "price": 241.58,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "SNDK": {
+  "price": 92.01,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "TEL": {
+  "price": 204.17,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "TT": {
+  "price": 389.86,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "UL": {
+  "price": 64.48,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "WERN": {
+  "price": 24.73,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
+ },
+ "WM": {
+  "price": 234.32,
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "source": "Yahoo/Stooq"
  }
 }
