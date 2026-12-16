@@ -39,6 +39,20 @@
   },
   {
    "date": "2026-12-22",
+   "ticker": "BHP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "DAVA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2026-12-22",
    "ticker": "KBH",
    "hour": "amc",
    "quarter": null,
@@ -837,6 +851,13 @@
   },
   {
    "date": "2027-02-02",
+   "ticker": "IP",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
    "ticker": "IT",
    "hour": "",
    "quarter": null,
@@ -1559,6 +1580,230 @@
   {
    "date": "2027-02-08",
    "ticker": "PNNT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "ACRE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "AEIS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "AIG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "ALAB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "ARMK",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "AXTA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "AZN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "DIOD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "ECL",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "EW",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "F",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "GILD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "GXO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "HOOD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "KO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "LEU",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "LYFT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "MAS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "MAT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "NET",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "PHG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "RACE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "RRR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "SPGI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "SPOT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "TIMB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "UPST",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "VSTS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "WMB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "Z",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "ZBH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "ZG",
    "hour": "",
    "quarter": null,
    "year": null
