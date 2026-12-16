@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-15",
- "earnings_updated": "2026-12-15",
+ "updated": "2026-12-16",
+ "earnings_updated": "2026-12-16",
  "earnings": [
-  {
-   "date": "2026-12-15",
-   "ticker": "BHP",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-15",
-   "ticker": "DAVA",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-15",
-   "ticker": "HEI",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-15",
-   "ticker": "NDSN",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-17",
    "ticker": "ACN",
