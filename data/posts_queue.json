@@ -1263,7 +1263,7 @@
  },
  {
   "id": "move-smh-up-2026-12-16",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector move",
   "title": "Chip stocks rise 5.5% today",
   "card_lines": [
@@ -1273,6 +1273,7 @@
   ],
   "short": "Sector move: Chip stocks ($SMH) +5.5% vs the previous close; $AMD +9.3%, $MU +7.9%, $TSM +5.0%. News and context: https://analystledger.com/news.html #semiconductors #stocks",
   "long": "Sector move: Chip stocks ($SMH) rose 5.5% against the previous close as of 22:23 UTC.\n\n• $AMD +9.3%\n• $MU +7.9%\n• $TSM +5.0%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
-  "source": "rules"
+  "source": "rules",
+  "posted_utc": "2026-12-16 22:33"
  }
 ]
