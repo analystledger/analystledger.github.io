@@ -1165,7 +1165,7 @@
  },
  {
   "id": "news-jbl-q1-fy27-beat-raise-ai-27-6b-2026-12-16",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Jabil lifts 2027 sales outlook to $50.4B",
   "card_lines": [
@@ -1174,11 +1174,12 @@
    "AI-related revenue seen at $27.6B, up 92%"
   ],
   "short": "Jabil raised its fiscal 2027 revenue outlook to $50.4B from $44.5B and sees AI-related sales up 92%. $JBL rose about 9% premarket. https://analystledger.com/news.html #earnings #AI",
-  "long": "Jabil's results offer a fresh reading on AI hardware demand after weeks of worry about how data centers will be financed.\n\n- Fiscal Q1 revenue rose 51% to $12.5 billion; core EPS was $4.96, versus consensus of about $3.95.\n- The fiscal 2027 outlook moved to $50.4 billion in revenue and $22.25 in core EPS, from $44.5 billion and $17.55.\n- AI-related revenue is now expected at about $27.6 billion; $JBL rose about 9% premarket Wednesday.\n\nSources: https://analystledger.com/news.html\n#earnings #AI"
+  "long": "Jabil's results offer a fresh reading on AI hardware demand after weeks of worry about how data centers will be financed.\n\n- Fiscal Q1 revenue rose 51% to $12.5 billion; core EPS was $4.96, versus consensus of about $3.95.\n- The fiscal 2027 outlook moved to $50.4 billion in revenue and $22.25 in core EPS, from $44.5 billion and $17.55.\n- AI-related revenue is now expected at about $27.6 billion; $JBL rose about 9% premarket Wednesday.\n\nSources: https://analystledger.com/news.html\n#earnings #AI",
+  "posted_utc": "2026-12-16 12:51"
  },
  {
   "id": "news-stm-aws-second-laser-deal-warrants-2026-12-16",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "STMicro lands second multibillion AWS deal",
   "card_lines": [
@@ -1187,11 +1188,12 @@
    "$STM up 7.6% premarket Wednesday"
   ],
   "short": "STMicro signed its second multibillion-dollar AWS deal this year, supplying lasers for AI data centers. AWS gets warrants on 13.6M shares. $STM rose 7.6% premarket. https://analystledger.com/news.html #AI #stocks",
-  "long": "Amazon's latest AI data center supply deal comes with an equity link, tying its laser purchases to a potential stake in STMicroelectronics.\n\n- ST will supply Amazon Web Services with indium phosphide lasers under a multiyear, multibillion-dollar agreement.\n- AWS receives warrants on up to 13.6 million shares, about 1.5% of ST's total, at an initial $40.80 each.\n- The warrants vest largely as AWS buys the lasers; $STM rose 7.6% premarket Wednesday.\n\nSources: https://analystledger.com/news.html\n#AI #stocks"
+  "long": "Amazon's latest AI data center supply deal comes with an equity link, tying its laser purchases to a potential stake in STMicroelectronics.\n\n- ST will supply Amazon Web Services with indium phosphide lasers under a multiyear, multibillion-dollar agreement.\n- AWS receives warrants on up to 13.6 million shares, about 1.5% of ST's total, at an initial $40.80 each.\n- The warrants vest largely as AWS buys the lasers; $STM rose 7.6% premarket Wednesday.\n\nSources: https://analystledger.com/news.html\n#AI #stocks",
+  "posted_utc": "2026-12-16 12:51"
  },
  {
   "id": "news-prax-relutrigine-fda-crl-embold-2026-12-15",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "FDA rejects Praxis epilepsy drug",
   "card_lines": [
@@ -1200,6 +1202,7 @@
    "$PRAX down about 17% premarket Wednesday"
   ],
   "short": "The FDA rejected Praxis' epilepsy drug relutrigine over trial design, not safety. A second study reads out in Q1 2027. $PRAX fell about 17% premarket. https://analystledger.com/news.html #FDA #biotech",
-  "long": "The FDA's objection to Praxis' epilepsy drug centers on how the trial was built, not on safety.\n\n- The agency said the EMBOLD study of relutrigine was not adequate and well controlled; Praxis disputes that.\n- The ongoing EMERALD trial, due to read out in Q1 2027, may support a resubmission.\n- An FDA decision on the company's essential tremor drug is due January 29, 2027; $PRAX fell about 17% premarket Wednesday.\n\nSources: https://analystledger.com/news.html\n#FDA #biotech"
+  "long": "The FDA's objection to Praxis' epilepsy drug centers on how the trial was built, not on safety.\n\n- The agency said the EMBOLD study of relutrigine was not adequate and well controlled; Praxis disputes that.\n- The ongoing EMERALD trial, due to read out in Q1 2027, may support a resubmission.\n- An FDA decision on the company's essential tremor drug is due January 29, 2027; $PRAX fell about 17% premarket Wednesday.\n\nSources: https://analystledger.com/news.html\n#FDA #biotech",
+  "posted_utc": "2026-12-16 12:51"
  }
 ]

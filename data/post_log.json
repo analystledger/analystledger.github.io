@@ -1013,5 +1013,23 @@
  "digest-2026-12-16-09": {
   "facebook": "ok",
   "instagram": "error: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our comm"
+ },
+ "news-jbl-q1-fy27-beat-raise-ai-27-6b-2026-12-16": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-stm-aws-second-laser-deal-warrants-2026-12-16": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-prax-relutrigine-fda-crl-embold-2026-12-15": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
