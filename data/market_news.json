@@ -1,5 +1,35 @@
 [
  {
+  "id": "oil-gulf-tanker-attacks-brent-rebound-2026-12-16",
+  "date": "2026-12-16 17:55 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Gulf tanker attacks and a surprise US crude draw lift Brent 3.7% from a four-month low",
+  "summary": "Drones hit two tankers loading fuel at Iraq's Basra port, security and port officials told Reuters, and Iran's Revolutionary Guards said four more tankers were ablaze in the Strait of Hormuz, a claim Reuters could not verify; US crude stocks also fell 2.1 million barrels last week, versus a forecast gain of 860,000. Brent rose 3.7% to $86.23 a barrel and WTI 3.1% to $78.46 by 12:55 p.m. ET Wednesday, a day after both hit four-month lows, and energy led S&P 500 sector gainers in late-morning trading, per Motley Fool.",
+  "why": "Affected group: oil producers (XOM, CVX, OXY, COP), energy and crude funds (XLE, USO) and tanker owners (FRO, DHT), with fuel users such as airlines exposed on the cost side. The key open question is whether the Hormuz reports are confirmed and Gulf loadings are disrupted, while weak demand and the IEA's projected 2027 surplus of 2.5 million barrels a day limit the gains.",
+  "tickers": [
+   "XOM",
+   "CVX",
+   "OXY",
+   "XLE",
+   "USO"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via The Korea Times (oil prices)",
+    "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks"
+   },
+   {
+    "name": "Reuters via The Korea Times (Hormuz)",
+    "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management"
+   },
+   {
+    "name": "Motley Fool (midday markets)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
+   }
+  ]
+ },
+ {
   "id": "semis-trump-xi-more-chip-exports-china-2026-12-16",
   "date": "2026-12-16 04:07 UTC",
   "impact": "high",
