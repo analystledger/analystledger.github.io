@@ -1,5 +1,154 @@
 [
  {
+  "id": "ai-four-states-sue-high-risk-models-2026-12-16",
+  "date": "2026-12-16 17:32 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Four states sue Alphabet, Meta and AI labs to halt high-risk model development",
+  "summary": "Attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued nine AI developers, including Google, Meta, OpenAI, Anthropic, SpaceX and Alibaba, in Rhode Island federal court and asked for a preliminary injunction halting advanced models until independent monitors approve them. The states seek no financial penalties but want at least 10% of computing power reserved for safety research; Anthropic said it supports strong government oversight but disputes the allegations.",
+  "why": "An injunction would bear on AI release schedules and, by extension, on demand for the chips and data centers that train those models. The court has not ruled on the request, and how broadly \"high-risk\" AI would be defined remains an open question.",
+  "tickers": [
+   "GOOGL",
+   "META",
+   "ANT",
+   "SPCX",
+   "BABA"
+  ],
+  "sources": [
+   {
+    "name": "AP via ABC News Australia",
+    "url": "https://abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
+   },
+   {
+    "name": "Source New Mexico",
+    "url": "https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/"
+   }
+  ]
+ },
+ {
+  "id": "rklb-iridium-fcc-approval-shares-slide-2026-12-16",
+  "date": "2026-12-16 14:30 UTC",
+  "impact": "high",
+  "category": "Mergers & acquisitions",
+  "headline": "Rocket Lab slides about 10% as $8 billion Iridium deal clears its last regulatory hurdle",
+  "summary": "Rocket Lab said the FCC approved its roughly $8 billion purchase of Iridium, completing all required regulatory approvals, with closing expected on or about December 17. Iridium holders receive $27 in cash plus Rocket Lab stock for each share, backed by a $3.6 billion 364-day bridge loan, and Rocket Lab was down 9.9% at 1:35 p.m. ET Wednesday, per Motley Fool.",
+  "why": "The deal would turn a launch and spacecraft maker into a satellite network operator, a shift relevant to other satellite-communications and direct-to-device companies. Open questions include how much new equity will be needed to refinance the bridge loan and when the delayed Neutron rocket will fly, with a first launch now expected in 2027.",
+  "tickers": [
+   "RKLB",
+   "IRDM"
+  ],
+  "sources": [
+   {
+    "name": "Rocket Lab press release",
+    "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications"
+   },
+   {
+    "name": "Motley Fool (share reaction)",
+    "url": "https://www.fool.com/investing/2026/12/16/why-rocketlab-stock-is-down-today/"
+   },
+   {
+    "name": "Motley Fool (deal terms)",
+    "url": "https://www.fool.com/investing/2026/12/16/investor-alert-rocket-lab-s-usd8-billion-acquisition-of-iridium-communications-just-received-fcc-approval/"
+   }
+  ]
+ },
+ {
+  "id": "nvda-new-york-ag-probe-board-megaspeed-2026-12-16",
+  "date": "2026-12-16 14:29 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "New York attorney general probes what Nvidia's board knew about CEO and Megaspeed",
+  "summary": "New York Attorney General Letitia James subpoenaed Nvidia in November over what its board and executives knew about CEO Jensen Huang's personal relationships and his dealings with Megaspeed, a customer US officials suspect of smuggling AI chips to China, a source told Reuters, matching an earlier Wall Street Journal report. Nvidia did not address the New York probe in its statement to Reuters but defended Huang's congressional testimony as accurate; James's office did not respond to a request for comment.",
+  "why": "It is the second publicly identified state inquiry after California's, adding to SEC, Justice and Commerce Department reviews that keep export compliance in focus across AI chip suppliers. The probe rests on unnamed sources and no wrongdoing has been established; a key question is whether regulators conclude investors should have been told more.",
+  "tickers": [
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-source-says-5090301"
+   },
+   {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/"
+   }
+  ]
+ },
+ {
+  "id": "macro-retail-sales-nov-flat-core-beats-2026-12-16",
+  "date": "2026-12-16 13:30 UTC",
+  "impact": "medium",
+  "category": "Macro & Fed",
+  "headline": "US retail sales stall in November, but core spending beats forecasts with a 0.7% gain",
+  "summary": "Headline retail sales were unchanged in November, matching forecasts, as a roughly 11% drop in gasoline prices cut service-station receipts; October was revised up to a 0.3% gain. Core sales, which exclude autos, gasoline, building materials and food services, rose 0.7% against a 0.4% forecast, though October's core gain was revised down to 0.4% from 0.6%.",
+  "why": "The core measure tracks the consumer-spending part of GDP most closely, so it informs the outlook for retailers and for a Fed that raised rates on December 9. The figures are not adjusted for inflation, and economists still expect spending growth to moderate in the fourth quarter.",
+  "tickers": [
+   "SPY",
+   "WMT",
+   "TGT",
+   "AMZN"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via KFGO",
+    "url": "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
+   },
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182"
+   }
+  ]
+ },
+ {
+  "id": "xene-azetukalner-depression-phase-3-win-2026-12-16",
+  "date": "2026-12-16 12:00 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Xenon gains about 24% as azetukalner clears Phase 3 depression trial",
+  "summary": "Xenon's once-daily azetukalner cut scores on a standard depression scale by 12.28 points at week six versus 8.33 for placebo, a 3.94-point gap that met the main goal of the 357-patient X-NOVA2 trial. Side effects led 19.8% of treated patients to stop, against 1.7% on placebo, and shares were up 23.8% at $52.41 just before noon ET Wednesday.",
+  "why": "The result extends a drug already under FDA review for focal seizures into psychiatry, a read-through for other depression-drug makers such as Axsome. The dropout rate is a key point to watch, and the path to a depression filing depends on an FDA meeting planned for the first quarter of 2027 and on further Phase 3 trials.",
+  "tickers": [
+   "XENE"
+  ],
+  "sources": [
+   {
+    "name": "Xenon press release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526498652/d155590dex991.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/healthcare/articles/xenon-pharmaceuticals-stocks-soar-23-190111399.html"
+   }
+  ]
+ },
+ {
+  "id": "orcl-13-3b-prepayment-refunds-chip-rule-2026-12-16",
+  "date": "2026-12-16 08:15 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Oracle to refund $13.3 billion in customer prepayments after US tightens AI chip rules",
+  "summary": "Oracle's quarterly filing shows $6.5 billion of current and $6.8 billion of longer-term customer prepayments to be refunded after steps it took in response to US rules published in November, a total above the $11.9 billion of net cloud prepayments it collected in the fiscal first half. The filing also discloses an undrawn supplier loan of up to $15.7 billion at a fixed 5.5%, with Semafor naming Nvidia as the lender, and shares were up 5.4% at $114.16 at 9:45 a.m. ET Wednesday.",
+  "why": "The disclosure puts a price on the new export curbs and informs other cloud operators with overseas AI data centers, as well as the debate over chip suppliers financing their customers. Oracle has not named the customers or confirmed the lender, and the cash impact of the refunds matters because free cash flow is already negative.",
+  "tickers": [
+   "ORCL",
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "Oracle 10-Q (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm"
+   },
+   {
+    "name": "Yahoo Finance (share reaction)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-climb-5-39-185201267.html"
+   },
+   {
+    "name": "24/7 Wall St. (lender report)",
+    "url": "https://247wallst.com/investing/2026/12/16/oracles-mystery-15-7-billion-lender-might-be-nvidia/"
+   }
+  ]
+ },
+ {
   "id": "oil-gulf-tanker-attacks-brent-rebound-2026-12-16",
   "date": "2026-12-16 17:55 UTC",
   "impact": "high",
