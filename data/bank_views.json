@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -713,6 +713,82 @@
     {
      "name": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-drops-bold-p-500-174722631.html"
+    }
+   ]
+  },
+  {
+   "id": "gs-final-fed-hike-january-2026-12-15",
+   "date": "2026-12-15",
+   "bank": "Goldman Sachs",
+   "topic": "Fed & economy",
+   "headline": "January, not March: Goldman pulls forward its call for the Fed's final rate hike",
+   "summary": "Goldman now expects the last hike of this cycle in January instead of March, after New York Fed President John Williams' remarks suggested less appetite for raising rates at every other meeting. Most other large banks still see hikes running through March and Morgan Stanley sees them lasting until April, while futures put the odds of a January move at 82%.",
+   "why": "An earlier end to rate hikes would remove one of the main pressures on share valuations sooner than many investors expect. The main uncertainty is inflation: Williams still calls it too high and does not see it back at 2% until around 2029, and Fed officials' own projections point to at least another half point of hikes in 2027.",
+   "sources": [
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892"
+    },
+    {
+     "name": "AOL (Reuters)",
+     "url": "https://www.aol.com/articles/goldman-sachs-shifts-fed-rate-044909000.html"
+    }
+   ]
+  },
+  {
+   "id": "db-positioning-sell-off-context-2026-12-15",
+   "date": "2026-12-15",
+   "bank": "Deutsche Bank",
+   "topic": "Flows & positioning",
+   "headline": "4th percentile: Deutsche Bank says active investors' stock exposure is back near its lows",
+   "summary": "Deutsche Bank's overall equity positioning gauge fell to 0.90 standard deviations below average by December 10 from 0.43 below a week earlier, with discretionary investors at the 4th percentile and rules-based funds at the 16th. Its recession monitor shows no warning signs, and it notes that most past sell-offs without a recession ended just short of a 20% fall, against a median 24% drop when a recession followed.",
+   "why": "When active investors already hold little, further falls usually need fresh bad news about the economy, which the bank says has yet to appear. The main uncertainty is rules-based selling, because trend signals still point to lower exposure and volatility-control funds cut automatically when daily swings grow.",
+   "sources": [
+    {
+     "name": "Tickmill",
+     "url": "https://www.tickmill.com/blog/institutional-insights-deutsche-bank-putting-the-sell-off-in-context"
+    },
+    {
+     "name": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/market-commentary/the-week-ahead-can-micron-oracle-ppi-and-triple-witching-unlock-seasonality"
+    }
+   ]
+  },
+  {
+   "id": "ms-stocks-price-7pct-eps-drop-2026-12-14",
+   "date": "2026-12-14",
+   "bank": "Morgan Stanley",
+   "topic": "Market outlook",
+   "headline": "7% earnings drop: Morgan Stanley's Wilson says that is what US stocks now price in for 2027",
+   "summary": "Mike Wilson says share prices imply 2027 earnings falling about 7%, while Morgan Stanley forecasts 14% growth, and the S&P 500 trades at about 17.4 times forward earnings. He treats the drop after the December Fed meeting as a retest of the November low, argues that the Fed's tough stance has peaked because two-year Treasury yields have fallen, and stays positive for the next three to six months.",
+   "why": "If earnings hold up as the bank expects, a lot of bad news is already in prices, which is the basis of its 8,700 target. The main uncertainty is the Fed: Morgan Stanley's own economists still expect three more hikes by April, and other banks such as JPMorgan forecast lower 2027 earnings.",
+   "sources": [
+    {
+     "name": "Unusual Whales",
+     "url": "https://unusualwhales.com/news/morgan-stanley-wilson-buy-the-dip-2027-earnings-2026-12-14"
+    },
+    {
+     "name": "Morgan Stanley",
+     "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market"
+    }
+   ]
+  },
+  {
+   "id": "gs-hedge-fund-leverage-one-year-low-2026-12-13",
+   "date": "2026-12-13",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "199.1%: Goldman says stock-picking hedge funds' gross leverage is at a one-year low",
+   "summary": "Goldman's prime brokerage data show US long/short funds cut gross leverage by 3.9 points to 199.1% and net leverage by 2.2 points to 47.5% in the week to December 10. Hedge fund clients are now about 11.2% underweight technology versus the MSCI World index, in the 3rd percentile of the past five years, after being overweight about six months ago.",
+   "why": "Low leverage means these funds have less left to sell and more room to buy if confidence returns, particularly in technology. The main uncertainty is timing, as light positioning can persist while the Fed is still raising rates, and the data cover only Goldman's own clients.",
+   "sources": [
+    {
+     "name": "Tickmill",
+     "url": "https://www.tickmill.com/blog/sp500-daily-action-areas-price-targets-141226"
+    },
+    {
+     "name": "HedgeCo.Net",
+     "url": "https://hedgeco.net/news/12/2026/hedge-funds-cut-gross-leverage-to-a-one-year-low-and-sell-tech-in-every-region-goldman-prime-data-shows.html"
     }
    ]
   }
