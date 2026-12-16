@@ -1235,7 +1235,7 @@
  },
  {
   "id": "news-orcl-13-3b-prepayment-refunds-chip-rule-2026-12-16",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Oracle to refund $13.3B after chip rules",
   "card_lines": [
@@ -1244,11 +1244,12 @@
    "Undrawn supplier loan: up to $15.7B at 5.5%"
   ],
   "short": "$ORCL will refund $13.3B in customer prepayments after new US AI chip rules, more than the $11.9B net it collected in the fiscal first half. https://analystledger.com/news.html #Oracle #AI",
-  "long": "Oracle's latest filing puts a price on Washington's tighter AI chip rules: $13.3 billion in customer prepayments to be returned.\n\n• $6.5 billion is classed as current and $6.8 billion as longer term, versus $11.9 billion of net cloud prepayments collected in the fiscal first half\n• A supplier loan of up to $15.7 billion at a fixed 5.5% was undrawn on November 30; Semafor reports the lender is $NVDA, which Oracle has not confirmed\n• $ORCL was up 5.4% at 9:45 a.m. ET Wednesday\n\nSources: https://analystledger.com/news.html\n\n#Oracle #AI #stocks"
+  "long": "Oracle's latest filing puts a price on Washington's tighter AI chip rules: $13.3 billion in customer prepayments to be returned.\n\n• $6.5 billion is classed as current and $6.8 billion as longer term, versus $11.9 billion of net cloud prepayments collected in the fiscal first half\n• A supplier loan of up to $15.7 billion at a fixed 5.5% was undrawn on November 30; Semafor reports the lender is $NVDA, which Oracle has not confirmed\n• $ORCL was up 5.4% at 9:45 a.m. ET Wednesday\n\nSources: https://analystledger.com/news.html\n\n#Oracle #AI #stocks",
+  "posted_utc": "2026-12-16 20:52"
  },
  {
   "id": "news-rklb-iridium-fcc-approval-shares-slide-2026-12-16",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Rocket Lab slides as Iridium deal clears",
   "card_lines": [
@@ -1257,6 +1258,7 @@
    "$3.6B bridge loan still to be refinanced"
   ],
   "short": "$RKLB was down 9.9% at 1:35 p.m. ET even as the FCC cleared its $8B purchase of $IRDM, the last regulatory approval needed. Closing is expected about Dec 17. https://analystledger.com/news.html #RocketLab #stocks",
-  "long": "Rocket Lab's last regulatory hurdle is gone, yet its shares fell as attention turned to how the $8 billion Iridium purchase will be paid for.\n\n• The FCC approved the deal, completing all required regulatory approvals; closing is expected on or about December 17\n• $IRDM holders receive $27 in cash plus $RKLB stock per share, with a $3.6 billion 364-day bridge loan to be refinanced through debt and equity\n• $RKLB was down 9.9% at 1:35 p.m. ET Wednesday\n\nSources: https://analystledger.com/news.html\n\n#RocketLab #space #stocks"
+  "long": "Rocket Lab's last regulatory hurdle is gone, yet its shares fell as attention turned to how the $8 billion Iridium purchase will be paid for.\n\n• The FCC approved the deal, completing all required regulatory approvals; closing is expected on or about December 17\n• $IRDM holders receive $27 in cash plus $RKLB stock per share, with a $3.6 billion 364-day bridge loan to be refinanced through debt and equity\n• $RKLB was down 9.9% at 1:35 p.m. ET Wednesday\n\nSources: https://analystledger.com/news.html\n\n#RocketLab #space #stocks",
+  "posted_utc": "2026-12-16 20:52"
  }
 ]

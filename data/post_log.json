@@ -1051,5 +1051,17 @@
  "digest-2026-12-16-20": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "news-orcl-13-3b-prepayment-refunds-chip-rule-2026-12-16": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-rklb-iridium-fcc-approval-shares-slide-2026-12-16": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
