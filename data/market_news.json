@@ -1,5 +1,147 @@
 [
  {
+  "id": "jbl-q1-fy27-beat-raise-ai-27-6b-2026-12-16",
+  "date": "2026-12-16 12:30 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Jabil lifts 2027 sales outlook to $50.4 billion as AI revenue heads for a 92% jump",
+  "summary": "Jabil's fiscal first-quarter revenue rose 51% to $12.5 billion and core EPS reached $4.96, ahead of consensus of about $11.0 billion and $3.95 and above the top of its own guidance. The contract manufacturer raised its fiscal 2027 outlook to $50.4 billion in revenue and $22.25 in core EPS, from $44.5 billion and $17.55 in September, and shares rose about 9% premarket.",
+  "why": "Jabil now expects about $27.6 billion of AI-related revenue this fiscal year, a fresh reading on hardware demand for peers such as Flex, Celestica and Sanmina after weeks of concern over AI funding. Open questions include how durable that demand is, and the second-quarter revenue guide of $11.5 billion to $12.5 billion tops out just under the quarter just reported.",
+  "tickers": [
+   "JBL"
+  ],
+  "sources": [
+   {
+    "name": "Jabil release (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-jabil-posts-first-quarter-results"
+   },
+   {
+    "name": "Benzinga (consensus)",
+    "url": "https://benzinga.com/news/26/12/64185240/jabil-lennar-on-deck-wednesday-as-ai-growth-housing-demand-face-test"
+   },
+   {
+    "name": "TECHi (share reaction)",
+    "url": "https://www.techi.com/jabil-first-quarter-results-raises-revenue-forecast-ai-revenue/"
+   }
+  ]
+ },
+ {
+  "id": "ag-endeavour-silver-2-6b-all-share-2026-12-16",
+  "date": "2026-12-16 11:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "First Majestic pays 32% premium for Endeavour Silver in $2.6 billion share deal",
+  "summary": "First Majestic Silver agreed to buy Endeavour Silver for 0.752 of its own shares per Endeavour share plus a nominal cash amount, implying $8.85 a share, or 32% above Tuesday's NYSE close, and equity value of about $2.6 billion. Endeavour holders would own about 31% of the combined miner, which forecasts output of about 37 million silver-equivalent ounces a year; Endeavour rose about 15% premarket while First Majestic fell about 10%.",
+  "why": "The tie-up adds to consolidation among silver producers and gives investors a fresh valuation marker for peers such as Pan American Silver, Hecla and Coeur Mining. Because the price is paid in stock, its value moves with First Majestic's shares, and the deal still needs votes at both companies plus court and regulatory approval before a planned second-quarter 2027 close.",
+  "tickers": [
+   "AG",
+   "EXK"
+  ],
+  "sources": [
+   {
+    "name": "First Majestic release (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422415/0/en/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer.html"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/first-majestic-acquire-endeavour-silver-122912979.html"
+   }
+  ]
+ },
+ {
+  "id": "stm-aws-second-laser-deal-warrants-2026-12-16",
+  "date": "2026-12-16 09:13 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "STMicro wins second multibillion-dollar AWS deal, granting warrants on 13.6 million shares",
+  "summary": "STMicroelectronics will supply Amazon Web Services with indium phosphide lasers for optical links inside AI data centers under a multiyear, multibillion-dollar agreement, its second with the cloud provider this year. AWS receives warrants on up to 13.6 million ST shares, about 1.5% of those outstanding, at an initial $40.80 each over seven years, vesting largely as it buys the lasers; ST's U.S. shares rose 7.6% premarket.",
+  "why": "The agreement points to continued hyperscaler spending on optical connections, a market that also matters to Lumentum and Coherent. ST did not disclose the contract's exact value, volumes or delivery schedule, and the warrants would dilute existing holders if exercised.",
+  "tickers": [
+   "STM",
+   "AMZN"
+  ],
+  "sources": [
+   {
+    "name": "MarketScreener (company announcement)",
+    "url": "https://www.marketscreener.com/news/stmicroelectronics-announces-multi-year-multi-billion-usd-commercial-engagement-with-amazon-web-serv-ce7850dfd18af523"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/"
+   }
+  ]
+ },
+ {
+  "id": "prax-relutrigine-fda-crl-embold-2026-12-15",
+  "date": "2026-12-15 23:00 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "FDA rejects Praxis epilepsy drug over trial design, sending shares down about 17%",
+  "summary": "The FDA declined to approve Praxis Precision Medicines' relutrigine for two rare, severe forms of epilepsy, saying the EMBOLD study was not adequate and well controlled, while raising no safety or manufacturing issues. Praxis disputes the finding and said the agency may accept its ongoing EMERALD trial, due to read out in the first quarter of 2027, as support for a resubmission; shares fell about 17% premarket Wednesday.",
+  "why": "The decision delays what would have been Praxis' first approved drug and is a reminder of regulatory risk for rare-disease drug developers. Attention turns to EMERALD and to the FDA's January 29, 2027 decision date for the company's essential tremor drug, ulixacaltamide.",
+  "tickers": [
+   "PRAX"
+  ],
+  "sources": [
+   {
+    "name": "Praxis release (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html"
+   },
+   {
+    "name": "Reuters via KELO",
+    "url": "https://kelo.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/"
+   }
+  ]
+ },
+ {
+  "id": "trmb-sells-transport-logistics-2-2b-buyback-2026-12-15",
+  "date": "2026-12-15 21:05 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Trimble sells transport and logistics arm for $2.2 billion, funding $1.7 billion buyback",
+  "summary": "Trimble will sell its transportation and logistics segment in two cash deals worth a combined $2.2 billion, or 15.8 times trailing EBITDA of $139 million, with Advent and Generation Investment Management taking most units and Welsh Carson buying the Maps business. The company expects about $2.1 billion after tax and authorized up to $1.7 billion in buybacks through 2028, replacing a $1 billion program; shares rose almost 2% after hours Tuesday.",
+  "why": "The exit narrows Trimble toward construction and geospatial technology, sharpening comparisons with software peers such as Autodesk, Bentley Systems and Procore. Both sales need regulatory clearance before a planned first-half 2027 close, and Trimble gives up a business with about $545 million in trailing revenue.",
+  "tickers": [
+   "TRMB"
+  ],
+  "sources": [
+   {
+    "name": "Trimble release (SEC 8-K exhibit)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trimble-strikes-2-2-billion-091216704.html"
+   },
+   {
+    "name": "TradingView (share reaction)",
+    "url": "https://www.tradingview.com/news/binance_news:987e089d1094b:0-aftermarket-moves-worthington-enterprises-jumps-more-than-12-after-earnings-trimble-rises-allstate-slides/"
+   }
+  ]
+ },
+ {
+  "id": "mo-imperial-brands-rejects-jt-bid-2026-12-15",
+  "date": "2026-12-15 17:57 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Imperial Brands rebuffs Altria and Japan Tobacco bid as December 24 deadline nears",
+  "summary": "Imperial Brands' board turned down a joint takeover offer from Altria and Japan Tobacco as too low, the Financial Times reported, after the pair had discussed valuing the UK group at up to 30% above its undisturbed share price. The suitors are said to be preparing a sweeter bid that would give Altria the European operations and Japan Tobacco the U.S. business; Altria shares fell about 2% in Tuesday afternoon trading.",
+  "why": "A deal would give Altria, whose sales are concentrated in the U.S., a large overseas tobacco business and reshape competition with Philip Morris International and British American Tobacco. UK takeover rules require a firm offer or a withdrawal by December 24, and the price, the financing and Imperial's willingness to engage remain unknown.",
+  "tickers": [
+   "MO"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via KELO",
+    "url": "https://kelo.com/2026/12/15/imperial-brands-rejects-takeover-bid-from-altria-and-japan-tobacco-ft-reports/"
+   },
+   {
+    "name": "Bloomberg Law",
+    "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft-1"
+   }
+  ]
+ },
+ {
   "id": "gm-anderson-president-reuss-vice-chair-2026-12-15",
   "date": "2026-12-15 13:37 UTC",
   "impact": "medium",
