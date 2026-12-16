@@ -1,6 +1,5 @@
-{"t":"AXTA","src":"Yahoo Finance","updated":"2026-12-15",
+{"t":"AXTA","src":"Yahoo Finance","updated":"2026-12-16",
 "p":[
-["2021-12-15", 32.23],
 ["2021-12-16", 32.51],
 ["2021-12-17", 31.68],
 ["2021-12-20", 30.52],
@@ -1253,8 +1252,7 @@
 ["2026-12-09", 39.01],
 ["2026-12-10", 37.08],
 ["2026-12-11", 38.05],
-["2026-12-14", 37.58],
-["2026-12-15", 37.41]],
+["2026-12-14", 37.58]],
 "a":[
 ["2026-11-02", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 35.0, 36.0],
 ["2026-10-30", "JP Morgan", "Neutral", "Neutral", "pt_change", 34.0, 33.0],
@@ -1398,6 +1396,5 @@
 ["2021-04-28", "Wells Fargo", "", "Equal-Weight", "pt_change", 36.0, 33.0],
 ["2021-04-26", "Susquehanna", "Neutral", "Positive", "upgrade", 41.0, null],
 ["2021-02-19", "Wells Fargo", "", "Equal-Weight", "pt_change", 33.0, 29.0],
-["2021-01-15", "KeyBanc", "Overweight", "Sector Weight", "downgrade", null, null],
-["2020-12-14", "Morgan Stanley", "", "Equal-Weight", "pt_change", 32.0, 27.0]],
+["2021-01-15", "KeyBanc", "Overweight", "Sector Weight", "downgrade", null, null]],
 "r":[["2026-09", 1, 6, 9, 0, 0], ["2026-10", 2, 6, 10, 0, 0], ["2026-11", 2, 7, 9, 0, 0], ["2026-12", 2, 8, 8, 0, 0]]}

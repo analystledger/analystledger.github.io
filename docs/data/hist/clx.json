@@ -1,6 +1,5 @@
-{"t":"CLX","src":"Yahoo Finance","updated":"2026-12-15",
+{"t":"CLX","src":"Yahoo Finance","updated":"2026-12-16",
 "p":[
-["2021-12-15", 176.13],
 ["2021-12-16", 178.17],
 ["2021-12-17", 174.16],
 ["2021-12-20", 176.6],
@@ -1253,8 +1252,7 @@
 ["2026-12-09", 114.94],
 ["2026-12-10", 112.37],
 ["2026-12-11", 113.39],
-["2026-12-14", 111.18],
-["2026-12-15", 111.4]],
+["2026-12-14", 111.18]],
 "a":[
 ["2026-11-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 94.0, 87.0],
 ["2026-11-03", "JP Morgan", "Underweight", "Underweight", "pt_change", 86.0, 83.0],
@@ -1488,6 +1486,5 @@
 ["2021-02-19", "Atlantic Equities", "Neutral", "Overweight", "upgrade", 233.0, null],
 ["2021-01-22", "B of A Securities", "", "Neutral", "pt_change", 235.0, 245.0],
 ["2021-01-20", "Bernstein", "", "Market Perform", "initiate", 206.0, null],
-["2021-01-14", "Morgan Stanley", "", "Underweight", "pt_change", 182.0, 190.0],
-["2020-12-14", "Citigroup", "Neutral", "Buy", "upgrade", 249.0, 238.0]],
+["2021-01-14", "Morgan Stanley", "", "Underweight", "pt_change", 182.0, 190.0]],
 "r":[["2026-09", 0, 1, 14, 2, 2], ["2026-10", 0, 1, 14, 2, 2], ["2026-11", 1, 0, 14, 1, 2], ["2026-12", 1, 1, 15, 0, 1]]}
