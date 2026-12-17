@@ -1364,7 +1364,7 @@
  },
  {
   "id": "news-mu-q1-fy27-record-68b-guide-36b-buyback-2026-12-17",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Micron beats and guides up; shares slip",
   "card_lines": [
@@ -1373,6 +1373,7 @@
    "Buyback +$36B; shares about -5% after hours"
   ],
   "short": "$MU revenue more than quadrupled to a record $63.61B and the Q2 guide of $68B tops estimates, yet shares fell about 5% after hours. https://analystledger.com/news.html #Micron #earnings",
-  "long": "Micron's results are one of the clearest readings on AI memory demand, and a record quarter was still met with a lower share price after hours.\n\n• Fiscal Q1 revenue: $63.61 billion vs. $62.16 billion expected, up from $13.64 billion a year earlier\n• Q2 revenue guide: $68 billion, plus or minus $1.5 billion, vs. an LSEG estimate of $67.64 billion\n• Buyback authorization raised by $36 billion; $MU fell about 5% in after-hours trading\n\nSources: https://analystledger.com/news.html\n\n#Micron #earnings #stocks #AnalystLedger"
+  "long": "Micron's results are one of the clearest readings on AI memory demand, and a record quarter was still met with a lower share price after hours.\n\n• Fiscal Q1 revenue: $63.61 billion vs. $62.16 billion expected, up from $13.64 billion a year earlier\n• Q2 revenue guide: $68 billion, plus or minus $1.5 billion, vs. an LSEG estimate of $67.64 billion\n• Buyback authorization raised by $36 billion; $MU fell about 5% in after-hours trading\n\nSources: https://analystledger.com/news.html\n\n#Micron #earnings #stocks #AnalystLedger",
+  "posted_utc": "2026-12-17 21:36"
  }
 ]
