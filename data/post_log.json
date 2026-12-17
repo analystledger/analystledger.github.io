@@ -1127,5 +1127,17 @@
  "digest-2026-12-17-17": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "move-xlk-up-2026-12-17": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "error: image not live yet: https://analystledger.com/social/move-xlk-up-2026-12-17.jpg"
+ },
+ "move-smh-up-2026-12-17": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "error: image not live yet: https://analystledger.com/social/move-smh-up-2026-12-17.jpg"
  }
 }
