@@ -1361,5 +1361,18 @@
   "long": "Sector move: Chip stocks ($SMH) rose 7.1% against the previous close as of 19:24 UTC.\n\n• $NVDA +11.6%\n• $AMD +10.0%\n• $AVGO +6.6%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
   "source": "rules",
   "posted_utc": "2026-12-17 19:45"
+ },
+ {
+  "id": "news-mu-q1-fy27-record-68b-guide-36b-buyback-2026-12-17",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Micron beats and guides up; shares slip",
+  "card_lines": [
+   "$MU Q1 revenue $63.61B vs $62.16B expected",
+   "Q2 revenue guide $68B vs $67.64B LSEG estimate",
+   "Buyback +$36B; shares about -5% after hours"
+  ],
+  "short": "$MU revenue more than quadrupled to a record $63.61B and the Q2 guide of $68B tops estimates, yet shares fell about 5% after hours. https://analystledger.com/news.html #Micron #earnings",
+  "long": "Micron's results are one of the clearest readings on AI memory demand, and a record quarter was still met with a lower share price after hours.\n\n• Fiscal Q1 revenue: $63.61 billion vs. $62.16 billion expected, up from $13.64 billion a year earlier\n• Q2 revenue guide: $68 billion, plus or minus $1.5 billion, vs. an LSEG estimate of $67.64 billion\n• Buyback authorization raised by $36 billion; $MU fell about 5% in after-hours trading\n\nSources: https://analystledger.com/news.html\n\n#Micron #earnings #stocks #AnalystLedger"
  }
 ]
