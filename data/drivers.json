@@ -7,11 +7,11 @@
  },
  "sector_move": {
   "tech": -13.2,
-  "comm": 0.2,
-  "disc": 3.8,
-  "fin": -3.1,
-  "health": 5.5,
-  "staples": 6.1,
+  "comm": 0.3,
+  "disc": 3.7,
+  "fin": -3.2,
+  "health": 5.3,
+  "staples": 6.0,
   "spy": -5.9
  },
  "fed": {
@@ -1323,10 +1323,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 278.17,
+   "price": 279.35,
    "asof": "2026-12-17",
-   "ma50": 298.77,
-   "diff": -6.9,
+   "ma50": 298.8,
+   "diff": -6.5,
    "spark": [
     354.97,
     351.16,
@@ -1390,7 +1390,7 @@
     266.59,
     262.57,
     266.0,
-    278.17
+    279.35
    ],
    "ma_spark": [
     345.53,
@@ -1455,7 +1455,7 @@
     303.53,
     301.85,
     300.22,
-    298.77
+    298.8
    ],
    "left": [
     {
@@ -1494,13 +1494,13 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Communication sector up 0.2% over about 3 months."
+     "text": "Communication sector up 0.3% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "GOOGL is 7% below its 50-day average ($298.77)."
+     "text": "GOOGL is 6% below its 50-day average ($298.80)."
     },
     {
      "name": "Market mood",
@@ -1731,7 +1731,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer discretionary sector up 3.8% over about 3 months."
+     "text": "Consumer discretionary sector up 3.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1989,7 +1989,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 5.5% over about 3 months."
+     "text": "Health care sector up 5.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2055,10 +2055,10 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 54.1,
+   "price": 54.03,
    "asof": "2026-12-17",
    "ma50": 60.81,
-   "diff": -11.0,
+   "diff": -11.1,
    "spark": [
     62.62,
     62.25,
@@ -2122,7 +2122,7 @@
     54.87,
     53.5,
     53.46,
-    54.1
+    54.03
    ],
    "ma_spark": [
     64.11,
@@ -2226,7 +2226,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 5.5% over about 3 months."
+     "text": "Health care sector up 5.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2463,7 +2463,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 5.5% over about 3 months."
+     "text": "Health care sector up 5.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2692,7 +2692,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "Financials sector down 3.1% over about 3 months."
+     "text": "Financials sector down 3.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2750,7 +2750,7 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 350.85,
+   "price": 350.86,
    "asof": "2026-12-17",
    "ma50": 364.56,
    "diff": -3.8,
@@ -2817,7 +2817,7 @@
     354.91,
     349.11,
     348.48,
-    350.85
+    350.86
    ],
    "ma_spark": [
     345.76,
@@ -2921,7 +2921,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "Financials sector down 3.1% over about 3 months."
+     "text": "Financials sector down 3.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3150,7 +3150,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 6.1% over about 3 months."
+     "text": "Consumer staples sector up 6.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3379,7 +3379,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 6.1% over about 3 months."
+     "text": "Consumer staples sector up 6.0% over about 3 months."
     },
     {
      "name": "Price trend",
