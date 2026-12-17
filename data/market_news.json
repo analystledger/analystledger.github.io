@@ -1,5 +1,35 @@
 [
  {
+  "id": "semis-lutnick-senate-hearing-nvidia-rally-2026-12-17",
+  "date": "2026-12-17 14:37 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Lutnick defends Nvidia's sales policy at Senate hearing; chip index up 5.6%, Nvidia 8.5%",
+  "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that Nvidia followed its no-sell policy toward Megaspeed, a Singapore cloud firm he said probably diverted billions of dollars of advanced chips to China, according to investingLive. The semiconductor index was up 5.6% and Nvidia 8.5% in a Reuters report at 10:41 a.m. ET, extending a rebound that began Wednesday; CoreWeave and Nebius rose about 10%, with Yahoo Finance tying those two to a Bloomberg report that Anthropic is seeking $17 billion to buy Nvidia chips.",
+  "why": "Affected group: chipmakers (NVDA, AMD, INTC, AVGO, MU), AI cloud providers (CRWV, NBIS) and chip ETFs such as SMH and SOXX. The key open question is whether the hearing leads to tighter licensing, as Nvidia executives are also due to be called and Treasury Secretary Bessent has capped China sales at the H200 for now; one economist told Reuters the rebound looks more technical than news-driven, and Micron reports after the close.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "INTC",
+   "CRWV",
+   "NBIS"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Kitco (markets)",
+    "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+   },
+   {
+    "name": "investingLive (testimony)",
+    "url": "https://investinglive.com/stocks/nvidia-shares-are-trading-sharply-higher-with-markets-reacting-positively-to-commerce-sec-lutnick-s-testimony/"
+   },
+   {
+    "name": "Yahoo Finance (AI cloud stocks)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-9-nebius-10-153541401.html"
+   }
+  ]
+ },
+ {
   "id": "mrna-mrk-intismeran-bladder-interim-2026-12-17",
   "date": "2026-12-17 11:45 UTC",
   "impact": "high",
