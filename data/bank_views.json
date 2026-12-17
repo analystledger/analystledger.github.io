@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -147,6 +147,63 @@
   }
  ],
  "notes": [
+  {
+   "id": "jpm-rebalancing-140bn-2026-12-17",
+   "date": "2026-12-17",
+   "bank": "JPMorgan",
+   "topic": "Flows & positioning",
+   "headline": "$140 billion: JPMorgan raises its estimate of year-end rebalancing from bonds into stocks",
+   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou estimate that quarterly rebalancing will bring about $140 billion of stock purchases, funded by bond sales, up from the $100 billion they projected a week earlier. The buyers they have in mind are US pension funds, balanced mutual funds, Norges Bank, Japan's GPIF pension fund and the Swiss National Bank, with most of the trades expected by the end of next week.",
+   "why": "These funds hold fairly fixed mixes of stocks and bonds, so a weak quarter for stocks pushes them to buy, which could support prices in thin holiday trading. It is a model estimate of a one-off, worldwide flow, and it does not settle the worries about AI spending and Fed hikes that have weighed on stocks this month.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (Bloomberg)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-strategists-see-140-billion-093251198.html"
+    },
+    {
+     "name": "Baystreet",
+     "url": "https://baystreet.ca/stockstowatch/24629/JPMorgan-Forecasts-140-Billion-Of-Stock-Buying-Into-Years-End"
+    }
+   ]
+  },
+  {
+   "id": "gs-earnings-8pct-gdp-fed-put-2026-12-16",
+   "date": "2026-12-16",
+   "bank": "Goldman Sachs",
+   "topic": "Earnings",
+   "headline": "8% of GDP: Goldman warns the AI boom may be flattering record S&P 500 profits",
+   "summary": "Goldman strategists Kamakshya Trivedi and Dominic Wilson note that S&P 500 earnings are running at about 8% of US GDP, above both their early-2020s and pre-2008 peaks. They doubt the Fed will step in to support markets until inflation falls decisively, probably not before spring 2027, and say the roughly one-point tightening in financial conditions since September does not yet look excessive from the Fed's side.",
+   "why": "If profits themselves are stretched, stocks can be more expensive than price-to-earnings ratios suggest, and a slowdown in AI spending would hit both earnings and valuations. The main uncertainty is how fast that spending cools: Goldman's equity team still keeps its 8,700 target for end-2027, nearly 25% above the December 14 close.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/17/goldman-sachs-growing-pains-pain-growing-ai-earnings-bubble-fed/"
+    },
+    {
+     "name": "ROIC AI",
+     "url": "https://www.roic.ai/news/goldman-sachs-flags-ai-spending-rates-and-oil-as-top-market-risks-12-17-2026"
+    }
+   ]
+  },
+  {
+   "id": "bofa-clients-sell-9-6bn-2026-12-16",
+   "date": "2026-12-16",
+   "bank": "Bank of America",
+   "topic": "Flows & positioning",
+   "headline": "$9.6 billion: BofA clients make their biggest weekly sale of US stocks since October",
+   "summary": "BofA's Jill Carey Hall reports that clients sold a net $9.6 billion of US stocks last week as the S&P 500 fell 3.2%, with $9.1 billion of that in single stocks and $0.5 billion in ETFs. Retail clients sold for a ninth week in a row, institutions turned sellers for the first time in six weeks, and technology had the largest outflows among the eight of 11 sectors that were sold.",
+   "why": "The data suggest individual investors are not stepping in on this decline the way they usually do, which removes one source of support for prices. December selling is often tax-related and January has brought net retail buying in five of the past six years, so the uncertainty is whether the streak ends once the year turns.",
+   "sources": [
+    {
+     "name": "Longbridge (citing Reuters)",
+     "url": "https://longbridge.com/en/news/308973493"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/237e1c4e-0b36-4d1c-a24e-ad759fff4508"
+    }
+   ]
+  },
   {
    "id": "barclays-no-santa-rally-defence-2026-12-11",
    "date": "2026-12-11",
