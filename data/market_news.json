@@ -1,5 +1,146 @@
 [
  {
+  "id": "mrna-mrk-intismeran-bladder-interim-2026-12-17",
+  "date": "2026-12-17 11:45 UTC",
+  "impact": "high",
+  "category": "Products & contracts",
+  "headline": "Moderna gains about 30% as Merck-partnered cancer vaccine clears early bladder test",
+  "summary": "Moderna and Merck said their personalized mRNA vaccine intismeran plus Keytruda met a preset disease-free survival threshold at an interim look in a 210-patient Phase 2 trial in high-risk bladder cancer, enough to support expanding the program. They released no figures and the look involved no formal statistical test; Moderna was up about 30% and Merck 5.3% in premarket trading around 7:30 a.m. ET.",
+  "why": "The result is an early sign that the vaccine approach may extend beyond melanoma to a tumor type with fewer mutations, a question central to the wider mRNA oncology field. The size of the benefit is undisclosed, and disease-free survival will be formally tested only at a final analysis for which the companies have given no date.",
+  "tickers": [
+   "MRNA",
+   "MRK"
+  ],
+  "sources": [
+   {
+    "name": "Merck and Moderna press release (Business Wire)",
+    "url": "https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/"
+   }
+  ]
+ },
+ {
+  "id": "acn-q1-fy27-beat-q2-guide-below-fx-2026-12-17",
+  "date": "2026-12-17 11:38 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Accenture beats on consulting demand, but currency drag pulls Q2 guide below Street",
+  "summary": "Accenture's fiscal first-quarter revenue rose 4% to $19.44 billion against a $19.33 billion consensus, EPS of $4.06 topped the $3.94 expected, and bookings grew 2% to $21.45 billion. It guided second-quarter revenue to $17.85 billion-$18.50 billion versus the $18.66 billion analysts expected and trimmed full-year EPS to $14.11-$14.53 from $14.39-$14.81, both reflecting currency; shares rose more than 7% premarket after falling over 17% this year.",
+  "why": "Consulting revenue of $9.82 billion, up 5% and ahead of estimates, offers a read on corporate technology budgets for peers such as IBM, Cognizant and EPAM. Full-year local-currency growth guidance stayed at 3%-6%, so the open question is whether bookings growth of 4% in local currency can support an acceleration.",
+  "tickers": [
+   "ACN"
+  ],
+  "sources": [
+   {
+    "name": "Accenture 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+   },
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/accenture-beats-quarterly-revenue-estimates-on-consulting-demand-5092275"
+   }
+  ]
+ },
+ {
+  "id": "kmx-q3-fy27-beat-used-units-14pct-2026-12-17",
+  "date": "2026-12-17 10:50 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "CarMax profit tops forecasts by a wide margin as used-car unit sales climb 14.4%",
+  "summary": "CarMax earned an adjusted $0.76 a share in its fiscal third quarter, up from $0.52 a year earlier and well above the $0.42 consensus, as revenue rose 15.3% to $6.68 billion and comparable-store used units grew 13.5%. The volume came with thinner margins, with retail gross profit per used unit down $74 to $2,161 and auto-finance income down 17.7% to $143.8 million; shares rose about 6% after the report.",
+  "why": "The figures show used-car demand holding up despite high interest rates, a read-through for Carvana, AutoNation and auto lenders. The key uncertainty is whether unit growth can keep outrunning lower per-vehicle profit and weaker finance income.",
+  "tickers": [
+   "KMX"
+  ],
+  "sources": [
+   {
+    "name": "CarMax press release (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-17-carmax-reports-third-quarter-fiscal-2027-results"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/earnings/carmax-stock-surges-6-on-strong-q3-earnings-beat-93CH-5092087"
+   }
+  ]
+ },
+ {
+  "id": "mo-imperial-rejects-third-bid-38-pounds-2026-12-17",
+  "date": "2026-12-17 08:35 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Imperial Brands rejects sweetened $36.7 billion bid from Altria and Japan Tobacco",
+  "summary": "Imperial Brands turned down a third cash proposal of £38 a share, worth about £28.8 billion ($36.7 billion) and a 25.4% premium to its November 25 close, saying it significantly undervalues the group. The bidders had earlier offered £36.40 and £37.40; Imperial's board said it remains open to further proposals, and its shares were up 0.4% from Wednesday's £36.02 close in early London trading.",
+  "why": "Under the plan Japan Tobacco would take Imperial's US business and Altria the rest, giving Altria a large international footprint and reshaping competition with Philip Morris and British American Tobacco. The pair must make a firm offer or walk away by December 24, and it is unclear whether they will go higher after stressing discipline on value.",
+  "tickers": [
+   "MO"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via WHBL",
+    "url": "https://whbl.com/2026/12/17/imperial-brands-rejects-36-74-billion-takeover-bid-from-altria-japan-tobacco/"
+   },
+   {
+    "name": "Reuters via Global Banking & Finance",
+    "url": "https://www.globalbankingandfinance.com/imperial-brands-rejects-latest-37-billion-takeover-bid-20261217/"
+   },
+   {
+    "name": "Reuters via WHTC",
+    "url": "https://whtc.com/2026/12/16/altria-japan-tobacco-raise-imperial-bid-to-36-4-billion-after-two-rejections/"
+   }
+  ]
+ },
+ {
+  "id": "len-q4-fy26-miss-margin-guide-11pct-2026-12-16",
+  "date": "2026-12-16 21:30 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Lennar earns barely half of forecasts and guides home margins down to about 11%",
+  "summary": "Lennar's adjusted fourth-quarter EPS of $0.79 fell from $2.03 a year earlier and missed the $1.43 consensus, as revenue dropped to $7.6 billion from $9.4 billion, new orders fell 20% and home-sale gross margin shrank to 12.2% from 17.0%. The builder expects a first-quarter margin near 11% and about 70,000 deliveries in fiscal 2027, down from 77,670; shares fell about 8% after hours.",
+  "why": "The report adds to evidence from Toll Brothers and RH that higher mortgage rates are weighing on housing, with read-through for D.R. Horton, PulteGroup and building suppliers. GAAP EPS was only $0.06 after $163 million of inventory impairments, and further write-downs are a risk if pricing keeps weakening.",
+  "tickers": [
+   "LEN"
+  ],
+  "sources": [
+   {
+    "name": "Lennar 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-sinks-8-steep-q4-222216130.html"
+   }
+  ]
+ },
+ {
+  "id": "noc-sentinel-cost-185b-five-year-delay-2026-12-16",
+  "date": "2026-12-16 20:24 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Northrop slips as Sentinel missile cost more than doubles to as much as $185 billion",
+  "summary": "The US Air Force cleared Northrop Grumman's restructured Sentinel nuclear missile program to re-enter development with a cost range of $155 billion to $185 billion in 2020 dollars, up from $140.9 billion in 2024 and $77.7 billion in 2020. Initial capability is now expected in the early to mid-2030s, roughly five years late, and Northrop shares fell as much as 4.2% on Wednesday.",
+  "why": "The decision keeps one of the Pentagon's largest programs alive, but construction work will be opened to competition while Northrop retains silo and command-center design. Uncertainty centers on launch-facility costs, the largest risk cited, and on a first pad launch targeted for summer 2027.",
+  "tickers": [
+   "NOC"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via WKZO",
+    "url": "https://wkzo.com/2026/12/16/us-air-force-puts-sentinel-nuclear-missile-cost-at-up-to-185-billion/"
+   },
+   {
+    "name": "Air & Space Forces Magazine",
+    "url": "https://www.airandspaceforces.com/sentinel-icbm-cost-up-air-force-program-restructure/"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-falls-185b-sentinel-210655516.html"
+   }
+  ]
+ },
+ {
   "id": "ai-four-states-sue-high-risk-models-2026-12-16",
   "date": "2026-12-16 17:32 UTC",
   "impact": "medium",
