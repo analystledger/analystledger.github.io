@@ -1331,5 +1331,33 @@
   "short": "Sector alert: Lutnick defends Nvidia's sales policy at a Senate hearing on China chips. $NVDA +8.5%, $CRWV and $NBIS about +10% this morning. https://analystledger.com/news.html #semiconductors #stocks",
   "long": "Sector alert for semiconductor and AI cloud stocks.\n\nCommerce Secretary Lutnick told senators Nvidia followed its no-sell policy toward Megaspeed, a firm suspected of diverting chips to China.\n\n• Chip index +5.6%, $NVDA +8.5% in morning trading (Reuters)\n• $CRWV and $NBIS up about 10%, also helped by a report that Anthropic seeks $17 billion for Nvidia chips\n• Affected group: chipmakers, AI cloud providers and ETFs such as $SMH\n\nNot known: whether tighter export licensing follows. The rebound began before the hearing, and one economist calls it largely technical.\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger",
   "posted_utc": "2026-12-17 16:12"
+ },
+ {
+  "id": "move-xlk-up-2026-12-17",
+  "status": "pending",
+  "kicker": "Sector move",
+  "title": "Technology stocks rise 5.1% today",
+  "card_lines": [
+   "$XLK +5.1% vs the previous close",
+   "$NVDA +11.6%",
+   "$AVGO +6.6%"
+  ],
+  "short": "Sector move: Technology stocks ($XLK) +5.1% vs the previous close; $NVDA +11.6%, $AVGO +6.6%, $MSFT +4.2%. News and context: https://analystledger.com/news.html #tech #stocks",
+  "long": "Sector move: Technology stocks ($XLK) rose 5.1% against the previous close as of 19:24 UTC.\n\n• $NVDA +11.6%\n• $AVGO +6.6%\n• $MSFT +4.2%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#tech #stocks",
+  "source": "rules"
+ },
+ {
+  "id": "move-smh-up-2026-12-17",
+  "status": "pending",
+  "kicker": "Sector move",
+  "title": "Chip stocks rise 7.1% today",
+  "card_lines": [
+   "$SMH +7.1% vs the previous close",
+   "$NVDA +11.6%",
+   "$AMD +10.0%"
+  ],
+  "short": "Sector move: Chip stocks ($SMH) +7.1% vs the previous close; $NVDA +11.6%, $AMD +10.0%, $AVGO +6.6%. News and context: https://analystledger.com/news.html #semiconductors #stocks",
+  "long": "Sector move: Chip stocks ($SMH) rose 7.1% against the previous close as of 19:24 UTC.\n\n• $NVDA +11.6%\n• $AMD +10.0%\n• $AVGO +6.6%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
+  "source": "rules"
  }
 ]
