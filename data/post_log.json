@@ -1097,5 +1097,23 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "ok"
+ },
+ "news-mrna-mrk-intismeran-bladder-interim-2026-12-17": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "tiktok": "ok"
+ },
+ "news-acn-q1-fy27-beat-q2-guide-below-fx-2026-12-17": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-len-q4-fy26-miss-margin-guide-11pct-2026-12-16": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
