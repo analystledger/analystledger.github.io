@@ -108,6 +108,13 @@
    "year": null
   },
   {
+   "date": "2027-01-14",
+   "ticker": "WFC",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2027-01-15",
    "ticker": "BAC",
    "hour": "bmo",
@@ -125,6 +132,20 @@
    "date": "2027-01-15",
    "ticker": "MTB",
    "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-15",
+   "ticker": "PNC",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-15",
+   "ticker": "USB",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -941,6 +962,13 @@
    "year": null
   },
   {
+   "date": "2027-02-02",
+   "ticker": "TDG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2027-02-03",
    "ticker": "ABBV",
    "hour": "",
@@ -1341,6 +1369,13 @@
   },
   {
    "date": "2027-02-04",
+   "ticker": "HAE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
    "ticker": "HON",
    "hour": "",
    "quarter": null,
@@ -1419,6 +1454,20 @@
   {
    "date": "2027-02-04",
    "ticker": "MSTR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "NDAQ",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "PECO",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1733,6 +1782,13 @@
   },
   {
    "date": "2027-02-09",
+   "ticker": "HOG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
    "ticker": "HOOD",
    "hour": "",
    "quarter": null,
@@ -1845,6 +1901,13 @@
   },
   {
    "date": "2027-02-09",
+   "ticker": "WPC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
    "ticker": "Z",
    "hour": "",
    "quarter": null,
@@ -1916,6 +1979,13 @@
   {
    "date": "2027-02-10",
    "ticker": "EQIX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-10",
+   "ticker": "FSLY",
    "hour": "",
    "quarter": null,
    "year": null
