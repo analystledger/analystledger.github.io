@@ -1,6 +1,5 @@
-{"t":"UNFI","src":"Yahoo Finance","updated":"2026-12-16",
+{"t":"UNFI","src":"Yahoo Finance","updated":"2026-12-17",
 "p":[
-["2021-12-16", 48.92],
 ["2021-12-17", 49.01],
 ["2021-12-20", 48.39],
 ["2021-12-21", 48.21],
@@ -1252,7 +1251,9 @@
 ["2026-12-09", 55.6],
 ["2026-12-10", 56.28],
 ["2026-12-11", 55.13],
-["2026-12-14", 55.09]],
+["2026-12-14", 55.09],
+["2026-12-15", 54.1],
+["2026-12-16", 55.08]],
 "a":[
 ["2026-09-11", "Deutsche Bank", "Hold", "Hold", "pt_change", 53.0, 46.0],
 ["2026-09-10", "Roth Capital", "Neutral", "Neutral", "reiterate", 45.0, 43.0],
@@ -1333,6 +1334,5 @@
 ["2021-06-11", "Northcoast Research", "Neutral", "Buy", "upgrade", 42.0, null],
 ["2021-02-19", "Seaport Global", "", "Neutral", "initiate", null, null],
 ["2021-01-27", "Wells Fargo", "Equal-Weight", "Underweight", "downgrade", 17.0, null],
-["2021-01-07", "Barclays", "Equal-Weight", "Underweight", "downgrade", 17.0, null],
-["2020-12-15", "Wolfe Research", "", "Outperform", "initiate", 19.0, null]],
+["2021-01-07", "Barclays", "Equal-Weight", "Underweight", "downgrade", 17.0, null]],
 "r":[["2026-09", 0, 3, 7, 0, 0], ["2026-10", 0, 3, 7, 0, 0], ["2026-11", 0, 4, 6, 0, 1], ["2026-12", 0, 4, 5, 0, 1]]}

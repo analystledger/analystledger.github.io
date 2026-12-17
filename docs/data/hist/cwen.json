@@ -1,6 +1,5 @@
-{"t":"CWEN","src":"Yahoo Finance","updated":"2026-12-16",
+{"t":"CWEN","src":"Yahoo Finance","updated":"2026-12-17",
 "p":[
-["2021-12-16", 35.46],
 ["2021-12-17", 35.19],
 ["2021-12-20", 34.15],
 ["2021-12-21", 35.26],
@@ -1252,7 +1251,9 @@
 ["2026-12-09", 32.32],
 ["2026-12-10", 31.17],
 ["2026-12-11", 30.79],
-["2026-12-14", 31.55]],
+["2026-12-14", 31.55],
+["2026-12-15", 31.48],
+["2026-12-16", 31.67]],
 "a":[
 ["2026-10-21", "UBS", "Buy", "Buy", "pt_change", 38.0, 45.0],
 ["2026-10-21", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 52.0, 58.0],
@@ -1312,6 +1313,5 @@
 ["2021-03-30", "Seaport Global", "Neutral", "Buy", "upgrade", 31.0, null],
 ["2021-03-25", "Wolfe Research", "Peer Perform", "Outperform", "upgrade", 33.0, null],
 ["2021-03-10", "Morgan Stanley", "", "Equal-Weight", "pt_change", 30.0, 35.0],
-["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 35.0, 27.0],
-["2020-12-15", "Seaport Global", "Buy", "Neutral", "downgrade", null, null]],
+["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 35.0, 27.0]],
 "r":[["2026-09", 3, 9, 1, 0, 0], ["2026-10", 3, 10, 1, 0, 0], ["2026-11", 3, 10, 1, 0, 0], ["2026-12", 3, 10, 1, 0, 0]]}

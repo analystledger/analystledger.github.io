@@ -1,6 +1,5 @@
-{"t":"OXY","src":"Yahoo Finance","updated":"2026-12-16",
+{"t":"OXY","src":"Yahoo Finance","updated":"2026-12-17",
 "p":[
-["2021-12-16", 28.38],
 ["2021-12-17", 28.04],
 ["2021-12-20", 26.98],
 ["2021-12-21", 28.6],
@@ -1252,7 +1251,9 @@
 ["2026-12-09", 54.4],
 ["2026-12-10", 52.58],
 ["2026-12-11", 50.11],
-["2026-12-14", 49.13]],
+["2026-12-14", 49.13],
+["2026-12-15", 47.85],
+["2026-12-16", 48.34]],
 "a":[
 ["2026-11-11", "Wells Fargo", "Overweight", "Overweight", "pt_change", 76.0, 82.0],
 ["2026-10-27", "Goldman Sachs", "Buy", "Buy", "pt_change", 76.0, 69.0],
@@ -1532,6 +1533,5 @@
 ["2021-03-11", "Wolfe Research", "Underperform", "Peer Perform", "upgrade", 30.0, 16.0],
 ["2021-03-11", "Wolfe Research", "Peer Perform", "Outperform", "upgrade", 30.0, 16.0],
 ["2021-01-19", "Piper Sandler", "Neutral", "Neutral", "pt_change", 21.0, 12.0],
-["2021-01-12", "Mizuho", "Neutral", "Buy", "upgrade", 26.0, null],
-["2020-12-15", "Wells Fargo", "Underweight", "Equal-Weight", "upgrade", 20.0, null]],
+["2021-01-12", "Mizuho", "Neutral", "Buy", "upgrade", 26.0, null]],
 "r":[["2026-09", 2, 8, 16, 0, 0], ["2026-10", 2, 10, 16, 0, 0], ["2026-11", 3, 9, 16, 0, 0], ["2026-12", 3, 9, 17, 0, 0]]}

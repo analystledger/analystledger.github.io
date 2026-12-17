@@ -1,6 +1,5 @@
-{"t":"HXL","src":"Yahoo Finance","updated":"2026-12-16",
+{"t":"HXL","src":"Yahoo Finance","updated":"2026-12-17",
 "p":[
-["2021-12-16", 47.83],
 ["2021-12-17", 48.48],
 ["2021-12-20", 47.97],
 ["2021-12-21", 50.75],
@@ -1252,7 +1251,9 @@
 ["2026-12-09", 78.81],
 ["2026-12-10", 75.13],
 ["2026-12-11", 75.98],
-["2026-12-14", 77.45]],
+["2026-12-14", 77.45],
+["2026-12-15", 77.73],
+["2026-12-16", 77.07]],
 "a":[
 ["2026-10-23", "UBS", "Buy", "Buy", "pt_change", 117.0, 123.0],
 ["2026-10-23", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 92.0, 97.0],
@@ -1402,6 +1403,5 @@
 ["2021-04-14", "Credit Suisse", "", "Underperform", "pt_change", 44.0, 40.0],
 ["2021-03-26", "Goldman Sachs", "Neutral", "Sell", "downgrade", 43.0, null],
 ["2021-03-16", "Barclays", "Underweight", "Equal-Weight", "upgrade", 64.0, 57.0],
-["2021-01-21", "Credit Suisse", "Neutral", "Underperform", "downgrade", 40.0, 34.0],
-["2020-12-15", "Keybanc", "Overweight", "Sector Weight", "downgrade", null, null]],
+["2021-01-21", "Credit Suisse", "Neutral", "Underperform", "downgrade", 40.0, 34.0]],
 "r":[["2026-09", 1, 4, 12, 0, 0], ["2026-10", 2, 5, 10, 0, 0], ["2026-11", 2, 5, 11, 0, 0], ["2026-12", 2, 5, 11, 0, 0]]}
