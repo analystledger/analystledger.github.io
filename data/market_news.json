@@ -1,5 +1,141 @@
 [
  {
+  "id": "nke-q2-fy27-miss-china-down-29pct-2026-12-17",
+  "date": "2026-12-17 21:15 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Nike sales fall 11% as Greater China drops 29%, leaving results just short of forecasts",
+  "summary": "Nike's fiscal second-quarter revenue fell 11% to $11.02 billion and diluted earnings dropped to $0.37 a share from $0.53, narrowly missing LSEG estimates of $11.10 billion and $0.38, as Greater China sales slid 29% and Converse 27%. Gross margin edged up 20 basis points to 40.8% on lower tariffs and product costs, and the company reaffirmed its full-year outlook for a high-single-digit revenue decline and adjusted EPS of $1.15 to $1.35; shares slipped 2.6% in early after-hours trading.",
+  "why": "The report informs the read on global athletic demand and discounting for peers such as Lululemon, Deckers and On, as well as retailers that depend on Nike product. The open question is how long China and the sportswear lines will weigh on the turnaround, after CEO Elliott Hill cautioned that progress will take time to show in overall results.",
+  "tickers": [
+   "NKE"
+  ],
+  "sources": [
+   {
+    "name": "Nike Q2 FY27 release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
+   },
+   {
+    "name": "MLQ (LSEG estimates, shares)",
+    "url": "https://mlq.ai/news/nike-sales-fall-11-to-11-billion-as-greater-china-revenue-drops-29/"
+   }
+  ]
+ },
+ {
+  "id": "mu-q1-fy27-record-68b-guide-36b-buyback-2026-12-17",
+  "date": "2026-12-17 21:01 UTC",
+  "impact": "high",
+  "category": "Earnings",
+  "headline": "Micron guides to $68 billion and adds $36 billion buyback, yet shares slip after hours",
+  "summary": "Micron's fiscal first-quarter revenue more than quadrupled to a record $63.61 billion from $13.64 billion a year earlier, beating the $62.16 billion consensus and its own $61.5 billion guidance midpoint, while adjusted EPS of $39.93 topped the $38.44 expected. It forecast second-quarter revenue of $68 billion, plus or minus $1.5 billion, against an LSEG estimate of $67.64 billion, with gross margin holding near 87%, and raised its buyback authorization by $36 billion; shares fell about 5% in after-hours trading following a rally into the report.",
+  "why": "Micron is a key gauge of AI memory demand, so the figures inform the read on storage and memory peers such as Sandisk and on data-center spending more broadly, with its two data-center units together bringing in $41.8 billion. The main uncertainty is how long margins can hold at this level, as gross margin was flat on the prior quarter and the revenue forecast sits only slightly above expectations.",
+  "tickers": [
+   "MU"
+  ],
+  "sources": [
+   {
+    "name": "Micron release (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+   },
+   {
+    "name": "Investing.com (consensus, shares)",
+    "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
+   },
+   {
+    "name": "PiQ Markets (LSEG estimate)",
+    "url": "https://piqmarkets.com/story/micron-forecasts-second-quarter-revenue-of-68b-above-lseg-estimate"
+   }
+  ]
+ },
+ {
+  "id": "schw-thinkorswim-desktop-outage-day-two-2026-12-17",
+  "date": "2026-12-17 19:01 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Schwab keeps thinkorswim desktop offline for a second day after suspicious activity",
+  "summary": "Charles Schwab kept the desktop version of its thinkorswim trading platform offline for a second straight day after routine security monitoring flagged activity it said needed further review, a day before an options expiry that a Citadel Securities strategist puts at about $7.7 trillion. Schwab said client assets are safe and accounts unaffected, that web and mobile trading remained available, and that desktop access could start returning in stages as early as Thursday.",
+  "why": "The outage follows recent security incidents at Principal Financial, Allstate and MetLife, keeping cyber resilience in focus for brokers and insurers. Schwab has not said whether the cause was a cyberattack, how many of its 40.5 million brokerage accounts were affected, or when full service will resume.",
+  "tickers": [
+   "SCHW"
+  ],
+  "sources": [
+   {
+    "name": "InvestmentNews",
+    "url": "https://www.investmentnews.com/fintech/schwab-thinkorswim-outage-tied-to-security-review-stretches-into-day-2/269548"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/schwab-traders-scramble-as-thinkorswim-outage-stretches-into-a-second-day-5093067"
+   }
+  ]
+ },
+ {
+  "id": "wolf-mu-600m-deal-marcy-packaging-site-2026-12-17",
+  "date": "2026-12-17 14:05 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Wolfspeed gains about 35% as Micron commits $600 million and plans a $25 billion site",
+  "summary": "Micron agreed to a $600 million package with Wolfspeed: a $200 million equity investment at a 20% premium to the 15-day average price, $275 million in prepaid rent at its Mohawk Valley plant and $125 million in prepaid engineering fees. Wolfspeed plans to use the money and existing cash to redeem about $723.7 million of 2030 notes around December 21, cutting annual interest by $100 million, while Micron will build a $25 billion high-bandwidth memory packaging site on the leased land; Wolfspeed shares rose about 35% on Thursday.",
+  "why": "The deal eases the debt load of a silicon carbide maker and would give Micron its first US advanced packaging site for the memory used alongside AI chips. The payoff is distant, with a pilot line due by 2028 and production in 2031, and Micron can end either sublease on 60 days' notice.",
+  "tickers": [
+   "WOLF",
+   "MU"
+  ],
+  "sources": [
+   {
+    "name": "Wolfspeed 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000895419/000119312526500457/d77365d8k.htm"
+   },
+   {
+    "name": "Micron release (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/technology/articles/micron-invest-25-billion-marcy-142000465.html"
+   },
+   {
+    "name": "Yahoo Finance (shares)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-soars-36-600-million-173810483.html"
+   }
+  ]
+ },
+ {
+  "id": "macro-jobless-claims-181k-import-prices-cyberattacks-2026-12-17",
+  "date": "2026-12-17 13:30 UTC",
+  "impact": "medium",
+  "category": "Macro & Fed",
+  "headline": "Jobless claims return to 1969 low, but state cyberattacks cloud the reading",
+  "summary": "Initial jobless claims fell 14,000 to 181,000 in the week to December 12, matching the lowest level since 1969 and well under the 195,000 economists polled by Reuters expected, though at least 17 states were hit by cyberattacks that may have held down filings. Import prices rose 0.8% in November against a forecast 0.4% decline, taking the annual increase to 9.7%, while single-family housing starts fell 6.5% to the lowest since May 2020; Treasury yields rose.",
+  "why": "Low layoffs and rising import costs bear on a Federal Reserve that has just lifted its benchmark rate to 4.00%–4.25% and projects at least another half point of increases in 2027, with homebuilders and other rate-sensitive groups most exposed. Citigroup expects claims to rebound as affected state systems come back online, so the underlying trend is unclear, particularly after payrolls shrank by 6,000 in November.",
+  "tickers": [],
+  "sources": [
+   {
+    "name": "Reuters via AOL",
+    "url": "https://www.aol.com/articles/us-weekly-jobless-claims-back-170443000.html"
+   }
+  ]
+ },
+ {
+  "id": "ctas-q2-fy27-beat-raise-unifirst-fight-2026-12-17",
+  "date": "2026-12-17 13:30 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Cintas beats and lifts full-year outlook while defending its blocked UniFirst deal",
+  "summary": "Cintas reported fiscal second-quarter revenue up 9.5% to $3.07 billion and adjusted EPS of $1.41, ahead of estimates of $3.03 billion and $1.36. The uniform supplier raised its fiscal 2027 revenue forecast to $12.24–$12.30 billion from $12.15–$12.27 billion and adjusted EPS to $5.55–$5.61 from $5.45–$5.54; shares slipped about 1% in premarket trading.",
+  "why": "Cintas serves businesses across many industries, so its growth offers a read on US employers and on service peers such as Aramark and Vestis. The main uncertainty is the UniFirst takeover: Cintas says it strongly disagrees with regulators' efforts to stop the deal, and its adjusted guidance leaves out the related transaction costs.",
+  "tickers": [
+   "CTAS",
+   "UNF"
+  ],
+  "sources": [
+   {
+    "name": "Cintas release (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-corporation-announces-fiscal-2027-133000394.html"
+   },
+   {
+    "name": "Yahoo Finance (estimates, shares)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-beats-q2-estimates-raises-141443342.html"
+   }
+  ]
+ },
+ {
   "id": "semis-lutnick-senate-hearing-nvidia-rally-2026-12-17",
   "date": "2026-12-17 14:37 UTC",
   "impact": "high",
