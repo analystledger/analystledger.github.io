@@ -1091,5 +1091,11 @@
  "digest-2026-12-17-01": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "alert-51b7e7063438": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
