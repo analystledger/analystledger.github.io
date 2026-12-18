@@ -3614,6 +3614,11 @@
    "de": "Keine US-Quartalsdaten für diese Aktie. Ausländische Unternehmen wie TSMC oder STMicroelectronics berichten in einem anderen Format, daher kann der Rechner für sie noch nicht laufen.",
    "sq": "Nuk ka të dhëna tremujore nga SHBA për këtë aksion. Kompanitë e huaja si TSMC ose STMicroelectronics raportojnë në një format tjetër, ndaj ky llogaritës nuk funksionon ende për to.",
    "sr": "Nema američkih kvartalnih podataka za ovu akciju. Strane kompanije kao što su TSMC ili STMicroelectronics izveštavaju u drugom formatu, pa kalkulator za njih još ne radi."
+  },
+  "For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.": {
+   "de": "Bei Banken und Versicherern funktionieren operativer Cashflow und Verschuldungsquoten anders (Einlagen und Rückstellungen laufen darüber), daher beurteilen Sie sie vor allem nach Umsatz, EPS und Marge.",
+   "sq": "Për bankat dhe siguruesit, rrjedha operative e parasë dhe raportet e borxhit funksionojnë ndryshe (depozitat dhe rezervat kalojnë përmes tyre), ndaj gjykojini kryesisht sipas të ardhurave, EPS dhe marzhit.",
+   "sr": "Kod banaka i osiguravača operativni novčani tok i racio duga funkcionišu drugačije (kroz njih prolaze depoziti i rezerve), pa ih procenjujte uglavnom po prihodu, EPS i marži."
   }
  },
  "js": {
