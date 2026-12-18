@@ -1711,7 +1711,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "High",
-     "text": "3 positive and 0 negative of 4 AMZN stories in the last 45 days."
+     "text": "3 positive and 0 negative of 5 AMZN stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1750,6 +1750,13 @@
    "pos": 9,
    "next_earnings": "2027-02-04",
    "news": [
+    {
+     "date": "2026-12-17",
+     "cat": "Regulation & legal",
+     "headline": "New York City Council votes 41-8 to curb Amazon's control of its delivery contractors",
+     "tone": 0,
+     "id": "amzn-nyc-delivery-protection-act-passes-2026-12-17"
+    },
     {
      "date": "2026-12-16",
      "cat": "Macro & Fed",
@@ -1969,7 +1976,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "Medium",
-     "text": "1 positive and 0 negative of 1 LLY stories in the last 45 days."
+     "text": "2 positive and 0 negative of 2 LLY stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -2008,6 +2015,13 @@
    "pos": 9,
    "next_earnings": "2027-02-03",
    "news": [
+    {
+     "date": "2026-12-17",
+     "cat": "Regulation & legal",
+     "headline": "Novo wins FDA nod for obesity shot Glemway, pricing it $150 a month below Zepbound",
+     "tone": 1,
+     "id": "nvo-glemway-cagrisema-fda-approval-2026-12-17"
+    },
     {
      "date": "2026-12-07",
      "cat": "Other",
