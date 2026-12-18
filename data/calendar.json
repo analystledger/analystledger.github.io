@@ -116,6 +116,13 @@
   },
   {
    "date": "2027-01-15",
+   "ticker": "STT",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-15",
    "ticker": "USB",
    "hour": "bmo",
    "quarter": null,
@@ -201,6 +208,13 @@
   {
    "date": "2027-01-21",
    "ticker": "GS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-21",
+   "ticker": "MS",
    "hour": "",
    "quarter": null,
    "year": null
@@ -355,6 +369,13 @@
   {
    "date": "2027-01-26",
    "ticker": "PCAR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "PPG",
    "hour": "",
    "quarter": null,
    "year": null
@@ -592,6 +613,13 @@
   },
   {
    "date": "2027-01-28",
+   "ticker": "ALK",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-28",
    "ticker": "CSX",
    "hour": "",
    "quarter": null,
@@ -809,6 +837,13 @@
   },
   {
    "date": "2027-02-02",
+   "ticker": "AME",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
    "ticker": "AMGN",
    "hour": "",
    "quarter": null,
@@ -915,6 +950,13 @@
   {
    "date": "2027-02-02",
    "ticker": "PFE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
+   "ticker": "PJT",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1236,6 +1278,13 @@
   },
   {
    "date": "2027-02-04",
+   "ticker": "BYD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
    "ticker": "CARR",
    "hour": "",
    "quarter": null,
@@ -1272,6 +1321,13 @@
   {
    "date": "2027-02-04",
    "ticker": "CNO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "CNX",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1754,6 +1810,13 @@
   },
   {
    "date": "2027-02-09",
+   "ticker": "HAS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
    "ticker": "HOG",
    "hour": "",
    "quarter": null,
@@ -1936,6 +1999,13 @@
   },
   {
    "date": "2027-02-10",
+   "ticker": "CRK",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-10",
    "ticker": "CSCO",
    "hour": "",
    "quarter": null,
@@ -2021,6 +2091,13 @@
   {
    "date": "2027-02-10",
    "ticker": "SN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-10",
+   "ticker": "TTE",
    "hour": "",
    "quarter": null,
    "year": null
