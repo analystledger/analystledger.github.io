@@ -1392,7 +1392,7 @@
  },
  {
   "id": "news-macro-sp500-broad-rally-micron-slides-2026-12-18",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "S&P 500 rally broadens as Micron slides",
   "card_lines": [
@@ -1401,11 +1401,12 @@
    "$MU -6.3%, $NKE -5.3% after their results"
   ],
   "short": "More than 440 S&P 500 stocks rose Friday in what Bloomberg called 2026's broadest rally. The index was up 1.34% in afternoon trading while $MU fell 6.3%. https://analystledger.com/news.html #stocks #SP500",
-  "long": "A rally led by chipmakers for two days widened to the rest of the market on Friday, even as Micron traded lower after its earnings report.\n\n• S&P 500: up 1.34% to 7,292.94 in afternoon trading, with the Nasdaq up 1.55%\n• Breadth: more than 440 index members were higher around 1 p.m. ET\n• Laggards: $MU fell 6.3% and $NKE 5.3% after their results; the chip index slipped 0.2%\n\nSources: https://analystledger.com/news.html\n\n#stocks #SP500 #Micron #AnalystLedger"
+  "long": "A rally led by chipmakers for two days widened to the rest of the market on Friday, even as Micron traded lower after its earnings report.\n\n• S&P 500: up 1.34% to 7,292.94 in afternoon trading, with the Nasdaq up 1.55%\n• Breadth: more than 440 index members were higher around 1 p.m. ET\n• Laggards: $MU fell 6.3% and $NKE 5.3% after their results; the chip index slipped 0.2%\n\nSources: https://analystledger.com/news.html\n\n#stocks #SP500 #Micron #AnalystLedger",
+  "posted_utc": "2026-12-18 20:52"
  },
  {
   "id": "news-panw-ftnt-cybersecurity-rally-record-high-2026-12-18",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Palo Alto hits record in cyber stock rally",
   "card_lines": [
@@ -1414,6 +1415,7 @@
    "Wells Fargo raised targets on several cyber names"
   ],
   "short": "$PANW touched a record $500.47 on Friday as cybersecurity stocks rallied; $CRWD and $ZS were up 6.6% and $FTNT 6.4% by 12:40 p.m. ET. https://analystledger.com/news.html #cybersecurity #stocks",
-  "long": "Cybersecurity shares climbed on Friday as investors moved money out of memory chipmakers and a string of breaches at US government portals kept security in focus.\n\n• $PANW touched a record $500.47, above its December 7 peak of $481.24\n• $CRWD and $ZS were each up 6.6% and $FTNT 6.4% by 12:40 p.m. ET\n• Wells Fargo raised targets on several cyber names in its 2027 software outlook\n\nSources: https://analystledger.com/news.html\n\n#cybersecurity #stocks #AnalystLedger"
+  "long": "Cybersecurity shares climbed on Friday as investors moved money out of memory chipmakers and a string of breaches at US government portals kept security in focus.\n\n• $PANW touched a record $500.47, above its December 7 peak of $481.24\n• $CRWD and $ZS were each up 6.6% and $FTNT 6.4% by 12:40 p.m. ET\n• Wells Fargo raised targets on several cyber names in its 2027 software outlook\n\nSources: https://analystledger.com/news.html\n\n#cybersecurity #stocks #AnalystLedger",
+  "posted_utc": "2026-12-18 20:52"
  }
 ]
