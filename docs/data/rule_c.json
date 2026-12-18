@@ -1,0 +1,239 @@
+{
+ "updated": "2026-12-18",
+ "top_firms": [
+  "Northland",
+  "CICC",
+  "China Renaissance",
+  "MKM Partners",
+  "Benchmark",
+  "Rosenblatt",
+  "New Street Research",
+  "Melius Research",
+  "Craig-Hallum",
+  "Atlantic Equities"
+ ],
+ "stocks": {
+  "INTC": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +20.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": false,
+    "sells": [
+     "Atlantic Equities Underweight",
+     "Rosenblatt Sell"
+    ],
+    "downgrades": [],
+    "top_firm_buys": 4
+   },
+   "pass": false,
+   "note": ""
+  },
+  "NBIS": {
+   "growth": null,
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 3
+   },
+   "pass": true,
+   "note": "no growth data, judged on analysts only"
+  },
+  "COHR": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +49.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 4
+   },
+   "pass": true,
+   "note": ""
+  },
+  "NVDA": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +103.2% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 5
+   },
+   "pass": true,
+   "note": ""
+  },
+  "STM": {
+   "growth": null,
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "pass": true,
+   "note": "no growth data, judged on analysts only"
+  },
+  "LLY": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +38.6% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "JPM": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +8.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "pass": true,
+   "note": ""
+  },
+  "AMZN": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +12.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 5
+   },
+   "pass": true,
+   "note": ""
+  },
+  "BMY": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +6.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "GILD": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +6.8% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "RTX": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +11.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "PG": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +4.0% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "KO": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +7.4% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "CB": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +0.3% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  "QQQ": {
+   "pass": true,
+   "note": "index fund, exempt"
+  },
+  "TSM": {
+   "growth": null,
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": "no growth data, judged on analysts only"
+  },
+  "MRK": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +4.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "pass": true,
+   "note": ""
+  }
+ }
+}

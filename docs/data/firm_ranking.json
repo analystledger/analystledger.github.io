@@ -1,0 +1,706 @@
+{
+ "updated": "2026-12-18",
+ "min_calls": 10,
+ "firms": [
+  {
+   "firm": "Northland",
+   "scored": 65,
+   "avg_ret": 12.0,
+   "hit": 52,
+   "score": 9.18
+  },
+  {
+   "firm": "CICC",
+   "scored": 27,
+   "avg_ret": 15.2,
+   "hit": 67,
+   "score": 8.73
+  },
+  {
+   "firm": "China Renaissance",
+   "scored": 20,
+   "avg_ret": 17.1,
+   "hit": 55,
+   "score": 8.53
+  },
+  {
+   "firm": "MKM Partners",
+   "scored": 27,
+   "avg_ret": 11.4,
+   "hit": 52,
+   "score": 6.53
+  },
+  {
+   "firm": "Benchmark",
+   "scored": 223,
+   "avg_ret": 6.5,
+   "hit": 48,
+   "score": 5.99
+  },
+  {
+   "firm": "Rosenblatt",
+   "scored": 134,
+   "avg_ret": 5.9,
+   "hit": 49,
+   "score": 5.17
+  },
+  {
+   "firm": "New Street Research",
+   "scored": 19,
+   "avg_ret": 10.2,
+   "hit": 53,
+   "score": 4.97
+  },
+  {
+   "firm": "Melius Research",
+   "scored": 35,
+   "avg_ret": 7.6,
+   "hit": 57,
+   "score": 4.81
+  },
+  {
+   "firm": "Craig-Hallum",
+   "scored": 72,
+   "avg_ret": 6.0,
+   "hit": 49,
+   "score": 4.7
+  },
+  {
+   "firm": "Atlantic Equities",
+   "scored": 36,
+   "avg_ret": 6.5,
+   "hit": 64,
+   "score": 4.19
+  },
+  {
+   "firm": "Edward Jones",
+   "scored": 11,
+   "avg_ret": 11.5,
+   "hit": 64,
+   "score": 4.08
+  },
+  {
+   "firm": "Roth Capital",
+   "scored": 74,
+   "avg_ret": 5.0,
+   "hit": 47,
+   "score": 3.95
+  },
+  {
+   "firm": "Alembic Global",
+   "scored": 11,
+   "avg_ret": 10.5,
+   "hit": 64,
+   "score": 3.73
+  },
+  {
+   "firm": "SVB Leerink",
+   "scored": 42,
+   "avg_ret": 5.2,
+   "hit": 55,
+   "score": 3.5
+  },
+  {
+   "firm": "Compass Point",
+   "scored": 43,
+   "avg_ret": 4.6,
+   "hit": 44,
+   "score": 3.13
+  },
+  {
+   "firm": "Tudor Pickering",
+   "scored": 10,
+   "avg_ret": 7.9,
+   "hit": 60,
+   "score": 2.64
+  },
+  {
+   "firm": "Ladenburg Thalmann",
+   "scored": 24,
+   "avg_ret": 4.2,
+   "hit": 46,
+   "score": 2.31
+  },
+  {
+   "firm": "Wolfe Research",
+   "scored": 328,
+   "avg_ret": 2.1,
+   "hit": 48,
+   "score": 2.0
+  },
+  {
+   "firm": "William Blair",
+   "scored": 102,
+   "avg_ret": 2.3,
+   "hit": 47,
+   "score": 1.96
+  },
+  {
+   "firm": "MoffettNathanson",
+   "scored": 25,
+   "avg_ret": 3.4,
+   "hit": 44,
+   "score": 1.91
+  },
+  {
+   "firm": "Redburn Partners",
+   "scored": 32,
+   "avg_ret": 2.9,
+   "hit": 53,
+   "score": 1.78
+  },
+  {
+   "firm": "Zelman & Assoc",
+   "scored": 10,
+   "avg_ret": 5.2,
+   "hit": 50,
+   "score": 1.72
+  },
+  {
+   "firm": "Wedbush",
+   "scored": 258,
+   "avg_ret": 1.8,
+   "hit": 45,
+   "score": 1.66
+  },
+  {
+   "firm": "Vertical Research",
+   "scored": 26,
+   "avg_ret": 2.6,
+   "hit": 54,
+   "score": 1.49
+  },
+  {
+   "firm": "Daiwa Capital",
+   "scored": 43,
+   "avg_ret": 1.8,
+   "hit": 42,
+   "score": 1.26
+  },
+  {
+   "firm": "Credit Suisse",
+   "scored": 314,
+   "avg_ret": 1.2,
+   "hit": 49,
+   "score": 1.15
+  },
+  {
+   "firm": "Scotiabank",
+   "scored": 188,
+   "avg_ret": 1.0,
+   "hit": 47,
+   "score": 0.93
+  },
+  {
+   "firm": "DA Davidson",
+   "scored": 213,
+   "avg_ret": 0.9,
+   "hit": 46,
+   "score": 0.87
+  },
+  {
+   "firm": "WestPark Capital",
+   "scored": 12,
+   "avg_ret": 2.3,
+   "hit": 42,
+   "score": 0.86
+  },
+  {
+   "firm": "Chardan Capital",
+   "scored": 22,
+   "avg_ret": 1.3,
+   "hit": 45,
+   "score": 0.7
+  },
+  {
+   "firm": "Exane BNP Paribas",
+   "scored": 86,
+   "avg_ret": 0.9,
+   "hit": 47,
+   "score": 0.7
+  },
+  {
+   "firm": "Rothschild & Co",
+   "scored": 29,
+   "avg_ret": 1.1,
+   "hit": 55,
+   "score": 0.63
+  },
+  {
+   "firm": "Barrington Research",
+   "scored": 12,
+   "avg_ret": 1.4,
+   "hit": 50,
+   "score": 0.52
+  },
+  {
+   "firm": "Citizens",
+   "scored": 225,
+   "avg_ret": 0.5,
+   "hit": 43,
+   "score": 0.43
+  },
+  {
+   "firm": "Northcoast Research",
+   "scored": 25,
+   "avg_ret": 0.4,
+   "hit": 56,
+   "score": 0.25
+  },
+  {
+   "firm": "Erste Group",
+   "scored": 13,
+   "avg_ret": 0.5,
+   "hit": 46,
+   "score": 0.21
+  },
+  {
+   "firm": "Raymond James",
+   "scored": 546,
+   "avg_ret": -0.2,
+   "hit": 44,
+   "score": -0.17
+  },
+  {
+   "firm": "CLSA",
+   "scored": 20,
+   "avg_ret": -0.4,
+   "hit": 45,
+   "score": -0.19
+  },
+  {
+   "firm": "B. Riley Securities",
+   "scored": 122,
+   "avg_ret": -0.8,
+   "hit": 37,
+   "score": -0.71
+  },
+  {
+   "firm": "Redburn Atlantic",
+   "scored": 41,
+   "avg_ret": -1.2,
+   "hit": 41,
+   "score": -0.77
+  },
+  {
+   "firm": "OTR Global",
+   "scored": 17,
+   "avg_ret": -1.7,
+   "hit": 29,
+   "score": -0.77
+  },
+  {
+   "firm": "UBS",
+   "scored": 845,
+   "avg_ret": -1.1,
+   "hit": 45,
+   "score": -1.06
+  },
+  {
+   "firm": "Barclays",
+   "scored": 1020,
+   "avg_ret": -1.2,
+   "hit": 44,
+   "score": -1.16
+  },
+  {
+   "firm": "BNP Paribas",
+   "scored": 52,
+   "avg_ret": -1.6,
+   "hit": 42,
+   "score": -1.18
+  },
+  {
+   "firm": "Cantor Fitzgerald",
+   "scored": 226,
+   "avg_ret": -1.3,
+   "hit": 44,
+   "score": -1.23
+  },
+  {
+   "firm": "Pivotal Research",
+   "scored": 16,
+   "avg_ret": -2.8,
+   "hit": 44,
+   "score": -1.23
+  },
+  {
+   "firm": "Deutsche Bank",
+   "scored": 464,
+   "avg_ret": -1.3,
+   "hit": 44,
+   "score": -1.25
+  },
+  {
+   "firm": "Susquehanna",
+   "scored": 253,
+   "avg_ret": -1.4,
+   "hit": 42,
+   "score": -1.26
+  },
+  {
+   "firm": "StoneX",
+   "scored": 36,
+   "avg_ret": -2.2,
+   "hit": 50,
+   "score": -1.43
+  },
+  {
+   "firm": "BofA",
+   "scored": 937,
+   "avg_ret": -1.5,
+   "hit": 42,
+   "score": -1.44
+  },
+  {
+   "firm": "Maxim Group",
+   "scored": 17,
+   "avg_ret": -3.2,
+   "hit": 47,
+   "score": -1.46
+  },
+  {
+   "firm": "Argus",
+   "scored": 343,
+   "avg_ret": -1.7,
+   "hit": 43,
+   "score": -1.58
+  },
+  {
+   "firm": "Morgan Stanley",
+   "scored": 938,
+   "avg_ret": -1.6,
+   "hit": 45,
+   "score": -1.59
+  },
+  {
+   "firm": "HC Wainwright & Co.",
+   "scored": 138,
+   "avg_ret": -1.8,
+   "hit": 49,
+   "score": -1.59
+  },
+  {
+   "firm": "Bernstein",
+   "scored": 255,
+   "avg_ret": -1.7,
+   "hit": 40,
+   "score": -1.61
+  },
+  {
+   "firm": "Mizuho",
+   "scored": 499,
+   "avg_ret": -1.7,
+   "hit": 40,
+   "score": -1.68
+  },
+  {
+   "firm": "Citi",
+   "scored": 933,
+   "avg_ret": -1.8,
+   "hit": 45,
+   "score": -1.8
+  },
+  {
+   "firm": "KGI Securities",
+   "scored": 16,
+   "avg_ret": -4.2,
+   "hit": 25,
+   "score": -1.85
+  },
+  {
+   "firm": "KeyBanc",
+   "scored": 419,
+   "avg_ret": -2.0,
+   "hit": 43,
+   "score": -1.93
+  },
+  {
+   "firm": "Loop Capital",
+   "scored": 175,
+   "avg_ret": -2.2,
+   "hit": 48,
+   "score": -1.93
+  },
+  {
+   "firm": "Evercore ISI",
+   "scored": 549,
+   "avg_ret": -2.0,
+   "hit": 43,
+   "score": -1.97
+  },
+  {
+   "firm": "Wells Fargo",
+   "scored": 978,
+   "avg_ret": -2.0,
+   "hit": 46,
+   "score": -1.98
+  },
+  {
+   "firm": "Needham",
+   "scored": 384,
+   "avg_ret": -2.2,
+   "hit": 41,
+   "score": -2.11
+  },
+  {
+   "firm": "Goldman Sachs",
+   "scored": 836,
+   "avg_ret": -2.4,
+   "hit": 42,
+   "score": -2.31
+  },
+  {
+   "firm": "CFRA",
+   "scored": 22,
+   "avg_ret": -4.5,
+   "hit": 50,
+   "score": -2.35
+  },
+  {
+   "firm": "GLJ Research",
+   "scored": 31,
+   "avg_ret": -4.0,
+   "hit": 39,
+   "score": -2.43
+  },
+  {
+   "firm": "Oppenheimer",
+   "scored": 504,
+   "avg_ret": -2.8,
+   "hit": 41,
+   "score": -2.72
+  },
+  {
+   "firm": "Odeon Capital",
+   "scored": 15,
+   "avg_ret": -6.5,
+   "hit": 20,
+   "score": -2.77
+  },
+  {
+   "firm": "Stephens & Co.",
+   "scored": 206,
+   "avg_ret": -3.2,
+   "hit": 41,
+   "score": -2.88
+  },
+  {
+   "firm": "Guggenheim",
+   "scored": 313,
+   "avg_ret": -3.1,
+   "hit": 46,
+   "score": -2.9
+  },
+  {
+   "firm": "Seaport Research",
+   "scored": 128,
+   "avg_ret": -3.4,
+   "hit": 48,
+   "score": -2.91
+  },
+  {
+   "firm": "TD Cowen",
+   "scored": 604,
+   "avg_ret": -3.1,
+   "hit": 42,
+   "score": -2.96
+  },
+  {
+   "firm": "Keefe, Bruyette & Woods",
+   "scored": 130,
+   "avg_ret": -3.5,
+   "hit": 46,
+   "score": -3.02
+  },
+  {
+   "firm": "Tigress Financial",
+   "scored": 78,
+   "avg_ret": -3.9,
+   "hit": 44,
+   "score": -3.1
+  },
+  {
+   "firm": "Stifel",
+   "scored": 444,
+   "avg_ret": -3.3,
+   "hit": 44,
+   "score": -3.12
+  },
+  {
+   "firm": "Roth MKM",
+   "scored": 66,
+   "avg_ret": -4.2,
+   "hit": 47,
+   "score": -3.19
+  },
+  {
+   "firm": "Jefferies",
+   "scored": 694,
+   "avg_ret": -3.4,
+   "hit": 43,
+   "score": -3.33
+  },
+  {
+   "firm": "BMO Capital",
+   "scored": 381,
+   "avg_ret": -3.9,
+   "hit": 43,
+   "score": -3.73
+  },
+  {
+   "firm": "JPMorgan",
+   "scored": 1090,
+   "avg_ret": -3.8,
+   "hit": 42,
+   "score": -3.77
+  },
+  {
+   "firm": "Piper Sandler",
+   "scored": 563,
+   "avg_ret": -4.0,
+   "hit": 40,
+   "score": -3.86
+  },
+  {
+   "firm": "Baird",
+   "scored": 525,
+   "avg_ret": -4.3,
+   "hit": 41,
+   "score": -4.13
+  },
+  {
+   "firm": "Truist",
+   "scored": 570,
+   "avg_ret": -4.4,
+   "hit": 40,
+   "score": -4.24
+  },
+  {
+   "firm": "DZ Bank",
+   "scored": 32,
+   "avg_ret": -6.9,
+   "hit": 44,
+   "score": -4.26
+  },
+  {
+   "firm": "RBC Capital",
+   "scored": 752,
+   "avg_ret": -4.4,
+   "hit": 41,
+   "score": -4.27
+  },
+  {
+   "firm": "Societe Generale",
+   "scored": 13,
+   "avg_ret": -10.9,
+   "hit": 38,
+   "score": -4.29
+  },
+  {
+   "firm": "Macquarie",
+   "scored": 85,
+   "avg_ret": -5.3,
+   "hit": 39,
+   "score": -4.3
+  },
+  {
+   "firm": "Berenberg",
+   "scored": 53,
+   "avg_ret": -6.3,
+   "hit": 38,
+   "score": -4.59
+  },
+  {
+   "firm": "Freedom Broker",
+   "scored": 64,
+   "avg_ret": -6.1,
+   "hit": 39,
+   "score": -4.67
+  },
+  {
+   "firm": "Canaccord Genuity",
+   "scored": 225,
+   "avg_ret": -6.3,
+   "hit": 40,
+   "score": -5.78
+  },
+  {
+   "firm": "BTIG",
+   "scored": 226,
+   "avg_ret": -6.4,
+   "hit": 40,
+   "score": -5.92
+  },
+  {
+   "firm": "Leerink Partners",
+   "scored": 52,
+   "avg_ret": -8.3,
+   "hit": 50,
+   "score": -6.0
+  },
+  {
+   "firm": "Telsey Advisory Group",
+   "scored": 116,
+   "avg_ret": -7.4,
+   "hit": 35,
+   "score": -6.28
+  },
+  {
+   "firm": "Monness, Crespi, Hardt",
+   "scored": 16,
+   "avg_ret": -14.3,
+   "hit": 38,
+   "score": -6.34
+  },
+  {
+   "firm": "Gordon Haskett",
+   "scored": 41,
+   "avg_ret": -10.4,
+   "hit": 37,
+   "score": -6.98
+  },
+  {
+   "firm": "SMBC Nikko",
+   "scored": 11,
+   "avg_ret": -20.9,
+   "hit": 9,
+   "score": -7.42
+  },
+  {
+   "firm": "Clear Street",
+   "scored": 10,
+   "avg_ret": -22.5,
+   "hit": 20,
+   "score": -7.5
+  },
+  {
+   "firm": "Freedom Capital Markets",
+   "scored": 18,
+   "avg_ret": -16.4,
+   "hit": 33,
+   "score": -7.77
+  },
+  {
+   "firm": "Jones Trading",
+   "scored": 17,
+   "avg_ret": -24.2,
+   "hit": 24,
+   "score": -11.12
+  },
+  {
+   "firm": "Janney Montgomery Scott",
+   "scored": 16,
+   "avg_ret": -26.0,
+   "hit": 19,
+   "score": -11.57
+  },
+  {
+   "firm": "HSBC",
+   "scored": 199,
+   "avg_ret": -0.0,
+   "hit": 49,
+   "score": -0.0
+  }
+ ]
+}
