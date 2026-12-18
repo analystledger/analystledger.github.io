@@ -10,11 +10,11 @@
     <div><b>{{ a.n }}</b><span>{{ _("recorded actions") }}</span></div>
     <div><b>{{ a.stocks }}</b><span>{{ _("stocks covered") }}</span></div>
     <div><b>{{ a.upgrades }} / {{ a.downgrades }}</b><span>{{ _("upgrades / downgrades") }}</span></div>
-    <div><b class="{% if a.avg_ret is not none %}{{ 'up' if a.avg_ret > 0 else 'down' }}{% endif %}">{{ a.avg_ret|pct }}</b><span>{{ _("avg return per call") }}{% if a.scored %} ({{ a.scored }}){% endif %}</span></div>
-    <div><b>{{ a.hit ~ "%" if a.hit is not none else "—" }}</b><span>{{ _("calls in the right direction") }}</span></div>
+    <div><b class="{% if a.avg_ret is not none %}{{ 'up' if a.avg_ret > 0 else 'down' }}{% endif %}">{{ a.avg_ret|pct }}</b><span>{{ _("avg vs S&P 500 per 12-month call") }}{% if a.scored %} ({{ a.scored }}){% endif %}</span></div>
+    <div><b>{{ a.hit ~ "%" if a.hit is not none else "—" }}</b><span>{{ _("calls that beat the S&P 500") }}</span></div>
   </div>
 </section>
 <h2>{{ _("Full history") }}</h2>
 {{ m.events_table(a.events, root, show_analyst=False, filterable=a.n > 15) }}
-<p class="note">*{{ _("Return since the rating date, positive when the call was right. Neutral ratings are not scored.") }}</p>
+<p class="note">*{{ _("Return since the rating date, positive when the call was right. Neutral ratings are not scored.") }} {{ _("The summary figures above use 12-month calls measured against the S&P 500; fewer than 10 scored calls is too few to judge.") }}</p>
 {% endblock %}

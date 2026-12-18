@@ -3289,6 +3289,86 @@
    "de": "Finanzen, Führung, Branche, Marktstellung & Profitabilität. Zahlen aus den zuletzt gemeldeten Ergebnissen (letzte 12 Monate).",
    "sq": "Financat, Udhëheqja, Industria, Pozicionimi dhe fitimi. Shifrat janë nga rezultatet e fundit të raportuara (12 muajt e fundit).",
    "sr": "Finansije, Rukovodstvo, Industrija, Pozicija i profitabilnost. Brojke su iz poslednjih objavljenih rezultata (poslednjih 12 meseci)."
+  },
+  "Best-scoring research firms": {
+   "de": "Bestbewertete Research-Häuser",
+   "sq": "Firmat kërkimore me rezultatin më të mirë",
+   "sr": "Najbolje ocenjene istraživačke kuće"
+  },
+  "calls": {
+   "de": "Empfehlungen",
+   "sq": "thirrje",
+   "sr": "preporuka"
+  },
+  "beat the S&P 500": {
+   "de": "schlugen den S&P 500",
+   "sq": "mundën S&P 500",
+   "sr": "nadmašilo S&P 500"
+  },
+  "Scores appear once firms have enough 12-month calls with price data.": {
+   "de": "Bewertungen erscheinen, sobald Häuser genug 12-Monats-Empfehlungen mit Kursdaten haben.",
+   "sq": "Rezultatet shfaqen kur firmat kanë mjaft thirrje 12-mujore me të dhëna çmimi.",
+   "sr": "Ocene se pojavljuju kada kuće imaju dovoljno 12-mesečnih preporuka sa podacima o ceni."
+  },
+  "Average return vs the S&P 500 per Buy/Sell-type call, each measured over 12 months or until the firm changed its view.": {
+   "de": "Durchschnittliche Rendite gegenüber dem S&P 500 je Kauf-/Verkaufsempfehlung, jeweils über 12 Monate oder bis das Haus seine Meinung änderte.",
+   "sq": "Kthimi mesatar kundrejt S&P 500 për çdo thirrje Bli/Shit, i matur për 12 muaj ose derisa firma ndryshoi qëndrim.",
+   "sr": "Prosečan prinos u odnosu na S&P 500 po preporuci Kupi/Prodaj, meren 12 meseci ili dok kuća nije promenila stav."
+  },
+  "Research firm leaderboard": {
+   "de": "Rangliste der Research-Häuser",
+   "sq": "Renditja e firmave kërkimore",
+   "sr": "Rang lista istraživačkih kuća"
+  },
+  "Each Buy/Sell-type call is measured for 12 months (or until the firm changes its view) against the S&P 500 over the same days. Firms need at least {n} scored calls to be ranked; the score pulls averages from few calls toward zero.": {
+   "de": "Jede Kauf-/Verkaufsempfehlung wird 12 Monate lang (oder bis das Haus seine Meinung ändert) mit dem S&P 500 über dieselben Tage verglichen. Häuser brauchen mindestens {n} bewertete Empfehlungen für die Rangliste; der Score zieht Durchschnitte aus wenigen Empfehlungen Richtung null.",
+   "sq": "Çdo thirrje Bli/Shit matet për 12 muaj (ose derisa firma ndryshon qëndrim) kundrejt S&P 500 në të njëjtat ditë. Firmat duhet të kenë të paktën {n} thirrje të vlerësuara për t'u renditur; rezultati i afron drejt zeros mesataret nga pak thirrje.",
+   "sr": "Svaka preporuka Kupi/Prodaj meri se 12 meseci (ili dok kuća ne promeni stav) u odnosu na S&P 500 u istim danima. Kuće moraju imati najmanje {n} ocenjenih preporuka da bi bile rangirane; ocena približava nuli proseke iz malo preporuka."
+  },
+  "Scored calls": {
+   "de": "Bewertete Empfehlungen",
+   "sq": "Thirrje të vlerësuara",
+   "sr": "Ocenjene preporuke"
+  },
+  "Avg vs S&P 500": {
+   "de": "Ø ggü. S&P 500",
+   "sq": "Mes. kundrejt S&P 500",
+   "sr": "Prosek naspram S&P 500"
+  },
+  "Beat the S&P 500": {
+   "de": "Schlugen den S&P 500",
+   "sq": "Mundën S&P 500",
+   "sr": "Nadmašile S&P 500"
+  },
+  "Score": {
+   "de": "Score",
+   "sq": "Rezultati",
+   "sr": "Ocena"
+  },
+  "All analysts and research teams": {
+   "de": "Alle Analysten und Research-Teams",
+   "sq": "Të gjithë analistët dhe ekipet kërkimore",
+   "sr": "Svi analitičari i istraživački timovi"
+  },
+  "Click a column to sort. Return = average return vs the S&P 500 per 12-month Buy/Sell-type call; shown in grey until there are {n} scored calls.": {
+   "de": "Zum Sortieren auf eine Spalte klicken. Rendite = durchschnittliche Rendite ggü. dem S&P 500 je 12-Monats-Kauf-/Verkaufsempfehlung; grau, bis {n} bewertete Empfehlungen vorliegen.",
+   "sq": "Kliko një kolonë për renditje. Kthimi = kthimi mesatar kundrejt S&P 500 për çdo thirrje 12-mujore Bli/Shit; shfaqet në gri derisa të ketë {n} thirrje të vlerësuara.",
+   "sr": "Kliknite kolonu za sortiranje. Prinos = prosečan prinos naspram S&P 500 po 12-mesečnoj preporuci Kupi/Prodaj; prikazuje se sivo dok ne bude {n} ocenjenih preporuka."
+  },
+  "avg vs S&P 500 per 12-month call": {
+   "de": "Ø ggü. S&P 500 je 12-Monats-Empfehlung",
+   "sq": "mes. kundrejt S&P 500 për thirrje 12-mujore",
+   "sr": "prosek naspram S&P 500 po 12-mesečnoj preporuci"
+  },
+  "calls that beat the S&P 500": {
+   "de": "Empfehlungen, die den S&P 500 schlugen",
+   "sq": "thirrje që mundën S&P 500",
+   "sr": "preporuke koje su nadmašile S&P 500"
+  },
+  "The summary figures above use 12-month calls measured against the S&P 500; fewer than 10 scored calls is too few to judge.": {
+   "de": "Die Kennzahlen oben nutzen 12-Monats-Empfehlungen im Vergleich zum S&P 500; weniger als 10 bewertete Empfehlungen sind zu wenig für ein Urteil.",
+   "sq": "Shifrat përmbledhëse më lart përdorin thirrje 12-mujore kundrejt S&P 500; më pak se 10 thirrje të vlerësuara janë shumë pak për gjykim.",
+   "sr": "Zbirni podaci iznad koriste 12-mesečne preporuke u odnosu na S&P 500; manje od 10 ocenjenih preporuka je premalo za procenu."
   }
  },
  "js": {

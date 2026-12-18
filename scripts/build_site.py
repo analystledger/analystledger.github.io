@@ -11,6 +11,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from articles import load_articles  # noqa: E402
+from analyst_scores import MIN_CALLS, norm_firm, score_all  # noqa: E402
 from common import ACTIONS, DATA, DOCS, ROOT, config, load_json, save_json, slugify, stance  # noqa: E402
 
 CFG = config()
@@ -31,10 +32,12 @@ env.globals.update(ACTIONS=ACTIONS, CFG=CFG, stance=stance)
 
 
 def analyst_key(e):
+    from analyst_scores import norm_firm
+    firm = norm_firm(e["firm"])
     name = e.get("analyst") or ""
     if name:
-        return slugify(f"{name}-{e['firm']}"), name
-    return slugify(f"{e['firm']}-research"), f"{e['firm']} (research team)"
+        return slugify(f"{name}-{firm}"), name
+    return slugify(f"{firm}-research"), f"{firm} (research team)"
 
 
 def directional_return(e, prices):
@@ -123,22 +126,22 @@ def main():
         e["analyst_slug"], e["analyst_display"] = slug, name
         e["ret"] = directional_return(e, prices)
         a = analysts[slug]
-        a.update(slug=slug, name=name, firm=e["firm"])
+        a.update(slug=slug, name=name, firm=norm_firm(e["firm"]))
         a["events"].append(e)
         stocks[e["ticker"]]["events"].append(e)
         if e.get("company"):
             stocks[e["ticker"]]["company"] = e["company"]
 
-    # analyst stats
+    # analyst stats: 12-month calls vs the S&P 500 (see scripts/analyst_scores.py)
+    a_scores, firms, _bench = score_all(events, prices)
     for a in analysts.values():
         ev = a["events"]
         c = Counter(x["action"] for x in ev)
-        rets = [x["ret"] for x in ev if x["ret"] is not None]
+        sc = a_scores.get(a["slug"]) or {}
         a.update(n=len(ev), upgrades=c["upgrade"], downgrades=c["downgrade"],
                  stocks=len({x["ticker"] for x in ev}), last=ev[0]["date"], first=ev[-1]["date"],
-                 avg_ret=round(sum(rets) / len(rets), 1) if rets else None,
-                 hit=round(100 * sum(1 for r in rets if r > 0) / len(rets)) if rets else None,
-                 scored=len(rets))
+                 avg_ret=sc.get("avg_ret"), hit=sc.get("hit"), scored=sc.get("scored", 0),
+                 score=sc.get("score"), ranked=sc.get("scored", 0) >= MIN_CALLS)
 
     # stock consensus: latest view from each firm within 12 months
     cutoff = (date.today() - timedelta(days=365)).isoformat()
@@ -163,7 +166,8 @@ def main():
     s_list = sorted(stocks.values(), key=lambda s: (s["last"], s["n"]), reverse=True)
     week_ago = (date.today() - timedelta(days=7)).isoformat()
     week = [e for e in events if e["date"] >= week_ago]
-    ranked = sorted([a for a in a_list if a["scored"] >= 3], key=lambda a: a["avg_ret"], reverse=True)
+    ranked = [f for f in firms if f["scored"] >= MIN_CALLS]
+    ranked_analysts = sorted([a for a in a_list if a["ranked"]], key=lambda a: a["score"], reverse=True)
 
     common = dict(updated=meta.get("updated_utc", ""), total=len(events),
                   n_analysts=len(a_list), n_stocks=len(s_list))
@@ -178,7 +182,8 @@ def main():
            top_stocks=sorted(s_list, key=lambda s: sum(1 for e in s["events"] if e["date"] >= week_ago),
                              reverse=True)[:10],
            ranked=ranked[:10], **common)
-    render("analysts/index.html", "analysts.html", 1, analysts=a_list, **common)
+    render("analysts/index.html", "analysts.html", 1, analysts=a_list, firms=ranked,
+           ranked_analysts=ranked_analysts, min_calls=MIN_CALLS, **common)
     hist_json = json.dumps({"c": {s["ticker"]: s.get("company", "") for s in s_list}},
                            separators=(",", ":")).replace("</", "<\\/")
     render("stocks/index.html", "stocks.html", 1, stocks=s_list, hist_json=hist_json, first_date=events[-1]["date"] if events else "", **common)
