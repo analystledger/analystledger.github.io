@@ -29,6 +29,8 @@ jobs:
         run: python scripts/update_calendar.py
       - name: Score stock drivers
         run: python scripts/drivers_data.py || echo "Drivers failed, keeping previous data"
+      - name: Fundamentals from SEC filings (weekly)
+        run: python scripts/fundamentals_data.py || echo "Fundamentals failed, keeping previous data"
       - name: Build website
         run: python scripts/build_site.py
       - name: Rule C fundamentals check (practice list)

@@ -628,7 +628,7 @@
   "Neutral": {
    "de": "Neutral",
    "sq": "Neutral",
-   "sr": "Neutralno"
+   "sr": "Neutralan"
   },
   "New to investing": {
    "de": "Neu beim Investieren",
@@ -3369,6 +3369,251 @@
    "de": "Die Kennzahlen oben nutzen 12-Monats-Empfehlungen im Vergleich zum S&P 500; weniger als 10 bewertete Empfehlungen sind zu wenig für ein Urteil.",
    "sq": "Shifrat përmbledhëse më lart përdorin thirrje 12-mujore kundrejt S&P 500; më pak se 10 thirrje të vlerësuara janë shumë pak për gjykim.",
    "sr": "Zbirni podaci iznad koriste 12-mesečne preporuke u odnosu na S&P 500; manje od 10 ocenjenih preporuka je premalo za procenu."
+  },
+  "Ledger signal": {
+   "de": "Ledger-Signal",
+   "sq": "Sinjali Ledger",
+   "sr": "Ledger signal"
+  },
+  "Positive": {
+   "de": "Positiv",
+   "sq": "Pozitiv",
+   "sr": "Pozitivan"
+  },
+  "Negative": {
+   "de": "Negativ",
+   "sq": "Negativ",
+   "sr": "Negativan"
+  },
+  "Calculated by fixed rules from ratings, prices and SEC filings — not an opinion and not a recommendation.": {
+   "de": "Nach festen Regeln aus Bewertungen, Kursen und SEC-Berichten berechnet – keine Meinung und keine Empfehlung.",
+   "sq": "Llogaritur me rregulla fikse nga vlerësimet, çmimet dhe raportet në SEC – nuk është mendim dhe as rekomandim.",
+   "sr": "Izračunato po fiksnim pravilima iz ocena, cena i SEC izveštaja – nije mišljenje niti preporuka."
+  },
+  "Part": {
+   "de": "Teil",
+   "sq": "Pjesa",
+   "sr": "Deo"
+  },
+  "Reading": {
+   "de": "Wert",
+   "sq": "Leximi",
+   "sr": "Očitavanje"
+  },
+  "Points": {
+   "de": "Punkte",
+   "sq": "Pikë",
+   "sr": "Poeni"
+  },
+  "Top-ranked firms": {
+   "de": "Bestplatzierte Häuser",
+   "sq": "Firmat më të mira",
+   "sr": "Najbolje rangirane kuće"
+  },
+  "{n} firms with a track record that beats the S&P 500; weighted view {v}": {
+   "de": "{n} Häuser mit einer Bilanz besser als der S&P 500; gewichtete Einschätzung {v}",
+   "sq": "{n} firma me historik që mund S&P 500; qëndrim i peshuar {v}",
+   "sr": "{n} kuća sa istorijom boljom od S&P 500; ponderisani stav {v}"
+  },
+  "No top-ranked firm has rated it in the last 12 months": {
+   "de": "Kein bestplatziertes Haus hat sie in den letzten 12 Monaten bewertet",
+   "sq": "Asnjë firmë e renditur lart nuk e ka vlerësuar në 12 muajt e fundit",
+   "sr": "Nijedna najbolje rangirana kuća je nije ocenila u poslednjih 12 meseci"
+  },
+  "At least 2 firms needed to count": {
+   "de": "Mindestens 2 Häuser nötig, damit es zählt",
+   "sq": "Nevojiten të paktën 2 firma që të llogaritet",
+   "sr": "Potrebne su najmanje 2 kuće da bi se računalo"
+  },
+  "Trend": {
+   "de": "Trend",
+   "sq": "Trendi",
+   "sr": "Trend"
+  },
+  "Close {c} vs 50-day average {a} ({p})": {
+   "de": "Schlusskurs {c} ggü. 50-Tage-Durchschnitt {a} ({p})",
+   "sq": "Mbyllja {c} kundrejt mesatares 50-ditore {a} ({p})",
+   "sr": "Zatvaranje {c} naspram 50-dnevnog proseka {a} ({p})"
+  },
+  "Not enough price history": {
+   "de": "Nicht genug Kurshistorie",
+   "sq": "Nuk ka mjaft histori çmimesh",
+   "sr": "Nema dovoljno istorije cena"
+  },
+  "Fundamentals": {
+   "de": "Fundamentaldaten",
+   "sq": "Të dhënat themelore",
+   "sr": "Osnovni pokazatelji"
+  },
+  "{x} of {n} checks passed": {
+   "de": "{x} von {n} Prüfungen bestanden",
+   "sq": "{x} nga {n} kontrolle të kaluara",
+   "sr": "{x} od {n} provera prošlo"
+  },
+  "details": {
+   "de": "Details",
+   "sq": "detaje",
+   "sr": "detalji"
+  },
+  "No US quarterly filing data": {
+   "de": "Keine US-Quartalsdaten",
+   "sq": "Nuk ka të dhëna tremujore nga SHBA",
+   "sr": "Nema američkih kvartalnih podataka"
+  },
+  "Recent downgrades": {
+   "de": "Jüngste Herabstufungen",
+   "sq": "Ulje të fundit",
+   "sr": "Nedavna sniženja"
+  },
+  "None by top-10 firms in the last 30 days": {
+   "de": "Keine durch Top-10-Häuser in den letzten 30 Tagen",
+   "sq": "Asnjë nga 10 firmat kryesore në 30 ditët e fundit",
+   "sr": "Nijedno od top-10 kuća u poslednjih 30 dana"
+  },
+  "Total of +2 or more = Positive, −2 or less = Negative, otherwise Neutral. Past track records and trends do not guarantee future results.": {
+   "de": "Summe ab +2 = Positiv, −2 oder weniger = Negativ, sonst Neutral. Frühere Erfolgsbilanzen und Trends garantieren keine künftigen Ergebnisse.",
+   "sq": "Shuma +2 ose më shumë = Pozitiv, −2 ose më pak = Negativ, përndryshe Neutral. Historiku dhe trendet e kaluara nuk garantojnë rezultate në të ardhmen.",
+   "sr": "Zbir od +2 ili više = Pozitivan, −2 ili manje = Negativan, inače Neutralan. Prošli rezultati i trendovi ne garantuju buduće rezultate."
+  },
+  "Calculate fundamentals": {
+   "de": "Fundamentaldaten berechnen",
+   "sq": "Llogarit të dhënat themelore",
+   "sr": "Izračunaj osnovne pokazatelje"
+  },
+  "Latest reported quarter ({q}) compared with the same quarter a year earlier, from the company's SEC filings. Set your own thresholds and press Calculate.": {
+   "de": "Letztes gemeldetes Quartal ({q}) im Vergleich zum Vorjahresquartal, aus den SEC-Berichten des Unternehmens. Legen Sie eigene Schwellen fest und klicken Sie auf Berechnen.",
+   "sq": "Tremujori i fundit i raportuar ({q}) krahasuar me të njëjtin tremujor një vit më parë, nga raportet e kompanisë në SEC. Vendosni pragjet tuaja dhe shtypni Llogarit.",
+   "sr": "Poslednji prijavljeni kvartal ({q}) u odnosu na isti kvartal godinu ranije, iz izveštaja kompanije SEC-u. Postavite svoje pragove i pritisnite Izračunaj."
+  },
+  "Min. revenue growth %": {
+   "de": "Min. Umsatzwachstum %",
+   "sq": "Rritja min. e të ardhurave %",
+   "sr": "Min. rast prihoda %"
+  },
+  "Min. EPS growth %": {
+   "de": "Min. EPS-Wachstum %",
+   "sq": "Rritja min. e EPS %",
+   "sr": "Min. rast EPS %"
+  },
+  "Min. net margin %": {
+   "de": "Min. Nettomarge %",
+   "sq": "Marzhi min. neto %",
+   "sr": "Min. neto marža %"
+  },
+  "Max. debt / equity": {
+   "de": "Max. Schulden / Eigenkapital",
+   "sq": "Maks. borxh / kapital",
+   "sr": "Maks. dug / kapital"
+  },
+  "Require positive operating cash flow": {
+   "de": "Positiven operativen Cashflow verlangen",
+   "sq": "Kërko rrjedhë pozitive operative të parasë",
+   "sr": "Zahtevaj pozitivan operativni novčani tok"
+  },
+  "Calculate": {
+   "de": "Berechnen",
+   "sq": "Llogarit",
+   "sr": "Izračunaj"
+  },
+  "Reset": {
+   "de": "Zurücksetzen",
+   "sq": "Rivendos",
+   "sr": "Resetuj"
+  },
+  "Check": {
+   "de": "Prüfung",
+   "sq": "Kontrolli",
+   "sr": "Provera"
+  },
+  "Value": {
+   "de": "Wert",
+   "sq": "Vlera",
+   "sr": "Vrednost"
+  },
+  "Your threshold": {
+   "de": "Ihre Schwelle",
+   "sq": "Pragu juaj",
+   "sr": "Vaš prag"
+  },
+  "Source: SEC EDGAR (US filers only). Data updated {d}. Revenue and earnings can include one-off items; read the filing before deciding.": {
+   "de": "Quelle: SEC EDGAR (nur US-Emittenten). Daten aktualisiert {d}. Umsatz und Gewinn können Einmaleffekte enthalten; lesen Sie den Bericht, bevor Sie entscheiden.",
+   "sq": "Burimi: SEC EDGAR (vetëm kompanitë amerikane). Të dhënat u përditësuan {d}. Të ardhurat dhe fitimet mund të përfshijnë zëra të njëhershëm; lexoni raportin para se të vendosni.",
+   "sr": "Izvor: SEC EDGAR (samo američki emitenti). Podaci ažurirani {d}. Prihod i dobit mogu sadržati jednokratne stavke; pročitajte izveštaj pre odluke."
+  },
+  "Revenue growth (year on year)": {
+   "de": "Umsatzwachstum (ggü. Vorjahr)",
+   "sq": "Rritja e të ardhurave (vjetore)",
+   "sr": "Rast prihoda (međugodišnje)"
+  },
+  "Diluted EPS growth (year on year)": {
+   "de": "Wachstum verwässerter EPS (ggü. Vorjahr)",
+   "sq": "Rritja e EPS së holluar (vjetore)",
+   "sr": "Rast razvodnjene EPS (međugodišnje)"
+  },
+  "Net margin": {
+   "de": "Nettomarge",
+   "sq": "Marzhi neto",
+   "sr": "Neto marža"
+  },
+  "Operating cash flow (last full year)": {
+   "de": "Operativer Cashflow (letztes volles Jahr)",
+   "sq": "Rrjedha operative e parasë (viti i fundit i plotë)",
+   "sr": "Operativni novčani tok (poslednja puna godina)"
+  },
+  "Long-term debt / equity": {
+   "de": "Langfristige Schulden / Eigenkapital",
+   "sq": "Borxhi afatgjatë / kapitali",
+   "sr": "Dugoročni dug / kapital"
+  },
+  "Pass": {
+   "de": "Bestanden",
+   "sq": "Kalon",
+   "sr": "Prolazi"
+  },
+  "Fail": {
+   "de": "Nicht bestanden",
+   "sq": "Nuk kalon",
+   "sr": "Ne prolazi"
+  },
+  "No data": {
+   "de": "Keine Daten",
+   "sq": "Pa të dhëna",
+   "sr": "Nema podataka"
+  },
+  "negative equity": {
+   "de": "negatives Eigenkapital",
+   "sq": "kapital negativ",
+   "sr": "negativan kapital"
+  },
+  "Strong": {
+   "de": "Stark",
+   "sq": "Të forta",
+   "sr": "Jako"
+  },
+  "Mixed": {
+   "de": "Gemischt",
+   "sq": "Të përziera",
+   "sr": "Mešovito"
+  },
+  "Weak": {
+   "de": "Schwach",
+   "sq": "Të dobëta",
+   "sr": "Slabo"
+  },
+  "must be positive": {
+   "de": "muss positiv sein",
+   "sq": "duhet të jetë pozitive",
+   "sr": "mora biti pozitivan"
+  },
+  "not required": {
+   "de": "nicht verlangt",
+   "sq": "nuk kërkohet",
+   "sr": "nije obavezno"
+  },
+  "No US quarterly filing data for this stock. Foreign companies such as TSMC or STMicroelectronics file annual reports in a different format, so this calculator cannot run for them yet.": {
+   "de": "Keine US-Quartalsdaten für diese Aktie. Ausländische Unternehmen wie TSMC oder STMicroelectronics berichten in einem anderen Format, daher kann der Rechner für sie noch nicht laufen.",
+   "sq": "Nuk ka të dhëna tremujore nga SHBA për këtë aksion. Kompanitë e huaja si TSMC ose STMicroelectronics raportojnë në një format tjetër, ndaj ky llogaritës nuk funksionon ende për to.",
+   "sr": "Nema američkih kvartalnih podataka za ovu akciju. Strane kompanije kao što su TSMC ili STMicroelectronics izveštavaju u drugom formatu, pa kalkulator za njih još ne radi."
   }
  },
  "js": {
