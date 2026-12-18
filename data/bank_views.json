@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -147,6 +147,86 @@
   }
  ],
  "notes": [
+  {
+   "id": "bofa-breadth-buy-signal-91pct-2026-12-18",
+   "date": "2026-12-18",
+   "bank": "Bank of America",
+   "topic": "Flows & positioning",
+   "headline": "91% of stock indexes oversold: BofA's contrarian signal fires, but Hartnett doubts a lasting bounce",
+   "summary": "BofA's Global Breadth Rule triggered on December 15, when 91% of global equity indexes were below both their 50-day and 200-day averages; it has fired 24 times since 2001 and worked about 75% of the time, with gains averaging 4% to 5% over four weeks. Michael Hartnett's team still sees a lasting S&P 500 move above its 200-day average of 7,377 as unlikely, even after US stock funds took in $50.8 billion in the week to December 16, an 11th straight inflow.",
+   "why": "The signal says selling has been unusually broad, which has often come before short-term rebounds, while steady inflows suggest fund investors have not given up on stocks. The record is not a guarantee: the signal failed in July 2008, and US stocks fell further after it fired in October 2018.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://in.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5765116"
+    },
+    {
+     "name": "Financial Advisor (Bloomberg)",
+     "url": "https://www.fa-mag.com/news/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal-89642.html"
+    },
+    {
+     "name": "ROIC AI",
+     "url": "https://www.roic.ai/news/bofas-global-breadth-rule-triggers-contrarian-buy-signal-as-91-of-equity-indexes-oversold-12-18-2026"
+    }
+   ]
+  },
+  {
+   "id": "wf-citi-record-options-expiry-2026-12-18",
+   "date": "2026-12-18",
+   "bank": "Wells Fargo",
+   "topic": "Flows & positioning",
+   "headline": "-$23 billion gamma: Wells Fargo flags a large options overhang at December's record expiration",
+   "summary": "Wells Fargo estimated that the December 18 expiration covered more than 30% of S&P 500 options open interest and over 40% of gross gamma, with net gamma of roughly -$23 billion, more than five times the next-largest of the 10 trading days it showed. Citi data put the total value of expiring options at a record of about $7.6 trillion, a day after the S&P 500 jumped 3.2% to 7,196.60.",
+   "why": "When net gamma is deeply negative, dealers' hedging tends to amplify market moves in both directions, so swings around the expiration say less about company fundamentals. The headline value measures the underlying assets rather than cash changing hands, and it is uncertain how much calmer trading becomes once these contracts are gone.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165"
+    }
+   ]
+  },
+  {
+   "id": "gs-pension-buying-63bn-2026-12-17",
+   "date": "2026-12-17",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "$63 billion: Goldman's estimate of US pension stock buying into year-end is its second-largest ever",
+   "summary": "Goldman's desk estimates that US pension funds need to buy about $63 billion of US stocks for year-end rebalancing, a figure topped only by March 2020 in records going back to 2000. It also puts trend-following funds' short position in US stocks at about $27 billion, roughly half the $53 billion historical maximum.",
+   "why": "Pension buying is driven by fixed portfolio mixes rather than by a view on the market, so it could support prices in thin holiday trading without signalling renewed confidence. The estimate shrinks if stocks rally first, and Goldman trader Rich Privorotsky has cautioned that the rebound looks like a bounce within a weak market.",
+   "sources": [
+    {
+     "name": "MarketWatch (via Longbridge)",
+     "url": "https://longbridge.com/en/news/309096777"
+    },
+    {
+     "name": "Longbridge",
+     "url": "https://longbridge.com/en/news/309059489"
+    },
+    {
+     "name": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/only-covid-was-bigger-pensions-set-buy-63-billion-stocks-year-end-if-rally-doesnt-cancel"
+    }
+   ]
+  },
+  {
+   "id": "ubs-gwm-yields-peaked-two-hikes-2026-12-17",
+   "date": "2026-12-17",
+   "bank": "UBS Global Wealth Management",
+   "topic": "Fed & economy",
+   "headline": "4.5%–5%: UBS thinks the 10-year Treasury yield has probably peaked despite two more Fed hikes",
+   "summary": "UBS Global Wealth Management expects quarter-point Fed hikes in January and March 2027, yet sees the 10-year yield, recently about 4.9%, settling in a 4.5% to 5% range. It forecasts mid- to high-single-digit returns for most bonds over the next 12 months and still expects stocks to advance, though slowing earnings growth could limit the gains.",
+   "why": "A ceiling on yields would ease one of the main pressures on stock valuations, and UBS says investors holding more stocks than planned should rebalance toward bonds. The main uncertainty is inflation: UBS says the Fed could raise rates further if price pressures do not cool.",
+   "sources": [
+    {
+     "name": "UBS",
+     "url": "https://www.ubs.com/global/en/wealthmanagement/insights/chief-investment-office/house-view/daily/2026/latest-17122026.html"
+    },
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/fed/ubs-makes-a-bold-new-call-on-the-feds-next-moves"
+    }
+   ]
+  },
   {
    "id": "jpm-rebalancing-140bn-2026-12-17",
    "date": "2026-12-17",
