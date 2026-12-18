@@ -31,6 +31,8 @@ jobs:
         run: python scripts/drivers_data.py || echo "Drivers failed, keeping previous data"
       - name: Build website
         run: python scripts/build_site.py
+      - name: Rule C fundamentals check (practice list)
+        run: python scripts/fundamentals_check.py || echo "Rule C check failed, keeping previous file"
       - name: Prepare post images
         run: python scripts/post_social.py alerts --dry-run && python scripts/post_social.py queue --dry-run
       - name: Commit

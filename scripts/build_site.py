@@ -167,6 +167,9 @@ def main():
     week_ago = (date.today() - timedelta(days=7)).isoformat()
     week = [e for e in events if e["date"] >= week_ago]
     ranked = [f for f in firms if f["scored"] >= MIN_CALLS]
+    save_json(os.path.join(DOCS, "data", "firm_ranking.json"),
+              {"updated": __import__("datetime").date.today().isoformat(), "min_calls": MIN_CALLS,
+               "firms": [{k: f.get(k) for k in ("firm", "scored", "avg_ret", "hit", "score")} for f in ranked]})
     ranked_analysts = sorted([a for a in a_list if a["ranked"]], key=lambda a: a["score"], reverse=True)
 
     common = dict(updated=meta.get("updated_utc", ""), total=len(events),
