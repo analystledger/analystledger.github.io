@@ -1389,5 +1389,31 @@
   "short": "Japan's policy rate is now 1.5%, the highest since 1995, after a widely expected 7-2 vote. The yen pared gains to about 161.40 per dollar. https://analystledger.com/news.html #BOJ #macro",
   "long": "Japanese interest rates influence global bond yields and yen-funded positions in US assets, which makes the Bank of Japan's third increase this year relevant well beyond Tokyo.\n\n• Policy rate: up a quarter point to 1.5%, the highest since 1995, in a widely expected move\n• Vote: 7-2, with two members preferring to hold; core inflation was 2.6% in November\n• Markets: the yen traded near 161.40 per dollar and the Nikkei 225 closed up 1.2%\n\nSources: https://analystledger.com/news.html\n\n#BOJ #macro #stocks #AnalystLedger",
   "posted_utc": "2026-12-18 12:52"
+ },
+ {
+  "id": "news-macro-sp500-broad-rally-micron-slides-2026-12-18",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "S&P 500 rally broadens as Micron slides",
+  "card_lines": [
+   "$SPY: S&P 500 +1.34% to 7,292.94 Friday afternoon",
+   "440+ index members higher around 1 p.m. ET",
+   "$MU -6.3%, $NKE -5.3% after their results"
+  ],
+  "short": "More than 440 S&P 500 stocks rose Friday in what Bloomberg called 2026's broadest rally. The index was up 1.34% in afternoon trading while $MU fell 6.3%. https://analystledger.com/news.html #stocks #SP500",
+  "long": "A rally led by chipmakers for two days widened to the rest of the market on Friday, even as Micron traded lower after its earnings report.\n\n• S&P 500: up 1.34% to 7,292.94 in afternoon trading, with the Nasdaq up 1.55%\n• Breadth: more than 440 index members were higher around 1 p.m. ET\n• Laggards: $MU fell 6.3% and $NKE 5.3% after their results; the chip index slipped 0.2%\n\nSources: https://analystledger.com/news.html\n\n#stocks #SP500 #Micron #AnalystLedger"
+ },
+ {
+  "id": "news-panw-ftnt-cybersecurity-rally-record-high-2026-12-18",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Palo Alto hits record in cyber stock rally",
+  "card_lines": [
+   "$PANW record $500.47, past prior peak of $481.24",
+   "$CRWD and $ZS +6.6%, $FTNT +6.4% by 12:40 p.m. ET",
+   "Wells Fargo raised targets on several cyber names"
+  ],
+  "short": "$PANW touched a record $500.47 on Friday as cybersecurity stocks rallied; $CRWD and $ZS were up 6.6% and $FTNT 6.4% by 12:40 p.m. ET. https://analystledger.com/news.html #cybersecurity #stocks",
+  "long": "Cybersecurity shares climbed on Friday as investors moved money out of memory chipmakers and a string of breaches at US government portals kept security in focus.\n\n• $PANW touched a record $500.47, above its December 7 peak of $481.24\n• $CRWD and $ZS were each up 6.6% and $FTNT 6.4% by 12:40 p.m. ET\n• Wells Fargo raised targets on several cyber names in its 2027 software outlook\n\nSources: https://analystledger.com/news.html\n\n#cybersecurity #stocks #AnalystLedger"
  }
 ]

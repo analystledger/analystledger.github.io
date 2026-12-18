@@ -1,5 +1,165 @@
 [
  {
+  "id": "macro-sp500-broad-rally-micron-slides-2026-12-18",
+  "date": "2026-12-18 20:06 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "S&P 500 gains 1.3% as rally broadens beyond chips, even with Micron down about 6%",
+  "summary": "The S&P 500 was up 1.34% at 7,292.94 in Friday afternoon trading, with the Dow up 1.29% and the Nasdaq 1.55%; more than 440 index members were higher around 1 p.m. ET, which Bloomberg called the broadest rally of 2026. Micron fell 6.3% after warning of headwinds alongside its record quarter, leaving the chip index down 0.2% following a 15.2% two-day surge, while Nike lost 5.3% on weak China sales.",
+  "why": "The session suggests money is spreading from AI hardware into consumer, energy and software shares, which matters for funds concentrated in semiconductors. Open questions are how much a record quarterly options expiration distorted trading, and interest rates, with the 10-year Treasury yield near 4.98% and New York Fed President Williams saying policy likely needs to be somewhat tighter.",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "DIA",
+   "MU",
+   "NKE"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://ca.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5021552"
+   },
+   {
+    "name": "Bloomberg via Swissinfo",
+    "url": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074"
+   },
+   {
+    "name": "TheStreet Pro (Williams, yields)",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "panw-ftnt-cybersecurity-rally-record-high-2026-12-18",
+  "date": "2026-12-18 16:27 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "Palo Alto hits record as cybersecurity stocks rally 5% to 7% on rotation out of memory",
+  "summary": "Palo Alto Networks touched a record $500.47 on Friday, above its December 7 peak of $481.24, and by 12:40 p.m. ET was up 5.4%, with CrowdStrike and Zscaler each up 6.6% and Fortinet up 6.4%. Benzinga tied the move to money leaving memory chipmakers after Micron's report and to a string of breaches at US government portals, while Wells Fargo raised price targets on several companies in its 2027 software outlook.",
+  "why": "The move shows investors separating security software from AI hardware, a read-through for peers such as Cloudflare, SentinelOne and Rubrik. What remains unclear is whether the breaches turn into new spending, a question that February earnings reports from Fortinet and Zscaler should help answer.",
+  "tickers": [
+   "PANW",
+   "FTNT",
+   "CRWD",
+   "ZS"
+  ],
+  "sources": [
+   {
+    "name": "Benzinga (Palo Alto record)",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64300511/palo-alto-networks-stock-hits-record-high-as-cybersecurity-rally-accelerates"
+   },
+   {
+    "name": "Benzinga (midday moves)",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days"
+   },
+   {
+    "name": "GuruFocus (Wells Fargo outlook)",
+    "url": "https://www.gurufocus.com/news/9264533/fortinet-stocks-jump-876-as-cybersecurity-rally-broadens"
+   }
+  ]
+ },
+ {
+  "id": "ccl-q4-fy26-dividend-2027-guide-2026-12-18",
+  "date": "2026-12-18 14:15 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "Carnival lifts dividend 33% on record revenue, though 2027 profit guide trails forecasts",
+  "summary": "Carnival's fourth-quarter adjusted EPS of $0.24 came in 20% above its own September guidance on record revenue of $6.5 billion, and the cruise operator raised its quarterly dividend to $0.20 from $0.15. It guided to 2027 adjusted EPS of about $2.50, up from $2.28 but below the $2.57 consensus, with nearly two-thirds of the year already booked at record prices; shares were up 6.9% around midday Friday.",
+  "why": "The results inform demand and pricing expectations for Royal Caribbean and Norwegian, which also traded more than 6% higher. The main uncertainties are a projected 0.9% constant-currency dip in first-quarter net yields and a 2027 fuel bill of roughly $2.26 billion that depends on oil prices.",
+  "tickers": [
+   "CCL",
+   "RCL",
+   "NCLH"
+  ],
+  "sources": [
+   {
+    "name": "Carnival Q4 release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm"
+   },
+   {
+    "name": "Investing.com via Yahoo (estimates)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html"
+   },
+   {
+    "name": "Benzinga (shares)",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days"
+   }
+  ]
+ },
+ {
+  "id": "nvda-doj-kessler-chip-smuggling-probe-2026-12-18",
+  "date": "2026-12-18 11:04 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "DOJ sought to question US export-control chief in Nvidia smuggling probe, Reuters says",
+  "summary": "Justice Department officials tried months ago to question Jeffrey Kessler, who runs the Commerce bureau that polices chip exports, about his role in a probe into suspected smuggling of Nvidia chips to China, two sources told Reuters. Kessler declined to answer when approached, the sources said; an administration official said the two sides later met through proper channels, and Commerce described a strong partnership with the DOJ.",
+  "why": "The report adds to scrutiny of how Washington enforces chip export rules that shape China sales for Nvidia, AMD and other suppliers. Reuters could not establish which case was involved or what became of the DOJ's concerns, and Democrats who take control of House Foreign Affairs next month plan to seek Kessler's testimony.",
+  "tickers": [
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/politics-news/exclusiveus-justice-department-sought-to-question-lutnick-lieutenant-over-role-in-nvidia-chip-smuggling-probe-sources-say-5094739"
+   }
+  ]
+ },
+ {
+  "id": "ftc-doj-reverse-acquihires-hsr-filings-2026-12-17",
+  "date": "2026-12-17 23:57 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "US antitrust agencies move to close 'reverse acquihire' gap used in Big Tech AI deals",
+  "summary": "The FTC and Justice Department said deals that license a startup's technology and hire its key staff will ordinarily count as asset acquisitions, requiring a merger filing and a 30-day wait once size thresholds are met. The policy took effect immediately on Thursday, and the agencies said they could seek court orders or monetary penalties when a reportable deal goes unfiled.",
+  "why": "The stance could slow a deal structure associated with Amazon, Alphabet, Meta and Microsoft as they compete for AI talent. It does not bind courts, so the agencies' reading of the law remains untested, and licences or hiring done on their own fall outside the statement.",
+  "tickers": [
+   "AMZN",
+   "GOOGL",
+   "META",
+   "MSFT"
+  ],
+  "sources": [
+   {
+    "name": "Latham & Watkins",
+    "url": "https://www.lw.com/en/insights/ftc-and-doj-issue-joint-policy-statement-advising-reverse-acquihire-transactions-are-hsr-reportable"
+   },
+   {
+    "name": "Sullivan & Cromwell",
+    "url": "https://www.sullcrom.com/insights/memo/2026/December/Reverse-Acquihires-May-Require-HSR-Premerger-Notification"
+   },
+   {
+    "name": "The Inference (companies)",
+    "url": "https://theinference.org/article/ftc-and-doj-require-30-days-antitrust-review-before-ai-talent-and-technology-deals-close"
+   }
+  ]
+ },
+ {
+  "id": "bb-q3-fy27-qnx-record-guide-raise-2026-12-17",
+  "date": "2026-12-17 22:00 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "BlackBerry gains about 14% as QNX car software grows 35% and full-year outlook rises",
+  "summary": "BlackBerry's fiscal third-quarter revenue rose 15% to $163.7 million, ahead of the $150.7 million estimate, as QNX sales climbed 35% to a record $92.7 million. The company now expects fiscal 2027 revenue of $635 million to $643 million, up from $616 million to $636 million, and shares were about 14% higher late Friday morning after slipping in after-hours trading on Thursday.",
+  "why": "QNX supplies embedded software to carmakers, so its growth offers a read on vehicle software spending. Offsetting signals include a fourth-quarter revenue guide of $155 million to $163 million, below the $165 million estimate, a 9% drop in Secure Communications sales and a trimmed operating cash flow forecast.",
+  "tickers": [
+   "BB"
+  ],
+  "sources": [
+   {
+    "name": "BlackBerry release (StockTitan)",
+    "url": "https://www.stocktitan.net/news/BB/black-berry-reports-third-quarter-fiscal-year-2027-l9s3jg6gezhg.html"
+   },
+   {
+    "name": "Investrade (estimates)",
+    "url": "https://investrade.com/mid-morning-look-december-18-2026/"
+   },
+   {
+    "name": "The Company Chronicle (prior outlook)",
+    "url": "https://thecompanychronicle.com/story/blackberry-q3-fiscal-2027-qnx-record-93-million-outlook-raised-cash-flow-cut-december-17-2026"
+   }
+  ]
+ },
+ {
   "id": "dri-q2-fy27-eps-miss-sales-outlook-2026-12-18",
   "date": "2026-12-18 12:00 UTC",
   "impact": "medium",
