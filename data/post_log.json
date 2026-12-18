@@ -1171,5 +1171,17 @@
  "digest-2026-12-18-16": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "news-macro-sp500-broad-rally-micron-slides-2026-12-18": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-panw-ftnt-cybersecurity-rally-record-high-2026-12-18": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
