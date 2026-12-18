@@ -206,17 +206,17 @@
    "score": 0.86
   },
   {
-   "firm": "Chardan Capital",
-   "scored": 22,
-   "avg_ret": 1.3,
-   "hit": 45,
-   "score": 0.7
-  },
-  {
    "firm": "Exane BNP Paribas",
    "scored": 86,
    "avg_ret": 0.9,
    "hit": 47,
+   "score": 0.7
+  },
+  {
+   "firm": "Chardan Capital",
+   "scored": 22,
+   "avg_ret": 1.3,
+   "hit": 45,
    "score": 0.7
   },
   {
@@ -276,17 +276,17 @@
    "score": -0.71
   },
   {
-   "firm": "Redburn Atlantic",
-   "scored": 41,
-   "avg_ret": -1.2,
-   "hit": 41,
-   "score": -0.77
-  },
-  {
    "firm": "OTR Global",
    "scored": 17,
    "avg_ret": -1.7,
    "hit": 29,
+   "score": -0.77
+  },
+  {
+   "firm": "Redburn Atlantic",
+   "scored": 41,
+   "avg_ret": -1.2,
+   "hit": 41,
    "score": -0.77
   },
   {

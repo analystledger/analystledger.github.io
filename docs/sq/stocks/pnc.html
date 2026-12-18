@@ -75,6 +75,73 @@
   </div>
 </section>
 
+
+<section class="card" id="signal" style="margin-top:16px">
+  <h2 style="margin-top:0">Sinjali Ledger <span class="pill ">Neutral</span> <span class="muted small">(+0)</span></h2>
+  <p class="muted small">Llogaritur me rregulla fikse nga vlerësimet, çmimet dhe raportet në SEC – nuk është mendim dhe as rekomandim. <a href="../about.html#signal">Si funksionon</a></p>
+  <div class="tw"><table class="ev">
+  <thead><tr><th>Pjesa</th><th>Leximi</th><th>Pikë</th></tr></thead>
+  <tbody>
+  <tr><td>Firmat më të mira</td><td>Asnjë firmë e renditur lart nuk e ka vlerësuar në 12 muajt e fundit</td><td>+0</td></tr>
+  <tr><td>Trendi</td><td>Mbyllja $196.01 kundrejt mesatares 50-ditore $219.03 (-10.5%)</td><td>-1</td></tr>
+  <tr><td>Të dhënat themelore</td><td>5 nga 5 kontrolle të kaluara (Q3 2026) — <a href="#fundamentals">detaje</a></td><td>+1</td></tr>
+  <tr><td>Ulje të fundit</td><td>Asnjë nga 10 firmat kryesore në 30 ditët e fundit</td><td>+0</td></tr>
+  </tbody></table></div>
+  <p class="note">Shuma +2 ose më shumë = Pozitiv, −2 ose më pak = Negativ, përndryshe Neutral. Historiku dhe trendet e kaluara nuk garantojnë rezultate në të ardhmen.</p>
+</section>
+
+<section class="card" id="fundamentals" style="margin-top:16px">
+  <h2 style="margin-top:0">Llogarit të dhënat themelore</h2>
+  
+  <p class="muted small">Tremujori i fundit i raportuar (Q3 2026) krahasuar me të njëjtin tremujor një vit më parë, nga raportet e kompanisë në SEC. Vendosni pragjet tuaja dhe shtypni Llogarit.</p>
+  <div class="fc-form" style="display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:8px 0 12px">
+    <label>Rritja min. e të ardhurave %<br><input type="number" step="0.5" id="fc-rev" value="0.0" style="width:90px"></label>
+    <label>Rritja min. e EPS %<br><input type="number" step="0.5" id="fc-eps" value="0.0" style="width:90px"></label>
+    <label>Marzhi min. neto %<br><input type="number" step="0.5" id="fc-mar" value="0.0" style="width:90px"></label>
+    <label>Maks. borxh / kapital<br><input type="number" step="0.1" min="0" id="fc-de" value="1.5" style="width:90px"></label>
+    <label><input type="checkbox" id="fc-ocf" checked> Kërko rrjedhë pozitive operative të parasë</label>
+    <button type="button" class="btn" id="fc-go">Llogarit</button>
+    <button type="button" class="btn ghost" id="fc-reset">Rivendos</button>
+  </div>
+  <div class="tw"><table class="ev"><thead><tr><th>Kontrolli</th><th>Vlera</th><th>Pragu juaj</th><th>Rezultati</th></tr></thead><tbody id="fc-rows"></tbody></table></div>
+  <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
+  <p class="note">Burimi: SEC EDGAR (vetëm kompanitë amerikane). Të dhënat u përditësuan 2026-12-18. Të ardhurat dhe fitimet mund të përfshijnë zëra të njëhershëm; lexoni raportin para se të vendosni.</p>
+  <script type="application/json" id="fc-data">{"de": 1.28, "debt": 79757000000, "eps": 4.97, "eps_g": 14.3, "eps_prev": 4.35, "equity": 62353000000, "margin": 31.7, "ni": 2081000000, "ocf": 4384000000, "ocf_year": 2025, "q": "Q3 2026", "rev": 6562000000, "rev_g": 10.9, "rev_prev": 5915000000}</script>
+  <script type="application/json" id="fc-i18n">{"de": "Borxhi afatgjat\u00eb / kapitali", "eps": "Rritja e EPS s\u00eb holluar (vjetore)", "fail": "Nuk kalon", "mar": "Marzhi neto", "mixed": "T\u00eb p\u00ebrziera", "na": "Pa t\u00eb dh\u00ebna", "neg": "kapital negativ", "ocf": "Rrjedha operative e paras\u00eb (viti i fundit i plot\u00eb)", "of": "{x} nga {n} kontrolle t\u00eb kaluara", "off": "nuk k\u00ebrkohet", "pass": "Kalon", "pos": "duhet t\u00eb jet\u00eb pozitive", "rev": "Rritja e t\u00eb ardhurave (vjetore)", "strong": "T\u00eb forta", "weak": "T\u00eb dob\u00ebta"}</script>
+  <script>
+  (function(){
+    var F=JSON.parse(document.getElementById('fc-data').textContent), L=JSON.parse(document.getElementById('fc-i18n').textContent);
+    var D={rev:0.0,eps:0.0,mar:0.0,de:1.5};
+    function $(i){return document.getElementById(i)}
+    function big(v){if(v==null)return'—';var a=Math.abs(v),s=v<0?'-':'';return a>=1e9?s+'$'+(a/1e9).toFixed(2)+'B':a>=1e6?s+'$'+(a/1e6).toFixed(1)+'M':s+'$'+a.toFixed(0)}
+    function pc(v){return v==null?'—':(v>0?'+':'')+v.toFixed(1)+'%'}
+    function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+    function num(id,d){var x=parseFloat($(id).value);return isNaN(x)?d:x}
+    function run(){
+      var t={rev:num('fc-rev',D.rev),eps:num('fc-eps',D.eps),mar:num('fc-mar',D.mar),de:num('fc-de',D.de),ocf:$('fc-ocf').checked};
+      var rows=[
+        [L.rev, pc(F.rev_g)+' <span class="muted small">('+big(F.rev)+' vs '+big(F.rev_prev)+')</span>', '> '+t.rev+'%', F.rev_g==null?null:F.rev_g>t.rev],
+        [L.eps, pc(F.eps_g)+' <span class="muted small">('+(F.eps==null?'—':'$'+F.eps)+' vs '+(F.eps_prev==null?'—':'$'+F.eps_prev)+')</span>', '> '+t.eps+'%', F.eps_g==null?null:F.eps_g>t.eps],
+        [L.mar, pc(F.margin), '> '+t.mar+'%', F.margin==null?null:F.margin>t.mar],
+        [L.ocf, big(F.ocf)+(F.ocf_year?' <span class="muted small">('+F.ocf_year+')</span>':''), t.ocf?L.pos:L.off, !t.ocf?undefined:(F.ocf==null?null:F.ocf>0)],
+        [L.de, F.equity!=null&&F.equity<=0?L.neg:(F.de==null?'—':F.de.toFixed(2)), '≤ '+t.de, F.equity!=null&&F.equity<=0?false:(F.de==null?null:F.de<=t.de)]
+      ];
+      var h='',x=0,n=0;
+      rows.forEach(function(r){var res=r[3]===undefined?'—':r[3]===null?L.na:(r[3]?'<b class="up">'+L.pass+'</b>':'<b class="down">'+L.fail+'</b>');
+        if(r[3]===true||r[3]===false){n++;if(r[3])x++}
+        h+='<tr><td>'+esc(r[0])+'</td><td>'+r[1]+'</td><td>'+esc(r[2])+'</td><td>'+res+'</td></tr>'});
+      $('fc-rows').innerHTML=h;
+      var q=n?x/n:0, lab=n<3?'':(q>=0.8?L.strong:q<=0.2?L.weak:L.mixed);
+      $('fc-sum').textContent=L.of.replace('{x}',x).replace('{n}',n)+(lab?' — '+lab:'');
+    }
+    $('fc-go').onclick=run;
+    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;run()};
+    run();
+  })();
+  </script>
+  
+</section>
+
 <h2>Historia e vlerësimeve</h2>
 
 <div class="tw"><table class="ev">
@@ -111,7 +178,7 @@
 </main>
 <footer class="wrap foot">
   <p><strong>Mohim përgjegjësie:</strong> Analyst Ledger publikon regjistrime faktike të ndryshimeve të raportuara publikisht të vlerësimeve dhe objektivave të çmimit nga analistët, vetëm për informim. Asgjë këtu nuk është këshillë investimi apo rekomandim për të blerë ose shitur ndonjë letër me vlerë. Të dhënat mund të jenë të vonuara ose jo të plota — verifikoni gjithmonë me burimin origjinal.</p>
-  <p>986 ndryshime vlerësimi · 317 analistë · 643 aksione · Përditësuar 2026-12-18 12:02 UTC · <a href="../../feed.xml">RSS</a> · <a href="../terms.html">Kushtet</a> · <a href="../privacy.html">Privatësia</a></p>
+  <p>986 ndryshime vlerësimi · 317 analistë · 643 aksione · Përditësuar 2026-12-18 12:20 UTC · <a href="../../feed.xml">RSS</a> · <a href="../terms.html">Kushtet</a> · <a href="../privacy.html">Privatësia</a></p>
 </footer>
 <script src="../../assets/app.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>

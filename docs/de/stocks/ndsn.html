@@ -75,6 +75,73 @@
   </div>
 </section>
 
+
+<section class="card" id="signal" style="margin-top:16px">
+  <h2 style="margin-top:0">Ledger-Signal <span class="pill ">Neutral</span> <span class="muted small">(+0)</span></h2>
+  <p class="muted small">Nach festen Regeln aus Bewertungen, Kursen und SEC-Berichten berechnet – keine Meinung und keine Empfehlung. <a href="../about.html#signal">So funktioniert es</a></p>
+  <div class="tw"><table class="ev">
+  <thead><tr><th>Teil</th><th>Wert</th><th>Punkte</th></tr></thead>
+  <tbody>
+  <tr><td>Bestplatzierte Häuser</td><td>1 Häuser mit einer Bilanz besser als der S&amp;P 500; gewichtete Einschätzung +1.00<br><span class="muted small">DA Davidson: Buy (2026-08-24)</span><br><span class="muted small">Mindestens 2 Häuser nötig, damit es zählt</span></td><td>+0</td></tr>
+  <tr><td>Trend</td><td>Schlusskurs $318.60 ggü. 50-Tage-Durchschnitt $324.94 (-1.9%)</td><td>-1</td></tr>
+  <tr><td>Fundamentaldaten</td><td>5 von 5 Prüfungen bestanden (Q2 2026) — <a href="#fundamentals">Details</a></td><td>+1</td></tr>
+  <tr><td>Jüngste Herabstufungen</td><td>Keine durch Top-10-Häuser in den letzten 30 Tagen</td><td>+0</td></tr>
+  </tbody></table></div>
+  <p class="note">Summe ab +2 = Positiv, −2 oder weniger = Negativ, sonst Neutral. Frühere Erfolgsbilanzen und Trends garantieren keine künftigen Ergebnisse.</p>
+</section>
+
+<section class="card" id="fundamentals" style="margin-top:16px">
+  <h2 style="margin-top:0">Fundamentaldaten berechnen</h2>
+  
+  <p class="muted small">Letztes gemeldetes Quartal (Q2 2026) im Vergleich zum Vorjahresquartal, aus den SEC-Berichten des Unternehmens. Legen Sie eigene Schwellen fest und klicken Sie auf Berechnen.</p>
+  <div class="fc-form" style="display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:8px 0 12px">
+    <label>Min. Umsatzwachstum %<br><input type="number" step="0.5" id="fc-rev" value="0.0" style="width:90px"></label>
+    <label>Min. EPS-Wachstum %<br><input type="number" step="0.5" id="fc-eps" value="0.0" style="width:90px"></label>
+    <label>Min. Nettomarge %<br><input type="number" step="0.5" id="fc-mar" value="0.0" style="width:90px"></label>
+    <label>Max. Schulden / Eigenkapital<br><input type="number" step="0.1" min="0" id="fc-de" value="1.5" style="width:90px"></label>
+    <label><input type="checkbox" id="fc-ocf" checked> Positiven operativen Cashflow verlangen</label>
+    <button type="button" class="btn" id="fc-go">Berechnen</button>
+    <button type="button" class="btn ghost" id="fc-reset">Zurücksetzen</button>
+  </div>
+  <div class="tw"><table class="ev"><thead><tr><th>Prüfung</th><th>Wert</th><th>Ihre Schwelle</th><th>Ergebnis</th></tr></thead><tbody id="fc-rows"></tbody></table></div>
+  <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
+  <p class="note">Quelle: SEC EDGAR (nur US-Emittenten). Daten aktualisiert 2026-12-18. Umsatz und Gewinn können Einmaleffekte enthalten; lesen Sie den Bericht, bevor Sie entscheiden.</p>
+  <script type="application/json" id="fc-data">{"de": 0.53, "debt": 1764713000, "eps": 2.73, "eps_g": 23.0, "eps_prev": 2.22, "equity": 3311629000, "margin": 18.7, "ni": 152846000, "ocf": 719175000, "ocf_year": 2025, "q": "Q2 2026", "rev": 817667000, "rev_g": 10.3, "rev_prev": 741509000}</script>
+  <script type="application/json" id="fc-i18n">{"de": "Langfristige Schulden / Eigenkapital", "eps": "Wachstum verw\u00e4sserter EPS (gg\u00fc. Vorjahr)", "fail": "Nicht bestanden", "mar": "Nettomarge", "mixed": "Gemischt", "na": "Keine Daten", "neg": "negatives Eigenkapital", "ocf": "Operativer Cashflow (letztes volles Jahr)", "of": "{x} von {n} Pr\u00fcfungen bestanden", "off": "nicht verlangt", "pass": "Bestanden", "pos": "muss positiv sein", "rev": "Umsatzwachstum (gg\u00fc. Vorjahr)", "strong": "Stark", "weak": "Schwach"}</script>
+  <script>
+  (function(){
+    var F=JSON.parse(document.getElementById('fc-data').textContent), L=JSON.parse(document.getElementById('fc-i18n').textContent);
+    var D={rev:0.0,eps:0.0,mar:0.0,de:1.5};
+    function $(i){return document.getElementById(i)}
+    function big(v){if(v==null)return'—';var a=Math.abs(v),s=v<0?'-':'';return a>=1e9?s+'$'+(a/1e9).toFixed(2)+'B':a>=1e6?s+'$'+(a/1e6).toFixed(1)+'M':s+'$'+a.toFixed(0)}
+    function pc(v){return v==null?'—':(v>0?'+':'')+v.toFixed(1)+'%'}
+    function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+    function num(id,d){var x=parseFloat($(id).value);return isNaN(x)?d:x}
+    function run(){
+      var t={rev:num('fc-rev',D.rev),eps:num('fc-eps',D.eps),mar:num('fc-mar',D.mar),de:num('fc-de',D.de),ocf:$('fc-ocf').checked};
+      var rows=[
+        [L.rev, pc(F.rev_g)+' <span class="muted small">('+big(F.rev)+' vs '+big(F.rev_prev)+')</span>', '> '+t.rev+'%', F.rev_g==null?null:F.rev_g>t.rev],
+        [L.eps, pc(F.eps_g)+' <span class="muted small">('+(F.eps==null?'—':'$'+F.eps)+' vs '+(F.eps_prev==null?'—':'$'+F.eps_prev)+')</span>', '> '+t.eps+'%', F.eps_g==null?null:F.eps_g>t.eps],
+        [L.mar, pc(F.margin), '> '+t.mar+'%', F.margin==null?null:F.margin>t.mar],
+        [L.ocf, big(F.ocf)+(F.ocf_year?' <span class="muted small">('+F.ocf_year+')</span>':''), t.ocf?L.pos:L.off, !t.ocf?undefined:(F.ocf==null?null:F.ocf>0)],
+        [L.de, F.equity!=null&&F.equity<=0?L.neg:(F.de==null?'—':F.de.toFixed(2)), '≤ '+t.de, F.equity!=null&&F.equity<=0?false:(F.de==null?null:F.de<=t.de)]
+      ];
+      var h='',x=0,n=0;
+      rows.forEach(function(r){var res=r[3]===undefined?'—':r[3]===null?L.na:(r[3]?'<b class="up">'+L.pass+'</b>':'<b class="down">'+L.fail+'</b>');
+        if(r[3]===true||r[3]===false){n++;if(r[3])x++}
+        h+='<tr><td>'+esc(r[0])+'</td><td>'+r[1]+'</td><td>'+esc(r[2])+'</td><td>'+res+'</td></tr>'});
+      $('fc-rows').innerHTML=h;
+      var q=n?x/n:0, lab=n<3?'':(q>=0.8?L.strong:q<=0.2?L.weak:L.mixed);
+      $('fc-sum').textContent=L.of.replace('{x}',x).replace('{n}',n)+(lab?' — '+lab:'');
+    }
+    $('fc-go').onclick=run;
+    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;run()};
+    run();
+  })();
+  </script>
+  
+</section>
+
 <h2>Bewertungshistorie</h2>
 
 <div class="tw"><table class="ev">
@@ -111,7 +178,7 @@
 </main>
 <footer class="wrap foot">
   <p><strong>Haftungsausschluss:</strong> Analyst Ledger veröffentlicht sachliche Aufzeichnungen öffentlich gemeldeter Bewertungs- und Kurszieländerungen von Analysten ausschließlich zur Information. Nichts hier ist Anlageberatung oder eine Empfehlung zum Kauf oder Verkauf eines Wertpapiers. Daten können verzögert oder unvollständig sein — prüfen Sie stets die Originalquelle.</p>
-  <p>986 Bewertungsänderungen · 317 Analysten · 643 Aktien · Aktualisiert 2026-12-18 12:02 UTC · <a href="../../feed.xml">RSS</a> · <a href="../terms.html">Nutzungsbedingungen</a> · <a href="../privacy.html">Datenschutz</a></p>
+  <p>986 Bewertungsänderungen · 317 Analysten · 643 Aktien · Aktualisiert 2026-12-18 12:20 UTC · <a href="../../feed.xml">RSS</a> · <a href="../terms.html">Nutzungsbedingungen</a> · <a href="../privacy.html">Datenschutz</a></p>
 </footer>
 <script src="../../assets/app.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>
