@@ -3619,6 +3619,16 @@
    "de": "Bei Banken und Versicherern funktionieren operativer Cashflow und Verschuldungsquoten anders (Einlagen und Rückstellungen laufen darüber), daher beurteilen Sie sie vor allem nach Umsatz, EPS und Marge.",
    "sq": "Për bankat dhe siguruesit, rrjedha operative e parasë dhe raportet e borxhit funksionojnë ndryshe (depozitat dhe rezervat kalojnë përmes tyre), ndaj gjykojini kryesisht sipas të ardhurave, EPS dhe marzhit.",
    "sr": "Kod banaka i osiguravača operativni novčani tok i racio duga funkcionišu drugačije (kroz njih prolaze depoziti i rezerve), pa ih procenjujte uglavnom po prihodu, EPS i marži."
+  },
+  "Ledger signal and fundamentals are calculated by fixed rules, not opinions —": {
+   "de": "Ledger-Signal und Fundamentaldaten werden nach festen Regeln berechnet, nicht als Meinung –",
+   "sq": "Sinjali Ledger dhe të dhënat themelore llogariten me rregulla fikse, nuk janë mendime –",
+   "sr": "Ledger signal i osnovni pokazatelji izračunavaju se po fiksnim pravilima, nisu mišljenja –"
+  },
+  "how they work": {
+   "de": "so funktionieren sie",
+   "sq": "si funksionojnë",
+   "sr": "kako funkcionišu"
   }
  },
  "js": {
