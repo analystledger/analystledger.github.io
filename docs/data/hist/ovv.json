@@ -1,6 +1,5 @@
-{"t":"OVV","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"OVV","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 31.61],
 ["2021-12-20", 30.99],
 ["2021-12-21", 31.97],
 ["2021-12-22", 32.47],
@@ -1253,7 +1252,8 @@
 ["2026-12-11", 55.53],
 ["2026-12-14", 54.63],
 ["2026-12-15", 52.42],
-["2026-12-16", 53.4]],
+["2026-12-16", 53.4],
+["2026-12-17", 54.75]],
 "a":[
 ["2026-11-05", "Truist Securities", "Buy", "Buy", "pt_change", 90.0, 77.0],
 ["2026-11-05", "Wells Fargo", "Overweight", "Overweight", "pt_change", 81.0, 82.0],
@@ -1476,6 +1476,5 @@
 ["2021-03-24", "Tudor Pickering", "Accumulate", "Buy", "upgrade", 30.0, null],
 ["2021-03-11", "Morgan Stanley", "", "Equal-Weight", "pt_change", 32.0, 17.0],
 ["2021-02-19", "RBC Capital", "", "Sector Perform", "pt_change", 23.0, 18.0],
-["2021-02-11", "Truist Securities", "Hold", "Buy", "upgrade", 30.0, 16.0],
-["2020-12-16", "CIBC", "Underperformer", "Neutral", "upgrade", 19.0, 12.0]],
+["2021-02-11", "Truist Securities", "Hold", "Buy", "upgrade", 30.0, 16.0]],
 "r":[["2026-09", 6, 16, 5, 0, 0], ["2026-10", 4, 16, 6, 0, 0], ["2026-11", 6, 16, 4, 0, 0], ["2026-12", 6, 16, 5, 0, 0]]}

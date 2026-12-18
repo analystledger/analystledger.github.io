@@ -1,6 +1,5 @@
-{"t":"GMAB","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"GMAB","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 37.94],
 ["2021-12-20", 38.83],
 ["2021-12-21", 39.24],
 ["2021-12-22", 39.88],
@@ -1385,6 +1384,5 @@
 ["2021-02-24", "SVB Leerink", "", "Market Perform", "pt_change", 36.0, 38.0],
 ["2021-01-26", "SVB Leerink", "", "Market Perform", "pt_change", 38.0, 34.0],
 ["2021-01-19", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 41.0, null],
-["2021-01-15", "HC Wainwright & Co.", "", "Buy", "pt_change", 49.0, 44.0],
-["2020-12-16", "Morgan Stanley", "", "Overweight", "pt_change", 41.0, 37.0]],
+["2021-01-15", "HC Wainwright & Co.", "", "Buy", "pt_change", 49.0, 44.0]],
 "r":[["2026-09", 1, 9, 1, 0, 0], ["2026-10", 1, 10, 1, 0, 0], ["2026-11", 1, 9, 2, 0, 0], ["2026-12", 1, 9, 2, 0, 0]]}

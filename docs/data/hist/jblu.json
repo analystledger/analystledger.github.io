@@ -1,6 +1,5 @@
-{"t":"JBLU","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"JBLU","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 13.91],
 ["2021-12-20", 13.65],
 ["2021-12-21", 14.52],
 ["2021-12-22", 14.64],
@@ -1253,7 +1252,8 @@
 ["2026-12-11", 3.67],
 ["2026-12-14", 3.48],
 ["2026-12-15", 3.32],
-["2026-12-16", 3.3]],
+["2026-12-16", 3.3],
+["2026-12-17", 3.36]],
 "a":[
 ["2026-11-10", "UBS", "Neutral", "Neutral", "pt_change", 4.0, 3.5],
 ["2026-11-05", "Deutsche Bank", "Hold", "Buy", "upgrade", 5.5, 3.0],
@@ -1370,6 +1370,5 @@
 ["2021-02-22", "Deutsche Bank", "Hold", "Buy", "upgrade", 21.0, null],
 ["2021-01-29", "Morgan Stanley", "", "Overweight", "pt_change", 18.0, 17.0],
 ["2021-01-15", "Vertical Group", "Buy", "Hold", "downgrade", null, null],
-["2021-01-14", "Susquehanna", "", "Neutral", "pt_change", 15.0, 12.0],
-["2020-12-16", "JP Morgan", "Overweight", "Underweight", "downgrade", null, null]],
+["2021-01-14", "Susquehanna", "", "Neutral", "pt_change", 15.0, 12.0]],
 "r":[["2026-09", 0, 0, 10, 4, 3], ["2026-10", 0, 0, 12, 2, 3], ["2026-11", 0, 2, 10, 2, 3], ["2026-12", 0, 2, 10, 2, 3]]}

@@ -1,6 +1,5 @@
-{"t":"MC","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"MC","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 61.51],
 ["2021-12-20", 60.34],
 ["2021-12-21", 61.3],
 ["2021-12-22", 62.39],
@@ -1357,6 +1356,5 @@
 ["2021-02-11", "Morgan Stanley", "", "Equal-Weight", "pt_change", 57.0, 55.0],
 ["2021-01-11", "Morgan Stanley", "", "Equal-Weight", "pt_change", 55.0, 52.0],
 ["2021-01-07", "JP Morgan", "Underweight", "Neutral", "upgrade", 50.0, 34.0],
-["2021-01-05", "UBS", "Neutral", "Buy", "upgrade", 56.0, 40.0],
-["2020-12-16", "Seaport Global", "", "Neutral", "initiate", null, null]],
+["2021-01-05", "UBS", "Neutral", "Buy", "upgrade", 56.0, 40.0]],
 "r":[["2026-10", 2, 2, 6, 1, 0], ["2026-11", 1, 2, 7, 1, 0], ["2026-12", 1, 2, 7, 1, 0]]}

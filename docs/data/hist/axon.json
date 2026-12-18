@@ -1,6 +1,5 @@
-{"t":"AXON","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"AXON","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 144.93],
 ["2021-12-20", 150.86],
 ["2021-12-21", 156.7],
 ["2021-12-22", 159.01],
@@ -1253,7 +1252,8 @@
 ["2026-12-11", 394.08],
 ["2026-12-14", 392.09],
 ["2026-12-15", 391.94],
-["2026-12-16", 391.28]],
+["2026-12-16", 391.28],
+["2026-12-17", 414.61]],
 "a":[
 ["2026-11-09", "Barclays", "Overweight", "Overweight", "pt_change", 507.0, 688.0],
 ["2026-11-07", "JP Morgan", "Overweight", "Overweight", "pt_change", 610.0, 755.0],
@@ -1397,6 +1397,5 @@
 ["2021-02-26", "Needham", "", "Buy", "pt_change", 190.0, 130.0],
 ["2021-02-12", "JP Morgan", "Overweight", "Neutral", "downgrade", 179.0, 129.0],
 ["2021-02-01", "Morgan Stanley", "", "Overweight", "initiate", 185.0, null],
-["2021-01-15", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 185.0, 115.0],
-["2020-12-16", "JMP Securities", "Market Outperform", "Market Perform", "downgrade", null, null]],
+["2021-01-15", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 185.0, 115.0]],
 "r":[["2026-09", 8, 10, 3, 0, 0], ["2026-10", 8, 10, 3, 0, 0], ["2026-11", 9, 9, 3, 0, 0], ["2026-12", 8, 10, 4, 0, 0]]}

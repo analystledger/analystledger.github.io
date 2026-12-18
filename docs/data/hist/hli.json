@@ -1,6 +1,5 @@
-{"t":"HLI","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"HLI","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 99.69],
 ["2021-12-20", 99.69],
 ["2021-12-21", 101.31],
 ["2021-12-22", 101.78],
@@ -1340,6 +1339,5 @@
 ["2021-10-29", "Morgan Stanley", "", "Underweight", "pt_change", 106.0, 103.0],
 ["2021-07-14", "Keefe, Bruyette & Woods", "Market Perform", "Underperform", "downgrade", 80.0, null],
 ["2021-03-19", "Goldman Sachs", "Buy", "Neutral", "downgrade", 73.0, 82.0],
-["2021-01-29", "Morgan Stanley", "", "Underweight", "pt_change", 77.0, 80.0],
-["2020-12-16", "Seaport Global", "", "Neutral", "initiate", null, null]],
-"r":[["2026-09", 2, 3, 6, 0, 0], ["2026-10", 3, 3, 5, 0, 0], ["2026-11", 2, 3, 6, 0, 0], ["2026-12", 2, 3, 6, 0, 0]]}
+["2021-01-29", "Morgan Stanley", "", "Underweight", "pt_change", 77.0, 80.0]],
+"r":[["2026-09", 2, 3, 6, 0, 0], ["2026-10", 3, 3, 5, 0, 0], ["2026-11", 2, 3, 6, 0, 0], ["2026-12", 1, 3, 7, 0, 0]]}

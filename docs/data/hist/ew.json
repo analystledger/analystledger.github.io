@@ -1,6 +1,5 @@
-{"t":"EW","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"EW","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 122.12],
 ["2021-12-20", 120.03],
 ["2021-12-21", 124.4],
 ["2021-12-22", 127.83],
@@ -1253,7 +1252,8 @@
 ["2026-12-11", 105.83],
 ["2026-12-14", 105.5],
 ["2026-12-15", 104.61],
-["2026-12-16", 106.69]],
+["2026-12-16", 106.69],
+["2026-12-17", 106.3]],
 "a":[
 ["2026-11-11", "TD Cowen", "Buy", "Buy", "pt_change", 121.0, 117.0],
 ["2026-11-06", "UBS", "Buy", "Buy", "pt_change", 118.0, 110.0],
@@ -1547,6 +1547,5 @@
 ["2021-04-21", "Morgan Stanley", "", "Overweight", "pt_change", 108.0, 99.0],
 ["2021-04-21", "Raymond James", "", "Outperform", "pt_change", 101.0, 96.0],
 ["2021-04-15", "Atlantic Equities", "", "Neutral", "initiate", 85.0, null],
-["2021-04-05", "Evercore ISI Group", "In-Line", "Outperform", "upgrade", null, null],
-["2020-12-16", "Citigroup", "Buy", "Neutral", "downgrade", null, null]],
+["2021-04-05", "Evercore ISI Group", "In-Line", "Outperform", "upgrade", null, null]],
 "r":[["2026-09", 4, 18, 7, 0, 0], ["2026-10", 5, 18, 7, 0, 0], ["2026-11", 5, 20, 4, 0, 1], ["2026-12", 6, 21, 3, 0, 1]]}

@@ -1,6 +1,5 @@
-{"t":"NTNX","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"NTNX","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 30.63],
 ["2021-12-20", 29.96],
 ["2021-12-21", 32.19],
 ["2021-12-22", 32.37],
@@ -1460,6 +1459,5 @@
 ["2021-04-08", "Morgan Stanley", "", "Equal-Weight", "pt_change", 30.0, 35.0],
 ["2021-02-26", "Morgan Stanley", "", "Equal-Weight", "pt_change", 35.0, 32.0],
 ["2021-02-25", "Needham", "", "Buy", "pt_change", 43.0, 37.0],
-["2021-02-25", "Keybanc", "", "Overweight", "pt_change", 42.0, 37.0],
-["2020-12-16", "Morgan Stanley", "", "Equal-Weight", "pt_change", 32.0, 31.0]],
+["2021-02-25", "Keybanc", "", "Overweight", "pt_change", 42.0, 37.0]],
 "r":[["2026-09", 3, 6, 7, 0, 0], ["2026-10", 3, 7, 7, 0, 0], ["2026-11", 3, 6, 8, 0, 0], ["2026-12", 3, 6, 8, 0, 0]]}

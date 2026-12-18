@@ -1,6 +1,5 @@
-{"t":"CVI","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"CVI","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 15.32],
 ["2021-12-20", 15.37],
 ["2021-12-21", 16.21],
 ["2021-12-22", 16.28],
@@ -1253,7 +1252,8 @@
 ["2026-12-11", 27.28],
 ["2026-12-14", 26.13],
 ["2026-12-15", 24.68],
-["2026-12-16", 23.58]],
+["2026-12-16", 23.58],
+["2026-12-17", 24.77]],
 "a":[
 ["2026-10-09", "Goldman Sachs", "Sell", "Sell", "pt_change", 50.0, 36.0],
 ["2026-10-08", "Mizuho", "Underperform", "Underperform", "pt_change", 52.0, 29.0],
@@ -1310,6 +1310,5 @@
 ["2021-03-01", "Goldman Sachs", "Sell", "Sell", "pt_change", 18.0, 15.0],
 ["2021-02-24", "Scotiabank", "", "Sector Perform", "pt_change", 23.0, 17.0],
 ["2021-02-17", "Credit Suisse", "Underperform", "Neutral", "upgrade", null, null],
-["2021-01-26", "Goldman Sachs", "Sell", "Sell", "pt_change", 15.0, 13.5],
-["2020-12-16", "Raymond James", "", "Market Perform", "initiate", null, null]],
+["2021-01-26", "Goldman Sachs", "Sell", "Sell", "pt_change", 15.0, 13.5]],
 "r":[["2026-09", 0, 0, 2, 3, 1], ["2026-10", 0, 0, 2, 3, 1], ["2026-11", 0, 0, 3, 1, 1], ["2026-12", 0, 0, 4, 1, 1]]}

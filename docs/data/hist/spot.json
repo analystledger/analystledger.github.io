@@ -1,6 +1,5 @@
-{"t":"SPOT","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"SPOT","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 235.28],
 ["2021-12-20", 228.16],
 ["2021-12-21", 238.11],
 ["2021-12-22", 235.16],
@@ -1640,6 +1639,5 @@
 ["2021-02-10", "Pivotal Research", "", "Hold", "pt_change", 340.0, 260.0],
 ["2021-01-27", "Nordea Equity", "Buy", "Hold", "downgrade", null, null],
 ["2021-01-21", "Rosenblatt", "", "Buy", "pt_change", 390.0, 325.0],
-["2021-01-15", "Citigroup", "Neutral", "Sell", "downgrade", 310.0, 270.0],
-["2020-12-16", "Credit Suisse", "Outperform", "Neutral", "downgrade", null, null]],
+["2021-01-15", "Citigroup", "Neutral", "Sell", "downgrade", 310.0, 270.0]],
 "r":[["2026-09", 8, 24, 7, 0, 0], ["2026-10", 11, 21, 9, 0, 0], ["2026-11", 11, 21, 9, 0, 0], ["2026-12", 11, 22, 10, 0, 0]]}

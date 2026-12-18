@@ -1,6 +1,5 @@
-{"t":"TSN","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"TSN","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 85.43],
 ["2021-12-20", 84.84],
 ["2021-12-21", 85.27],
 ["2021-12-22", 84.93],
@@ -1253,7 +1252,8 @@
 ["2026-12-11", 62.74],
 ["2026-12-14", 62.61],
 ["2026-12-15", 63.42],
-["2026-12-16", 63.33]],
+["2026-12-16", 63.33],
+["2026-12-17", 62.32]],
 "a":[
 ["2026-10-07", "Piper Sandler", "Overweight", "Overweight", "pt_change", 56.0, 66.0],
 ["2026-09-18", "JP Morgan", "Neutral", "Overweight", "upgrade", 63.0, 65.0],
@@ -1374,6 +1374,5 @@
 ["2021-05-11", "Piper Sandler", "Overweight", "Neutral", "downgrade", 79.0, 77.0],
 ["2021-04-09", "Stephens & Co.", "", "Overweight", "pt_change", 90.0, 80.0],
 ["2021-04-01", "B of A Securities", "Neutral", "Neutral", "pt_change", 76.0, 72.0],
-["2021-02-08", "Stephens & Co.", "Equal-Weight", "Overweight", "upgrade", 80.0, null],
-["2020-12-16", "JP Morgan", "Overweight", "Neutral", "downgrade", 70.0, 72.0]],
+["2021-02-08", "Stephens & Co.", "Equal-Weight", "Overweight", "upgrade", 80.0, null]],
 "r":[["2026-09", 3, 2, 7, 0, 1], ["2026-10", 3, 2, 7, 0, 1], ["2026-11", 2, 2, 8, 0, 1], ["2026-12", 2, 4, 7, 0, 1]]}

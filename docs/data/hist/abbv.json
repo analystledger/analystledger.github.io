@@ -1,6 +1,5 @@
-{"t":"ABBV","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"ABBV","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 129.53],
 ["2021-12-20", 130.86],
 ["2021-12-21", 129.95],
 ["2021-12-22", 132.05],
@@ -1539,6 +1538,5 @@
 ["2021-02-04", "SVB Leerink", "", "Outperform", "pt_change", 140.0, 128.0],
 ["2021-02-04", "Mizuho", "Buy", "Buy", "pt_change", 126.0, 117.0],
 ["2021-02-04", "RBC Capital", "Outperform", "Outperform", "pt_change", 135.0, 129.0],
-["2021-01-28", "Morgan Stanley", "", "Overweight", "pt_change", 116.0, 120.0],
-["2020-12-16", "SVB Leerink", "", "Outperform", "pt_change", 128.0, 119.0]],
+["2021-01-28", "Morgan Stanley", "", "Overweight", "pt_change", 116.0, 120.0]],
 "r":[["2026-09", 8, 16, 5, 0, 1], ["2026-10", 8, 16, 5, 0, 1], ["2026-11", 8, 16, 5, 0, 1], ["2026-12", 8, 16, 5, 0, 1]]}

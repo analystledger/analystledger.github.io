@@ -1,6 +1,5 @@
-{"t":"LMND","src":"Yahoo Finance","updated":"2026-12-17",
+{"t":"LMND","src":"Yahoo Finance","updated":"2026-12-18",
 "p":[
-["2021-12-17", 46.28],
 ["2021-12-20", 44.55],
 ["2021-12-21", 45.83],
 ["2021-12-22", 45.05],
@@ -1352,6 +1351,5 @@
 ["2021-03-08", "Oppenheimer", "Perform", "Outperform", "upgrade", 110.0, null],
 ["2021-03-03", "JMP Securities", "", "Outperform", "pt_change", 130.0, 105.0],
 ["2021-01-21", "Piper Sandler", "", "Overweight", "pt_change", 163.0, 105.0],
-["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 90.0, 70.0],
-["2020-12-16", "Piper Sandler", "", "Overweight", "pt_change", 105.0, 71.0]],
+["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 90.0, 70.0]],
 "r":[["2026-10", 1, 2, 6, 2, 0], ["2026-11", 1, 2, 6, 2, 0], ["2026-12", 2, 2, 5, 2, 0]]}
