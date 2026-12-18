@@ -6,12 +6,12 @@
   "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
  },
  "sector_move": {
-  "tech": -14.0,
-  "comm": -0.9,
-  "disc": 4.9,
-  "fin": -1.6,
+  "tech": -13.8,
+  "comm": -0.7,
+  "disc": 4.8,
+  "fin": -1.7,
   "health": 5.5,
-  "staples": 8.9,
+  "staples": 8.8,
   "spy": -6.1
  },
  "fed": {
@@ -190,8 +190,8 @@
     {
      "name": "Company news",
      "dir": "neg",
-     "str": "Medium",
-     "text": "8 positive and 10 negative of 26 NVDA stories in the last 45 days."
+     "str": "High",
+     "text": "8 positive and 11 negative of 27 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -211,7 +211,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.0% over about 3 months."
+     "text": "Technology sector down 13.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -226,10 +226,17 @@
      "text": "S&P 500 down 6.1% over about 3 months."
     }
    ],
-   "neg": 13,
+   "neg": 14,
    "pos": 3,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-18",
+     "cat": "Regulation & legal",
+     "headline": "DOJ sought to question US export-control chief in Nvidia smuggling probe, Reuters says",
+     "tone": -1,
+     "id": "nvda-doj-kessler-chip-smuggling-probe-2026-12-18"
+    },
     {
      "date": "2026-12-17",
      "cat": "Sector alert",
@@ -257,13 +264,6 @@
      "headline": "China says Trump is open to selling it more chips; AMD gains about 5%, Micron 6%",
      "tone": 1,
      "id": "semis-trump-xi-more-chip-exports-china-2026-12-16"
-    },
-    {
-     "date": "2026-12-15",
-     "cat": "Products & contracts",
-     "headline": "Nvidia gives Amazon up to 364 days to pay for AI chips, FT says, as shares hit new low",
-     "tone": 0,
-     "id": "nvda-amazon-364-day-payment-terms-2026-12-15"
     }
    ],
    "fundamentals": {
@@ -476,7 +476,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.0% over about 3 months."
+     "text": "Technology sector down 13.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -727,7 +727,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.0% over about 3 months."
+     "text": "Technology sector down 13.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -992,7 +992,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.0% over about 3 months."
+     "text": "Technology sector down 13.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1229,7 +1229,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.0% over about 3 months."
+     "text": "Technology sector down 13.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1323,10 +1323,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 282.4,
+   "price": 282.54,
    "asof": "2026-12-18",
    "ma50": 297.49,
-   "diff": -5.1,
+   "diff": -5.0,
    "spark": [
     351.16,
     337.83,
@@ -1390,7 +1390,7 @@
     262.57,
     266.0,
     279.92,
-    282.4
+    282.54
    ],
    "ma_spark": [
     345.51,
@@ -1474,7 +1474,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "0 positive and 1 negative of 1 GOOGL stories in the last 45 days."
+     "text": "0 positive and 1 negative of 2 GOOGL stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1494,7 +1494,7 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Communication sector down 0.9% over about 3 months."
+     "text": "Communication sector down 0.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1513,6 +1513,13 @@
    "pos": 3,
    "next_earnings": "2027-02-03",
    "news": [
+    {
+     "date": "2026-12-17",
+     "cat": "Regulation & legal",
+     "headline": "US antitrust agencies move to close 'reverse acquihire' gap used in Big Tech AI deals",
+     "tone": 0,
+     "id": "ftc-doj-reverse-acquihires-hsr-filings-2026-12-17"
+    },
     {
      "date": "2026-12-16",
      "cat": "Regulation & legal",
@@ -1711,7 +1718,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "High",
-     "text": "3 positive and 0 negative of 5 AMZN stories in the last 45 days."
+     "text": "3 positive and 0 negative of 6 AMZN stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1731,7 +1738,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer discretionary sector up 4.9% over about 3 months."
+     "text": "Consumer discretionary sector up 4.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1750,6 +1757,13 @@
    "pos": 9,
    "next_earnings": "2027-02-04",
    "news": [
+    {
+     "date": "2026-12-17",
+     "cat": "Regulation & legal",
+     "headline": "US antitrust agencies move to close 'reverse acquihire' gap used in Big Tech AI deals",
+     "tone": 0,
+     "id": "ftc-doj-reverse-acquihires-hsr-filings-2026-12-17"
+    },
     {
      "date": "2026-12-17",
      "cat": "Regulation & legal",
@@ -1777,13 +1791,6 @@
      "headline": "Nvidia gives Amazon up to 364 days to pay for AI chips, FT says, as shares hit new low",
      "tone": 0,
      "id": "nvda-amazon-364-day-payment-terms-2026-12-15"
-    },
-    {
-     "date": "2026-12-01",
-     "cat": "Other",
-     "headline": "Amazon taps convertible market for $13 billion as AI spending climbs",
-     "tone": 1,
-     "id": "amzn-13b-convertible-notes-2026-12-01"
     }
    ],
    "fundamentals": {
@@ -2069,7 +2076,7 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 54.99,
+   "price": 55.03,
    "asof": "2026-12-18",
    "ma50": 60.71,
    "diff": -9.4,
@@ -2136,7 +2143,7 @@
     53.5,
     53.46,
     53.93,
-    54.99
+    55.03
    ],
    "ma_spark": [
     64.17,
@@ -2706,7 +2713,7 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Financials sector down 1.6% over about 3 months."
+     "text": "Financials sector down 1.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2764,10 +2771,10 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 355.8,
+   "price": 355.26,
    "asof": "2026-12-18",
-   "ma50": 364.84,
-   "diff": -2.5,
+   "ma50": 364.83,
+   "diff": -2.6,
    "spark": [
     335.77,
     335.21,
@@ -2831,7 +2838,7 @@
     349.11,
     348.48,
     352.82,
-    355.8
+    355.26
    ],
    "ma_spark": [
     345.38,
@@ -2896,7 +2903,7 @@
     363.95,
     364.24,
     364.6,
-    364.84
+    364.83
    ],
    "left": [
     {
@@ -2935,13 +2942,13 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Financials sector down 1.6% over about 3 months."
+     "text": "Financials sector down 1.7% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "CB is 2% below its 50-day average ($364.84)."
+     "text": "CB is 3% below its 50-day average ($364.83)."
     },
     {
      "name": "Market mood",
@@ -3164,7 +3171,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 8.9% over about 3 months."
+     "text": "Consumer staples sector up 8.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3393,7 +3400,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 8.9% over about 3 months."
+     "text": "Consumer staples sector up 8.8% over about 3 months."
     },
     {
      "name": "Price trend",
