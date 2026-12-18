@@ -43,7 +43,7 @@
   </div>
   <div class="tw"><table class="ev"><thead><tr><th>{{ _("Check") }}</th><th>{{ _("Value") }}</th><th>{{ _("Your threshold") }}</th><th>{{ _("Result") }}</th></tr></thead><tbody id="fc-rows"></tbody></table></div>
   <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
-  <p class="note">{{ _("Source: SEC EDGAR (US filers only). Data updated {d}. Revenue and earnings can include one-off items; read the filing before deciding.", d=fund_meta.updated or "—") }}</p>
+  <p class="note">{{ _("For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.") }}<br>{{ _("Source: SEC EDGAR (US filers only). Data updated {d}. Revenue and earnings can include one-off items; read the filing before deciding.", d=fund_meta.updated or "—") }}</p>
   <script type="application/json" id="fc-data">{{ s.fund|tojson }}</script>
   <script type="application/json" id="fc-i18n">{{ {"rev": _("Revenue growth (year on year)"), "eps": _("Diluted EPS growth (year on year)"), "mar": _("Net margin"), "ocf": _("Operating cash flow (last full year)"), "de": _("Long-term debt / equity"), "pass": _("Pass"), "fail": _("Fail"), "na": _("No data"), "neg": _("negative equity"), "strong": _("Strong"), "mixed": _("Mixed"), "weak": _("Weak"), "of": _("{x} of {n} checks passed"), "pos": _("must be positive"), "off": _("not required")}|tojson }}</script>
   <script>
