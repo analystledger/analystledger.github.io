@@ -38,18 +38,18 @@
     <p class="note">{{ _("Bullish / neutral / bearish views from firms over the last 12 months.") }}</p>
   </section>
   <section class="card">
-    <h2>{{ _("Best-scoring analysts") }}</h2>
+    <h2>{{ _("Best-scoring research firms") }}</h2>
     {% if ranked %}
     <ol class="list">
-    {% for a in ranked %}
-      <li><a href="analysts/{{ a.slug }}.html">{{ a.name }}</a> <span class="muted">{{ a.firm if a.name != a.firm ~ " (research team)" else "" }}</span>
-        <span class="pill {{ 'up' if a.avg_ret > 0 else 'down' }}">{{ a.avg_ret|pct }}</span></li>
+    {% for f in ranked %}
+      <li><a href="analysts/index.html#firms">{{ f.firm }}</a> <span class="muted">{{ f.scored }} {{ _("calls") }} · {{ f.hit }}% {{ _("beat the S&P 500") }}</span>
+        <span class="pill {{ 'up' if f.avg_ret > 0 else 'down' }}">{{ f.avg_ret|pct }}</span></li>
     {% endfor %}
     </ol>
     {% else %}
-    <p class="muted">{{ _("Scores appear once analysts have at least 3 rated calls with price data.") }}</p>
+    <p class="muted">{{ _("Scores appear once firms have enough 12-month calls with price data.") }}</p>
     {% endif %}
-    <p class="note">{{ _("Average directional return since each Buy/Sell-type call.") }} <a href="about.html#method">{{ _("Method") }}</a></p>
+    <p class="note">{{ _("Average return vs the S&P 500 per Buy/Sell-type call, each measured over 12 months or until the firm changed its view.") }} <a href="about.html#method">{{ _("Method") }}</a></p>
   </section>
 </div>
 
