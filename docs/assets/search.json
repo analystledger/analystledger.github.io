@@ -16,13 +16,13 @@
  },
  {
   "t": "a",
-  "n": "Wells Fargo (research team)",
-  "u": "analysts/wells-fargo-research.html"
+  "n": "Citi (research team)",
+  "u": "analysts/citi-research.html"
  },
  {
   "t": "a",
-  "n": "Citigroup (research team)",
-  "u": "analysts/citigroup-research.html"
+  "n": "Wells Fargo (research team)",
+  "u": "analysts/wells-fargo-research.html"
  },
  {
   "t": "a",
@@ -56,6 +56,11 @@
  },
  {
   "t": "a",
+  "n": "Scott Gruber",
+  "u": "analysts/scott-gruber-citi.html"
+ },
+ {
+  "t": "a",
   "n": "Joe Quatrochi",
   "u": "analysts/joe-quatrochi-wells-fargo.html"
  },
@@ -68,11 +73,6 @@
   "t": "a",
   "n": "Hovde Group (research team)",
   "u": "analysts/hovde-group-research.html"
- },
- {
-  "t": "a",
-  "n": "Scott Gruber",
-  "u": "analysts/scott-gruber-citigroup.html"
  },
  {
   "t": "a",
@@ -97,17 +97,17 @@
  {
   "t": "a",
   "n": "David Joyce",
-  "u": "analysts/david-joyce-seaport-global.html"
+  "u": "analysts/david-joyce-seaport-research.html"
  },
  {
   "t": "a",
   "n": "John Godyn",
-  "u": "analysts/john-godyn-citigroup.html"
+  "u": "analysts/john-godyn-citi.html"
  },
  {
   "t": "a",
   "n": "Ross Fowler",
-  "u": "analysts/ross-fowler-bofa-securities.html"
+  "u": "analysts/ross-fowler-bofa.html"
  },
  {
   "t": "a",
@@ -142,7 +142,7 @@
  {
   "t": "a",
   "n": "Paul Lejuez",
-  "u": "analysts/paul-lejuez-citigroup.html"
+  "u": "analysts/paul-lejuez-citi.html"
  },
  {
   "t": "a",
@@ -161,13 +161,13 @@
  },
  {
   "t": "a",
-  "n": "HSBC (research team)",
-  "u": "analysts/hsbc-research.html"
+  "n": "Truist (research team)",
+  "u": "analysts/truist-research.html"
  },
  {
   "t": "a",
-  "n": "Truist (research team)",
-  "u": "analysts/truist-research.html"
+  "n": "HSBC (research team)",
+  "u": "analysts/hsbc-research.html"
  },
  {
   "t": "a",
@@ -187,7 +187,7 @@
  {
   "t": "a",
   "n": "Ken Hoexter",
-  "u": "analysts/ken-hoexter-bofa-securities.html"
+  "u": "analysts/ken-hoexter-bofa.html"
  },
  {
   "t": "a",
@@ -267,7 +267,7 @@
  {
   "t": "a",
   "n": "Filippo Falorni",
-  "u": "analysts/filippo-falorni-citigroup.html"
+  "u": "analysts/filippo-falorni-citi.html"
  },
  {
   "t": "a",
@@ -327,7 +327,7 @@
  {
   "t": "a",
   "n": "Yigal Nochomovitz",
-  "u": "analysts/yigal-nochomovitz-citigroup.html"
+  "u": "analysts/yigal-nochomovitz-citi.html"
  },
  {
   "t": "a",
@@ -377,7 +377,7 @@
  {
   "t": "a",
   "n": "Vivek Arya",
-  "u": "analysts/vivek-arya-bofa-securities.html"
+  "u": "analysts/vivek-arya-bofa.html"
  },
  {
   "t": "a",
@@ -417,7 +417,7 @@
  {
   "t": "a",
   "n": "Andrew Kaplowitz",
-  "u": "analysts/andrew-kaplowitz-citigroup.html"
+  "u": "analysts/andrew-kaplowitz-citi.html"
  },
  {
   "t": "a",
@@ -451,13 +451,13 @@
  },
  {
   "t": "a",
-  "n": "Piper Sandler (research team)",
-  "u": "analysts/piper-sandler-research.html"
+  "n": "BofA (research team)",
+  "u": "analysts/bofa-research.html"
  },
  {
   "t": "a",
-  "n": "BofA Securities (research team)",
-  "u": "analysts/bofa-securities-research.html"
+  "n": "Piper Sandler (research team)",
+  "u": "analysts/piper-sandler-research.html"
  },
  {
   "t": "a",
@@ -507,7 +507,7 @@
  {
   "t": "a",
   "n": "Jason Bazinet",
-  "u": "analysts/jason-bazinet-citigroup.html"
+  "u": "analysts/jason-bazinet-citi.html"
  },
  {
   "t": "a",
@@ -611,18 +611,8 @@
  },
  {
   "t": "a",
-  "n": "Citi (research team)",
-  "u": "analysts/citi-research.html"
- },
- {
-  "t": "a",
   "n": "BNP Paribas (research team)",
   "u": "analysts/bnp-paribas-research.html"
- },
- {
-  "t": "a",
-  "n": "Truist Securities (research team)",
-  "u": "analysts/truist-securities-research.html"
  },
  {
   "t": "a",
@@ -641,13 +631,13 @@
  },
  {
   "t": "a",
-  "n": "Berenberg (research team)",
-  "u": "analysts/berenberg-research.html"
+  "n": "KeyBanc (research team)",
+  "u": "analysts/keybanc-research.html"
  },
  {
   "t": "a",
-  "n": "KeyBanc (research team)",
-  "u": "analysts/keybanc-research.html"
+  "n": "Berenberg (research team)",
+  "u": "analysts/berenberg-research.html"
  },
  {
   "t": "a",
@@ -672,7 +662,7 @@
  {
   "t": "a",
   "n": "Keith Hughes",
-  "u": "analysts/keith-hughes-truist-securities.html"
+  "u": "analysts/keith-hughes-truist.html"
  },
  {
   "t": "a",
@@ -752,7 +742,7 @@
  {
   "t": "a",
   "n": "Matthew Niknam",
-  "u": "analysts/matthew-niknam-truist-securities.html"
+  "u": "analysts/matthew-niknam-truist.html"
  },
  {
   "t": "a",
@@ -791,6 +781,11 @@
  },
  {
   "t": "a",
+  "n": "Seaport Research (research team)",
+  "u": "analysts/seaport-research-research.html"
+ },
+ {
+  "t": "a",
   "n": "Julian Mitchell",
   "u": "analysts/julian-mitchell-jpmorgan.html"
  },
@@ -807,7 +802,7 @@
  {
   "t": "a",
   "n": "Gabe Daoud",
-  "u": "analysts/gabe-daoud-truist-securities.html"
+  "u": "analysts/gabe-daoud-truist.html"
  },
  {
   "t": "a",
@@ -831,18 +826,13 @@
  },
  {
   "t": "a",
-  "n": "Seaport Global (research team)",
-  "u": "analysts/seaport-global-research.html"
- },
- {
-  "t": "a",
   "n": "Matthew Cost",
   "u": "analysts/matthew-cost-morgan-stanley.html"
  },
  {
   "t": "a",
   "n": "Omar Dessouky",
-  "u": "analysts/omar-dessouky-bofa-securities.html"
+  "u": "analysts/omar-dessouky-bofa.html"
  },
  {
   "t": "a",
@@ -977,7 +967,7 @@
  {
   "t": "a",
   "n": "Leandro Bastos",
-  "u": "analysts/leandro-bastos-citigroup.html"
+  "u": "analysts/leandro-bastos-citi.html"
  },
  {
   "t": "a",
@@ -1211,11 +1201,6 @@
  },
  {
   "t": "a",
-  "n": "BofA (research team)",
-  "u": "analysts/bofa-research.html"
- },
- {
-  "t": "a",
   "n": "B. Riley (research team)",
   "u": "analysts/b-riley-research.html"
  },
@@ -1237,7 +1222,7 @@
  {
   "t": "a",
   "n": "Michael J. Harrison",
-  "u": "analysts/michael-j-harrison-seaport-global.html"
+  "u": "analysts/michael-j-harrison-seaport-research.html"
  },
  {
   "t": "a",
@@ -1271,8 +1256,8 @@
  },
  {
   "t": "a",
-  "n": "H.C. Wainwright (research team)",
-  "u": "analysts/h-c-wainwright-research.html"
+  "n": "HC Wainwright (research team)",
+  "u": "analysts/hc-wainwright-research.html"
  },
  {
   "t": "a",
@@ -1302,7 +1287,7 @@
  {
   "t": "a",
   "n": "Wamsi Mohan",
-  "u": "analysts/wamsi-mohan-bofa-securities.html"
+  "u": "analysts/wamsi-mohan-bofa.html"
  },
  {
   "t": "a",
@@ -1332,12 +1317,7 @@
  {
   "t": "a",
   "n": "Gabriel Barra",
-  "u": "analysts/gabriel-barra-citigroup.html"
- },
- {
-  "t": "a",
-  "n": "Seaport Research (research team)",
-  "u": "analysts/seaport-research-research.html"
+  "u": "analysts/gabriel-barra-citi.html"
  },
  {
   "t": "a",
@@ -1353,16 +1333,6 @@
   "t": "a",
   "n": "Freedom Capital (research team)",
   "u": "analysts/freedom-capital-research.html"
- },
- {
-  "t": "a",
-  "n": "BMO Capital Markets (research team)",
-  "u": "analysts/bmo-capital-markets-research.html"
- },
- {
-  "t": "a",
-  "n": "KeyBanc Capital Markets (research team)",
-  "u": "analysts/keybanc-capital-markets-research.html"
  },
  {
   "t": "a",
@@ -1393,11 +1363,6 @@
   "t": "a",
   "n": "Matt O'Brien",
   "u": "analysts/matt-o-brien-piper-sandler.html"
- },
- {
-  "t": "a",
-  "n": "Scott Gruber",
-  "u": "analysts/scott-gruber-citi.html"
  },
  {
   "t": "a",
@@ -1462,7 +1427,7 @@
  {
   "t": "a",
   "n": "Horst Schneider",
-  "u": "analysts/horst-schneider-bofa-securities.html"
+  "u": "analysts/horst-schneider-bofa.html"
  },
  {
   "t": "a",
@@ -1472,7 +1437,7 @@
  {
   "t": "a",
   "n": "Atif Malik",
-  "u": "analysts/atif-malik-citigroup.html"
+  "u": "analysts/atif-malik-citi.html"
  },
  {
   "t": "a",
@@ -1517,7 +1482,7 @@
  {
   "t": "a",
   "n": "Vin Lovaglio",
-  "u": "analysts/vin-lovaglio-seaport-global.html"
+  "u": "analysts/vin-lovaglio-seaport-research.html"
  },
  {
   "t": "a",
@@ -1532,7 +1497,7 @@
  {
   "t": "a",
   "n": "William Stein",
-  "u": "analysts/william-stein-truist-securities.html"
+  "u": "analysts/william-stein-truist.html"
  },
  {
   "t": "a",
@@ -1586,11 +1551,6 @@
  },
  {
   "t": "a",
-  "n": "BofA Global Research (research team)",
-  "u": "analysts/bofa-global-research-research.html"
- },
- {
-  "t": "a",
   "n": "China Renaissance (research team)",
   "u": "analysts/china-renaissance-research.html"
  },
@@ -1622,7 +1582,7 @@
  {
   "t": "a",
   "n": "Jay Goldberg",
-  "u": "analysts/jay-goldberg-seaport-research-partners.html"
+  "u": "analysts/jay-goldberg-seaport-research.html"
  },
  {
   "t": "s",

@@ -270,13 +270,6 @@
   },
   {
    "date": "2027-01-25",
-   "ticker": "NUE",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-25",
    "ticker": "PRK",
    "hour": "",
    "quarter": null,
@@ -579,13 +572,6 @@
   {
    "date": "2027-01-27",
    "ticker": "WM",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-28",
-   "ticker": "AA",
    "hour": "",
    "quarter": null,
    "year": null
