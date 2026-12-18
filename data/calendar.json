@@ -207,6 +207,13 @@
   },
   {
    "date": "2027-01-21",
+   "ticker": "AA",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-21",
    "ticker": "GS",
    "hour": "",
    "quarter": null,
