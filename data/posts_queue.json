@@ -1378,7 +1378,7 @@
  },
  {
   "id": "news-macro-boj-hikes-to-1-5-two-dissents-2026-12-18",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Bank of Japan hikes to 1.5%, a 31-year high",
   "card_lines": [
@@ -1387,6 +1387,7 @@
    "Yen near 161.40 per dollar; Nikkei closed up 1.2%"
   ],
   "short": "Japan's policy rate is now 1.5%, the highest since 1995, after a widely expected 7-2 vote. The yen pared gains to about 161.40 per dollar. https://analystledger.com/news.html #BOJ #macro",
-  "long": "Japanese interest rates influence global bond yields and yen-funded positions in US assets, which makes the Bank of Japan's third increase this year relevant well beyond Tokyo.\n\n• Policy rate: up a quarter point to 1.5%, the highest since 1995, in a widely expected move\n• Vote: 7-2, with two members preferring to hold; core inflation was 2.6% in November\n• Markets: the yen traded near 161.40 per dollar and the Nikkei 225 closed up 1.2%\n\nSources: https://analystledger.com/news.html\n\n#BOJ #macro #stocks #AnalystLedger"
+  "long": "Japanese interest rates influence global bond yields and yen-funded positions in US assets, which makes the Bank of Japan's third increase this year relevant well beyond Tokyo.\n\n• Policy rate: up a quarter point to 1.5%, the highest since 1995, in a widely expected move\n• Vote: 7-2, with two members preferring to hold; core inflation was 2.6% in November\n• Markets: the yen traded near 161.40 per dollar and the Nikkei 225 closed up 1.2%\n\nSources: https://analystledger.com/news.html\n\n#BOJ #macro #stocks #AnalystLedger",
+  "posted_utc": "2026-12-18 12:52"
  }
 ]
