@@ -12,6 +12,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from articles import load_articles  # noqa: E402
 from analyst_scores import MIN_CALLS, norm_firm, score_all  # noqa: E402
+from ledger_signal import DEFAULTS, fundamentals_checks, signal  # noqa: E402
 from common import ACTIONS, DATA, DOCS, ROOT, config, load_json, save_json, slugify, stance  # noqa: E402
 
 CFG = config()
@@ -170,6 +171,17 @@ def main():
     save_json(os.path.join(DOCS, "data", "firm_ranking.json"),
               {"updated": __import__("datetime").date.today().isoformat(), "min_calls": MIN_CALLS,
                "firms": [{k: f.get(k) for k in ("firm", "scored", "avg_ret", "hit", "score")} for f in ranked]})
+    # Ledger signal + fundamentals for each stock page (see scripts/ledger_signal.py)
+    fund_all = load_json(os.path.join(DATA, "fundamentals.json"), {}) or {}
+    firm_scores = {f["firm"]: f["score"] for f in ranked if (f.get("score") or 0) > 0}
+    top10 = {f["firm"] for f in ranked[:10]}
+    for s in s_list:
+        hist = load_json(os.path.join(DOCS, "data", "hist", s["ticker"].lower() + ".json"), {}) or {}
+        f = (fund_all.get("stocks") or {}).get(s["ticker"])
+        s["signal"] = signal(hist, s["events"], f, firm_scores, top10)
+        s["fund"] = f
+        s["fund_checks"] = dict(fundamentals_checks(f))
+    fund_meta = {"updated": fund_all.get("updated"), "defaults": DEFAULTS}
     ranked_analysts = sorted([a for a in a_list if a["ranked"]], key=lambda a: a["score"], reverse=True)
 
     common = dict(updated=meta.get("updated_utc", ""), total=len(events),
@@ -193,7 +205,7 @@ def main():
     for a in a_list:
         render(f"analysts/{a['slug']}.html", "analyst.html", 1, a=a, **common)
     for s in s_list:
-        render(f"stocks/{slugify(s['ticker'])}.html", "stock.html", 1, s=s, **common)
+        render(f"stocks/{slugify(s['ticker'])}.html", "stock.html", 1, s=s, fund_meta=fund_meta, **common)
     planner_data = {s["ticker"]: {"c": s.get("company", ""), "p": s["price"], "t": s["avg_pt"],
                                   "b": s["bull"], "n": s["neutral"], "r": s["bear"],
                                   "u": slugify(s["ticker"])} for s in s_list}
