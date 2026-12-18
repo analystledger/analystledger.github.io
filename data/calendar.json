@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-17",
- "earnings_updated": "2026-12-17",
+ "updated": "2026-12-18",
+ "earnings_updated": "2026-12-18",
  "earnings": [
-  {
-   "date": "2026-12-17",
-   "ticker": "ACN",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-17",
-   "ticker": "GIS",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-17",
-   "ticker": "MU",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-17",
-   "ticker": "NKE",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-18",
    "ticker": "DRI",
