@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-18",
- "earnings_updated": "2026-12-18",
+ "updated": "2026-12-19",
+ "earnings_updated": "2026-12-19",
  "earnings": [
-  {
-   "date": "2026-12-18",
-   "ticker": "DRI",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-22",
    "ticker": "BHP",
