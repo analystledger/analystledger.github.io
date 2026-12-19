@@ -1,4 +1,4 @@
-{"t":"AON","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"AON","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 290.52],
 ["2021-12-21", 293.23],
@@ -1253,7 +1253,8 @@
 ["2026-12-14", 317.92],
 ["2026-12-15", 314.13],
 ["2026-12-16", 313.34],
-["2026-12-17", 316.49]],
+["2026-12-17", 316.49],
+["2026-12-18", 320.01]],
 "a":[
 ["2026-11-03", "BMO Capital", "Market Perform", "Outperform", "upgrade", 380.0, 319.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 356.0, 387.0],
@@ -1436,6 +1437,5 @@
 ["2021-02-11", "Atlantic Equities", "Neutral", "Overweight", "upgrade", 265.0, null],
 ["2021-02-08", "Wells Fargo", "", "Overweight", "pt_change", 275.0, 256.0],
 ["2021-02-08", "Deutsche Bank", "", "Hold", "pt_change", 205.0, 196.0],
-["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 219.0, 221.0],
-["2020-12-17", "Evercore ISI Group", "", "In-Line", "initiate", 231.0, null]],
+["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 219.0, 221.0]],
 "r":[["2026-09", 4, 9, 5, 1, 2], ["2026-10", 3, 9, 6, 1, 2], ["2026-11", 3, 9, 7, 1, 1], ["2026-12", 3, 9, 7, 1, 1]]}

@@ -1,4 +1,4 @@
-{"t":"MTDR","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"MTDR","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 34.66],
 ["2021-12-21", 36.82],
@@ -1252,7 +1252,9 @@
 ["2026-12-11", 42.61],
 ["2026-12-14", 42.58],
 ["2026-12-15", 41.91],
-["2026-12-16", 42.05]],
+["2026-12-16", 42.05],
+["2026-12-17", 42.66],
+["2026-12-18", 43.35]],
 "a":[
 ["2026-11-12", "UBS", "Neutral", "Neutral", "pt_change", 62.0, 64.0],
 ["2026-11-12", "Wells Fargo", "Overweight", "Overweight", "pt_change", 71.0, 72.0],
@@ -1436,6 +1438,5 @@
 ["2021-04-30", "Raymond James", "", "Outperform", "pt_change", 36.0, 30.0],
 ["2021-03-24", "MKM Partners", "Neutral", "Buy", "upgrade", 30.0, null],
 ["2021-03-09", "Wells Fargo", "Overweight", "Equal-Weight", "downgrade", 26.0, null],
-["2021-02-09", "MKM Partners", "Buy", "Neutral", "downgrade", 19.0, 17.0],
-["2020-12-17", "BMO Capital", "Market Perform", "Outperform", "upgrade", 16.0, null]],
+["2021-02-09", "MKM Partners", "Buy", "Neutral", "downgrade", 19.0, 17.0]],
 "r":[["2026-09", 3, 15, 3, 0, 0], ["2026-10", 3, 15, 4, 0, 0], ["2026-11", 3, 15, 4, 0, 0], ["2026-12", 3, 15, 5, 0, 0]]}

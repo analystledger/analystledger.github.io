@@ -1,4 +1,4 @@
-{"t":"OGS","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"OGS","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 75.42],
 ["2021-12-21", 74.43],
@@ -1252,7 +1252,9 @@
 ["2026-12-11", 83.53],
 ["2026-12-14", 84.3],
 ["2026-12-15", 82.62],
-["2026-12-16", 81.66]],
+["2026-12-16", 81.66],
+["2026-12-17", 82.86],
+["2026-12-18", 82.52]],
 "a":[
 ["2026-11-04", "Scotiabank", "Sector Outperform", "Sector Outperform", "pt_change", 87.0, 86.0],
 ["2026-11-04", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 86.0, 85.0],
@@ -1368,6 +1370,5 @@
 ["2021-03-11", "Edward Jones", "", "Hold", "initiate", null, null],
 ["2021-03-09", "B of A Securities", "Neutral", "Underperform", "downgrade", null, null],
 ["2021-02-18", "Morgan Stanley", "", "Underweight", "pt_change", 72.0, 71.0],
-["2021-01-20", "Morgan Stanley", "", "Underweight", "pt_change", 71.0, 74.0],
-["2020-12-17", "Stifel", "", "Buy", "initiate", 87.0, null]],
+["2021-01-20", "Morgan Stanley", "", "Underweight", "pt_change", 71.0, 74.0]],
 "r":[["2026-09", 1, 6, 3, 0, 0], ["2026-10", 1, 5, 4, 0, 0], ["2026-11", 1, 5, 4, 0, 0], ["2026-12", 1, 6, 3, 0, 0]]}

@@ -1,4 +1,4 @@
-{"t":"AJG","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"AJG","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 164.26],
 ["2021-12-21", 163.97],
@@ -1253,7 +1253,8 @@
 ["2026-12-14", 273.03],
 ["2026-12-15", 275.42],
 ["2026-12-16", 275.15],
-["2026-12-17", 275.3]],
+["2026-12-17", 275.3],
+["2026-12-18", 280.49]],
 "a":[
 ["2026-11-03", "Jefferies", "Buy", "Buy", "pt_change", 319.0, 295.0],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 320.0, 299.0],
@@ -1490,6 +1491,5 @@
 ["2021-01-13", "RBC Capital", "Outperform", "Sector Perform", "downgrade", 124.0, 114.0],
 ["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 123.0, 120.0],
 ["2021-01-11", "Credit Suisse", "Outperform", "Neutral", "downgrade", 132.0, null],
-["2021-01-08", "Goldman Sachs", "Buy", "Neutral", "downgrade", 129.0, 123.0],
-["2020-12-17", "Evercore ISI Group", "", "Outperform", "initiate", 145.0, null]],
+["2021-01-08", "Goldman Sachs", "Buy", "Neutral", "downgrade", 129.0, 123.0]],
 "r":[["2026-09", 4, 12, 6, 0, 0], ["2026-10", 4, 12, 7, 0, 0], ["2026-11", 4, 9, 9, 0, 1], ["2026-12", 4, 8, 11, 0, 1]]}

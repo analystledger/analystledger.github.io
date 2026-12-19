@@ -1,4 +1,4 @@
-{"t":"T","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"T","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 18.27],
 ["2021-12-21", 18.48],
@@ -1253,7 +1253,8 @@
 ["2026-12-14", 22.55],
 ["2026-12-15", 22.3],
 ["2026-12-16", 22.43],
-["2026-12-17", 22.76]],
+["2026-12-17", 22.76],
+["2026-12-18", 23.62]],
 "a":[
 ["2026-11-02", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 25.0, 28.0],
 ["2026-10-22", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 25.0, 28.0],
@@ -1444,6 +1445,5 @@
 ["2021-04-23", "Raymond James", "", "Outperform", "pt_change", 24.92, 24.17],
 ["2021-02-25", "Oppenheimer", "Outperform", "Perform", "downgrade", null, null],
 ["2021-01-19", "Credit Suisse", "", "Neutral", "pt_change", 22.66, 23.41],
-["2021-01-04", "Raymond James", "Market Perform", "Outperform", "upgrade", 24.17, null],
-["2020-12-17", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 25.68, 27.19]],
+["2021-01-04", "Raymond James", "Market Perform", "Outperform", "upgrade", 24.17, null]],
 "r":[["2026-09", 4, 12, 9, 1, 0], ["2026-10", 4, 10, 9, 1, 0], ["2026-11", 3, 10, 9, 2, 0], ["2026-12", 3, 10, 9, 1, 0]]}

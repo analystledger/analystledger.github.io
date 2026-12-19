@@ -1,4 +1,4 @@
-{"t":"YUM","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"YUM","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 131.57],
 ["2021-12-21", 133.37],
@@ -1253,7 +1253,8 @@
 ["2026-12-14", 170.5],
 ["2026-12-15", 168.4],
 ["2026-12-16", 164.99],
-["2026-12-17", 163.93]],
+["2026-12-17", 163.93],
+["2026-12-18", 165.65]],
 "a":[
 ["2026-11-05", "Guggenheim", "Buy", "Buy", "pt_change", 180.0, 155.0],
 ["2026-11-04", "Citigroup", "Neutral", "Neutral", "pt_change", 171.0, 163.0],
@@ -1506,6 +1507,5 @@
 ["2021-01-19", "Goldman Sachs", "", "Sell", "initiate", 103.0, null],
 ["2021-01-19", "Morgan Stanley", "", "Overweight", "pt_change", 122.0, 119.0],
 ["2021-01-14", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 111.0, 97.0],
-["2021-01-07", "MKM Partners", "", "Neutral", "pt_change", 115.0, 110.0],
-["2020-12-17", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", null, null]],
+["2021-01-07", "MKM Partners", "", "Neutral", "pt_change", 115.0, 110.0]],
 "r":[["2026-09", 3, 10, 13, 0, 0], ["2026-10", 2, 10, 14, 0, 0], ["2026-11", 3, 10, 13, 0, 1], ["2026-12", 3, 10, 13, 0, 1]]}

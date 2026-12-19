@@ -1,4 +1,4 @@
-{"t":"BA","src":"Yahoo Finance","updated":"2026-12-18",
+{"t":"BA","src":"Yahoo Finance","updated":"2026-12-19",
 "p":[
 ["2021-12-20", 188.48],
 ["2021-12-21", 199.52],
@@ -1253,7 +1253,8 @@
 ["2026-12-14", 151.17],
 ["2026-12-15", 150.17],
 ["2026-12-16", 150.52],
-["2026-12-17", 152.2]],
+["2026-12-17", 152.2],
+["2026-12-18", 156.34]],
 "a":[
 ["2026-10-29", "Bernstein", "Outperform", "Outperform", "pt_change", 223.0, 278.0],
 ["2026-10-28", "Jefferies", "Buy", "Buy", "pt_change", 230.0, 265.0],
@@ -1517,6 +1518,5 @@
 ["2021-01-29", "Morgan Stanley", "Underweight", "Overweight", "upgrade", 230.0, 165.0],
 ["2021-01-28", "Credit Suisse", "", "Neutral", "pt_change", 193.0, 195.0],
 ["2021-01-20", "Berenberg", "Sell", "Hold", "upgrade", 215.0, 150.0],
-["2021-01-04", "Bernstein", "Market Perform", "Underperform", "downgrade", 199.0, null],
-["2020-12-17", "Redburn Partners", "Neutral", "Sell", "downgrade", null, null]],
+["2021-01-04", "Bernstein", "Market Perform", "Underperform", "downgrade", 199.0, null]],
 "r":[["2026-09", 6, 18, 4, 0, 0], ["2026-10", 6, 19, 3, 0, 0], ["2026-11", 6, 20, 3, 0, 0], ["2026-12", 5, 20, 3, 0, 0]]}
