@@ -2,15 +2,15 @@
  "updated": "2026-12-20",
  "top_firms": [
   "Northland",
-  "China Renaissance",
   "CICC",
+  "China Renaissance",
   "MKM Partners",
   "Benchmark",
   "Rosenblatt",
-  "New Street Research",
-  "Tudor Pickering",
   "Craig-Hallum",
-  "Atlantic Equities"
+  "Summit Insights Group",
+  "Melius Research",
+  "New Street Research"
  ],
  "stocks": {
   "INTC": {
@@ -21,11 +21,10 @@
    "analysts": {
     "ok": false,
     "sells": [
-     "Atlantic Equities Underweight",
      "Rosenblatt Sell"
     ],
     "downgrades": [],
-    "top_firm_buys": 3
+    "top_firm_buys": 4
    },
    "peg_info_only": {
     "eps": -2.2672,
@@ -83,7 +82,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 5
+    "top_firm_buys": 6
    },
    "peg_info_only": {
     "eps": 9.3548,
@@ -328,6 +327,75 @@
     "top_firm_buys": 0
    },
    "peg_info_only": null,
+   "pass": true,
+   "note": ""
+  },
+  "CLS": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +82.5% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 10.2282,
+    "eps_prev": 5.8842,
+    "g": 73.8,
+    "basis": "12 months",
+    "pe": 23.8,
+    "peg": 0.32,
+    "why": null
+   },
+   "pass": true,
+   "note": ""
+  },
+  "PLTR": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +95.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": {
+    "eps": 1.4255,
+    "eps_prev": 0.4256,
+    "g": 235.0,
+    "basis": "12 months",
+    "pe": 143.3,
+    "peg": 0.61,
+    "why": null
+   },
+   "pass": true,
+   "note": ""
+  },
+  "ALAB": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +153.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 3
+   },
+   "peg_info_only": {
+    "eps": 2.5061,
+    "eps_prev": 1.0803,
+    "g": 132.0,
+    "basis": "12 months",
+    "pe": 96.0,
+    "peg": 0.73,
+    "why": null
+   },
    "pass": true,
    "note": ""
   }

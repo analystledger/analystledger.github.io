@@ -4926,6 +4926,11 @@
  },
  {
   "t": "s",
+  "n": "RDDT Reddit, Inc.",
+  "u": "stocks/rddt.html"
+ },
+ {
+  "t": "s",
   "n": "CRCL Circle Internet Group",
   "u": "stocks/crcl.html"
  },
@@ -4986,6 +4991,11 @@
  },
  {
   "t": "s",
+  "n": "CLS Celestica Inc.",
+  "u": "stocks/cls.html"
+ },
+ {
+  "t": "s",
   "n": "TRIP Tripadvisor",
   "u": "stocks/trip.html"
  },
@@ -5018,5 +5028,15 @@
   "t": "s",
   "n": "GIL Gildan Activewear",
   "u": "stocks/gil.html"
+ },
+ {
+  "t": "s",
+  "n": "AVGO Broadcom Inc.",
+  "u": "stocks/avgo.html"
+ },
+ {
+  "t": "s",
+  "n": "CRDO Credo Technology Group",
+  "u": "stocks/crdo.html"
  }
 ]
