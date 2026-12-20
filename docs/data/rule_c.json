@@ -28,9 +28,9 @@
     "top_firm_buys": 3
    },
    "peg_info_only": {
-    "eps": -2.39,
-    "eps_prev": 0.01,
-    "g": -24000.0,
+    "eps": -2.2672,
+    "eps_prev": 0.0373,
+    "g": -6176.8,
     "basis": "12 months",
     "pe": null,
     "peg": null,
@@ -62,7 +62,15 @@
     "downgrades": [],
     "top_firm_buys": 4
    },
-   "peg_info_only": null,
+   "peg_info_only": {
+    "eps": 4.7683,
+    "eps_prev": 1.2366,
+    "g": 285.6,
+    "basis": "12 months",
+    "pe": 61.5,
+    "peg": 0.22,
+    "why": null
+   },
    "pass": true,
    "note": ""
   },
@@ -78,11 +86,11 @@
     "top_firm_buys": 5
    },
    "peg_info_only": {
-    "eps": 9.31,
-    "eps_prev": 4.03,
-    "g": 131.0,
+    "eps": 9.3548,
+    "eps_prev": 4.1015,
+    "g": 128.1,
     "basis": "12 months",
-    "pe": 15.2,
+    "pe": 15.1,
     "peg": 0.12,
     "why": null
    },
@@ -99,8 +107,8 @@
    },
    "peg_info_only": {
     "eps": 0.18,
-    "eps_prev": 1.66,
-    "g": -89.2,
+    "eps_prev": 1.6883,
+    "g": -89.3,
     "basis": "last full year",
     "pe": 261.5,
     "peg": null,
@@ -121,12 +129,12 @@
     "top_firm_buys": 0
    },
    "peg_info_only": {
-    "eps": 30.81,
-    "eps_prev": 20.44,
-    "g": 50.7,
+    "eps": 30.8697,
+    "eps_prev": 20.6098,
+    "g": 49.8,
     "basis": "12 months",
-    "pe": 42.7,
-    "peg": 0.84,
+    "pe": 42.6,
+    "peg": 0.86,
     "why": null
    },
    "pass": true,
@@ -144,12 +152,12 @@
     "top_firm_buys": 1
    },
    "peg_info_only": {
-    "eps": 23.85,
-    "eps_prev": 20.2,
-    "g": 18.1,
+    "eps": 24.5736,
+    "eps_prev": 21.6388,
+    "g": 13.6,
     "basis": "12 months",
-    "pe": 12.8,
-    "peg": 0.7,
+    "pe": 12.4,
+    "peg": 0.91,
     "why": null
    },
    "pass": true,
@@ -167,12 +175,12 @@
     "top_firm_buys": 5
    },
    "peg_info_only": {
-    "eps": 12.37,
-    "eps_prev": 7.08,
-    "g": 74.7,
+    "eps": 12.3322,
+    "eps_prev": 6.9981,
+    "g": 76.2,
     "basis": "12 months",
     "pe": 21.4,
-    "peg": 0.29,
+    "peg": 0.28,
     "why": null
    },
    "pass": true,
@@ -205,9 +213,9 @@
     "top_firm_buys": 0
    },
    "peg_info_only": {
-    "eps": -3.15,
-    "eps_prev": 6.46,
-    "g": -148.8,
+    "eps": -3.0879,
+    "eps_prev": 6.4828,
+    "g": -147.6,
     "basis": "12 months",
     "pe": null,
     "peg": null,
@@ -242,7 +250,15 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
-   "peg_info_only": null,
+   "peg_info_only": {
+    "eps": 6.6575,
+    "eps_prev": 6.9641,
+    "g": -4.4,
+    "basis": "12 months",
+    "pe": 26.2,
+    "peg": null,
+    "why": "nogrowth"
+   },
    "pass": true,
    "note": ""
   },
@@ -258,12 +274,12 @@
     "top_firm_buys": 0
    },
    "peg_info_only": {
-    "eps": 3.4,
-    "eps_prev": 3.01,
-    "g": 13.0,
+    "eps": 3.3911,
+    "eps_prev": 3.0206,
+    "g": 12.3,
     "basis": "12 months",
     "pe": 27.5,
-    "peg": 2.11,
+    "peg": 2.24,
     "why": null
    },
    "pass": true,
