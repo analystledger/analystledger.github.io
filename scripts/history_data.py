@@ -21,7 +21,7 @@ from datetime import date, datetime, timedelta, timezone
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import DATA, DOCS, load_json, slugify, stance  # noqa: E402
+from common import DATA, DOCS, ROOT, load_json, slugify, stance  # noqa: E402
 
 OUT = os.path.join(DOCS, "data", "hist")
 YEARS = 5
@@ -125,7 +125,8 @@ def own_actions(events, t):
 def main():
     events = load_json(os.path.join(DATA, "events.json"), [])
     events.sort(key=lambda e: e["date"], reverse=True)
-    tickers = [a.upper() for a in sys.argv[1:]] or sorted({e["ticker"] for e in events})
+    extra = list((load_json(os.path.join(ROOT, "config.json"), {}) or {}).get("extra_tickers", {}))
+    tickers = [a.upper() for a in sys.argv[1:]] or sorted({e["ticker"] for e in events} | set(extra))
     os.makedirs(OUT, exist_ok=True)
     start = date.today().replace(year=date.today().year - YEARS)
     months = month_ends(start, date.today())

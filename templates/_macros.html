@@ -32,7 +32,7 @@
 <tr data-action="{{ e.action }}">
   <td class="nw">{{ e.date }}</td>
   {% if show_stock %}<td><a class="tk" href="{{ root }}stocks/{{ e.ticker|lower|replace('.', '-') }}.html">{{ e.ticker }}</a>{% if e.company %}<div class="sub">{{ e.company }}</div>{% endif %}</td>{% endif %}
-  {% if show_analyst %}<td><a href="{{ root }}analysts/{{ e.analyst_slug }}.html">{{ e.analyst or e.firm }}</a>{% if e.analyst %}<div class="sub">{{ e.firm }}</div>{% endif %}</td>{% endif %}
+  {% if show_analyst %}<td>{% if e.analyst_slug %}<a href="{{ root }}analysts/{{ e.analyst_slug }}.html">{{ e.analyst or e.firm }}</a>{% else %}{{ e.firm }}{% endif %}{% if e.analyst %}<div class="sub">{{ e.firm }}</div>{% endif %}</td>{% endif %}
   <td>{{ badge(e.action) }}</td>
   <td>{{ rating_change(e) }}</td>
   <td class="nw">{{ target(e) }}</td>
