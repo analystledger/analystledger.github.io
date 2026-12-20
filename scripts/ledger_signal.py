@@ -94,3 +94,27 @@ def signal(hist, site_events, fund, firm_scores, top10, today=None):
     label = "Positive" if total >= 2 else "Negative" if total <= -2 else "Neutral"
     return {"label": label, "total": total, "parts": {"firms": p_firms, "trend": p_trend, "fund": p_fund, "down": p_down},
             "firms": tv, "trend": tr, "fund_score": fs, "fund_n": fn, "downgrades": downs[:5]}
+
+
+def peg(f, close):
+    """Trailing PEG = (price / trailing EPS) / trailing EPS growth %. Shown for information only;
+    it is NOT part of the Ledger signal (it flatters cyclical stocks at peak earnings)."""
+    if not f or close is None:
+        return None
+    e, p, g = f.get("eps_ttm"), f.get("eps_ttm_prev"), f.get("eps_ttm_g")
+    if e is None or p is None:
+        return None
+    out = {"eps": e, "eps_prev": p, "g": g, "basis": f.get("eps_basis"), "pe": None, "peg": None, "why": None}
+    if e <= 0:
+        out["why"] = "loss"
+        return out
+    pe = close / e
+    if not 1 <= pe <= 1000:
+        out["why"] = "pe"
+        return out
+    out["pe"] = round(pe, 1)
+    if p <= 0 or g is None or g <= 0:
+        out["why"] = "nogrowth"
+        return out
+    out["peg"] = round(pe / g, 2)
+    return out

@@ -3639,6 +3639,56 @@
    "de": "Letztes volles Geschäftsjahr ({q}) im Vergleich zum Vorjahr, aus dem bei der SEC eingereichten Jahresbericht ({std}); aktuelle Quartalszahlen liegen nicht vor. Legen Sie eigene Schwellen fest und klicken Sie auf Berechnen.",
    "sq": "Viti i fundit i plotë financiar ({q}) krahasuar me vitin para tij, nga raporti vjetor i dorëzuar në SEC ({std}); nuk ka shifra tremujore të fundit. Vendosni pragjet tuaja dhe shtypni Llogarit.",
    "sr": "Poslednja puna finansijska godina ({q}) u odnosu na prethodnu, iz godišnjeg izveštaja podnetog SEC-u ({std}); nema skorijih kvartalnih podataka. Postavite svoje pragove i pritisnite Izračunaj."
+  },
+  "Max. PEG": {
+   "de": "Max. PEG",
+   "sq": "PEG maks.",
+   "sr": "Maks. PEG"
+  },
+  "off": {
+   "de": "aus",
+   "sq": "joaktiv",
+   "sr": "isključeno"
+  },
+  "Trailing PEG (P/E ÷ EPS growth)": {
+   "de": "Nachlaufendes PEG (KGV ÷ EPS-Wachstum)",
+   "sq": "PEG i kaluar (P/E ÷ rritja e EPS)",
+   "sr": "Prateći PEG (P/E ÷ rast EPS)"
+  },
+  "info only": {
+   "de": "nur zur Info",
+   "sq": "vetëm informacion",
+   "sr": "samo informativno"
+  },
+  "n/a – loss in the last 12 months": {
+   "de": "n. v. – Verlust in den letzten 12 Monaten",
+   "sq": "s/v – humbje në 12 muajt e fundit",
+   "sr": "n/p – gubitak u poslednjih 12 meseci"
+  },
+  "n/a – earnings not growing": {
+   "de": "n. v. – Gewinn wächst nicht",
+   "sq": "s/v – fitimet nuk rriten",
+   "sr": "n/p – dobit ne raste"
+  },
+  "n/a": {
+   "de": "n. v.",
+   "sq": "s/v",
+   "sr": "n/p"
+  },
+  "PEG here is trailing: today's price ÷ the last 12 months' earnings per share, divided by how much those earnings grew over the year before. Below 1 is often called cheap for its growth, but for cyclical companies (chips, memory, commodities) a low PEG often appears at peak earnings. It is not part of the Ledger signal.": {
+   "de": "PEG ist hier nachlaufend: heutiger Kurs ÷ Gewinn je Aktie der letzten 12 Monate, geteilt durch das Gewinnwachstum gegenüber dem Vorjahr. Unter 1 gilt oft als günstig im Verhältnis zum Wachstum, aber bei zyklischen Unternehmen (Chips, Speicher, Rohstoffe) zeigt sich ein niedriges PEG oft am Gewinnhöhepunkt. Es ist nicht Teil des Ledger-Signals.",
+   "sq": "PEG këtu është i kaluar: çmimi i sotëm ÷ fitimi për aksion i 12 muajve të fundit, pjesëtuar me rritjen e atyre fitimeve ndaj vitit para. Nën 1 shpesh quhet i lirë për rritjen e tij, por te kompanitë ciklike (çipat, memoria, lëndët e para) një PEG i ulët shpesh shfaqet në kulmin e fitimeve. Nuk është pjesë e sinjalit Ledger.",
+   "sr": "PEG je ovde prateći: današnja cena ÷ dobit po akciji za poslednjih 12 meseci, podeljeno rastom te dobiti u odnosu na godinu ranije. Ispod 1 često se smatra jeftinim u odnosu na rast, ali kod cikličnih kompanija (čipovi, memorija, sirovine) nizak PEG se često javlja na vrhuncu dobiti. Nije deo Ledger signala."
+  },
+  "Trailing PEG: P/E ÷ last 12 months EPS growth. Information only.": {
+   "de": "Nachlaufendes PEG: KGV ÷ EPS-Wachstum der letzten 12 Monate. Nur zur Info.",
+   "sq": "PEG i kaluar: P/E ÷ rritja e EPS e 12 muajve të fundit. Vetëm informacion.",
+   "sr": "Prateći PEG: P/E ÷ rast EPS za poslednjih 12 meseci. Samo informativno."
+  },
+  "PEG": {
+   "de": "PEG",
+   "sq": "PEG",
+   "sr": "PEG"
   }
  },
  "js": {

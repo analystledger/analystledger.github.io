@@ -42,17 +42,20 @@
     <label>{{ _("Min. net margin %") }}<br><input type="number" step="0.5" id="fc-mar" value="{{ fund_meta.defaults.margin }}" style="width:90px"></label>
     <label>{{ _("Max. debt / equity") }}<br><input type="number" step="0.1" min="0" id="fc-de" value="{{ fund_meta.defaults.de }}" style="width:90px"></label>
     <label><input type="checkbox" id="fc-ocf" checked> {{ _("Require positive operating cash flow") }}</label>
+    <label>{{ _("Max. PEG") }}<br><input type="number" step="0.1" min="0" id="fc-peg" value="" placeholder="{{ _('off') }}" style="width:90px"></label>
     <button type="button" class="btn" id="fc-go">{{ _("Calculate") }}</button>
     <button type="button" class="btn ghost" id="fc-reset">{{ _("Reset") }}</button>
   </div>
   <div class="tw"><table class="ev"><thead><tr><th>{{ _("Check") }}</th><th>{{ _("Value") }}</th><th>{{ _("Your threshold") }}</th><th>{{ _("Result") }}</th></tr></thead><tbody id="fc-rows"></tbody></table></div>
   <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
-  <p class="note">{{ _("For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.") }}<br>{{ _("Source: SEC EDGAR (US filers only). Data updated {d}. Revenue and earnings can include one-off items; read the filing before deciding.", d=fund_meta.updated or "—") }}</p>
+  <p class="note">{{ _("PEG here is trailing: today's price ÷ the last 12 months' earnings per share, divided by how much those earnings grew over the year before. Below 1 is often called cheap for its growth, but for cyclical companies (chips, memory, commodities) a low PEG often appears at peak earnings. It is not part of the Ledger signal.") }}<br>{{ _("For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.") }}<br>{{ _("Source: SEC EDGAR (US filers only). Data updated {d}. Revenue and earnings can include one-off items; read the filing before deciding.", d=fund_meta.updated or "—") }}</p>
   <script type="application/json" id="fc-data">{{ s.fund|tojson }}</script>
-  <script type="application/json" id="fc-i18n">{{ {"rev": _("Revenue growth (year on year)"), "eps": _("Diluted EPS growth (year on year)"), "mar": _("Net margin"), "ocf": _("Operating cash flow (last full year)"), "de": _("Long-term debt / equity"), "pass": _("Pass"), "fail": _("Fail"), "na": _("No data"), "neg": _("negative equity"), "strong": _("Strong"), "mixed": _("Mixed"), "weak": _("Weak"), "of": _("{x} of {n} checks passed"), "pos": _("must be positive"), "off": _("not required")}|tojson }}</script>
+  <script type="application/json" id="fc-peg-data">{{ s.peg|tojson }}</script>
+  <script type="application/json" id="fc-i18n">{{ {"rev": _("Revenue growth (year on year)"), "eps": _("Diluted EPS growth (year on year)"), "mar": _("Net margin"), "ocf": _("Operating cash flow (last full year)"), "de": _("Long-term debt / equity"), "pass": _("Pass"), "fail": _("Fail"), "na": _("No data"), "neg": _("negative equity"), "strong": _("Strong"), "mixed": _("Mixed"), "weak": _("Weak"), "of": _("{x} of {n} checks passed"), "pos": _("must be positive"), "off": _("not required"), "pegl": _("Trailing PEG (P/E ÷ EPS growth)"), "pegoff": _("info only"), "loss": _("n/a – loss in the last 12 months"), "nog": _("n/a – earnings not growing"), "pebad": _("n/a")}|tojson }}</script>
   <script>
   (function(){
     var F=JSON.parse(document.getElementById('fc-data').textContent), L=JSON.parse(document.getElementById('fc-i18n').textContent);
+    var P=JSON.parse(document.getElementById('fc-peg-data').textContent);
     var D={rev:{{ fund_meta.defaults.rev_g }},eps:{{ fund_meta.defaults.eps_g }},mar:{{ fund_meta.defaults.margin }},de:{{ fund_meta.defaults.de }}};
     function $(i){return document.getElementById(i)}
     function big(v){if(v==null)return'—';var a=Math.abs(v),s=v<0?'-':'';return a>=1e9?s+'$'+(a/1e9).toFixed(2)+'B':a>=1e6?s+'$'+(a/1e6).toFixed(1)+'M':s+'$'+a.toFixed(0)}
@@ -68,6 +71,9 @@
         [L.ocf, big(F.ocf)+(F.ocf_year?' <span class="muted small">('+F.ocf_year+')</span>':''), t.ocf?L.pos:L.off, !t.ocf?undefined:(F.ocf==null?null:F.ocf>0)],
         [L.de, F.equity!=null&&F.equity<=0?L.neg:(F.de==null?'—':F.de.toFixed(2)), '≤ '+t.de, F.equity!=null&&F.equity<=0?false:(F.de==null?null:F.de<=t.de)]
       ];
+      var pm=parseFloat($('fc-peg').value), pv;
+      if(P){ pv=P.peg!=null?P.peg.toFixed(2)+' <span class="muted small">(P/E '+P.pe+' ÷ '+P.g+'%)</span>':(P.why=='loss'?L.loss:P.why=='nogrowth'?L.nog+(P.pe?' <span class="muted small">(P/E '+P.pe+')</span>':''):L.pebad);
+        rows.push([L.pegl, pv, isNaN(pm)?L.pegoff:'≤ '+pm, isNaN(pm)?undefined:(P.peg==null?null:P.peg<=pm)]); }
       var h='',x=0,n=0;
       rows.forEach(function(r){var res=r[3]===undefined?'—':r[3]===null?L.na:(r[3]?'<b class="up">'+L.pass+'</b>':'<b class="down">'+L.fail+'</b>');
         if(r[3]===true||r[3]===false){n++;if(r[3])x++}
@@ -77,7 +83,7 @@
       $('fc-sum').textContent=L.of.replace('{x}',x).replace('{n}',n)+(lab?' — '+lab:'');
     }
     $('fc-go').onclick=run;
-    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;run()};
+    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;$('fc-peg').value='';run()};
     run();
   })();
   </script>
