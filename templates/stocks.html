@@ -10,7 +10,7 @@
 <p class="muted">{{ _("Consensus uses each firm's latest view in the last 12 months. Click a column to sort.") }} {{ _("Ledger signal and fundamentals are calculated by fixed rules, not opinions —") }} <a href="../about.html#signal">{{ _("how they work") }}</a>.</p>
 <div class="filters"><input class="tf" type="search" placeholder="{{ _('Filter stocks…') }}" aria-label="{{ _('Filter') }}"></div>
 <div class="tw"><table class="ev sortable">
-<thead><tr><th>{{ _("Ticker") }}</th><th>{{ _("Company") }}</th><th data-num>{{ _("Bullish") }}</th><th data-num>{{ _("Neutral") }}</th><th data-num>{{ _("Bearish") }}</th><th data-num>{{ _("Avg target") }}</th><th data-num>{{ _("Upside") }}</th><th data-num title="{{ _('Calculated by fixed rules from ratings, prices and SEC filings — not an opinion and not a recommendation.') }}">{{ _("Ledger signal") }}</th><th data-num>{{ _("Fundamentals") }}</th><th data-num>{{ _("Actions") }}</th><th>{{ _("Last action") }}</th></tr></thead>
+<thead><tr><th>{{ _("Ticker") }}</th><th>{{ _("Company") }}</th><th data-num>{{ _("Bullish") }}</th><th data-num>{{ _("Neutral") }}</th><th data-num>{{ _("Bearish") }}</th><th data-num>{{ _("Avg target") }}</th><th data-num>{{ _("Upside") }}</th><th data-num title="{{ _('Calculated by fixed rules from ratings, prices and SEC filings — not an opinion and not a recommendation.') }}">{{ _("Ledger signal") }}</th><th data-num>{{ _("Fundamentals") }}</th><th data-num title="{{ _('Trailing PEG: P/E ÷ last 12 months EPS growth. Information only.') }}">{{ _("PEG") }}</th><th data-num>{{ _("Actions") }}</th><th>{{ _("Last action") }}</th></tr></thead>
 <tbody>
 {% for s in stocks %}
 <tr><td><a class="tk" href="{{ s.ticker|lower|replace('.', '-') }}.html">{{ s.ticker }}</a></td><td>{{ s.company or "" }}</td>
@@ -19,6 +19,7 @@
 <td data-v="{{ s.upside if s.upside is defined else -9999 }}" class="{% if s.upside is defined %}{{ 'up' if s.upside > 0 else 'down' }}{% endif %}">{{ (s.upside if s.upside is defined else none)|pct }}</td>
 {% set g = s.signal %}<td data-v="{{ g.total if g else -9 }}" class="nw {% if g %}{{ 'up' if g.label == 'Positive' else 'down' if g.label == 'Negative' else '' }}{% endif %}">{% if g %}{{ _(g.label) }} <span class="muted small">{{ "%+d"|format(g.total) }}</span>{% endif %}</td>
 <td data-v="{{ (g.fund_score / g.fund_n * 100)|round(0) if g and g.fund_score is not none else -1 }}" class="nw">{% if g and g.fund_score is not none %}{{ g.fund_score }}/{{ g.fund_n }}{% else %}<span class="muted">—</span>{% endif %}</td>
+<td data-v="{{ s.peg.peg if s.peg and s.peg.peg is not none else 9999 }}" class="nw">{% if s.peg and s.peg.peg is not none %}{{ "%.2f"|format(s.peg.peg) }}{% else %}<span class="muted">—</span>{% endif %}</td>
 <td>{{ s.n }}</td><td class="nw">{{ s.last }}</td></tr>
 {% endfor %}
 </tbody></table></div>

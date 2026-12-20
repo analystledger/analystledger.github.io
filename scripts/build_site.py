@@ -12,7 +12,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from articles import load_articles  # noqa: E402
 from analyst_scores import MIN_CALLS, norm_firm, score_all  # noqa: E402
-from ledger_signal import DEFAULTS, fundamentals_checks, signal  # noqa: E402
+from ledger_signal import DEFAULTS, fundamentals_checks, peg, signal  # noqa: E402
 from common import ACTIONS, DATA, DOCS, ROOT, config, load_json, save_json, slugify, stance  # noqa: E402
 
 CFG = config()
@@ -181,6 +181,7 @@ def main():
         s["signal"] = signal(hist, s["events"], f, firm_scores, top10)
         s["fund"] = f
         s["fund_checks"] = dict(fundamentals_checks(f))
+        s["peg"] = peg(f, hist["p"][-1][1] if hist.get("p") else None)
     fund_meta = {"updated": fund_all.get("updated"), "defaults": DEFAULTS}
     ranked_analysts = sorted([a for a in a_list if a["ranked"]], key=lambda a: a["score"], reverse=True)
 

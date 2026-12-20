@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DOCS, load_json, save_json  # noqa: E402
 
 OUT = os.path.join(DATA, "fundamentals.json")
-VERSION = 3   # bump to force a refresh after a method change
+VERSION = 4   # bump to force a refresh after a method change
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
        "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet",
@@ -134,6 +134,9 @@ def annual_fallback(facts):
                     ni.get(end), ocf.get(end), int(end[:4]), inst(m["debt"]), inst(m["equity"]))
         res["q"] = f"FY {end[:4]}" if end[5:7] == "12" else f"FY to {end[:7]}"
         res["period"] = "annual"
+        units = [u for c in m["eps"] for u in tax.get(c, {}).get("units", {}) if "/shares" in u]
+        if units and units[0] == "USD/shares":
+            add_ttm(res, eps.get(end), eps_prev, "last full year")
         res["standard"] = "IFRS" if name == "ifrs-full" else "US GAAP"
         return res
     return None
@@ -172,8 +175,20 @@ def company_fallback(c, qs):
             yr = int(r["end"][:4]) if r["end"][5:7] > "06" else int(r["end"][:4]) - 1
             if ocf_year is None or yr > ocf_year:
                 ocf, ocf_year = r["val"], yr
-    return build(y, q, rev.get((y, q)), rev.get((y - 1, q)), eps.get((y, q)), eps.get((y - 1, q)),
-                 ni.get((y, q)), ocf, ocf_year, last_instant(DEBT), last_instant(EQUITY))
+    ann = {}
+    for r in gaap.get("EarningsPerShareDiluted", {}).get("units", {}).get("USD/shares", []):
+        if "start" in r and 350 <= _days(r["start"], r["end"]) <= 380:
+            ann.setdefault(r["end"], r["val"])
+    ends = sorted(ann, reverse=True)
+    eq_ = [ann[e] for e in ends[:2]] + [None, None]
+    return add_ttm(build(y, q, rev.get((y, q)), rev.get((y - 1, q)), eps.get((y, q)), eps.get((y - 1, q)),
+                 ni.get((y, q)), ocf, ocf_year, last_instant(DEBT), last_instant(EQUITY)), eq_[0], eq_[1], "last full year")
+
+
+def add_ttm(res, now, prev, basis):
+    res["eps_ttm"], res["eps_ttm_prev"], res["eps_basis"] = now, prev, basis
+    res["eps_ttm_g"] = round((now / prev - 1) * 100, 1) if now is not None and prev and prev > 0 else None
+    return res
 
 
 def build(y, q, r_now, r_prev, e_now, e_prev, n_now, ocf, ocf_year, dbt, eq):
@@ -201,6 +216,23 @@ def quarters(today, n=6):
             y, q = y - 1, 4
         out.append((y, q))
     return out
+
+
+def ttm(by_q, annual, y, q):
+    """Sum of the 4 quarters ending (y, q). A missing Q4 is derived as full year minus Q1-Q3."""
+    total = 0.0
+    for _ in range(4):
+        v = by_q.get((y, q))
+        if v is None and q == 4 and annual.get(y) is not None:
+            parts = [by_q.get((y, k)) for k in (1, 2, 3)]
+            v = None if None in parts else annual[y] - sum(parts)
+        if v is None:
+            return None
+        total += v
+        q -= 1
+        if q == 0:
+            y, q = y - 1, 4
+    return round(total, 4)
 
 
 def first(frames, cik):
@@ -232,14 +264,18 @@ def main():
         return
     cik = {v["ticker"].replace("-", ".").upper(): str(v["cik_str"]).zfill(10) for v in m.values()}
 
-    qs = quarters(dt.date.today())
+    qs_all = quarters(dt.date.today(), 12)
+    qs = qs_all[:6]
+    eps_q = {(y, q): frame("EarningsPerShareDiluted", "USD-per-shares", f"CY{y}Q{q}") for y, q in qs_all}
+    eps_y = {yr: frame("EarningsPerShareDiluted", "USD-per-shares", f"CY{yr}")
+             for yr in range(dt.date.today().year - 3, dt.date.today().year)}
     rev, eps, ni = {}, {}, {}
     for y, q in qs:
         p = f"CY{y}Q{q}"
         rev[(y, q)] = [frame(c, "USD", p) for c in REV]
         nii, non = frame(BANK[0], "USD", p), frame(BANK[1], "USD", p)
         rev[(y, q)].append({k: nii[k] + non[k] for k in nii if k in non})
-        eps[(y, q)] = frame("EarningsPerShareDiluted", "USD-per-shares", p)
+        eps[(y, q)] = eps_q[(y, q)]
         ni[(y, q)] = frame("NetIncomeLoss", "USD", p)
     inst = [f"CY{y}Q{q}I" for y, q in qs[:3]]
     debt = [[frame(c, "USD", p) for c in DEBT] for p in inst]
@@ -268,6 +304,9 @@ def main():
         yr = next((yr for yr in sorted(ocf, reverse=True) if c in ocf[yr]), None)
         stocks[t] = build(y, q, r_now, r_prev, e_now, e_prev, n_now,
                           ocf[yr][c] if yr else None, yr, dbt, eq)
+        bq = {k: v.get(c) for k, v in eps_q.items() if c in v}
+        by = {k: v.get(c) for k, v in eps_y.items() if c in v}
+        add_ttm(stocks[t], ttm(bq, by, y, q), ttm(bq, by, y - 1, q), "12 months")
     save_json(OUT, {"updated": dt.date.today().isoformat(), "version": VERSION, "quarter": f"CY{qs[0][0]}Q{qs[0][1]}",
                     "source": "SEC EDGAR XBRL frames", "stocks": stocks})
     us_missing = [t for t in tickers if t in cik and t not in stocks]

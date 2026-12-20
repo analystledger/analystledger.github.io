@@ -19,6 +19,7 @@ import requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from analyst_scores import norm_firm  # noqa: E402
 from common import DATA, DOCS, load_json, save_json, stance  # noqa: E402
+from ledger_signal import peg  # noqa: E402
 
 TICKERS = ["INTC", "NBIS", "COHR", "NVDA", "STM", "LLY", "JPM", "AMZN", "BMY", "GILD",
            "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK"]
@@ -117,6 +118,8 @@ def main():
             out["stocks"][t] = {"pass": True, "note": "index fund, exempt"}
             continue
         f = ((load_json(os.path.join(DATA, "fundamentals.json"), {}) or {}).get("stocks") or {}).get(t) or {}
+        hist = load_json(os.path.join(DOCS, "data", "hist", t.lower() + ".json"), {}) or {}
+        peg_info = peg(f, hist["p"][-1][1] if hist.get("p") else None)
         if f.get("period") == "annual" and annual_age_days(f.get("q", "")) > ANNUAL_MAX_DAYS:
             f = {}          # annual figures too old to judge growth now: analysts-only, as before
         g = ({"ok": f["rev_g"] > 0, "how": f"revenue {f['q']} {f['rev_g']:+.1f}% vs a year earlier"}
@@ -126,7 +129,7 @@ def main():
         if g is None:
             g = eps_beat(t)
         a = analyst_check(t, top)
-        res = {"growth": g, "analysts": a,
+        res = {"growth": g, "analysts": a, "peg_info_only": peg_info,
                "pass": bool(g and g["ok"]) and a["ok"] if g else a["ok"],
                "note": "" if g else "no growth data, judged on analysts only"}
         out["stocks"][t] = res
