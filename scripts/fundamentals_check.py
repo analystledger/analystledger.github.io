@@ -22,7 +22,7 @@ from common import DATA, DOCS, load_json, save_json, stance  # noqa: E402
 from ledger_signal import peg  # noqa: E402
 
 TICKERS = ["INTC", "NBIS", "COHR", "NVDA", "STM", "LLY", "JPM", "AMZN", "BMY", "GILD",
-           "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK"]
+           "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK", "CLS", "PLTR", "ALAB"]
 EXEMPT = {"QQQ"}
 TOP_N, DAYS = 10, 30
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}

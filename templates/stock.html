@@ -98,5 +98,6 @@
 </ul>
 {% endif %}
 <h2>{{ _("Rating history") }}</h2>
-{{ m.events_table(s.events, root, show_stock=False, filterable=s.n > 15) }}
+{% if s.extra %}<p class="note">{{ _("Rating history for this stock comes from public rating changes (Yahoo Finance) over the last 12 months; Analyst Ledger has not collected its own ratings for it yet, so analyst names are not shown.") }}</p>{% endif %}
+{{ m.events_table(s.events|rejectattr("placeholder")|list, root, show_stock=False, filterable=s.n > 15) }}
 {% endblock %}

@@ -1,142 +1,149 @@
 {
-  "site_name": "Analyst Ledger",
-  "tagline": "Every Wall Street rating change, dated and tracked — free.",
-  "base_url": "https://analystledger.com",
-  "base_path": "",
-  "disclaimer": "Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.",
-  "post_disclaimer": "Not investment advice.",
-  "hashtags": [
-    "#stocks",
-    "#investing",
-    "#WallStreet"
-  ],
-  "alerts": {
-    "max_alert_posts_per_run": 3,
-    "price_target_change_pct": 20,
-    "cluster_actions_same_ticker": 3,
-    "watchlist": [
-      "AAPL",
-      "MSFT",
-      "NVDA",
-      "AMZN",
-      "GOOGL",
-      "META",
-      "TSLA",
-      "AVGO",
-      "AMD",
-      "NFLX",
-      "JPM",
-      "V",
-      "MA",
-      "LLY",
-      "UNH",
-      "XOM",
-      "COST",
-      "WMT",
-      "ORCL",
-      "CRM",
-      "PLTR",
-      "CRWV",
-      "TSM",
-      "BRK.B",
-      "INTC",
-      "MU",
-      "ARM",
-      "SMCI",
-      "COIN",
-      "UBER"
-    ]
+ "site_name": "Analyst Ledger",
+ "tagline": "Every Wall Street rating change, dated and tracked — free.",
+ "base_url": "https://analystledger.com",
+ "base_path": "",
+ "disclaimer": "Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.",
+ "post_disclaimer": "Not investment advice.",
+ "hashtags": [
+  "#stocks",
+  "#investing",
+  "#WallStreet"
+ ],
+ "alerts": {
+  "max_alert_posts_per_run": 3,
+  "price_target_change_pct": 20,
+  "cluster_actions_same_ticker": 3,
+  "watchlist": [
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "AMZN",
+   "GOOGL",
+   "META",
+   "TSLA",
+   "AVGO",
+   "AMD",
+   "NFLX",
+   "JPM",
+   "V",
+   "MA",
+   "LLY",
+   "UNH",
+   "XOM",
+   "COST",
+   "WMT",
+   "ORCL",
+   "CRM",
+   "PLTR",
+   "CRWV",
+   "TSM",
+   "BRK.B",
+   "INTC",
+   "MU",
+   "ARM",
+   "SMCI",
+   "COIN",
+   "UBER"
+  ]
+ },
+ "fetch": {
+  "lookback_days": 3,
+  "max_pages": 5
+ },
+ "languages": [
+  {
+   "code": "en",
+   "label": "EN",
+   "name": "English"
   },
-  "fetch": {
-    "lookback_days": 3,
-    "max_pages": 5
+  {
+   "code": "de",
+   "label": "DE",
+   "name": "Deutsch"
   },
-  "languages": [
-    {
-      "code": "en",
-      "label": "EN",
-      "name": "English"
-    },
-    {
-      "code": "de",
-      "label": "DE",
-      "name": "Deutsch"
-    },
-    {
-      "code": "sq",
-      "label": "SQ",
-      "name": "Shqip"
-    },
-    {
-      "code": "sr",
-      "label": "SR",
-      "name": "Srpski"
-    }
-  ],
-  "youtube": {
-    "channel": "https://www.youtube.com/@AnalystLedger",
-    "lessons": {
-      "basics": "N7A0O5HWVcQ",
-      "covered-call": "5tuI9HNyRWQ",
-      "csp": "sp-a0jS4-eQ",
-      "spreads": "z6hNL_3_jXc",
-      "sigma": "fWcrZIj2tTc",
-      "sizing": "l0joOHtLydo",
-      "events": "KT6bUyoZ1tI",
-      "mistakes": "p9qqkiVv3Lo"
-    }
+  {
+   "code": "sq",
+   "label": "SQ",
+   "name": "Shqip"
   },
-  "editors": [
-    "UrimBex"
-  ],
-  "staff_byline": "Analyst Ledger research desk",
-  "forms_endpoint": "https://formsubmit.co/ajax/urimbexheti+analystledger@gmail.com",
-  "academy": {
-    "price_eur": 149,
-    "early_price_eur": 89,
-    "status": "waitlist"
-  },
-  "kit_forms": {
-    "newsletter": "10256265",
-    "academy": "10256274"
-  },
-  "paused_platforms": {
-    "instagram": "2026-12-08"
-  },
-  "paused_platforms_note": "Instagram paused until 8 Dec 2026 (Meta 'Application request limit reached'). Date = resumes that day.",
-  "digest": {
-    "platforms": [
-      "instagram",
-      "facebook"
-    ],
-    "send_now_kickers": [
-      "Sector alert"
-    ],
-    "max_items": 8,
-    "max_age_hours": 36,
-    "note": "These platforms get one merged post (carousel) from .github/workflows/digest.yml instead of every post. Sector alerts and videos still go out at once."
-  },
-  "calendar_watch": [
-    "AVGO",
-    "CRWV",
-    "NVDA",
-    "INTC",
-    "NBIS",
-    "COHR",
-    "MSFT",
-    "AAPL",
-    "AMZN",
-    "GOOGL",
-    "META",
-    "TSLA",
-    "AMD",
-    "ORCL",
-    "MU"
-  ],
-  "cf_analytics_token": "9551f8685e2a4291b28148ee68642ab3",
-  "fed_cycle": {
-    "direction": "hike",
-    "text": "The Fed raised rates to 4.00-4.25% on 9 Dec 2026 and signals two more hikes in 2027.",
-    "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
+  {
+   "code": "sr",
+   "label": "SR",
+   "name": "Srpski"
   }
+ ],
+ "youtube": {
+  "channel": "https://www.youtube.com/@AnalystLedger",
+  "lessons": {
+   "basics": "N7A0O5HWVcQ",
+   "covered-call": "5tuI9HNyRWQ",
+   "csp": "sp-a0jS4-eQ",
+   "spreads": "z6hNL_3_jXc",
+   "sigma": "fWcrZIj2tTc",
+   "sizing": "l0joOHtLydo",
+   "events": "KT6bUyoZ1tI",
+   "mistakes": "p9qqkiVv3Lo"
+  }
+ },
+ "editors": [
+  "UrimBex"
+ ],
+ "staff_byline": "Analyst Ledger research desk",
+ "forms_endpoint": "https://formsubmit.co/ajax/urimbexheti+analystledger@gmail.com",
+ "academy": {
+  "price_eur": 149,
+  "early_price_eur": 89,
+  "status": "waitlist"
+ },
+ "kit_forms": {
+  "newsletter": "10256265",
+  "academy": "10256274"
+ },
+ "paused_platforms": {
+  "instagram": "2026-12-08"
+ },
+ "paused_platforms_note": "Instagram paused until 8 Dec 2026 (Meta 'Application request limit reached'). Date = resumes that day.",
+ "digest": {
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "send_now_kickers": [
+   "Sector alert"
+  ],
+  "max_items": 8,
+  "max_age_hours": 36,
+  "note": "These platforms get one merged post (carousel) from .github/workflows/digest.yml instead of every post. Sector alerts and videos still go out at once."
+ },
+ "calendar_watch": [
+  "AVGO",
+  "CRWV",
+  "NVDA",
+  "INTC",
+  "NBIS",
+  "COHR",
+  "MSFT",
+  "AAPL",
+  "AMZN",
+  "GOOGL",
+  "META",
+  "TSLA",
+  "AMD",
+  "ORCL",
+  "MU"
+ ],
+ "cf_analytics_token": "9551f8685e2a4291b28148ee68642ab3",
+ "fed_cycle": {
+  "direction": "hike",
+  "text": "The Fed raised rates to 4.00-4.25% on 9 Dec 2026 and signals two more hikes in 2027.",
+  "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
+ },
+ "extra_tickers": {
+  "CLS": "Celestica Inc.",
+  "AVGO": "Broadcom Inc.",
+  "RDDT": "Reddit, Inc.",
+  "CRDO": "Credo Technology Group"
+ },
+ "extra_tickers_note": "Stocks covered even without ratings collected by the site: rating history comes from five years of public rating changes (Yahoo Finance)."
 }

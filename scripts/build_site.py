@@ -133,6 +133,25 @@ def main():
         if e.get("company"):
             stocks[e["ticker"]]["company"] = e["company"]
 
+    # stocks covered without collected ratings (config "extra_tickers"): firm actions from the history file
+    cut12 = (date.today() - timedelta(days=365)).isoformat()
+    for t, name in (CFG.get("extra_tickers") or {}).items():
+        if t in stocks:
+            continue
+        h = load_json(os.path.join(DOCS, "data", "hist", t.lower() + ".json"), {}) or {}
+        if not h.get("p"):
+            continue
+        prices.setdefault(t, {"price": h["p"][-1][1], "date": h["p"][-1][0], "source": "history"})
+        rows = sorted((a for a in h.get("a", []) if a[0] >= cut12), key=lambda a: a[0], reverse=True)[:60]
+        evs = [{"date": a[0], "firm": a[1], "rating_from": a[2] or None, "rating_to": a[3] or None,
+                "action": a[4] or "reiterated", "pt_to": a[5], "pt_from": a[6], "ticker": t, "company": name,
+                "analyst": None, "analyst_slug": None, "ret": None, "from_history": True} for a in rows]
+        if not evs:
+            evs = [{"date": h["p"][-1][0], "firm": "—", "rating_from": None, "rating_to": None, "action": "none",
+                    "pt_to": None, "pt_from": None, "ticker": t, "company": name, "analyst": None,
+                    "analyst_slug": None, "ret": None, "from_history": True, "placeholder": True}]
+        stocks[t] = {"events": evs, "company": name, "extra": True}
+
     # analyst stats: 12-month calls vs the S&P 500 (see scripts/analyst_scores.py)
     a_scores, firms, _bench = score_all(events, prices)
     for a in analysts.values():
