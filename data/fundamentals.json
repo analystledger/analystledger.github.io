@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "version": 3,
+ "version": 4,
  "quarter": "CY2026Q3",
  "source": "SEC EDGAR XBRL frames",
  "stocks": {
@@ -18,7 +18,11 @@
    "ocf_year": 2025,
    "debt": 3645000000,
    "equity": 7363000000,
-   "de": 0.5
+   "de": 0.5,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AA": {
    "q": "Q3 2026",
@@ -34,7 +38,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 8245000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.74,
+   "eps_ttm_prev": 4.75,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 20.8
   },
   "AAL": {
    "q": "Q3 2026",
@@ -50,7 +58,11 @@
    "ocf_year": 2025,
    "debt": 25395000000,
    "equity": -4224000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.73,
+   "eps_ttm_prev": 0.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -176.0
   },
   "AAPL": {
    "q": "Q2 2026",
@@ -66,7 +78,11 @@
    "ocf_year": 2025,
    "debt": 78114000000,
    "equity": 112093000000,
-   "de": 0.7
+   "de": 0.7,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AARD": {
    "q": "Q1 2026",
@@ -82,7 +98,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 57607000,
-   "de": null
+   "de": null,
+   "eps_ttm": -3.21,
+   "eps_ttm_prev": -5.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ABBV": {
    "q": "Q3 2026",
@@ -98,7 +118,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": -4583000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.81,
+   "eps_ttm_prev": 1.32,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 340.2
   },
   "ABNB": {
    "q": "Q3 2026",
@@ -114,7 +138,11 @@
    "ocf_year": 2025,
    "debt": 2371000000,
    "equity": 9312000000,
-   "de": 0.25
+   "de": 0.25,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ACN": {
    "q": "Q3 2026",
@@ -130,7 +158,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 31567256000,
-   "de": null
+   "de": null,
+   "eps_ttm": 13.56,
+   "eps_ttm_prev": 12.15,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 11.6
   },
   "ACRE": {
    "q": "Q3 2026",
@@ -146,7 +178,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 491711000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ACRS": {
    "q": "Q3 2026",
@@ -162,7 +198,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 166799000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.58,
+   "eps_ttm_prev": -1.58,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ADBE": {
    "q": "Q3 2026",
@@ -178,7 +218,11 @@
    "ocf_year": 2025,
    "debt": 4766000000,
    "equity": 11764000000,
-   "de": 0.41
+   "de": 0.41,
+   "eps_ttm": 17.91,
+   "eps_ttm_prev": 16.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 11.9
   },
   "ADP": {
    "q": "Q3 2026",
@@ -194,7 +238,11 @@
    "ocf_year": 2025,
    "debt": 4965300000,
    "equity": 5092100000,
-   "de": 0.98
+   "de": 0.98,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ADSK": {
    "q": "Q3 2026",
@@ -210,7 +258,11 @@
    "ocf_year": 2025,
    "debt": 3476000000,
    "equity": 3819000000,
-   "de": 0.91
+   "de": 0.91,
+   "eps_ttm": 8.8,
+   "eps_ttm_prev": 5.15,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 70.9
   },
   "AEIS": {
    "q": "Q3 2026",
@@ -226,7 +278,11 @@
    "ocf_year": 2025,
    "debt": 1265900000,
    "equity": 1590700000,
-   "de": 0.8
+   "de": 0.8,
+   "eps_ttm": 6.97,
+   "eps_ttm_prev": 3.82,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 82.5
   },
   "AEO": {
    "q": "Q3 2026",
@@ -242,7 +298,11 @@
    "ocf_year": 2025,
    "debt": 66500000,
    "equity": 1805348000,
-   "de": 0.04
+   "de": 0.04,
+   "eps_ttm": 1.84,
+   "eps_ttm_prev": 1.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 58.6
   },
   "AEP": {
    "q": "Q1 2026",
@@ -258,7 +318,11 @@
    "ocf_year": 2025,
    "debt": 49554000000,
    "equity": 31808000000,
-   "de": 1.56
+   "de": 1.56,
+   "eps_ttm": 6.76,
+   "eps_ttm_prev": 5.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 30.5
   },
   "AFRM": {
    "q": "Q3 2026",
@@ -274,7 +338,11 @@
    "ocf_year": 2025,
    "debt": 10256280000,
    "equity": 5751244000,
-   "de": 1.78
+   "de": 1.78,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AGX": {
    "q": "Q3 2026",
@@ -290,7 +358,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 525388000,
-   "de": null
+   "de": null,
+   "eps_ttm": 14.82,
+   "eps_ttm_prev": 8.53,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 73.7
   },
   "AIG": {
    "q": "Q3 2026",
@@ -306,7 +378,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 38883000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.15,
+   "eps_ttm_prev": 5.41,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 13.7
   },
   "AJG": {
    "q": "Q3 2026",
@@ -322,7 +398,11 @@
    "ocf_year": 2025,
    "debt": 11735000000,
    "equity": 24038000000,
-   "de": 0.49
+   "de": 0.49,
+   "eps_ttm": 6.54,
+   "eps_ttm_prev": 6.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 4.5
   },
   "AKAM": {
    "q": "Q3 2026",
@@ -338,7 +418,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 5148628000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.57,
+   "eps_ttm_prev": 3.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -24.9
   },
   "ALAB": {
    "q": "Q3 2026",
@@ -354,7 +438,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1999468000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.51,
+   "eps_ttm_prev": 2.2,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 14.1
   },
   "ALK": {
    "q": "Q3 2026",
@@ -370,7 +458,11 @@
    "ocf_year": 2025,
    "debt": 5976000000,
    "equity": 3530000000,
-   "de": 1.69
+   "de": 1.69,
+   "eps_ttm": -3.55,
+   "eps_ttm_prev": 1.27,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -379.5
   },
   "ALL": {
    "q": "Q3 2026",
@@ -386,7 +478,11 @@
    "ocf_year": 2025,
    "debt": 7494000000,
    "equity": 32311000000,
-   "de": 0.23
+   "de": 0.23,
+   "eps_ttm": 44.16,
+   "eps_ttm_prev": 30.89,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 43.0
   },
   "ALLY": {
    "q": "Q3 2026",
@@ -402,7 +498,11 @@
    "ocf_year": 2025,
    "debt": 18778000000,
    "equity": 14970000000,
-   "de": 1.25
+   "de": 1.25,
+   "eps_ttm": 4.38,
+   "eps_ttm_prev": 1.66,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 163.9
   },
   "ALNY": {
    "q": "Q3 2026",
@@ -418,7 +518,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3603852000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ALOY": {
    "q": "Q3 2026",
@@ -434,7 +538,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 177633000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AMBA": {
    "q": "Q3 2026",
@@ -450,7 +558,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 634304000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.23,
+   "eps_ttm_prev": -1.88,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AMD": {
    "q": "Q3 2026",
@@ -466,7 +578,11 @@
    "ocf_year": 2025,
    "debt": 7079000000,
    "equity": 68389000000,
-   "de": 0.1
+   "de": 0.1,
+   "eps_ttm": 4.6,
+   "eps_ttm_prev": 2.03,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 126.6
   },
   "AME": {
    "q": "Q3 2026",
@@ -482,7 +598,11 @@
    "ocf_year": 2025,
    "debt": 6029565000,
    "equity": 11696208000,
-   "de": 0.52
+   "de": 0.52,
+   "eps_ttm": 7.09,
+   "eps_ttm_prev": 6.34,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 11.8
   },
   "AMGN": {
    "q": "Q3 2026",
@@ -498,7 +618,11 @@
    "ocf_year": 2025,
    "debt": 54007000000,
    "equity": 14352000000,
-   "de": 3.76
+   "de": 3.76,
+   "eps_ttm": 17.24,
+   "eps_ttm_prev": 12.95,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 33.1
   },
   "AMRZ": {
    "q": "Q3 2026",
@@ -514,7 +638,11 @@
    "ocf_year": 2025,
    "debt": 4236000000,
    "equity": 12769000000,
-   "de": 0.33
+   "de": 0.33,
+   "eps_ttm": 2.27,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AMTM": {
    "q": "Q2 2026",
@@ -530,7 +658,11 @@
    "ocf_year": 2025,
    "debt": 3531000000,
    "equity": 4879000000,
-   "de": 0.72
+   "de": 0.72,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AMZN": {
    "q": "Q3 2026",
@@ -546,7 +678,11 @@
    "ocf_year": 2025,
    "debt": 180887000000,
    "equity": 613601000000,
-   "de": 0.29
+   "de": 0.29,
+   "eps_ttm": 12.37,
+   "eps_ttm_prev": 7.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 74.7
   },
   "ANF": {
    "q": "Q3 2026",
@@ -562,7 +698,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1429693000,
-   "de": null
+   "de": null,
+   "eps_ttm": 13.06,
+   "eps_ttm_prev": 10.41,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 25.5
   },
   "AON": {
    "q": "Q3 2026",
@@ -578,7 +718,11 @@
    "ocf_year": 2025,
    "debt": 26319000000,
    "equity": 10101000000,
-   "de": 2.61
+   "de": 2.61,
+   "eps_ttm": 18.26,
+   "eps_ttm_prev": 12.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 48.3
   },
   "APH": {
    "q": "Q3 2026",
@@ -594,7 +738,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 17123600000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.29,
+   "eps_ttm_prev": 2.52,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 70.2
   },
   "APP": {
    "q": "Q3 2026",
@@ -610,7 +758,11 @@
    "ocf_year": 2025,
    "debt": 3516136000,
    "equity": 3298702000,
-   "de": 1.07
+   "de": 1.07,
+   "eps_ttm": 14.86,
+   "eps_ttm_prev": 8.23,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 80.6
   },
   "APTV": {
    "q": "Q3 2026",
@@ -626,7 +778,11 @@
    "ocf_year": 2025,
    "debt": 5332000000,
    "equity": 8788000000,
-   "de": 0.61
+   "de": 0.61,
+   "eps_ttm": 3.63,
+   "eps_ttm_prev": 1.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 188.1
   },
   "AR": {
    "q": "Q3 2026",
@@ -642,7 +798,11 @@
    "ocf_year": 2025,
    "debt": 2330812000,
    "equity": 8641397000,
-   "de": 0.27
+   "de": 0.27,
+   "eps_ttm": 4.44,
+   "eps_ttm_prev": 1.88,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 136.2
   },
   "ARDT": {
    "q": "Q3 2026",
@@ -658,7 +818,11 @@
    "ocf_year": 2025,
    "debt": 1069688000,
    "equity": 1396184000,
-   "de": 0.77
+   "de": 0.77,
+   "eps_ttm": 1.03,
+   "eps_ttm_prev": 1.48,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -30.4
   },
   "ARE": {
    "q": "Q3 2026",
@@ -674,7 +838,11 @@
    "ocf_year": 2025,
    "debt": 12896996000,
    "equity": 14807199000,
-   "de": 0.87
+   "de": 0.87,
+   "eps_ttm": -8.42,
+   "eps_ttm_prev": -2.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ARHS": {
    "q": "Q3 2026",
@@ -690,7 +858,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 425194000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.46,
+   "eps_ttm_prev": 0.52,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -11.5
   },
   "ARMK": {
    "q": "Q2 2026",
@@ -706,7 +878,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3491590000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ARRY": {
    "q": "Q3 2026",
@@ -722,7 +898,11 @@
    "ocf_year": 2025,
    "debt": 658550000,
    "equity": -208357000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.15,
+   "eps_ttm_prev": -0.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ASAN": {
    "q": "Q3 2026",
@@ -738,7 +918,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 97570000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.51,
+   "eps_ttm_prev": -0.93,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ASH": {
    "q": "Q2 2026",
@@ -754,7 +938,11 @@
    "ocf_year": null,
    "debt": 1367000000,
    "equity": 1848000000,
-   "de": 0.74
+   "de": 0.74,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ASO": {
    "q": "Q3 2026",
@@ -770,7 +958,11 @@
    "ocf_year": 2025,
    "debt": 494736000,
    "equity": 2183846000,
-   "de": 0.23
+   "de": 0.23,
+   "eps_ttm": 6.11,
+   "eps_ttm_prev": 5.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 11.7
   },
   "ASTS": {
    "q": "Q3 2026",
@@ -786,7 +978,11 @@
    "ocf_year": 2025,
    "debt": 4083709000,
    "equity": 2162591000,
-   "de": 1.89
+   "de": 1.89,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ATMU": {
    "q": "Q3 2026",
@@ -802,7 +998,11 @@
    "ocf_year": 2025,
    "debt": 950000000,
    "equity": 504300000,
-   "de": 1.88
+   "de": 1.88,
+   "eps_ttm": 2.69,
+   "eps_ttm_prev": 2.41,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 11.6
   },
   "ATRC": {
    "q": "Q3 2026",
@@ -818,7 +1018,11 @@
    "ocf_year": 2025,
    "debt": 61000000,
    "equity": 533224000,
-   "de": 0.11
+   "de": 0.11,
+   "eps_ttm": 0.3,
+   "eps_ttm_prev": -0.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AVA": {
    "q": "Q3 2026",
@@ -834,7 +1038,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2830000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.98,
+   "eps_ttm_prev": 2.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 25.7
   },
   "AVAH": {
    "q": "Q3 2026",
@@ -850,7 +1058,11 @@
    "ocf_year": 2025,
    "debt": 1295259000,
    "equity": 337415000,
-   "de": 3.84
+   "de": 3.84,
+   "eps_ttm": 1.4,
+   "eps_ttm_prev": 0.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 278.4
   },
   "AVAV": {
    "q": "Q3 2026",
@@ -866,7 +1078,11 @@
    "ocf_year": 2025,
    "debt": 750151000,
    "equity": 4419320000,
-   "de": 0.17
+   "de": 0.17,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AVTR": {
    "q": "Q3 2026",
@@ -882,7 +1098,11 @@
    "ocf_year": 2025,
    "debt": 3683800000,
    "equity": 5835900000,
-   "de": 0.63
+   "de": 0.63,
+   "eps_ttm": 0.5,
+   "eps_ttm_prev": -0.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AXON": {
    "q": "Q3 2026",
@@ -898,7 +1118,11 @@
    "ocf_year": 2025,
    "debt": 2868037000,
    "equity": 3762928000,
-   "de": 0.76
+   "de": 0.76,
+   "eps_ttm": 3.11,
+   "eps_ttm_prev": 3.17,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -1.9
   },
   "AXS": {
    "q": "Q3 2026",
@@ -914,7 +1138,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 6299455000,
-   "de": null
+   "de": null,
+   "eps_ttm": 13.05,
+   "eps_ttm_prev": 12.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 7.9
   },
   "AXTA": {
    "q": "Q3 2026",
@@ -930,7 +1158,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2620000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.55,
+   "eps_ttm_prev": 2.09,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -25.8
   },
   "AXTI": {
    "q": "Q3 2026",
@@ -946,7 +1178,11 @@
    "ocf_year": 2025,
    "debt": 15500000,
    "equity": 913349000,
-   "de": 0.02
+   "de": 0.02,
+   "eps_ttm": 0.44,
+   "eps_ttm_prev": -0.51,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "AZN": {
    "q": "FY 2025",
@@ -964,6 +1200,10 @@
    "equity": 48667000000,
    "de": 0.51,
    "period": "annual",
+   "eps_ttm": 6.54,
+   "eps_ttm_prev": 4.5,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 45.3,
    "standard": "IFRS"
   },
   "BA": {
@@ -980,7 +1220,11 @@
    "ocf_year": 2025,
    "debt": 45606000000,
    "equity": 6547000000,
-   "de": 6.97
+   "de": 6.97,
+   "eps_ttm": 9.66,
+   "eps_ttm_prev": -13.72,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BABA": {
    "q": "FY to 2026-03",
@@ -1014,7 +1258,11 @@
    "ocf_year": 2025,
    "debt": 318687000000,
    "equity": 296749000000,
-   "de": 1.07
+   "de": 1.07,
+   "eps_ttm": 4.21,
+   "eps_ttm_prev": 3.62,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 16.3
   },
   "BAH": {
    "q": "Q3 2026",
@@ -1030,7 +1278,11 @@
    "ocf_year": 2025,
    "debt": 4410000000,
    "equity": 1244000000,
-   "de": 3.55
+   "de": 3.55,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BAM": {
    "q": "Q3 2026",
@@ -1046,7 +1298,11 @@
    "ocf_year": 2025,
    "debt": 4084000000,
    "equity": 11810000000,
-   "de": 0.35
+   "de": 0.35,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BBWI": {
    "q": "Q3 2026",
@@ -1062,7 +1318,11 @@
    "ocf_year": 2025,
    "debt": 3367000000,
    "equity": -1111000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.62,
+   "eps_ttm_prev": 3.22,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 12.4
   },
   "BBY": {
    "q": "Q3 2026",
@@ -1078,7 +1338,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3231000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.01,
+   "eps_ttm_prev": 3.03,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 131.4
   },
   "BDX": {
    "q": "Q2 2026",
@@ -1094,7 +1358,11 @@
    "ocf_year": null,
    "debt": 13422000000,
    "equity": 24682000000,
-   "de": 0.54
+   "de": 0.54,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BE": {
    "q": "Q3 2026",
@@ -1110,7 +1378,11 @@
    "ocf_year": 2025,
    "debt": 2476449000,
    "equity": 1932877000,
-   "de": 1.28
+   "de": 1.28,
+   "eps_ttm": 1.64,
+   "eps_ttm_prev": 60.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -97.3
   },
   "BELFB": {
    "q": "Q3 2026",
@@ -1126,7 +1398,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 933371000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BEPC": {
    "q": "FY 2025",
@@ -1160,7 +1436,11 @@
    "ocf_year": 2025,
    "debt": 174025000,
    "equity": 1517736000,
-   "de": 0.11
+   "de": 0.11,
+   "eps_ttm": -0.7,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BFAM": {
    "q": "Q3 2026",
@@ -1176,7 +1456,11 @@
    "ocf_year": 2025,
    "debt": 1069892000,
    "equity": 638387000,
-   "de": 1.68
+   "de": 1.68,
+   "eps_ttm": -2.97,
+   "eps_ttm_prev": 3.48,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -185.3
   },
   "BHP": {
    "q": "FY to 2025-06",
@@ -1194,6 +1478,10 @@
    "equity": 47665000000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 1.774,
+   "eps_ttm_prev": 1.555,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 14.1,
    "standard": "IFRS"
   },
   "BIIB": {
@@ -1210,7 +1498,11 @@
    "ocf_year": 2025,
    "debt": 7292000000,
    "equity": 18922100000,
-   "de": 0.39
+   "de": 0.39,
+   "eps_ttm": 2.32,
+   "eps_ttm_prev": 10.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -78.8
   },
   "BILI": {
    "q": "FY 2025",
@@ -1244,7 +1536,11 @@
    "ocf_year": 2025,
    "debt": 1837404000,
    "equity": 3299615000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BJ": {
    "q": "Q3 2026",
@@ -1260,7 +1556,11 @@
    "ocf_year": 2025,
    "debt": 399318000,
    "equity": 2409539000,
-   "de": 0.17
+   "de": 0.17,
+   "eps_ttm": 5.15,
+   "eps_ttm_prev": 4.34,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 18.7
   },
   "BKR": {
    "q": "Q3 2026",
@@ -1276,7 +1576,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 20133000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BKSY": {
    "q": "Q3 2026",
@@ -1292,7 +1596,11 @@
    "ocf_year": 2025,
    "debt": 219865000,
    "equity": 235000000,
-   "de": 0.94
+   "de": 0.94,
+   "eps_ttm": -1.22,
+   "eps_ttm_prev": -2.74,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BLCO": {
    "q": "Q3 2026",
@@ -1308,7 +1616,11 @@
    "ocf_year": 2025,
    "debt": 5017000000,
    "equity": 6439000000,
-   "de": 0.78
+   "de": 0.78,
+   "eps_ttm": -0.31,
+   "eps_ttm_prev": -0.86,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BLDR": {
    "q": "Q3 2026",
@@ -1324,7 +1636,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4081013000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.38,
+   "eps_ttm_prev": 5.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -92.8
   },
   "BMI": {
    "q": "Q3 2026",
@@ -1340,7 +1656,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 651132000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.33,
+   "eps_ttm_prev": 4.7,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -7.9
   },
   "BMO": {
    "q": "FY to 2025-10",
@@ -1374,7 +1694,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 379376000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.76,
+   "eps_ttm_prev": 0.62,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -222.6
   },
   "BNS": {
    "q": "FY to 2025-10",
@@ -1408,7 +1732,11 @@
    "ocf_year": 2025,
    "debt": 2485300000,
    "equity": 961600000,
-   "de": 2.58
+   "de": 2.58,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BOX": {
    "q": "Q3 2026",
@@ -1424,7 +1752,11 @@
    "ocf_year": 2025,
    "debt": 452818000,
    "equity": -306804000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.79,
+   "eps_ttm_prev": 1.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -36.8
   },
   "BRO": {
    "q": "Q3 2026",
@@ -1440,7 +1772,11 @@
    "ocf_year": 2025,
    "debt": 7759000000,
    "equity": 12601000000,
-   "de": 0.62
+   "de": 0.62,
+   "eps_ttm": 3.12,
+   "eps_ttm_prev": 3.34,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -6.6
   },
   "BTU": {
    "q": "Q3 2026",
@@ -1456,7 +1792,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3202000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.17,
+   "eps_ttm_prev": -0.29,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "BUD": {
    "q": "FY 2025",
@@ -1474,6 +1814,10 @@
    "equity": 87287000000,
    "de": 1.26,
    "period": "annual",
+   "eps_ttm": 3.39,
+   "eps_ttm_prev": 2.86,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 18.5,
    "standard": "IFRS"
   },
   "BWA": {
@@ -1490,7 +1834,11 @@
    "ocf_year": null,
    "debt": 1901000000,
    "equity": 5671000000,
-   "de": 0.34
+   "de": 0.34,
+   "eps_ttm": 2.38,
+   "eps_ttm_prev": 0.7,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 240.0
   },
   "BXP": {
    "q": "Q2 2026",
@@ -1506,7 +1854,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 5155145000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.86,
+   "eps_ttm_prev": 0.02,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 9200.0
   },
   "BYD": {
    "q": "Q3 2026",
@@ -1522,7 +1874,11 @@
    "ocf_year": 2025,
    "debt": 2675106000,
    "equity": 2449986000,
-   "de": 1.09
+   "de": 1.09,
+   "eps_ttm": 6.43,
+   "eps_ttm_prev": 22.85,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -71.9
   },
   "C": {
    "q": "FY 2025",
@@ -1540,6 +1896,10 @@
    "equity": 212291000000,
    "de": 1.49,
    "period": "annual",
+   "eps_ttm": 6.99,
+   "eps_ttm_prev": 5.94,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 17.7,
    "standard": "US GAAP"
   },
   "CAMT": {
@@ -1558,6 +1918,10 @@
    "equity": 617003000,
    "de": 0.01,
    "period": "annual",
+   "eps_ttm": 1.04,
+   "eps_ttm_prev": 2.42,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -57.0,
    "standard": "US GAAP"
   },
   "CAPR": {
@@ -1576,6 +1940,10 @@
    "equity": 209764609,
    "de": null,
    "period": "annual",
+   "eps_ttm": -2.26,
+   "eps_ttm_prev": -1.15,
+   "eps_basis": "last full year",
+   "eps_ttm_g": null,
    "standard": "US GAAP"
   },
   "CARR": {
@@ -1592,7 +1960,11 @@
    "ocf_year": 2025,
    "debt": 9992000000,
    "equity": 10421000000,
-   "de": 0.96
+   "de": 0.96,
+   "eps_ttm": -2.21,
+   "eps_ttm_prev": 4.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -149.4
   },
   "CART": {
    "q": "Q3 2026",
@@ -1608,7 +1980,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2567000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.93,
+   "eps_ttm_prev": 1.82,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 6.0
   },
   "CASY": {
    "q": "Q3 2026",
@@ -1624,7 +2000,11 @@
    "ocf_year": 2025,
    "debt": 2323857000,
    "equity": 4253597000,
-   "de": 0.55
+   "de": 0.55,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CAT": {
    "q": "Q3 2026",
@@ -1640,7 +2020,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 21482000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 25.48,
+   "eps_ttm_prev": 19.46,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 30.9
   },
   "CCEP": {
    "q": "FY 2025",
@@ -1674,7 +2058,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 467456000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.39,
+   "eps_ttm_prev": 1.28,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 86.7
   },
   "CDNL": {
    "q": "Q3 2026",
@@ -1690,7 +2078,11 @@
    "ocf_year": 2025,
    "debt": 198516000,
    "equity": 261766000,
-   "de": 0.76
+   "de": 0.76,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CE": {
    "q": "Q3 2026",
@@ -1706,7 +2098,11 @@
    "ocf_year": 2025,
    "debt": 11545000000,
    "equity": 4216000000,
-   "de": 2.74
+   "de": 2.74,
+   "eps_ttm": 2.37,
+   "eps_ttm_prev": -28.46,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CELH": {
    "q": "Q3 2026",
@@ -1722,7 +2118,11 @@
    "ocf_year": 2025,
    "debt": 674703000,
    "equity": 1275368000,
-   "de": 0.53
+   "de": 0.53,
+   "eps_ttm": 0.9,
+   "eps_ttm_prev": 0.11,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 718.2
   },
   "CENT": {
    "q": "Q2 2026",
@@ -1738,7 +2138,11 @@
    "ocf_year": 2025,
    "debt": 1193525000,
    "equity": 1763606000,
-   "de": 0.68
+   "de": 0.68,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CF": {
    "q": "Q3 2026",
@@ -1754,7 +2158,11 @@
    "ocf_year": 2025,
    "debt": 3217000000,
    "equity": 5731000000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": 14.14,
+   "eps_ttm_prev": 8.27,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 71.0
   },
   "CFG": {
    "q": "Q3 2026",
@@ -1770,7 +2178,11 @@
    "ocf_year": 2025,
    "debt": 17013000000,
    "equity": 25162000000,
-   "de": 0.68
+   "de": 0.68,
+   "eps_ttm": 4.96,
+   "eps_ttm_prev": 3.57,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 38.9
   },
   "CHD": {
    "q": "Q3 2026",
@@ -1786,7 +2198,11 @@
    "ocf_year": 2025,
    "debt": 2206900000,
    "equity": 4484000000,
-   "de": 0.49
+   "de": 0.49,
+   "eps_ttm": 3.25,
+   "eps_ttm_prev": 3.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 2.2
   },
   "CHKP": {
    "q": "FY 2025",
@@ -1804,6 +2220,10 @@
    "equity": 2882100000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 9.62,
+   "eps_ttm_prev": 7.46,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 29.0,
    "standard": "US GAAP"
   },
   "CHRD": {
@@ -1820,7 +2240,11 @@
    "ocf_year": 2025,
    "debt": 1482245000,
    "equity": 8266621000,
-   "de": 0.18
+   "de": 0.18,
+   "eps_ttm": 16.06,
+   "eps_ttm_prev": 2.68,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 499.3
   },
   "CI": {
    "q": "Q3 2026",
@@ -1836,7 +2260,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 43383000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 22.66,
+   "eps_ttm_prev": 22.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.5
   },
   "CIEN": {
    "q": "Q2 2026",
@@ -1852,7 +2280,11 @@
    "ocf_year": 2025,
    "debt": 3232126000,
    "equity": 3138000000,
-   "de": 1.03
+   "de": 1.03,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CL": {
    "q": "Q3 2026",
@@ -1868,7 +2300,11 @@
    "ocf_year": 2025,
    "debt": 7184000000,
    "equity": 288000000,
-   "de": 24.94
+   "de": 24.94,
+   "eps_ttm": 2.56,
+   "eps_ttm_prev": 3.56,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -28.1
   },
   "CLF": {
    "q": "Q3 2026",
@@ -1884,7 +2320,11 @@
    "ocf_year": 2025,
    "debt": 7645000000,
    "equity": 5687000000,
-   "de": 1.34
+   "de": 1.34,
+   "eps_ttm": -0.82,
+   "eps_ttm_prev": -3.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CLH": {
    "q": "Q3 2026",
@@ -1900,7 +2340,11 @@
    "ocf_year": 2025,
    "debt": 2877298000,
    "equity": 3117214000,
-   "de": 0.92
+   "de": 0.92,
+   "eps_ttm": 9.96,
+   "eps_ttm_prev": 7.21,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 38.1
   },
   "CLX": {
    "q": "Q3 2026",
@@ -1916,7 +2360,11 @@
    "ocf_year": 2025,
    "debt": 3982000000,
    "equity": -39000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CM": {
    "q": "FY to 2025-10",
@@ -1950,7 +2398,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 92529000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.18,
+   "eps_ttm_prev": 6.0,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -47.0
   },
   "CMI": {
    "q": "Q3 2026",
@@ -1966,7 +2418,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 13331000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 23.94,
+   "eps_ttm_prev": 19.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 23.0
   },
   "CNNE": {
    "q": "Q3 2026",
@@ -1982,7 +2438,11 @@
    "ocf_year": 2025,
    "debt": 65600000,
    "equity": 885100000,
-   "de": 0.07
+   "de": 0.07,
+   "eps_ttm": -2.62,
+   "eps_ttm_prev": -7.74,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CNO": {
    "q": "Q3 2026",
@@ -1998,7 +2458,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2323700000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.38,
+   "eps_ttm_prev": 3.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 41.3
   },
   "CNP": {
    "q": "Q1 2026",
@@ -2014,7 +2478,11 @@
    "ocf_year": 2025,
    "debt": 22476000000,
    "equity": 11449000000,
-   "de": 1.96
+   "de": 1.96,
+   "eps_ttm": 1.63,
+   "eps_ttm_prev": 1.48,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 10.1
   },
   "CNX": {
    "q": "Q3 2026",
@@ -2030,7 +2498,11 @@
    "ocf_year": 2025,
    "debt": 2278924000,
    "equity": 4834266000,
-   "de": 0.47
+   "de": 0.47,
+   "eps_ttm": 6.2,
+   "eps_ttm_prev": 1.51,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 310.6
   },
   "COFS": {
    "q": "Q3 2026",
@@ -2046,7 +2518,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 469809000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.14,
+   "eps_ttm_prev": 1.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 202.2
   },
   "COHR": {
    "q": "Q3 2026",
@@ -2062,7 +2538,11 @@
    "ocf_year": 2025,
    "debt": 4000598000,
    "equity": 11330017000,
-   "de": 0.35
+   "de": 0.35,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COHU": {
    "q": "Q3 2026",
@@ -2078,7 +2558,11 @@
    "ocf_year": 2025,
    "debt": 285212000,
    "equity": 790980000,
-   "de": 0.36
+   "de": 0.36,
+   "eps_ttm": -0.52,
+   "eps_ttm_prev": -1.56,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COIN": {
    "q": "Q3 2026",
@@ -2094,7 +2578,11 @@
    "ocf_year": 2025,
    "debt": 5900000000,
    "equity": 13940181000,
-   "de": 0.42
+   "de": 0.42,
+   "eps_ttm": -2.77,
+   "eps_ttm_prev": 11.54,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -124.0
   },
   "COLD": {
    "q": "Q3 2026",
@@ -2110,7 +2598,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3039885000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.83,
+   "eps_ttm_prev": -0.21,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COMP": {
    "q": "Q3 2026",
@@ -2126,7 +2618,11 @@
    "ocf_year": 2025,
    "debt": 3141000000,
    "equity": 3139000000,
-   "de": 1.0
+   "de": 1.0,
+   "eps_ttm": 0.14,
+   "eps_ttm_prev": -0.11,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COO": {
    "q": "Q2 2026",
@@ -2142,7 +2638,11 @@
    "ocf_year": 2025,
    "debt": 2158300000,
    "equity": 8285900000,
-   "de": 0.26
+   "de": 0.26,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COP": {
    "q": "Q3 2026",
@@ -2158,7 +2658,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 65991000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 9.53,
+   "eps_ttm_prev": 7.09,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 34.4
   },
   "COR": {
    "q": "Q2 2026",
@@ -2174,7 +2678,11 @@
    "ocf_year": 2025,
    "debt": 11266146000,
    "equity": 3486988000,
-   "de": 3.23
+   "de": 3.23,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COST": {
    "q": "Q1 2026",
@@ -2190,7 +2698,11 @@
    "ocf_year": 2025,
    "debt": 3914000000,
    "equity": 35803000000,
-   "de": 0.11
+   "de": 0.11,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "COTY": {
    "q": "Q3 2026",
@@ -2206,7 +2718,11 @@
    "ocf_year": 2025,
    "debt": 2748500000,
    "equity": 3106800000,
-   "de": 0.88
+   "de": 0.88,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CP": {
    "q": "FY 2025",
@@ -2242,6 +2758,10 @@
    "equity": 2775423000,
    "de": 0.65,
    "period": "annual",
+   "eps_ttm": 16.28,
+   "eps_ttm_prev": 14.55,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 11.9,
    "standard": "IFRS"
   },
   "CPAY": {
@@ -2258,7 +2778,11 @@
    "ocf_year": 2025,
    "debt": 11233107000,
    "equity": 3296881000,
-   "de": 3.41
+   "de": 3.41,
+   "eps_ttm": 18.17,
+   "eps_ttm_prev": 14.72,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 23.4
   },
   "CPRT": {
    "q": "Q3 2026",
@@ -2274,7 +2798,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 8748164000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CRC": {
    "q": "Q3 2026",
@@ -2290,7 +2818,11 @@
    "ocf_year": 2025,
    "debt": 1281000000,
    "equity": 3025000000,
-   "de": 0.42
+   "de": 0.42,
+   "eps_ttm": -5.6,
+   "eps_ttm_prev": 4.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -216.4
   },
   "CRCL": {
    "q": "Q3 2026",
@@ -2306,7 +2838,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3862460000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.63,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CRH": {
    "q": "Q3 2026",
@@ -2322,7 +2858,11 @@
    "ocf_year": 2025,
    "debt": 19503000000,
    "equity": 24997000000,
-   "de": 0.78
+   "de": 0.78,
+   "eps_ttm": 5.31,
+   "eps_ttm_prev": 5.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 6.0
   },
   "CRI": {
    "q": "Q3 2026",
@@ -2338,7 +2878,11 @@
    "ocf_year": 2025,
    "debt": 568135000,
    "equity": 1054228000,
-   "de": 0.54
+   "de": 0.54,
+   "eps_ttm": 6.03,
+   "eps_ttm_prev": 2.46,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 145.1
   },
   "CRK": {
    "q": "Q3 2026",
@@ -2354,7 +2898,11 @@
    "ocf_year": 2025,
    "debt": 3356968000,
    "equity": 2608884000,
-   "de": 1.29
+   "de": 1.29,
+   "eps_ttm": 1.48,
+   "eps_ttm_prev": 0.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 492.0
   },
   "CRM": {
    "q": "Q3 2026",
@@ -2370,7 +2918,11 @@
    "ocf_year": 2025,
    "debt": 39295000000,
    "equity": 40963000000,
-   "de": 0.96
+   "de": 0.96,
+   "eps_ttm": 11.24,
+   "eps_ttm_prev": 7.49,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 50.1
   },
   "CRWD": {
    "q": "Q3 2026",
@@ -2386,7 +2938,11 @@
    "ocf_year": 2025,
    "debt": 746588000,
    "equity": 5912138000,
-   "de": 0.13
+   "de": 0.13,
+   "eps_ttm": 0.01,
+   "eps_ttm_prev": -0.87,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CRWV": {
    "q": "Q3 2026",
@@ -2402,7 +2958,11 @@
    "ocf_year": 2025,
    "debt": 24859000000,
    "equity": 4025000000,
-   "de": 6.18
+   "de": 6.18,
+   "eps_ttm": -4.31,
+   "eps_ttm_prev": -2.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CSCO": {
    "q": "Q3 2026",
@@ -2418,7 +2978,11 @@
    "ocf_year": 2025,
    "debt": 21375000000,
    "equity": 51607000000,
-   "de": 0.41
+   "de": 0.41,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "CSIQ": {
    "q": "FY 2025",
@@ -2436,6 +3000,10 @@
    "equity": 2807971000,
    "de": 2.14,
    "period": "annual",
+   "eps_ttm": -2.5,
+   "eps_ttm_prev": 0.54,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -563.0,
    "standard": "US GAAP"
   },
   "CSX": {
@@ -2452,7 +3020,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 14382000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.93,
+   "eps_ttm_prev": 1.54,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 25.3
   },
   "CTSH": {
    "q": "Q3 2026",
@@ -2468,7 +3040,11 @@
    "ocf_year": 2025,
    "debt": 1552000000,
    "equity": 14726000000,
-   "de": 0.11
+   "de": 0.11,
+   "eps_ttm": 5.49,
+   "eps_ttm_prev": 4.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 27.4
   },
   "CTVA": {
    "q": "Q3 2026",
@@ -2484,7 +3060,11 @@
    "ocf_year": 2025,
    "debt": 3458000000,
    "equity": 24493000000,
-   "de": 0.14
+   "de": 0.14,
+   "eps_ttm": 1.15,
+   "eps_ttm_prev": 2.35,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -51.1
   },
   "CUBE": {
    "q": "Q1 2026",
@@ -2500,7 +3080,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2649263000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.43,
+   "eps_ttm_prev": 1.69,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -15.4
   },
   "CVI": {
    "q": "Q3 2026",
@@ -2516,7 +3100,11 @@
    "ocf_year": 2025,
    "debt": 1700000000,
    "equity": 1085000000,
-   "de": 1.57
+   "de": 1.57,
+   "eps_ttm": 2.64,
+   "eps_ttm_prev": 1.64,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 61.0
   },
   "CVLG": {
    "q": "Q3 2026",
@@ -2532,7 +3120,11 @@
    "ocf_year": 2025,
    "debt": 216473000,
    "equity": 422259000,
-   "de": 0.51
+   "de": 0.51,
+   "eps_ttm": 0.21,
+   "eps_ttm_prev": 1.2,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -82.5
   },
   "CVX": {
    "q": "Q3 2026",
@@ -2548,7 +3140,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 194327000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 13.64,
+   "eps_ttm_prev": 7.11,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 91.8
   },
   "CWEN": {
    "q": "Q3 2026",
@@ -2564,7 +3160,11 @@
    "ocf_year": 2025,
    "debt": 8897000000,
    "equity": 5644000000,
-   "de": 1.58
+   "de": 1.58,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DDI": {
    "q": "FY 2025",
@@ -2582,6 +3182,10 @@
    "equity": 950197000,
    "de": 0.0,
    "period": "annual",
+   "eps_ttm": 41.37,
+   "eps_ttm_prev": 50.09,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -17.4,
    "standard": "IFRS"
   },
   "DE": {
@@ -2598,7 +3202,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 28248000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DELL": {
    "q": "Q3 2026",
@@ -2614,7 +3222,11 @@
    "ocf_year": 2025,
    "debt": 37697000000,
    "equity": -456000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 23.73,
+   "eps_ttm_prev": 7.5,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 216.4
   },
   "DEO": {
    "q": "FY to 2025-06",
@@ -2648,7 +3260,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 9206840000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.9,
+   "eps_ttm_prev": 5.79,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 36.4
   },
   "DHR": {
    "q": "Q3 2026",
@@ -2664,7 +3280,11 @@
    "ocf_year": 2025,
    "debt": 26482000000,
    "equity": 53621000000,
-   "de": 0.49
+   "de": 0.49,
+   "eps_ttm": 6.12,
+   "eps_ttm_prev": 4.86,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 25.9
   },
   "DIOD": {
    "q": "Q3 2026",
@@ -2680,7 +3300,11 @@
    "ocf_year": 2025,
    "debt": 393548000,
    "equity": 1949298000,
-   "de": 0.2
+   "de": 0.2,
+   "eps_ttm": 2.5,
+   "eps_ttm_prev": 1.38,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 81.2
   },
   "DIS": {
    "q": "Q2 2026",
@@ -2696,7 +3320,11 @@
    "ocf_year": 2025,
    "debt": 44473000000,
    "equity": 111600000000,
-   "de": 0.4
+   "de": 0.4,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DK": {
    "q": "Q3 2026",
@@ -2712,7 +3340,11 @@
    "ocf_year": 2025,
    "debt": 3389800000,
    "equity": 1666000000,
-   "de": 2.03
+   "de": 2.03,
+   "eps_ttm": 18.82,
+   "eps_ttm_prev": -8.09,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DKNG": {
    "q": "Q3 2026",
@@ -2728,7 +3360,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 179636000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.77,
+   "eps_ttm_prev": -0.54,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DKS": {
    "q": "Q3 2026",
@@ -2744,7 +3380,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4898411000,
-   "de": null
+   "de": null,
+   "eps_ttm": 10.07,
+   "eps_ttm_prev": 12.44,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -19.1
   },
   "DLR": {
    "q": "Q1 2026",
@@ -2760,7 +3400,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 23368753000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.77,
+   "eps_ttm_prev": 1.06,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 255.7
   },
   "DLTR": {
    "q": "Q3 2026",
@@ -2776,7 +3420,11 @@
    "ocf_year": null,
    "debt": 2934400000,
    "equity": 3467500000,
-   "de": 0.85
+   "de": 0.85,
+   "eps_ttm": 8.2,
+   "eps_ttm_prev": -13.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DOV": {
    "q": "Q3 2026",
@@ -2792,7 +3440,11 @@
    "ocf_year": null,
    "debt": 3264590000,
    "equity": 7636014000,
-   "de": 0.43
+   "de": 0.43,
+   "eps_ttm": 8.58,
+   "eps_ttm_prev": 16.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -47.2
   },
   "DOYU": {
    "q": "FY 2025",
@@ -2826,7 +3478,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": -3955098000,
-   "de": null
+   "de": null,
+   "eps_ttm": 18.15,
+   "eps_ttm_prev": 17.11,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 6.1
   },
   "DRI": {
    "q": "Q3 2026",
@@ -2842,7 +3498,11 @@
    "ocf_year": null,
    "debt": 1636100000,
    "equity": 2068400000,
-   "de": 0.79
+   "de": 0.79,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "DTE": {
    "q": "Q1 2026",
@@ -2858,7 +3518,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 12323000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.08,
+   "eps_ttm_prev": 7.4,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -17.8
   },
   "DTM": {
    "q": "Q3 2026",
@@ -2874,7 +3538,11 @@
    "ocf_year": 2025,
    "debt": 3277000000,
    "equity": 4815000000,
-   "de": 0.68
+   "de": 0.68,
+   "eps_ttm": 4.59,
+   "eps_ttm_prev": 3.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 15.9
   },
   "DUK": {
    "q": "Q1 2026",
@@ -2890,7 +3558,11 @@
    "ocf_year": 2025,
    "debt": 80477000000,
    "equity": 54457000000,
-   "de": 1.48
+   "de": 1.48,
+   "eps_ttm": 6.52,
+   "eps_ttm_prev": 6.03,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 8.1
   },
   "DUOL": {
    "q": "Q3 2026",
@@ -2906,7 +3578,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1481597000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.08,
+   "eps_ttm_prev": 7.89,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -61.0
   },
   "DVN": {
    "q": "Q3 2026",
@@ -2922,7 +3598,11 @@
    "ocf_year": 2025,
    "debt": 10636000000,
    "equity": 42013000000,
-   "de": 0.25
+   "de": 0.25,
+   "eps_ttm": 4.0,
+   "eps_ttm_prev": 4.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -5.9
   },
   "DXCM": {
    "q": "Q3 2026",
@@ -2938,7 +3618,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2535400000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.54,
+   "eps_ttm_prev": 1.79,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 41.9
   },
   "DY": {
    "q": "Q3 2026",
@@ -2954,7 +3638,11 @@
    "ocf_year": 2025,
    "debt": 2771132000,
    "equity": 2067153000,
-   "de": 1.34
+   "de": 1.34,
+   "eps_ttm": 10.51,
+   "eps_ttm_prev": 10.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 3.4
   },
   "ECL": {
    "q": "Q3 2026",
@@ -2970,7 +3658,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 10423900000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.35,
+   "eps_ttm_prev": 6.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 5.6
   },
   "ELAN": {
    "q": "Q3 2026",
@@ -2986,7 +3678,11 @@
    "ocf_year": 2025,
    "debt": 3449000000,
    "equity": 6628000000,
-   "de": 0.52
+   "de": 0.52,
+   "eps_ttm": -0.29,
+   "eps_ttm_prev": 0.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -514.3
   },
   "ELV": {
    "q": "Q3 2026",
@@ -3002,7 +3698,11 @@
    "ocf_year": 2025,
    "debt": 30757000000,
    "equity": 44681000000,
-   "de": 0.69
+   "de": 0.69,
+   "eps_ttm": 23.54,
+   "eps_ttm_prev": 24.53,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -4.0
   },
   "EMN": {
    "q": "Q3 2026",
@@ -3018,7 +3718,11 @@
    "ocf_year": 2025,
    "debt": 4454000000,
    "equity": 6276000000,
-   "de": 0.71
+   "de": 0.71,
+   "eps_ttm": 5.44,
+   "eps_ttm_prev": 6.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -12.0
   },
   "EMR": {
    "q": "Q3 2026",
@@ -3034,7 +3738,11 @@
    "ocf_year": 2025,
    "debt": 8274000000,
    "equity": 20740000000,
-   "de": 0.4
+   "de": 0.4,
+   "eps_ttm": 4.79,
+   "eps_ttm_prev": 4.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 19.5
   },
   "ENVX": {
    "q": "Q3 2026",
@@ -3050,7 +3758,11 @@
    "ocf_year": 2025,
    "debt": 522088000,
    "equity": 169069000,
-   "de": 3.09
+   "de": 3.09,
+   "eps_ttm": -0.71,
+   "eps_ttm_prev": -0.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "EPAM": {
    "q": "Q3 2026",
@@ -3066,7 +3778,11 @@
    "ocf_year": 2025,
    "debt": 25000000,
    "equity": 3594193000,
-   "de": 0.01
+   "de": 0.01,
+   "eps_ttm": 7.99,
+   "eps_ttm_prev": 6.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 22.0
   },
   "EQIX": {
    "q": "Q3 2026",
@@ -3082,7 +3798,11 @@
    "ocf_year": 2025,
    "debt": 22839000000,
    "equity": 14537000000,
-   "de": 1.57
+   "de": 1.57,
+   "eps_ttm": 16.66,
+   "eps_ttm_prev": 10.87,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 53.3
   },
   "EQT": {
    "q": "Q3 2026",
@@ -3098,7 +3818,11 @@
    "ocf_year": 2025,
    "debt": 5552552000,
    "equity": 25465506000,
-   "de": 0.22
+   "de": 0.22,
+   "eps_ttm": 4.22,
+   "eps_ttm_prev": 2.97,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 42.1
   },
   "ESLT": {
    "q": "FY 2025",
@@ -3116,6 +3840,10 @@
    "equity": 4129598000,
    "de": 0.07,
    "period": "annual",
+   "eps_ttm": 11.39,
+   "eps_ttm_prev": 7.18,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 58.6,
    "standard": "US GAAP"
   },
   "ETN": {
@@ -3132,7 +3860,11 @@
    "ocf_year": 2025,
    "debt": 18512000000,
    "equity": 20976000000,
-   "de": 0.88
+   "de": 0.88,
+   "eps_ttm": 10.0,
+   "eps_ttm_prev": 10.0,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.0
   },
   "EVGO": {
    "q": "Q3 2026",
@@ -3148,7 +3880,11 @@
    "ocf_year": 2025,
    "debt": 316566000,
    "equity": 7075000,
-   "de": 44.74
+   "de": 44.74,
+   "eps_ttm": -0.44,
+   "eps_ttm_prev": -0.39,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "EVH": {
    "q": "Q3 2026",
@@ -3164,7 +3900,11 @@
    "ocf_year": 2025,
    "debt": 969480000,
    "equity": 372850000,
-   "de": 2.6
+   "de": 2.6,
+   "eps_ttm": -4.54,
+   "eps_ttm_prev": -1.58,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "EVR": {
    "q": "Q3 2026",
@@ -3180,7 +3920,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1942812000,
-   "de": null
+   "de": null,
+   "eps_ttm": 18.25,
+   "eps_ttm_prev": 12.57,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 45.2
   },
   "EW": {
    "q": "Q3 2026",
@@ -3196,7 +3940,11 @@
    "ocf_year": 2025,
    "debt": 598800000,
    "equity": 10861100000,
-   "de": 0.06
+   "de": 0.06,
+   "eps_ttm": 1.77,
+   "eps_ttm_prev": 2.32,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -23.7
   },
   "EXLS": {
    "q": "Q3 2026",
@@ -3212,7 +3960,11 @@
    "ocf_year": 2025,
    "debt": 511049000,
    "equity": 928088000,
-   "de": 0.55
+   "de": 0.55,
+   "eps_ttm": 1.68,
+   "eps_ttm_prev": 1.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 14.3
   },
   "EXP": {
    "q": "Q3 2026",
@@ -3228,7 +3980,11 @@
    "ocf_year": 2025,
    "debt": 1738940000,
    "equity": 1533738000,
-   "de": 1.13
+   "de": 1.13,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "EXPD": {
    "q": "Q3 2026",
@@ -3244,7 +4000,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2341429000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.89,
+   "eps_ttm_prev": 6.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 28.7
   },
   "F": {
    "q": "Q3 2026",
@@ -3260,7 +4020,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 36923000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.97,
+   "eps_ttm_prev": 1.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -269.8
   },
   "FANG": {
    "q": "Q3 2026",
@@ -3276,7 +4040,11 @@
    "ocf_year": 2025,
    "debt": 11682000000,
    "equity": 38966000000,
-   "de": 0.3
+   "de": 0.3,
+   "eps_ttm": 7.43,
+   "eps_ttm_prev": 14.12,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -47.4
   },
   "FAST": {
    "q": "Q3 2026",
@@ -3292,7 +4060,11 @@
    "ocf_year": 2025,
    "debt": 100000000,
    "equity": 4149200000,
-   "de": 0.02
+   "de": 0.02,
+   "eps_ttm": 1.23,
+   "eps_ttm_prev": 0.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 51.9
   },
   "FBIN": {
    "q": "Q3 2026",
@@ -3308,7 +4080,11 @@
    "ocf_year": 2025,
    "debt": 2296600000,
    "equity": 2289900000,
-   "de": 1.0
+   "de": 1.0,
+   "eps_ttm": 1.06,
+   "eps_ttm_prev": 2.68,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -60.4
   },
   "FBP": {
    "q": "Q3 2026",
@@ -3324,7 +4100,11 @@
    "ocf_year": 2025,
    "debt": 200000000,
    "equity": 1875484000,
-   "de": 0.11
+   "de": 0.11,
+   "eps_ttm": 2.37,
+   "eps_ttm_prev": 2.06,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 15.0
   },
   "FCX": {
    "q": "Q3 2026",
@@ -3340,7 +4120,11 @@
    "ocf_year": 2025,
    "debt": 9398000000,
    "equity": 20981000000,
-   "de": 0.45
+   "de": 0.45,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FDX": {
    "q": "Q3 2026",
@@ -3356,7 +4140,11 @@
    "ocf_year": 2025,
    "debt": 23455000000,
    "equity": 34568000000,
-   "de": 0.68
+   "de": 0.68,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FHN": {
    "q": "Q3 2026",
@@ -3372,7 +4160,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 8830000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.38,
+   "eps_ttm_prev": 1.65,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -16.4
   },
   "FIG": {
    "q": "Q3 2026",
@@ -3388,7 +4180,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1543782000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.66,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FIGR": {
    "q": "Q3 2026",
@@ -3404,7 +4200,11 @@
    "ocf_year": 2025,
    "debt": 1743282000,
    "equity": 1518531000,
-   "de": 1.15
+   "de": 1.15,
+   "eps_ttm": 0.92,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FIS": {
    "q": "Q3 2026",
@@ -3420,7 +4220,11 @@
    "ocf_year": null,
    "debt": 16865000000,
    "equity": 16228000000,
-   "de": 1.04
+   "de": 1.04,
+   "eps_ttm": 6.7,
+   "eps_ttm_prev": 0.3,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 2133.3
   },
   "FIVE": {
    "q": "Q3 2026",
@@ -3436,7 +4240,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2163551000,
-   "de": null
+   "de": null,
+   "eps_ttm": 12.04,
+   "eps_ttm_prev": 5.57,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 116.2
   },
   "FIX": {
    "q": "Q3 2026",
@@ -3452,7 +4260,11 @@
    "ocf_year": 2025,
    "debt": 49555000,
    "equity": 3335243000,
-   "de": 0.01
+   "de": 0.01,
+   "eps_ttm": 46.3,
+   "eps_ttm_prev": 23.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 96.1
   },
   "FLEX": {
    "q": "Q3 2026",
@@ -3468,7 +4280,11 @@
    "ocf_year": 2025,
    "debt": 5213000000,
    "equity": 5807000000,
-   "de": 0.9
+   "de": 0.9,
+   "eps_ttm": null,
+   "eps_ttm_prev": 2.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FLNC": {
    "q": "Q2 2026",
@@ -3484,7 +4300,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 268621000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FLY": {
    "q": "Q3 2026",
@@ -3500,7 +4320,11 @@
    "ocf_year": 2025,
    "debt": 25104000,
    "equity": 1143526000,
-   "de": 0.02
+   "de": 0.02,
+   "eps_ttm": 6.09,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FMC": {
    "q": "Q3 2026",
@@ -3516,7 +4340,11 @@
    "ocf_year": null,
    "debt": 3964500000,
    "equity": -19400000,
-   "de": null
+   "de": null,
+   "eps_ttm": -33.02,
+   "eps_ttm_prev": -4.24,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FNB": {
    "q": "Q3 2026",
@@ -3532,7 +4360,11 @@
    "ocf_year": 2025,
    "debt": 1803000000,
    "equity": 6813000000,
-   "de": 0.26
+   "de": 0.26,
+   "eps_ttm": 1.7,
+   "eps_ttm_prev": 1.4,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 21.4
   },
   "FOXA": {
    "q": "Q3 2026",
@@ -3548,7 +4380,11 @@
    "ocf_year": 2025,
    "debt": 6607000000,
    "equity": 12466000000,
-   "de": 0.53
+   "de": 0.53,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FPI": {
    "q": "Q3 2026",
@@ -3564,7 +4400,11 @@
    "ocf_year": 2025,
    "debt": 239791000,
    "equity": 427175000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": 0.16,
+   "eps_ttm_prev": 1.21,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -86.8
   },
   "FRO": {
    "q": "FY 2025",
@@ -3582,6 +4422,10 @@
    "equity": 2511350000,
    "de": 1.09,
    "period": "annual",
+   "eps_ttm": 1.7,
+   "eps_ttm_prev": 2.23,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -23.8,
    "standard": "IFRS"
   },
   "FRPT": {
@@ -3598,7 +4442,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1231126000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.59,
+   "eps_ttm_prev": 2.28,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 13.6
   },
   "FRT": {
    "q": "Q1 2026",
@@ -3614,7 +4462,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3311137000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.77,
+   "eps_ttm_prev": 3.48,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 65.8
   },
   "FSLR": {
    "q": "Q3 2026",
@@ -3630,7 +4482,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 10880733000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": 17.28,
+   "eps_ttm_prev": 13.03,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 32.6
   },
   "FSLY": {
    "q": "Q3 2026",
@@ -3646,7 +4502,11 @@
    "ocf_year": 2025,
    "debt": 324297000,
    "equity": 1003573000,
-   "de": 0.32
+   "de": 0.32,
+   "eps_ttm": -0.4,
+   "eps_ttm_prev": -0.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "FTAI": {
    "q": "Q3 2026",
@@ -3662,7 +4522,11 @@
    "ocf_year": 2025,
    "debt": 3455515000,
    "equity": 433356000,
-   "de": 7.97
+   "de": 7.97,
+   "eps_ttm": 4.91,
+   "eps_ttm_prev": 4.41,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 11.3
   },
   "FTNT": {
    "q": "Q3 2026",
@@ -3678,7 +4542,11 @@
    "ocf_year": 2025,
    "debt": 497100000,
    "equity": 2246800000,
-   "de": 0.22
+   "de": 0.22,
+   "eps_ttm": 3.07,
+   "eps_ttm_prev": 2.43,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 26.3
   },
   "FTS": {
    "q": "FY 2025",
@@ -3712,7 +4580,11 @@
    "ocf_year": null,
    "debt": 5528000000,
    "equity": 7878000000,
-   "de": 0.7
+   "de": 0.7,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "G": {
    "q": "Q3 2026",
@@ -3728,7 +4600,11 @@
    "ocf_year": 2025,
    "debt": 1174160000,
    "equity": 2708572000,
-   "de": 0.43
+   "de": 0.43,
+   "eps_ttm": 3.43,
+   "eps_ttm_prev": 3.11,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 10.3
   },
   "GAP": {
    "q": "Q3 2026",
@@ -3744,7 +4620,11 @@
    "ocf_year": 2025,
    "debt": 1493000000,
    "equity": 4227000000,
-   "de": 0.35
+   "de": 0.35,
+   "eps_ttm": 3.57,
+   "eps_ttm_prev": 2.23,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 60.1
   },
   "GD": {
    "q": "Q3 2026",
@@ -3760,7 +4640,11 @@
    "ocf_year": 2025,
    "debt": 6260000000,
    "equity": 27292000000,
-   "de": 0.23
+   "de": 0.23,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "GDRX": {
    "q": "Q3 2026",
@@ -3776,7 +4660,11 @@
    "ocf_year": 2025,
    "debt": 480764000,
    "equity": 693920000,
-   "de": 0.69
+   "de": 0.69,
+   "eps_ttm": 0.14,
+   "eps_ttm_prev": 0.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 75.0
   },
   "GE": {
    "q": "Q3 2026",
@@ -3792,7 +4680,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 17522000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 8.67,
+   "eps_ttm_prev": 7.49,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 15.8
   },
   "GEHC": {
    "q": "Q3 2026",
@@ -3808,7 +4700,11 @@
    "ocf_year": null,
    "debt": 9973000000,
    "equity": 11614000000,
-   "de": 0.86
+   "de": 0.86,
+   "eps_ttm": 4.73,
+   "eps_ttm_prev": 4.85,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -2.5
   },
   "GEV": {
    "q": "Q3 2026",
@@ -3824,7 +4720,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 11382000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 38.0,
+   "eps_ttm_prev": 6.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 516.9
   },
   "GGB": {
    "q": "FY 2025",
@@ -3858,7 +4758,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 198301000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "GIL": {
    "q": "FY 2025",
@@ -3876,6 +4780,10 @@
    "equity": 3562221000,
    "de": 1.08,
    "period": "annual",
+   "eps_ttm": 2.61,
+   "eps_ttm_prev": 2.46,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 6.1,
    "standard": "IFRS"
   },
   "GILD": {
@@ -3892,7 +4800,11 @@
    "ocf_year": 2025,
    "debt": 26231000000,
    "equity": 13040000000,
-   "de": 2.01
+   "de": 2.01,
+   "eps_ttm": -3.15,
+   "eps_ttm_prev": 6.46,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -148.8
   },
   "GIS": {
    "q": "Q3 2026",
@@ -3908,7 +4820,11 @@
    "ocf_year": 2025,
    "debt": 13469600000,
    "equity": 7450400000,
-   "de": 1.81
+   "de": 1.81,
+   "eps_ttm": -1.66,
+   "eps_ttm_prev": 5.29,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -131.4
   },
   "GLOB": {
    "q": "FY 2025",
@@ -3926,6 +4842,10 @@
    "equity": 2093601000,
    "de": 0.17,
    "period": "annual",
+   "eps_ttm": 2.29,
+   "eps_ttm_prev": 3.72,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -38.4,
    "standard": "IFRS"
   },
   "GLPI": {
@@ -3942,7 +4862,11 @@
    "ocf_year": 2025,
    "debt": 8080546000,
    "equity": 4955114000,
-   "de": 1.63
+   "de": 1.63,
+   "eps_ttm": 3.29,
+   "eps_ttm_prev": 2.78,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 18.3
   },
   "GM": {
    "q": "Q3 2026",
@@ -3958,7 +4882,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 62806000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.62,
+   "eps_ttm_prev": 5.19,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -11.0
   },
   "GME": {
    "q": "Q3 2026",
@@ -3974,7 +4902,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 7645700000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.47,
+   "eps_ttm_prev": 0.89,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 65.2
   },
   "GMED": {
    "q": "Q3 2026",
@@ -3990,7 +4922,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4796250000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.05,
+   "eps_ttm_prev": 3.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 30.6
   },
   "GPC": {
    "q": "Q3 2026",
@@ -4006,7 +4942,11 @@
    "ocf_year": 2025,
    "debt": 4472149000,
    "equity": 4648976000,
-   "de": 0.96
+   "de": 0.96,
+   "eps_ttm": 0.26,
+   "eps_ttm_prev": 5.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -95.5
   },
   "GPN": {
    "q": "Q3 2026",
@@ -4022,7 +4962,11 @@
    "ocf_year": 2025,
    "debt": 22615180000,
    "equity": 23135919000,
-   "de": 0.98
+   "de": 0.98,
+   "eps_ttm": -4.57,
+   "eps_ttm_prev": 7.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -164.4
   },
   "GPOR": {
    "q": "Q3 2026",
@@ -4038,7 +4982,11 @@
    "ocf_year": 2025,
    "debt": 1061806000,
    "equity": 1888305000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": 27.15,
+   "eps_ttm_prev": -1.22,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "GS": {
    "q": "Q3 2026",
@@ -4054,7 +5002,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 124929000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 69.58,
+   "eps_ttm_prev": 49.22,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 41.4
   },
   "GSK": {
    "q": "FY 2025",
@@ -4088,7 +5040,11 @@
    "ocf_year": 2025,
    "debt": 6765000000,
    "equity": 2634000000,
-   "de": 2.57
+   "de": 2.57,
+   "eps_ttm": -2.03,
+   "eps_ttm_prev": -6.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "GTES": {
    "q": "Q3 2026",
@@ -4104,7 +5060,11 @@
    "ocf_year": 2025,
    "debt": 2220900000,
    "equity": 3558800000,
-   "de": 0.62
+   "de": 0.62,
+   "eps_ttm": 1.43,
+   "eps_ttm_prev": 0.92,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 55.4
   },
   "GTLB": {
    "q": "Q3 2026",
@@ -4120,7 +5080,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 848136000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.38,
+   "eps_ttm_prev": -0.27,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "GWW": {
    "q": "Q3 2026",
@@ -4136,7 +5100,11 @@
    "ocf_year": 2025,
    "debt": 2685000000,
    "equity": 4341000000,
-   "de": 0.62
+   "de": 0.62,
+   "eps_ttm": 45.53,
+   "eps_ttm_prev": 35.66,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 27.7
   },
   "GXO": {
    "q": "Q3 2026",
@@ -4152,7 +5120,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2993000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.16,
+   "eps_ttm_prev": 0.76,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 52.6
   },
   "HAE": {
    "q": "Q3 2026",
@@ -4168,7 +5140,11 @@
    "ocf_year": 2025,
    "debt": 1136630000,
    "equity": 898497000,
-   "de": 1.27
+   "de": 1.27,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HAS": {
    "q": "Q3 2026",
@@ -4184,7 +5160,11 @@
    "ocf_year": 2025,
    "debt": 2616400000,
    "equity": 938200000,
-   "de": 2.79
+   "de": 2.79,
+   "eps_ttm": 6.74,
+   "eps_ttm_prev": -4.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HBM": {
    "q": "FY 2025",
@@ -4202,6 +5182,10 @@
    "equity": 3231000000,
    "de": 0.17,
    "period": "annual",
+   "eps_ttm": 1.44,
+   "eps_ttm_prev": 0.2,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 620.0,
    "standard": "IFRS"
   },
   "HCA": {
@@ -4218,7 +5202,11 @@
    "ocf_year": 2025,
    "debt": 44766000000,
    "equity": -8077000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 30.13,
+   "eps_ttm_prev": 25.9,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 16.3
   },
   "HD": {
    "q": "Q3 2026",
@@ -4234,7 +5222,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 18134000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 14.39,
+   "eps_ttm_prev": 14.66,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -1.8
   },
   "HE": {
    "q": "Q3 2026",
@@ -4250,7 +5242,11 @@
    "ocf_year": 2025,
    "debt": 2298264000,
    "equity": 1801846000,
-   "de": 1.28
+   "de": 1.28,
+   "eps_ttm": 1.32,
+   "eps_ttm_prev": 0.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 1550.0
   },
   "HEI": {
    "q": "Q2 2026",
@@ -4266,7 +5262,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 5121897000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HGV": {
    "q": "Q3 2026",
@@ -4282,7 +5282,11 @@
    "ocf_year": 2025,
    "debt": 4885000000,
    "equity": 1307000000,
-   "de": 3.74
+   "de": 3.74,
+   "eps_ttm": 5.17,
+   "eps_ttm_prev": 0.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 840.0
   },
   "HLI": {
    "q": "Q3 2026",
@@ -4298,7 +5302,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2307000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HOG": {
    "q": "Q3 2026",
@@ -4314,7 +5322,11 @@
    "ocf_year": 2025,
    "debt": 1869015000,
    "equity": 3032587000,
-   "de": 0.62
+   "de": 0.62,
+   "eps_ttm": -0.9,
+   "eps_ttm_prev": 4.23,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -121.3
   },
   "HON": {
    "q": "Q3 2026",
@@ -4330,7 +5342,11 @@
    "ocf_year": 2025,
    "debt": 14169000000,
    "equity": 22417000000,
-   "de": 0.63
+   "de": 0.63,
+   "eps_ttm": 21.02,
+   "eps_ttm_prev": 14.79,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 42.1
   },
   "HOOD": {
    "q": "Q3 2026",
@@ -4346,7 +5362,11 @@
    "ocf_year": 2025,
    "debt": 2660000000,
    "equity": 10078000000,
-   "de": 0.26
+   "de": 0.26,
+   "eps_ttm": 2.16,
+   "eps_ttm_prev": 2.4,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -10.0
   },
   "HPQ": {
    "q": "Q2 2026",
@@ -4362,7 +5382,11 @@
    "ocf_year": 2025,
    "debt": 9318000000,
    "equity": 527000000,
-   "de": 17.68
+   "de": 17.68,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HRL": {
    "q": "Q2 2026",
@@ -4378,7 +5402,11 @@
    "ocf_year": 2025,
    "debt": 2349570000,
    "equity": 7890987000,
-   "de": 0.3
+   "de": 0.3,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HSY": {
    "q": "Q3 2026",
@@ -4394,7 +5422,11 @@
    "ocf_year": 2025,
    "debt": 4690477000,
    "equity": 4875716000,
-   "de": 0.96
+   "de": 0.96,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HUBB": {
    "q": "Q3 2026",
@@ -4410,7 +5442,11 @@
    "ocf_year": 2025,
    "debt": 4805900000,
    "equity": 4105600000,
-   "de": 1.17
+   "de": 1.17,
+   "eps_ttm": 17.06,
+   "eps_ttm_prev": 16.02,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 6.5
   },
   "HUBS": {
    "q": "Q3 2026",
@@ -4426,7 +5462,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1627587000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.18,
+   "eps_ttm_prev": -0.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "HUM": {
    "q": "Q3 2026",
@@ -4442,7 +5482,11 @@
    "ocf_year": 2025,
    "debt": 11555000000,
    "equity": 18825000000,
-   "de": 0.61
+   "de": 0.61,
+   "eps_ttm": 10.3,
+   "eps_ttm_prev": 10.7,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -3.7
   },
   "HWM": {
    "q": "Q3 2026",
@@ -4458,7 +5502,11 @@
    "ocf_year": 2025,
    "debt": 4052000000,
    "equity": 5762000000,
-   "de": 0.7
+   "de": 0.7,
+   "eps_ttm": 5.11,
+   "eps_ttm_prev": 3.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 43.9
   },
   "HXL": {
    "q": "Q3 2026",
@@ -4474,7 +5522,11 @@
    "ocf_year": 2025,
    "debt": 934900000,
    "equity": 1324400000,
-   "de": 0.71
+   "de": 0.71,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IBM": {
    "q": "Q3 2026",
@@ -4490,7 +5542,11 @@
    "ocf_year": 2025,
    "debt": 56804000000,
    "equity": 35537000000,
-   "de": 1.6
+   "de": 1.6,
+   "eps_ttm": 11.75,
+   "eps_ttm_prev": 8.38,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 40.2
   },
   "IBP": {
    "q": "Q3 2026",
@@ -4506,7 +5562,11 @@
    "ocf_year": 2025,
    "debt": 1053400000,
    "equity": 696300000,
-   "de": 1.51
+   "de": 1.51,
+   "eps_ttm": 8.77,
+   "eps_ttm_prev": 9.29,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -5.6
   },
   "ICLR": {
    "q": "Q3 2026",
@@ -4522,7 +5582,11 @@
    "ocf_year": 2025,
    "debt": 3379107000,
    "equity": 9127319000,
-   "de": 0.37
+   "de": 0.37,
+   "eps_ttm": 5.9,
+   "eps_ttm_prev": 4.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 32.6
   },
   "IDA": {
    "q": "Q3 2026",
@@ -4538,7 +5602,11 @@
    "ocf_year": 2025,
    "debt": 3864713000,
    "equity": 4075135000,
-   "de": 0.95
+   "de": 0.95,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IESC": {
    "q": "Q2 2026",
@@ -4554,7 +5622,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 1409417000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IHG": {
    "q": "FY 2025",
@@ -4572,6 +5644,10 @@
    "equity": -2741000000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 4.865,
+   "eps_ttm_prev": 3.853,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 26.3,
    "standard": "IFRS"
   },
   "ILMN": {
@@ -4588,7 +5664,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3145000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.81,
+   "eps_ttm_prev": 4.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 30.6
   },
   "INR": {
    "q": "Q3 2026",
@@ -4604,7 +5684,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 388162000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.56,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "INSM": {
    "q": "Q3 2026",
@@ -4620,7 +5704,11 @@
    "ocf_year": 2025,
    "debt": 546770000,
    "equity": 726214000,
-   "de": 0.75
+   "de": 0.75,
+   "eps_ttm": -2.83,
+   "eps_ttm_prev": -6.17,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "INTC": {
    "q": "Q3 2026",
@@ -4636,7 +5724,11 @@
    "ocf_year": 2025,
    "debt": 46317000000,
    "equity": 114914000000,
-   "de": 0.4
+   "de": 0.4,
+   "eps_ttm": -2.39,
+   "eps_ttm_prev": 0.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -24000.0
   },
   "INTU": {
    "q": "Q3 2026",
@@ -4652,7 +5744,11 @@
    "ocf_year": 2025,
    "debt": 6922000000,
    "equity": 18235000000,
-   "de": 0.38
+   "de": 0.38,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "INVA": {
    "q": "Q3 2026",
@@ -4668,7 +5764,11 @@
    "ocf_year": 2025,
    "debt": 258822000,
    "equity": 1137518000,
-   "de": 0.23
+   "de": 0.23,
+   "eps_ttm": 2.24,
+   "eps_ttm_prev": 1.54,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 45.5
   },
   "INVH": {
    "q": "Q3 2026",
@@ -4684,7 +5784,11 @@
    "ocf_year": 2025,
    "debt": 8740203000,
    "equity": 8820188000,
-   "de": 0.99
+   "de": 0.99,
+   "eps_ttm": 1.14,
+   "eps_ttm_prev": 0.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 18.8
   },
   "IONQ": {
    "q": "Q3 2026",
@@ -4700,7 +5804,11 @@
    "ocf_year": 2025,
    "debt": 65610000,
    "equity": 4990373000,
-   "de": 0.01
+   "de": 0.01,
+   "eps_ttm": 0.94,
+   "eps_ttm_prev": -5.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IOT": {
    "q": "Q3 2026",
@@ -4716,7 +5824,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1700610000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.24,
+   "eps_ttm_prev": -0.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IOVA": {
    "q": "Q3 2026",
@@ -4732,7 +5844,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 812662000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.5,
+   "eps_ttm_prev": -1.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IP": {
    "q": "Q3 2026",
@@ -4748,7 +5864,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 13146000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -6.56,
+   "eps_ttm_prev": -2.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IR": {
    "q": "Q3 2026",
@@ -4764,7 +5884,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 10503000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.55,
+   "eps_ttm_prev": 1.35,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 163.0
   },
   "IRDM": {
    "q": "Q3 2026",
@@ -4780,7 +5904,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 576959000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.51,
+   "eps_ttm_prev": 1.12,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 34.8
   },
   "IREN": {
    "q": "Q3 2026",
@@ -4796,7 +5924,11 @@
    "ocf_year": 2025,
    "debt": 9897000000,
    "equity": 5116000000,
-   "de": 1.93
+   "de": 1.93,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IRTC": {
    "q": "Q3 2026",
@@ -4812,7 +5944,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 177106000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.16,
+   "eps_ttm_prev": -1.6,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "IRWD": {
    "q": "Q3 2026",
@@ -4828,7 +5964,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": -97193000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.9,
+   "eps_ttm_prev": 0.15,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 500.0
   },
   "IT": {
    "q": "Q3 2026",
@@ -4844,7 +5984,11 @@
    "ocf_year": 2025,
    "debt": 2980601000,
    "equity": -34665000,
-   "de": null
+   "de": null,
+   "eps_ttm": 14.03,
+   "eps_ttm_prev": 11.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 23.4
   },
   "ITT": {
    "q": "Q3 2026",
@@ -4860,7 +6004,11 @@
    "ocf_year": null,
    "debt": 2806100000,
    "equity": 4761400000,
-   "de": 0.59
+   "de": 0.59,
+   "eps_ttm": 4.86,
+   "eps_ttm_prev": 6.02,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -19.3
   },
   "ITW": {
    "q": "Q3 2026",
@@ -4876,7 +6024,11 @@
    "ocf_year": 2025,
    "debt": 7153000000,
    "equity": 3142000000,
-   "de": 2.28
+   "de": 2.28,
+   "eps_ttm": 11.22,
+   "eps_ttm_prev": 10.3,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 8.9
   },
   "JBLU": {
    "q": "Q3 2026",
@@ -4892,7 +6044,11 @@
    "ocf_year": 2025,
    "debt": 8393000000,
    "equity": 1337000000,
-   "de": 6.28
+   "de": 6.28,
+   "eps_ttm": -2.67,
+   "eps_ttm_prev": -1.28,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "JBS": {
    "q": "FY 2025",
@@ -4910,6 +6066,10 @@
    "equity": 8703580000,
    "de": 2.33,
    "period": "annual",
+   "eps_ttm": 1.89,
+   "eps_ttm_prev": 1.65,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 14.5,
    "standard": "IFRS"
   },
   "JEF": {
@@ -4926,7 +6086,11 @@
    "ocf_year": null,
    "debt": 18458995000,
    "equity": 10714354000,
-   "de": 1.72
+   "de": 1.72,
+   "eps_ttm": null,
+   "eps_ttm_prev": 2.92,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "JILL": {
    "q": "Q3 2026",
@@ -4942,7 +6106,11 @@
    "ocf_year": 2025,
    "debt": 71092000,
    "equity": 145202000,
-   "de": 0.49
+   "de": 0.49,
+   "eps_ttm": 1.76,
+   "eps_ttm_prev": 2.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -18.5
   },
   "JNJ": {
    "q": "Q3 2026",
@@ -4958,7 +6126,11 @@
    "ocf_year": 2025,
    "debt": 35799000000,
    "equity": 81529000000,
-   "de": 0.44
+   "de": 0.44,
+   "eps_ttm": 6.58,
+   "eps_ttm_prev": 10.36,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -36.5
   },
   "JPM": {
    "q": "Q3 2026",
@@ -4974,7 +6146,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 372368000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 23.85,
+   "eps_ttm_prev": 20.2,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 18.1
   },
   "KBH": {
    "q": "Q3 2026",
@@ -4990,7 +6166,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3801509000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.55,
+   "eps_ttm_prev": 7.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -50.0
   },
   "KC": {
    "q": "FY 2025",
@@ -5024,7 +6204,11 @@
    "ocf_year": 2025,
    "debt": 21595000000,
    "equity": 25426000000,
-   "de": 0.85
+   "de": 0.85,
+   "eps_ttm": 1.09,
+   "eps_ttm_prev": 1.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -6.0
   },
   "KEYS": {
    "q": "Q2 2026",
@@ -5040,7 +6224,11 @@
    "ocf_year": 2025,
    "debt": 2509000000,
    "equity": 6952000000,
-   "de": 0.36
+   "de": 0.36,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "KGS": {
    "q": "Q3 2026",
@@ -5056,7 +6244,11 @@
    "ocf_year": 2025,
    "debt": 2760495000,
    "equity": 2198558000,
-   "de": 1.26
+   "de": 1.26,
+   "eps_ttm": 1.73,
+   "eps_ttm_prev": 0.77,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 124.7
   },
   "KIM": {
    "q": "Q2 2026",
@@ -5072,7 +6264,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 10265601000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "KLAR": {
    "q": "FY 2025",
@@ -5090,6 +6286,10 @@
    "equity": 2507000000,
    "de": null,
    "period": "annual",
+   "eps_ttm": -0.79,
+   "eps_ttm_prev": 0.01,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -8000.0,
    "standard": "IFRS"
   },
   "KMX": {
@@ -5106,7 +6306,11 @@
    "ocf_year": 2025,
    "debt": 16785887000,
    "equity": 6304533000,
-   "de": 2.66
+   "de": 2.66,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "KO": {
    "q": "Q3 2026",
@@ -5122,7 +6326,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 37372000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.4,
+   "eps_ttm_prev": 3.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 13.0
   },
   "KR": {
    "q": "Q3 2026",
@@ -5138,7 +6346,11 @@
    "ocf_year": 2025,
    "debt": 16149000000,
    "equity": 5508000000,
-   "de": 2.93
+   "de": 2.93,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "KRMN": {
    "q": "Q3 2026",
@@ -5154,7 +6366,11 @@
    "ocf_year": 2025,
    "debt": 851495000,
    "equity": 441760000,
-   "de": 1.93
+   "de": 1.93,
+   "eps_ttm": 0.39,
+   "eps_ttm_prev": 0.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 387.5
   },
   "KRYS": {
    "q": "Q3 2026",
@@ -5170,7 +6386,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1435584000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.36,
+   "eps_ttm_prev": 6.68,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 10.2
   },
   "KTOS": {
    "q": "Q3 2026",
@@ -5186,7 +6406,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3451300000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.12,
+   "eps_ttm_prev": 0.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -7.7
   },
   "LAZ": {
    "q": "Q3 2026",
@@ -5202,7 +6426,11 @@
    "ocf_year": 2025,
    "debt": 1690252000,
    "equity": 948786000,
-   "de": 1.78
+   "de": 1.78,
+   "eps_ttm": 1.64,
+   "eps_ttm_prev": 2.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -35.7
   },
   "LCID": {
    "q": "Q3 2026",
@@ -5218,7 +6446,11 @@
    "ocf_year": 2025,
    "debt": 3741353000,
    "equity": -2095000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -13.07,
+   "eps_ttm_prev": -16.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "LEU": {
    "q": "Q3 2026",
@@ -5234,7 +6466,11 @@
    "ocf_year": 2025,
    "debt": 1178800000,
    "equity": 1105100000,
-   "de": 1.07
+   "de": 1.07,
+   "eps_ttm": 3.15,
+   "eps_ttm_prev": 6.64,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -52.6
   },
   "LFUS": {
    "q": "Q3 2026",
@@ -5250,7 +6486,11 @@
    "ocf_year": 2025,
    "debt": 629934000,
    "equity": 2724183000,
-   "de": 0.23
+   "de": 0.23,
+   "eps_ttm": 1.23,
+   "eps_ttm_prev": 4.75,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -74.1
   },
   "LHX": {
    "q": "Q3 2026",
@@ -5266,7 +6506,11 @@
    "ocf_year": 2025,
    "debt": 9181000000,
    "equity": 20240000000,
-   "de": 0.45
+   "de": 0.45,
+   "eps_ttm": 10.72,
+   "eps_ttm_prev": 9.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 15.1
   },
   "LI": {
    "q": "FY 2025",
@@ -5300,7 +6544,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1316900000,
-   "de": null
+   "de": null,
+   "eps_ttm": 21.55,
+   "eps_ttm_prev": 24.36,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -11.5
   },
   "LIN": {
    "q": "Q3 2026",
@@ -5316,7 +6564,11 @@
    "ocf_year": 2025,
    "debt": 22057000000,
    "equity": 39422000000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": 15.07,
+   "eps_ttm_prev": 14.94,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.9
   },
   "LLY": {
    "q": "Q3 2026",
@@ -5332,7 +6584,11 @@
    "ocf_year": 2025,
    "debt": 46986000000,
    "equity": 40271000000,
-   "de": 1.17
+   "de": 1.17,
+   "eps_ttm": 30.81,
+   "eps_ttm_prev": 20.44,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 50.7
   },
   "LMND": {
    "q": "Q3 2026",
@@ -5348,7 +6604,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 471800000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.86,
+   "eps_ttm_prev": -2.39,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "LMT": {
    "q": "Q3 2026",
@@ -5364,7 +6624,11 @@
    "ocf_year": 2025,
    "debt": 20498000000,
    "equity": 10063000000,
-   "de": 2.04
+   "de": 2.04,
+   "eps_ttm": 28.15,
+   "eps_ttm_prev": 17.96,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 56.7
   },
   "LNC": {
    "q": "Q3 2026",
@@ -5380,7 +6644,11 @@
    "ocf_year": 2025,
    "debt": 6440000000,
    "equity": 9424000000,
-   "de": 0.68
+   "de": 0.68,
+   "eps_ttm": 16.71,
+   "eps_ttm_prev": 11.17,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 49.6
   },
   "LNT": {
    "q": "Q1 2026",
@@ -5396,7 +6664,11 @@
    "ocf_year": 2025,
    "debt": 11007000000,
    "equity": 7422000000,
-   "de": 1.48
+   "de": 1.48,
+   "eps_ttm": 3.18,
+   "eps_ttm_prev": 2.9,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 9.7
   },
   "LOGI": {
    "q": "Q3 2026",
@@ -5412,7 +6684,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2163249000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "LOW": {
    "q": "Q3 2026",
@@ -5428,7 +6704,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": -6408000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 11.93,
+   "eps_ttm_prev": 12.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -1.2
   },
   "LSTR": {
    "q": "Q3 2026",
@@ -5444,7 +6724,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 829996000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": 4.72,
+   "eps_ttm_prev": 3.91,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 20.7
   },
   "LTM": {
    "q": "FY 2025",
@@ -5462,6 +6746,10 @@
    "equity": 1345594000,
    "de": 2.65,
    "period": "annual",
+   "eps_ttm": 0.002477,
+   "eps_ttm_prev": 0.001616,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 53.3,
    "standard": "IFRS"
   },
   "LULU": {
@@ -5478,7 +6766,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4715541000,
-   "de": null
+   "de": null,
+   "eps_ttm": 11.32,
+   "eps_ttm_prev": 14.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -21.2
   },
   "LUNR": {
    "q": "Q3 2026",
@@ -5494,7 +6786,11 @@
    "ocf_year": 2025,
    "debt": 336860000,
    "equity": 234820000,
-   "de": 1.43
+   "de": 1.43,
+   "eps_ttm": -0.9,
+   "eps_ttm_prev": -1.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "LYEL": {
    "q": "Q3 2026",
@@ -5510,7 +6806,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 192721000,
-   "de": null
+   "de": null,
+   "eps_ttm": -12.38,
+   "eps_ttm_prev": -27.48,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "LYFT": {
    "q": "Q3 2026",
@@ -5526,7 +6826,11 @@
    "ocf_year": 2025,
    "debt": 1051987000,
    "equity": 2980873000,
-   "de": 0.35
+   "de": 0.35,
+   "eps_ttm": 6.73,
+   "eps_ttm_prev": 0.38,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 1671.1
   },
   "MA": {
    "q": "Q3 2026",
@@ -5542,7 +6846,11 @@
    "ocf_year": 2025,
    "debt": 22189000000,
    "equity": 6753000000,
-   "de": 3.29
+   "de": 3.29,
+   "eps_ttm": 19.12,
+   "eps_ttm_prev": 15.64,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 22.3
   },
   "MAA": {
    "q": "Q1 2026",
@@ -5558,7 +6866,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 5540638000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.3,
+   "eps_ttm_prev": 4.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -31.4
   },
   "MAIR": {
    "q": "Q3 2026",
@@ -5574,7 +6886,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 5969100000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MANH": {
    "q": "Q3 2026",
@@ -5590,7 +6906,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 200743000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.57,
+   "eps_ttm_prev": 3.51,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 1.7
   },
   "MAS": {
    "q": "Q3 2026",
@@ -5606,7 +6926,11 @@
    "ocf_year": 2025,
    "debt": 3245000000,
    "equity": -448000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.63,
+   "eps_ttm_prev": 3.9,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 18.7
   },
   "MAT": {
    "q": "Q3 2026",
@@ -5622,7 +6946,11 @@
    "ocf_year": 2025,
    "debt": 2334985000,
    "equity": 2340601000,
-   "de": 1.0
+   "de": 1.0,
+   "eps_ttm": 1.69,
+   "eps_ttm_prev": 1.32,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 28.0
   },
   "MAX": {
    "q": "Q3 2026",
@@ -5638,7 +6966,11 @@
    "ocf_year": 2025,
    "debt": 174920000,
    "equity": 51327000,
-   "de": 3.41
+   "de": 3.41,
+   "eps_ttm": 1.82,
+   "eps_ttm_prev": -0.02,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MBLY": {
    "q": "Q3 2026",
@@ -5654,7 +6986,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 8229000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -4.94,
+   "eps_ttm_prev": -0.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MCO": {
    "q": "Q3 2026",
@@ -5670,7 +7006,11 @@
    "ocf_year": 2025,
    "debt": 6911000000,
    "equity": 3268000000,
-   "de": 2.11
+   "de": 2.11,
+   "eps_ttm": 16.4,
+   "eps_ttm_prev": 12.43,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 31.9
   },
   "MDB": {
    "q": "Q3 2026",
@@ -5686,7 +7026,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2973874000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.47,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MDLZ": {
    "q": "Q3 2026",
@@ -5702,7 +7046,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 26608000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.18,
+   "eps_ttm_prev": 2.67,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 19.1
   },
   "MDT": {
    "q": "Q3 2026",
@@ -5718,7 +7066,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 47228000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MEI": {
    "q": "Q3 2026",
@@ -5734,7 +7086,11 @@
    "ocf_year": 2025,
    "debt": 309500000,
    "equity": 633100000,
-   "de": 0.49
+   "de": 0.49,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MET": {
    "q": "Q3 2026",
@@ -5750,7 +7106,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 22226000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.68,
+   "eps_ttm_prev": 5.28,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 45.5
   },
   "META": {
    "q": "Q3 2026",
@@ -5766,7 +7126,11 @@
    "ocf_year": 2025,
    "debt": 80922000000,
    "equity": 272386000000,
-   "de": 0.3
+   "de": 0.3,
+   "eps_ttm": 29.32,
+   "eps_ttm_prev": 22.58,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 29.8
   },
   "MIST": {
    "q": "Q3 2026",
@@ -5782,7 +7146,11 @@
    "ocf_year": 2025,
    "debt": 60237000,
    "equity": -6217000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.71,
+   "eps_ttm_prev": -0.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MKC": {
    "q": "Q3 2026",
@@ -5798,7 +7166,11 @@
    "ocf_year": 2025,
    "debt": 3678000000,
    "equity": 7003300000,
-   "de": 0.53
+   "de": 0.53,
+   "eps_ttm": 5.53,
+   "eps_ttm_prev": 2.88,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 92.0
   },
   "MKSI": {
    "q": "Q3 2026",
@@ -5814,7 +7186,11 @@
    "ocf_year": 2025,
    "debt": 2377000000,
    "equity": 3286000000,
-   "de": 0.72
+   "de": 0.72,
+   "eps_ttm": 8.43,
+   "eps_ttm_prev": 4.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 104.1
   },
   "MLCO": {
    "q": "FY 2025",
@@ -5832,6 +7208,10 @@
    "equity": -1246602000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 0.154,
+   "eps_ttm_prev": 0.034,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 352.9,
    "standard": "US GAAP"
   },
   "MMED": {
@@ -5848,7 +7228,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3620000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MNST": {
    "q": "Q3 2026",
@@ -5864,7 +7248,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 9838915000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MOH": {
    "q": "Q3 2026",
@@ -5880,7 +7268,11 @@
    "ocf_year": 2025,
    "debt": 3771000000,
    "equity": 4155000000,
-   "de": 0.91
+   "de": 0.91,
+   "eps_ttm": -0.6,
+   "eps_ttm_prev": 16.14,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -103.7
   },
   "MPC": {
    "q": "Q3 2026",
@@ -5896,7 +7288,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 23209000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 51.04,
+   "eps_ttm_prev": 9.53,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 435.6
   },
   "MPTI": {
    "q": "Q3 2026",
@@ -5912,7 +7308,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 122556000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.79,
+   "eps_ttm_prev": 2.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 15.3
   },
   "MRCY": {
    "q": "Q3 2026",
@@ -5928,7 +7328,11 @@
    "ocf_year": 2024,
    "debt": null,
    "equity": 1546676000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MRNA": {
    "q": "Q3 2026",
@@ -5944,7 +7348,11 @@
    "ocf_year": 2025,
    "debt": 591000000,
    "equity": 6837000000,
-   "de": 0.09
+   "de": 0.09,
+   "eps_ttm": -7.09,
+   "eps_ttm_prev": -8.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MRVL": {
    "q": "Q3 2026",
@@ -5960,7 +7368,11 @@
    "ocf_year": 2025,
    "debt": 4964700000,
    "equity": 19065200000,
-   "de": 0.26
+   "de": 0.26,
+   "eps_ttm": 1.57,
+   "eps_ttm_prev": 2.85,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -44.9
   },
   "MS": {
    "q": "Q3 2026",
@@ -5976,7 +7388,11 @@
    "ocf_year": 2025,
    "debt": 378090000000,
    "equity": 117109000000,
-   "de": 3.23
+   "de": 3.23,
+   "eps_ttm": 12.6,
+   "eps_ttm_prev": 9.76,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 29.1
   },
   "MSA": {
    "q": "Q3 2026",
@@ -5992,7 +7408,11 @@
    "ocf_year": 2025,
    "debt": 1121206000,
    "equity": 1433987000,
-   "de": 0.78
+   "de": 0.78,
+   "eps_ttm": 7.78,
+   "eps_ttm_prev": 7.09,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 9.7
   },
   "MSCI": {
    "q": "Q3 2026",
@@ -6008,7 +7428,11 @@
    "ocf_year": 2025,
    "debt": 6716900000,
    "equity": -3016400000,
-   "de": null
+   "de": null,
+   "eps_ttm": 18.89,
+   "eps_ttm_prev": 15.77,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 19.8
   },
   "MSFT": {
    "q": "Q3 2026",
@@ -6024,7 +7448,11 @@
    "ocf_year": 2025,
    "debt": 35481000000,
    "equity": 470509000000,
-   "de": 0.08
+   "de": 0.08,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MSGR": {
    "q": "Q3 2026",
@@ -6040,7 +7468,11 @@
    "ocf_year": null,
    "debt": null,
    "equity": 22965000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MSM": {
    "q": "Q2 2026",
@@ -6056,7 +7488,11 @@
    "ocf_year": 2025,
    "debt": 159439000,
    "equity": 1425707000,
-   "de": 0.11
+   "de": 0.11,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MSTR": {
    "q": "Q3 2026",
@@ -6072,7 +7508,11 @@
    "ocf_year": 2025,
    "debt": 6715414000,
    "equity": 55441226000,
-   "de": 0.12
+   "de": 0.12,
+   "eps_ttm": -57.71,
+   "eps_ttm_prev": 21.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -373.9
   },
   "MTB": {
    "q": "Q3 2026",
@@ -6088,7 +7528,11 @@
    "ocf_year": 2025,
    "debt": 13648000000,
    "equity": 28159000000,
-   "de": 0.48
+   "de": 0.48,
+   "eps_ttm": 19.11,
+   "eps_ttm_prev": 16.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 17.6
   },
   "MTDR": {
    "q": "Q3 2026",
@@ -6104,7 +7548,11 @@
    "ocf_year": 2025,
    "debt": 4320642000,
    "equity": 6050408000,
-   "de": 0.71
+   "de": 0.71,
+   "eps_ttm": 5.79,
+   "eps_ttm_prev": 6.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -7.5
   },
   "MTZ": {
    "q": "Q3 2026",
@@ -6120,7 +7568,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4052194000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.12,
+   "eps_ttm_prev": 4.21,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 45.4
   },
   "MU": {
    "q": "Q2 2026",
@@ -6136,7 +7588,11 @@
    "ocf_year": 2025,
    "debt": 2792000000,
    "equity": 138378000000,
-   "de": 0.02
+   "de": 0.02,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "MUSA": {
    "q": "Q3 2026",
@@ -6152,7 +7608,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 793800000,
-   "de": null
+   "de": null,
+   "eps_ttm": 35.49,
+   "eps_ttm_prev": 23.62,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 50.3
   },
   "NATL": {
    "q": "Q3 2026",
@@ -6168,7 +7628,11 @@
    "ocf_year": 2025,
    "debt": 2455000000,
    "equity": 564000000,
-   "de": 4.35
+   "de": 4.35,
+   "eps_ttm": 3.51,
+   "eps_ttm_prev": 1.6,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 119.4
   },
   "NBHC": {
    "q": "Q3 2026",
@@ -6184,7 +7648,11 @@
    "ocf_year": 2025,
    "debt": 201884000,
    "equity": 1625897000,
-   "de": 0.12
+   "de": 0.12,
+   "eps_ttm": 1.26,
+   "eps_ttm_prev": 3.15,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -60.0
   },
   "NDAQ": {
    "q": "Q3 2026",
@@ -6200,7 +7668,11 @@
    "ocf_year": 2025,
    "debt": 8471000000,
    "equity": 11999000000,
-   "de": 0.71
+   "de": 0.71,
+   "eps_ttm": 3.66,
+   "eps_ttm_prev": 2.81,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 30.2
   },
   "NDSN": {
    "q": "Q2 2026",
@@ -6216,7 +7688,11 @@
    "ocf_year": 2025,
    "debt": 1764713000,
    "equity": 3311629000,
-   "de": 0.53
+   "de": 0.53,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NEO": {
    "q": "Q3 2026",
@@ -6232,7 +7708,11 @@
    "ocf_year": 2025,
    "debt": 374688000,
    "equity": 800638000,
-   "de": 0.47
+   "de": 0.47,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NET": {
    "q": "Q3 2026",
@@ -6248,7 +7728,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1464802000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.68,
+   "eps_ttm_prev": -0.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NFG": {
    "q": "Q2 2026",
@@ -6264,7 +7748,11 @@
    "ocf_year": 2025,
    "debt": 3568223000,
    "equity": 3988006000,
-   "de": 0.89
+   "de": 0.89,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NFLX": {
    "q": "Q3 2026",
@@ -6280,7 +7768,11 @@
    "ocf_year": 2025,
    "debt": 12657598000,
    "equity": 29286253000,
-   "de": 0.43
+   "de": 0.43,
+   "eps_ttm": 3.46,
+   "eps_ttm_prev": -11.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NKE": {
    "q": "Q3 2026",
@@ -6296,7 +7788,11 @@
    "ocf_year": 2025,
    "debt": 5893000000,
    "equity": 15220000000,
-   "de": 0.39
+   "de": 0.39,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NOC": {
    "q": "Q3 2026",
@@ -6312,7 +7808,11 @@
    "ocf_year": 2025,
    "debt": 14433000000,
    "equity": 18683000000,
-   "de": 0.77
+   "de": 0.77,
+   "eps_ttm": 31.65,
+   "eps_ttm_prev": 27.8,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 13.8
   },
   "NTNX": {
    "q": "Q3 2026",
@@ -6328,7 +7828,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 823994000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NUE": {
    "q": "Q3 2026",
@@ -6344,7 +7848,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 22811000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 15.69,
+   "eps_ttm_prev": 7.12,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 120.4
   },
   "NVDA": {
    "q": "Q3 2026",
@@ -6360,7 +7868,11 @@
    "ocf_year": 2025,
    "debt": 32371000000,
    "equity": 266666000000,
-   "de": 0.12
+   "de": 0.12,
+   "eps_ttm": 9.31,
+   "eps_ttm_prev": 4.03,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 131.0
   },
   "NVO": {
    "q": "FY 2025",
@@ -6396,6 +7908,10 @@
    "equity": 46130000000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 7.15,
+   "eps_ttm_prev": 5.87,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 21.8,
    "standard": "IFRS"
   },
   "NVTS": {
@@ -6412,7 +7928,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 771624000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.38,
+   "eps_ttm_prev": -0.65,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NWG": {
    "q": "FY 2025",
@@ -6446,7 +7966,11 @@
    "ocf_year": 2025,
    "debt": 4841000000,
    "equity": 2364000000,
-   "de": 2.05
+   "de": 2.05,
+   "eps_ttm": -0.77,
+   "eps_ttm_prev": -0.06,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "NXPI": {
    "q": "Q3 2026",
@@ -6462,7 +7986,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 12088000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 12.73,
+   "eps_ttm_prev": 8.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 57.5
   },
   "OC": {
    "q": "Q3 2026",
@@ -6478,7 +8006,11 @@
    "ocf_year": 2025,
    "debt": 4789000000,
    "equity": 3163000000,
-   "de": 1.51
+   "de": 1.51,
+   "eps_ttm": -5.14,
+   "eps_ttm_prev": -5.67,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ODFL": {
    "q": "Q3 2026",
@@ -6494,7 +8026,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 4671966000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": 5.57,
+   "eps_ttm_prev": 4.97,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 12.1
   },
   "OFG": {
    "q": "Q3 2026",
@@ -6510,7 +8046,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1336876000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.25,
+   "eps_ttm_prev": 4.41,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 19.0
   },
   "OHI": {
    "q": "Q3 2026",
@@ -6526,7 +8066,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 5506090000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.49,
+   "eps_ttm_prev": 1.79,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 39.1
   },
   "OKLO": {
    "q": "Q3 2026",
@@ -6542,7 +8086,11 @@
    "ocf_year": 2025,
    "debt": 700000,
    "equity": 3648338000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": -0.96,
+   "eps_ttm_prev": -0.5,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ON": {
    "q": "Q3 2026",
@@ -6558,7 +8106,11 @@
    "ocf_year": 2025,
    "debt": 4504700000,
    "equity": 7561100000,
-   "de": 0.6
+   "de": 0.6,
+   "eps_ttm": 1.67,
+   "eps_ttm_prev": 0.77,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 116.9
   },
   "OPTU": {
    "q": "Q3 2026",
@@ -6574,7 +8126,11 @@
    "ocf_year": 2025,
    "debt": 26816903000,
    "equity": -7410371000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": -3.03,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ORA": {
    "q": "Q3 2026",
@@ -6590,7 +8146,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2633354000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.16,
+   "eps_ttm_prev": 2.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -0.9
   },
   "ORCL": {
    "q": "Q3 2026",
@@ -6606,7 +8166,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 66772000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ORLY": {
    "q": "Q3 2026",
@@ -6622,7 +8186,11 @@
    "ocf_year": 2025,
    "debt": 7711498000,
    "equity": -2092608000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.27,
+   "eps_ttm_prev": -5.7,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "OUT": {
    "q": "Q3 2026",
@@ -6638,7 +8206,11 @@
    "ocf_year": 2025,
    "debt": 2430400000,
    "equity": 705600000,
-   "de": 3.44
+   "de": 3.44,
+   "eps_ttm": 1.48,
+   "eps_ttm_prev": 0.68,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 117.6
   },
   "OVV": {
    "q": "Q3 2026",
@@ -6654,7 +8226,11 @@
    "ocf_year": 2025,
    "debt": 3588000000,
    "equity": 11603000000,
-   "de": 0.31
+   "de": 0.31,
+   "eps_ttm": 4.9,
+   "eps_ttm_prev": 0.92,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 432.6
   },
   "OXY": {
    "q": "Q3 2026",
@@ -6670,7 +8246,11 @@
    "ocf_year": 2025,
    "debt": 10895000000,
    "equity": 43165000000,
-   "de": 0.25
+   "de": 0.25,
+   "eps_ttm": 7.42,
+   "eps_ttm_prev": 1.36,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 445.6
   },
   "PANW": {
    "q": "Q3 2026",
@@ -6686,7 +8266,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 28665000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PAYX": {
    "q": "Q3 2026",
@@ -6702,7 +8286,11 @@
    "ocf_year": 2025,
    "debt": 4558000000,
    "equity": 3705500000,
-   "de": 1.23
+   "de": 1.23,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PCAR": {
    "q": "Q3 2026",
@@ -6718,7 +8306,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 20929700000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.25,
+   "eps_ttm_prev": 5.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 2.9
   },
   "PDD": {
    "q": "FY 2025",
@@ -6752,7 +8344,11 @@
    "ocf_year": 2025,
    "debt": 2521454000,
    "equity": 2409776000,
-   "de": 1.05
+   "de": 1.05,
+   "eps_ttm": 1.44,
+   "eps_ttm_prev": 0.67,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 114.9
   },
   "PENN": {
    "q": "Q3 2026",
@@ -6768,7 +8364,11 @@
    "ocf_year": 2025,
    "debt": 2806600000,
    "equity": 1905100000,
-   "de": 1.47
+   "de": 1.47,
+   "eps_ttm": 0.1,
+   "eps_ttm_prev": -6.34,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PEP": {
    "q": "Q3 2026",
@@ -6784,7 +8384,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 22292000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.96,
+   "eps_ttm_prev": 5.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 51.3
   },
   "PFE": {
    "q": "Q3 2026",
@@ -6800,7 +8404,11 @@
    "ocf_year": 2025,
    "debt": 59997000000,
    "equity": 89001000000,
-   "de": 0.67
+   "de": 0.67,
+   "eps_ttm": 0.7,
+   "eps_ttm_prev": 1.72,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -59.3
   },
   "PG": {
    "q": "Q3 2026",
@@ -6816,7 +8424,11 @@
    "ocf_year": 2025,
    "debt": 21897000000,
    "equity": 55337000000,
-   "de": 0.4
+   "de": 0.4,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PGR": {
    "q": "Q3 2026",
@@ -6832,7 +8444,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 34485000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 19.85,
+   "eps_ttm_prev": 18.23,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 8.9
   },
   "PH": {
    "q": "Q3 2026",
@@ -6848,7 +8464,11 @@
    "ocf_year": 2025,
    "debt": 14640000000,
    "equity": 15968000000,
-   "de": 0.92
+   "de": 0.92,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PHAR": {
    "q": "FY 2025",
@@ -6900,7 +8520,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 13095961000,
-   "de": null
+   "de": null,
+   "eps_ttm": 9.36,
+   "eps_ttm_prev": 12.97,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -27.8
   },
   "PINS": {
    "q": "Q3 2026",
@@ -6916,7 +8540,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3104323000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.25,
+   "eps_ttm_prev": 2.86,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -91.3
   },
   "PJT": {
    "q": "Q3 2026",
@@ -6932,7 +8560,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 364537000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PK": {
    "q": "Q3 2026",
@@ -6948,7 +8580,11 @@
    "ocf_year": 2025,
    "debt": 3955000000,
    "equity": 3024000000,
-   "de": 1.31
+   "de": 1.31,
+   "eps_ttm": -0.85,
+   "eps_ttm_prev": -0.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PLTR": {
    "q": "Q3 2026",
@@ -6964,7 +8600,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 11227981000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.43,
+   "eps_ttm_prev": 0.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 240.5
   },
   "PNC": {
    "q": "Q3 2026",
@@ -6980,7 +8620,11 @@
    "ocf_year": 2025,
    "debt": 79757000000,
    "equity": 62353000000,
-   "de": 1.28
+   "de": 1.28,
+   "eps_ttm": 18.79,
+   "eps_ttm_prev": 15.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 21.5
   },
   "PNFP": {
    "q": "Q3 2026",
@@ -6996,7 +8640,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 14610000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.73,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PNW": {
    "q": "Q3 2026",
@@ -7012,7 +8660,11 @@
    "ocf_year": 2025,
    "debt": 10164382000,
    "equity": 7479064000,
-   "de": 1.36
+   "de": 1.36,
+   "eps_ttm": 5.31,
+   "eps_ttm_prev": 4.89,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 8.6
   },
   "PODD": {
    "q": "Q3 2026",
@@ -7028,7 +8680,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1579100000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.12,
+   "eps_ttm_prev": 3.44,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 77.9
   },
   "POWL": {
    "q": "Q3 2026",
@@ -7044,7 +8700,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 836913000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.03,
+   "eps_ttm_prev": 4.95,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 21.8
   },
   "PPG": {
    "q": "Q3 2026",
@@ -7060,7 +8720,11 @@
    "ocf_year": 2025,
    "debt": 6831000000,
    "equity": 8486000000,
-   "de": 0.8
+   "de": 0.8,
+   "eps_ttm": 7.0,
+   "eps_ttm_prev": 4.43,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 58.0
   },
   "PR": {
    "q": "Q3 2026",
@@ -7076,7 +8740,11 @@
    "ocf_year": 2025,
    "debt": 2653322000,
    "equity": 12309301000,
-   "de": 0.22
+   "de": 0.22,
+   "eps_ttm": 1.95,
+   "eps_ttm_prev": 1.11,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 75.7
   },
   "PRAX": {
    "q": "FY 2025",
@@ -7094,6 +8762,10 @@
    "equity": 1259575000,
    "de": null,
    "period": "annual",
+   "eps_ttm": -13.48,
+   "eps_ttm_prev": -10.21,
+   "eps_basis": "last full year",
+   "eps_ttm_g": null,
    "standard": "US GAAP"
   },
   "PRG": {
@@ -7110,7 +8782,11 @@
    "ocf_year": 2025,
    "debt": 865841000,
    "equity": 807997000,
-   "de": 1.07
+   "de": 1.07,
+   "eps_ttm": 3.7,
+   "eps_ttm_prev": 3.93,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -5.9
   },
   "PRIM": {
    "q": "Q3 2026",
@@ -7126,7 +8802,11 @@
    "ocf_year": 2025,
    "debt": 784300000,
    "equity": 1555700000,
-   "de": 0.5
+   "de": 0.5,
+   "eps_ttm": 1.77,
+   "eps_ttm_prev": 5.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -65.1
   },
   "PRK": {
    "q": "Q3 2026",
@@ -7142,7 +8822,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1712960000,
-   "de": null
+   "de": null,
+   "eps_ttm": 11.37,
+   "eps_ttm_prev": 10.87,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 4.6
   },
   "PRMB": {
    "q": "Q3 2026",
@@ -7158,7 +8842,11 @@
    "ocf_year": null,
    "debt": 5087700000,
    "equity": 3048700000,
-   "de": 1.67
+   "de": 1.67,
+   "eps_ttm": 0.57,
+   "eps_ttm_prev": -0.52,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "PRU": {
    "q": "Q3 2026",
@@ -7174,7 +8862,11 @@
    "ocf_year": 2025,
    "debt": 19768000000,
    "equity": 29512000000,
-   "de": 0.67
+   "de": 0.67,
+   "eps_ttm": 10.98,
+   "eps_ttm_prev": 7.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 50.2
   },
   "PSA": {
    "q": "Q3 2026",
@@ -7190,7 +8882,11 @@
    "ocf_year": 2025,
    "debt": 11992033000,
    "equity": 14502357000,
-   "de": 0.83
+   "de": 0.83,
+   "eps_ttm": 9.54,
+   "eps_ttm_prev": 9.64,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -1.0
   },
   "PVH": {
    "q": "Q3 2026",
@@ -7206,7 +8902,11 @@
    "ocf_year": 2025,
    "debt": 2190300000,
    "equity": 4693300000,
-   "de": 0.47
+   "de": 0.47,
+   "eps_ttm": -2.31,
+   "eps_ttm_prev": 6.67,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -134.6
   },
   "PWR": {
    "q": "Q3 2026",
@@ -7222,7 +8922,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 10535611000,
-   "de": null
+   "de": null,
+   "eps_ttm": 11.04,
+   "eps_ttm_prev": 6.75,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 63.6
   },
   "PYXS": {
    "q": "FY 2025",
@@ -7240,6 +8944,10 @@
    "equity": 41320000,
    "de": null,
    "period": "annual",
+   "eps_ttm": -1.28,
+   "eps_ttm_prev": -1.32,
+   "eps_basis": "last full year",
+   "eps_ttm_g": null,
    "standard": "US GAAP"
   },
   "QXO": {
@@ -7256,7 +8964,11 @@
    "ocf_year": 2025,
    "debt": 8978000000,
    "equity": 15681000000,
-   "de": 0.57
+   "de": 0.57,
+   "eps_ttm": -0.87,
+   "eps_ttm_prev": 9.2,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -109.5
   },
   "RACE": {
    "q": "FY 2025",
@@ -7290,7 +9002,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 391190000,
-   "de": null
+   "de": null,
+   "eps_ttm": -3.17,
+   "eps_ttm_prev": 7.35,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -143.1
   },
   "RBA": {
    "q": "Q3 2026",
@@ -7306,7 +9022,11 @@
    "ocf_year": 2025,
    "debt": 3166700000,
    "equity": 5298500000,
-   "de": 0.6
+   "de": 0.6,
+   "eps_ttm": 2.6,
+   "eps_ttm_prev": 2.09,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 24.4
   },
   "RBLX": {
    "q": "Q3 2026",
@@ -7322,7 +9042,11 @@
    "ocf_year": 2025,
    "debt": 1009000000,
    "equity": -1000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.37,
+   "eps_ttm_prev": -1.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RDNT": {
    "q": "Q3 2026",
@@ -7338,7 +9062,11 @@
    "ocf_year": 2025,
    "debt": 1325301000,
    "equity": 1121296000,
-   "de": 1.18
+   "de": 1.18,
+   "eps_ttm": -0.28,
+   "eps_ttm_prev": -0.17,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RDW": {
    "q": "Q3 2026",
@@ -7354,7 +9082,11 @@
    "ocf_year": 2025,
    "debt": 47002000,
    "equity": 1609135000,
-   "de": 0.03
+   "de": 0.03,
+   "eps_ttm": -1.17,
+   "eps_ttm_prev": -3.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "REAX": {
    "q": "Q3 2026",
@@ -7370,7 +9102,11 @@
    "ocf_year": null,
    "debt": 482602000,
    "equity": 414796000,
-   "de": 1.16
+   "de": 1.16,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RGEN": {
    "q": "Q3 2026",
@@ -7386,7 +9122,11 @@
    "ocf_year": 2025,
    "debt": 555596000,
    "equity": 2091737000,
-   "de": 0.27
+   "de": 0.27,
+   "eps_ttm": -0.2,
+   "eps_ttm_prev": 0.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -2100.0
   },
   "RGNX": {
    "q": "Q3 2026",
@@ -7402,7 +9142,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 148042000,
-   "de": null
+   "de": null,
+   "eps_ttm": -3.21,
+   "eps_ttm_prev": -3.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RH": {
    "q": "Q3 2026",
@@ -7418,7 +9162,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 116038000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.38,
+   "eps_ttm_prev": 5.56,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -39.2
   },
   "RIO": {
    "q": "FY 2025",
@@ -7436,6 +9184,10 @@
    "equity": 62203000000,
    "de": 0.34,
    "period": "annual",
+   "eps_ttm": 6.084,
+   "eps_ttm_prev": 7.072,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -14.0,
    "standard": "IFRS"
   },
   "RIVN": {
@@ -7452,7 +9204,11 @@
    "ocf_year": 2025,
    "debt": 4446000000,
    "equity": 5718000000,
-   "de": 0.78
+   "de": 0.78,
+   "eps_ttm": -2.25,
+   "eps_ttm_prev": -3.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RKLB": {
    "q": "Q3 2026",
@@ -7468,7 +9224,11 @@
    "ocf_year": 2025,
    "debt": 1289000,
    "equity": 5802570000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": -0.36,
+   "eps_ttm_prev": -0.39,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RKT": {
    "q": "Q3 2026",
@@ -7484,7 +9244,11 @@
    "ocf_year": 2025,
    "debt": 10716000000,
    "equity": 24311000000,
-   "de": 0.44
+   "de": 0.44,
+   "eps_ttm": 0.53,
+   "eps_ttm_prev": 0.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 307.7
   },
   "RMBS": {
    "q": "Q3 2026",
@@ -7500,7 +9264,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1417731000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.43,
+   "eps_ttm_prev": 2.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 15.7
   },
   "ROK": {
    "q": "Q2 2026",
@@ -7516,7 +9284,11 @@
    "ocf_year": 2025,
    "debt": 2569000000,
    "equity": 3552000000,
-   "de": 0.72
+   "de": 0.72,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ROL": {
    "q": "Q3 2026",
@@ -7532,7 +9304,11 @@
    "ocf_year": 2025,
    "debt": 487587000,
    "equity": 1390458000,
-   "de": 0.35
+   "de": 0.35,
+   "eps_ttm": 1.09,
+   "eps_ttm_prev": 1.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 1.9
   },
   "RPID": {
    "q": "Q3 2026",
@@ -7548,7 +9324,11 @@
    "ocf_year": 2025,
    "debt": 19221000,
    "equity": 8810000,
-   "de": 2.18
+   "de": 2.18,
+   "eps_ttm": -1.07,
+   "eps_ttm_prev": -1.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RPRX": {
    "q": "Q3 2026",
@@ -7564,7 +9344,11 @@
    "ocf_year": 2025,
    "debt": 8587495000,
    "equity": 9795271000,
-   "de": 0.88
+   "de": 0.88,
+   "eps_ttm": 1.53,
+   "eps_ttm_prev": 1.74,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -12.1
   },
   "RRC": {
    "q": "Q3 2026",
@@ -7580,7 +9364,11 @@
    "ocf_year": 2025,
    "debt": 780918000,
    "equity": 4871951000,
-   "de": 0.16
+   "de": 0.16,
+   "eps_ttm": 3.77,
+   "eps_ttm_prev": 2.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 59.1
   },
   "RRR": {
    "q": "Q3 2026",
@@ -7596,7 +9384,11 @@
    "ocf_year": 2025,
    "debt": 3704726000,
    "equity": 164612000,
-   "de": 22.51
+   "de": 22.51,
+   "eps_ttm": 1.97,
+   "eps_ttm_prev": 3.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -37.7
   },
   "RSG": {
    "q": "Q3 2026",
@@ -7612,7 +9404,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 12238000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.23,
+   "eps_ttm_prev": 6.72,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 7.6
   },
   "RSI": {
    "q": "Q3 2026",
@@ -7628,7 +9424,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 195308000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.36,
+   "eps_ttm_prev": 0.26,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 38.5
   },
   "RUM": {
    "q": "Q3 2026",
@@ -7644,7 +9444,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1342520993,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.72,
+   "eps_ttm_prev": -1.36,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RXRX": {
    "q": "Q3 2026",
@@ -7660,7 +9464,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 905812000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.86,
+   "eps_ttm_prev": -1.83,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "RY": {
    "q": "FY to 2025-10",
@@ -7694,7 +9502,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1185487000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.96,
+   "eps_ttm_prev": -1.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SAFE": {
    "q": "Q3 2026",
@@ -7710,7 +9522,11 @@
    "ocf_year": 2025,
    "debt": 4799314000,
    "equity": 2456208000,
-   "de": 1.95
+   "de": 1.95,
+   "eps_ttm": 1.61,
+   "eps_ttm_prev": 1.57,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 2.5
   },
   "SARO": {
    "q": "Q3 2026",
@@ -7726,7 +9542,11 @@
    "ocf_year": 2025,
    "debt": 2447513000,
    "equity": 2801163000,
-   "de": 0.87
+   "de": 0.87,
+   "eps_ttm": 1.05,
+   "eps_ttm_prev": 0.53,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 98.1
   },
   "SBLK": {
    "q": "FY 2025",
@@ -7744,6 +9564,10 @@
    "equity": 2514480000,
    "de": 0.3,
    "period": "annual",
+   "eps_ttm": 0.73,
+   "eps_ttm_prev": 2.8,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -73.9,
    "standard": "US GAAP"
   },
   "SCCO": {
@@ -7760,7 +9584,11 @@
    "ocf_year": 2025,
    "debt": 7995900000,
    "equity": 13516900000,
-   "de": 0.59
+   "de": 0.59,
+   "eps_ttm": 7.68,
+   "eps_ttm_prev": 4.57,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 68.1
   },
   "SEDG": {
    "q": "Q3 2026",
@@ -7776,7 +9604,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 423226000,
-   "de": null
+   "de": null,
+   "eps_ttm": -3.8,
+   "eps_ttm_prev": -9.67,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SEZL": {
    "q": "Q3 2026",
@@ -7792,7 +9624,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 277679000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.21,
+   "eps_ttm_prev": 3.24,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 60.8
   },
   "SFM": {
    "q": "Q3 2026",
@@ -7808,7 +9644,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1529328000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.22,
+   "eps_ttm_prev": 5.16,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 1.2
   },
   "SHEL": {
    "q": "FY 2025",
@@ -7842,7 +9682,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 638122000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.23,
+   "eps_ttm_prev": 0.19,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 21.1
   },
   "SHOE": {
    "q": "Q3 2026",
@@ -7858,7 +9702,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 651643000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.11,
+   "eps_ttm_prev": 2.1,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -105.2
   },
   "SHOP": {
    "q": "Q3 2026",
@@ -7874,7 +9722,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 12749000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.65,
+   "eps_ttm_prev": 1.35,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 22.2
   },
   "SHW": {
    "q": "Q3 2026",
@@ -7890,7 +9742,11 @@
    "ocf_year": 2025,
    "debt": 9441500000,
    "equity": 3976700000,
-   "de": 2.37
+   "de": 2.37,
+   "eps_ttm": 10.87,
+   "eps_ttm_prev": 10.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 6.0
   },
   "SKYD": {
    "q": "Q3 2026",
@@ -7906,7 +9762,11 @@
    "ocf_year": 2024,
    "debt": null,
    "equity": 11969000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SM": {
    "q": "Q3 2026",
@@ -7922,7 +9782,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 7777000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.11,
+   "eps_ttm_prev": 6.33,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -35.1
   },
   "SMTC": {
    "q": "Q3 2026",
@@ -7938,7 +9802,11 @@
    "ocf_year": 2025,
    "debt": 349899000,
    "equity": 852949000,
-   "de": 0.41
+   "de": 0.41,
+   "eps_ttm": null,
+   "eps_ttm_prev": 0.69,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SN": {
    "q": "Q3 2026",
@@ -7954,7 +9822,11 @@
    "ocf_year": 2025,
    "debt": 667287000,
    "equity": 3160534000,
-   "de": 0.21
+   "de": 0.21,
+   "eps_ttm": 5.96,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SNDK": {
    "q": "Q3 2026",
@@ -7970,7 +9842,11 @@
    "ocf_year": 2024,
    "debt": 0,
    "equity": 18134000000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SNY": {
    "q": "FY 2025",
@@ -8004,7 +9880,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 11295137000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.56,
+   "eps_ttm_prev": 0.56,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.0
   },
   "SOLV": {
    "q": "Q3 2026",
@@ -8020,7 +9900,11 @@
    "ocf_year": 2025,
    "debt": 4561000000,
    "equity": 4805000000,
-   "de": 0.95
+   "de": 0.95,
+   "eps_ttm": 0.9,
+   "eps_ttm_prev": 8.69,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -89.6
   },
   "SPCX": {
    "q": "Q3 2026",
@@ -8036,7 +9920,11 @@
    "ocf_year": null,
    "debt": 37861000000,
    "equity": 176768000000,
-   "de": 0.21
+   "de": 0.21,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SPG": {
    "q": "Q3 2026",
@@ -8052,7 +9940,11 @@
    "ocf_year": 2025,
    "debt": 28423903000,
    "equity": 4085150000,
-   "de": 6.96
+   "de": 6.96,
+   "eps_ttm": 13.86,
+   "eps_ttm_prev": 6.87,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 101.7
   },
   "SPGI": {
    "q": "Q3 2026",
@@ -8068,7 +9960,11 @@
    "ocf_year": 2025,
    "debt": 13062000000,
    "equity": 19710000000,
-   "de": 0.66
+   "de": 0.66,
+   "eps_ttm": 16.82,
+   "eps_ttm_prev": 13.75,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 22.3
   },
   "SPOT": {
    "q": "FY 2025",
@@ -8102,7 +9998,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2445200000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.92,
+   "eps_ttm_prev": 4.68,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 26.5
   },
   "SRE": {
    "q": "Q1 2026",
@@ -8118,7 +10018,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 32239000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.94,
+   "eps_ttm_prev": 4.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -35.4
   },
   "SRPT": {
    "q": "Q3 2026",
@@ -8134,7 +10038,11 @@
    "ocf_year": 2025,
    "debt": 857364000,
    "equity": 1528853000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": -1.37,
+   "eps_ttm_prev": -1.71,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "STIM": {
    "q": "Q3 2026",
@@ -8150,7 +10058,11 @@
    "ocf_year": 2025,
    "debt": 61752000,
    "equity": 18708000,
-   "de": 3.3
+   "de": 3.3,
+   "eps_ttm": -0.33,
+   "eps_ttm_prev": -0.83,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "STLA": {
    "q": "FY 2025",
@@ -8186,6 +10098,10 @@
    "equity": 17828000000,
    "de": 0.12,
    "period": "annual",
+   "eps_ttm": 0.18,
+   "eps_ttm_prev": 1.66,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -89.2,
    "standard": "US GAAP"
   },
   "STT": {
@@ -8202,7 +10118,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 28710000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 12.24,
+   "eps_ttm_prev": 9.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 29.9
   },
   "STUB": {
    "q": "Q3 2026",
@@ -8218,7 +10138,11 @@
    "ocf_year": 2025,
    "debt": 1297585000,
    "equity": 1682751000,
-   "de": 0.77
+   "de": 0.77,
+   "eps_ttm": -1.52,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "STX": {
    "q": "Q3 2026",
@@ -8234,7 +10158,11 @@
    "ocf_year": 2024,
    "debt": 2351000000,
    "equity": 3453000000,
-   "de": 0.68
+   "de": 0.68,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "SUPN": {
    "q": "Q3 2026",
@@ -8250,7 +10178,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": -60000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.58,
+   "eps_ttm_prev": 1.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 254.5
   },
   "SWK": {
    "q": "Q3 2026",
@@ -8266,7 +10198,11 @@
    "ocf_year": 2025,
    "debt": 4704700000,
    "equity": 8841500000,
-   "de": 0.53
+   "de": 0.53,
+   "eps_ttm": 5.59,
+   "eps_ttm_prev": 2.9,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 92.8
   },
   "SWX": {
    "q": "Q1 2026",
@@ -8282,7 +10218,11 @@
    "ocf_year": 2025,
    "debt": 3409859000,
    "equity": 4125290000,
-   "de": 0.83
+   "de": 0.83,
+   "eps_ttm": 6.41,
+   "eps_ttm_prev": 3.12,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 105.4
   },
   "SYF": {
    "q": "Q3 2026",
@@ -8298,7 +10238,11 @@
    "ocf_year": 2025,
    "debt": 17025000000,
    "equity": 16550000000,
-   "de": 1.03
+   "de": 1.03,
+   "eps_ttm": 9.57,
+   "eps_ttm_prev": 9.17,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 4.4
   },
   "SYK": {
    "q": "Q3 2026",
@@ -8314,7 +10258,11 @@
    "ocf_year": 2025,
    "debt": 14176000000,
    "equity": 23457000000,
-   "de": 0.6
+   "de": 0.6,
+   "eps_ttm": 9.39,
+   "eps_ttm_prev": 7.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 23.4
   },
   "SYM": {
    "q": "Q2 2026",
@@ -8330,7 +10278,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 733081000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.1,
+   "eps_ttm_prev": -0.06,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "T": {
    "q": "Q3 2026",
@@ -8346,7 +10298,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 122754000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.84,
+   "eps_ttm_prev": 3.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -40.3
   },
   "TAP": {
    "q": "Q3 2026",
@@ -8362,7 +10318,11 @@
    "ocf_year": 2025,
    "debt": 5674800000,
    "equity": 10248900000,
-   "de": 0.55
+   "de": 0.55,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "TCOM": {
    "q": "FY 2025",
@@ -8396,7 +10356,11 @@
    "ocf_year": 2025,
    "debt": 33890000000,
    "equity": -10000000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "TDUP": {
    "q": "Q3 2026",
@@ -8412,7 +10376,11 @@
    "ocf_year": null,
    "debt": 17741000,
    "equity": 60473000,
-   "de": 0.29
+   "de": 0.29,
+   "eps_ttm": -0.2,
+   "eps_ttm_prev": -0.3,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "TDY": {
    "q": "Q3 2026",
@@ -8428,7 +10396,11 @@
    "ocf_year": 2025,
    "debt": 2027800000,
    "equity": 11135400000,
-   "de": 0.18
+   "de": 0.18,
+   "eps_ttm": 21.85,
+   "eps_ttm_prev": 17.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 26.7
   },
   "TEL": {
    "q": "Q2 2026",
@@ -8444,7 +10416,11 @@
    "ocf_year": 2025,
    "debt": 5137000000,
    "equity": 13573000000,
-   "de": 0.38
+   "de": 0.38,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "TEM": {
    "q": "Q3 2026",
@@ -8460,7 +10436,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 500402000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.06,
+   "eps_ttm_prev": 1.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -173.1
   },
   "TEVA": {
    "q": "Q3 2026",
@@ -8476,7 +10456,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 7979000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.44,
+   "eps_ttm_prev": 0.6,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -26.7
   },
   "TFC": {
    "q": "Q3 2026",
@@ -8492,7 +10476,11 @@
    "ocf_year": 2025,
    "debt": 53373000000,
    "equity": 61472000000,
-   "de": 0.87
+   "de": 0.87,
+   "eps_ttm": 3.89,
+   "eps_ttm_prev": 3.75,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 3.7
   },
   "TFII": {
    "q": "FY 2025",
@@ -8510,6 +10498,10 @@
    "equity": 2220311000,
    "de": 1.06,
    "period": "annual",
+   "eps_ttm": 3.72,
+   "eps_ttm_prev": 4.96,
+   "eps_basis": "last full year",
+   "eps_ttm_g": -25.0,
    "standard": "IFRS"
   },
   "TGT": {
@@ -8526,7 +10518,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 18367000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 10.77,
+   "eps_ttm_prev": 8.24,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 30.7
   },
   "TIGO": {
    "q": "FY 2025",
@@ -8544,6 +10540,10 @@
    "equity": 3640000000,
    "de": 1.8,
    "period": "annual",
+   "eps_ttm": 7.83,
+   "eps_ttm_prev": 1.46,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 436.3,
    "standard": "IFRS"
   },
   "TIMB": {
@@ -8578,7 +10578,11 @@
    "ocf_year": 2025,
    "debt": 1872000000,
    "equity": 10733000000,
-   "de": 0.17
+   "de": 0.17,
+   "eps_ttm": 5.51,
+   "eps_ttm_prev": 4.53,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 21.6
   },
   "TKO": {
    "q": "Q3 2026",
@@ -8594,7 +10598,11 @@
    "ocf_year": 2025,
    "debt": 4617973000,
    "equity": 3364995000,
-   "de": 1.37
+   "de": 1.37,
+   "eps_ttm": 3.71,
+   "eps_ttm_prev": 2.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 42.1
   },
   "TMO": {
    "q": "Q3 2026",
@@ -8610,7 +10618,11 @@
    "ocf_year": 2025,
    "debt": 41108000000,
    "equity": 54761000000,
-   "de": 0.75
+   "de": 0.75,
+   "eps_ttm": 18.96,
+   "eps_ttm_prev": 17.31,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 9.5
   },
   "TNDM": {
    "q": "Q3 2026",
@@ -8626,7 +10638,11 @@
    "ocf_year": 2025,
    "debt": 603388000,
    "equity": 135087000,
-   "de": 4.47
+   "de": 4.47,
+   "eps_ttm": -0.72,
+   "eps_ttm_prev": -3.05,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "TOL": {
    "q": "Q2 2026",
@@ -8642,7 +10658,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 8616258000,
-   "de": null
+   "de": null,
+   "eps_ttm": 12.46,
+   "eps_ttm_prev": 13.61,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -8.4
   },
   "TOST": {
    "q": "Q3 2026",
@@ -8658,7 +10678,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2287000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.93,
+   "eps_ttm_prev": 0.47,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 97.9
   },
   "TRIP": {
    "q": "Q3 2026",
@@ -8674,7 +10698,11 @@
    "ocf_year": 2025,
    "debt": 814400000,
    "equity": 366300000,
-   "de": 2.22
+   "de": 2.22,
+   "eps_ttm": -3.07,
+   "eps_ttm_prev": 0.66,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -565.2
   },
   "TRV": {
    "q": "Q3 2026",
@@ -8690,7 +10718,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 28995000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 38.04,
+   "eps_ttm_prev": 25.43,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 49.6
   },
   "TSCO": {
    "q": "Q3 2026",
@@ -8706,7 +10738,11 @@
    "ocf_year": 2025,
    "debt": 2230324000,
    "equity": 2660531000,
-   "de": 0.84
+   "de": 0.84,
+   "eps_ttm": 1.85,
+   "eps_ttm_prev": 2.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -10.6
   },
   "TSLA": {
    "q": "Q3 2026",
@@ -8722,7 +10758,11 @@
    "ocf_year": 2025,
    "debt": 7956000000,
    "equity": 89289000000,
-   "de": 0.09
+   "de": 0.09,
+   "eps_ttm": 0.91,
+   "eps_ttm_prev": 1.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -37.2
   },
   "TSN": {
    "q": "Q2 2026",
@@ -8738,7 +10778,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 17614000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "TT": {
    "q": "Q3 2026",
@@ -8754,7 +10798,11 @@
    "ocf_year": 2025,
    "debt": 3924500000,
    "equity": 9110000000,
-   "de": 0.43
+   "de": 0.43,
+   "eps_ttm": 14.16,
+   "eps_ttm_prev": 12.99,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 9.0
   },
   "TU": {
    "q": "FY 2025",
@@ -8788,7 +10836,11 @@
    "ocf_year": 2025,
    "debt": 13555000000,
    "equity": 19185000000,
-   "de": 0.71
+   "de": 0.71,
+   "eps_ttm": 7.72,
+   "eps_ttm_prev": 5.48,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 40.9
   },
   "TXRH": {
    "q": "Q3 2026",
@@ -8804,7 +10856,11 @@
    "ocf_year": 2025,
    "debt": 50000000,
    "equity": 1589948000,
-   "de": 0.03
+   "de": 0.03,
+   "eps_ttm": 6.37,
+   "eps_ttm_prev": 6.54,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -2.6
   },
   "TYL": {
    "q": "Q3 2026",
@@ -8820,7 +10876,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2790335000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.94,
+   "eps_ttm_prev": 7.18,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 10.6
   },
   "U": {
    "q": "Q3 2026",
@@ -8836,7 +10896,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3248856000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.81,
+   "eps_ttm_prev": -1.05,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "UBER": {
    "q": "Q3 2026",
@@ -8852,7 +10916,11 @@
    "ocf_year": 2025,
    "debt": 15664000000,
    "equity": 27659000000,
-   "de": 0.57
+   "de": 0.57,
+   "eps_ttm": 1.71,
+   "eps_ttm_prev": 7.78,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -78.0
   },
   "UGI": {
    "q": "Q2 2026",
@@ -8868,7 +10936,11 @@
    "ocf_year": 2025,
    "debt": 6888000000,
    "equity": 5154000000,
-   "de": 1.34
+   "de": 1.34,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "UL": {
    "q": "FY 2025",
@@ -8902,7 +10974,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2531389000,
-   "de": null
+   "de": null,
+   "eps_ttm": 28.21,
+   "eps_ttm_prev": 26.05,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 8.3
   },
   "UNF": {
    "q": "Q2 2026",
@@ -8918,7 +10994,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2229125000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "UNFI": {
    "q": "Q3 2026",
@@ -8934,7 +11014,11 @@
    "ocf_year": 2025,
    "debt": 1546000000,
    "equity": 1680000000,
-   "de": 0.92
+   "de": 0.92,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "UNH": {
    "q": "Q3 2026",
@@ -8950,7 +11034,11 @@
    "ocf_year": 2025,
    "debt": 68714000000,
    "equity": 104129000000,
-   "de": 0.66
+   "de": 0.66,
+   "eps_ttm": 17.55,
+   "eps_ttm_prev": 19.17,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -8.5
   },
   "UNM": {
    "q": "Q3 2026",
@@ -8966,7 +11054,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 10761600000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.43,
+   "eps_ttm_prev": 5.12,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -72.1
   },
   "UPBD": {
    "q": "Q3 2026",
@@ -8982,7 +11074,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 750124000,
-   "de": null
+   "de": null,
+   "eps_ttm": 1.91,
+   "eps_ttm_prev": 1.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 31.7
   },
   "UPS": {
    "q": "Q3 2026",
@@ -8998,7 +11094,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 14994000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.2,
+   "eps_ttm_prev": 6.46,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -19.5
   },
   "UPST": {
    "q": "Q3 2026",
@@ -9014,7 +11114,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 887420000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.62,
+   "eps_ttm_prev": 0.24,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 158.3
   },
   "URBN": {
    "q": "Q3 2026",
@@ -9030,7 +11134,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2992570000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.66,
+   "eps_ttm_prev": 5.29,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 25.9
   },
   "USAR": {
    "q": "Q3 2026",
@@ -9046,7 +11154,11 @@
    "ocf_year": 2025,
    "debt": 667788000,
    "equity": 4815156000,
-   "de": 0.14
+   "de": 0.14,
+   "eps_ttm": -1.12,
+   "eps_ttm_prev": -2.82,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "USB": {
    "q": "Q3 2026",
@@ -9062,7 +11174,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 66425000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 5.13,
+   "eps_ttm_prev": 4.37,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 17.4
   },
   "UTHR": {
    "q": "Q3 2026",
@@ -9078,7 +11194,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 6276000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 26.46,
+   "eps_ttm_prev": 26.43,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.1
   },
   "V": {
    "q": "Q2 2026",
@@ -9094,7 +11214,11 @@
    "ocf_year": 2025,
    "debt": 19355000000,
    "equity": 36111000000,
-   "de": 0.54
+   "de": 0.54,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "VAC": {
    "q": "Q3 2026",
@@ -9110,7 +11234,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2119000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -7.0,
+   "eps_ttm_prev": 4.45,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -257.3
   },
   "VALE": {
    "q": "FY 2025",
@@ -9128,6 +11256,10 @@
    "equity": 33509000000,
    "de": 0.33,
    "period": "annual",
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "last full year",
+   "eps_ttm_g": null,
    "standard": "IFRS"
   },
   "VC": {
@@ -9144,7 +11276,11 @@
    "ocf_year": 2025,
    "debt": 281000000,
    "equity": 1413000000,
-   "de": 0.2
+   "de": 0.2,
+   "eps_ttm": 5.8,
+   "eps_ttm_prev": 9.09,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -36.2
   },
   "VERA": {
    "q": "Q3 2026",
@@ -9160,7 +11296,11 @@
    "ocf_year": 2025,
    "debt": 75434000,
    "equity": 333186000,
-   "de": 0.23
+   "de": 0.23,
+   "eps_ttm": -5.9,
+   "eps_ttm_prev": -3.99,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "VFF": {
    "q": "Q3 2026",
@@ -9176,7 +11316,11 @@
    "ocf_year": 2024,
    "debt": 38680000,
    "equity": 322806000,
-   "de": 0.12
+   "de": 0.12,
+   "eps_ttm": 0.17,
+   "eps_ttm_prev": 0.19,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -10.5
   },
   "VMC": {
    "q": "Q3 2026",
@@ -9192,7 +11336,11 @@
    "ocf_year": 2025,
    "debt": 4365600000,
    "equity": 8406600000,
-   "de": 0.52
+   "de": 0.52,
+   "eps_ttm": 8.44,
+   "eps_ttm_prev": 8.42,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.2
   },
   "VNOM": {
    "q": "Q3 2026",
@@ -9208,7 +11356,11 @@
    "ocf_year": 2025,
    "debt": 2394000000,
    "equity": 5123000000,
-   "de": 0.47
+   "de": 0.47,
+   "eps_ttm": 1.12,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "VNT": {
    "q": "Q3 2026",
@@ -9224,7 +11376,11 @@
    "ocf_year": 2025,
    "debt": 1595500000,
    "equity": 1210400000,
-   "de": 1.32
+   "de": 1.32,
+   "eps_ttm": 2.44,
+   "eps_ttm_prev": 2.73,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -10.6
   },
   "VRSK": {
    "q": "Q3 2026",
@@ -9240,7 +11396,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": -1113500000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.59,
+   "eps_ttm_prev": 6.57,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 0.3
   },
   "VRT": {
    "q": "Q3 2026",
@@ -9256,7 +11416,11 @@
    "ocf_year": 2025,
    "debt": 2928500000,
    "equity": 5502000000,
-   "de": 0.53
+   "de": 0.53,
+   "eps_ttm": 5.35,
+   "eps_ttm_prev": 2.65,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 101.9
   },
   "VRTX": {
    "q": "Q3 2026",
@@ -9272,7 +11436,11 @@
    "ocf_year": 2025,
    "debt": 3497000000,
    "equity": 20907400000,
-   "de": 0.17
+   "de": 0.17,
+   "eps_ttm": 15.53,
+   "eps_ttm_prev": 14.3,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 8.6
   },
   "VSAT": {
    "q": "Q3 2026",
@@ -9288,7 +11456,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4505104000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "VSTS": {
    "q": "Q2 2026",
@@ -9304,7 +11476,11 @@
    "ocf_year": 2025,
    "debt": 1057500000,
    "equity": 894971000,
-   "de": 1.18
+   "de": 1.18,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "VSXY": {
    "q": "Q3 2026",
@@ -9320,7 +11496,11 @@
    "ocf_year": 2025,
    "debt": 1000000000,
    "equity": 989000000,
-   "de": 1.01
+   "de": 1.01,
+   "eps_ttm": 4.89,
+   "eps_ttm_prev": 2.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 129.6
   },
   "VTEX": {
    "q": "FY 2025",
@@ -9338,6 +11518,10 @@
    "equity": 233496000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 0.108,
+   "eps_ttm_prev": 0.082,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 31.7,
    "standard": "US GAAP"
   },
   "VVV": {
@@ -9354,7 +11538,11 @@
    "ocf_year": 2025,
    "debt": 1614000000,
    "equity": 427200000,
-   "de": 3.78
+   "de": 3.78,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "VVX": {
    "q": "Q3 2026",
@@ -9370,7 +11558,11 @@
    "ocf_year": 2025,
    "debt": 1034151000,
    "equity": 1170795000,
-   "de": 0.88
+   "de": 0.88,
+   "eps_ttm": 3.15,
+   "eps_ttm_prev": 2.5,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 26.0
   },
   "VZ": {
    "q": "Q3 2026",
@@ -9386,7 +11578,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 107292000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.93,
+   "eps_ttm_prev": 4.68,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -16.0
   },
   "W": {
    "q": "Q3 2026",
@@ -9402,7 +11598,11 @@
    "ocf_year": 2025,
    "debt": 2799000000,
    "equity": -2804000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -1.26,
+   "eps_ttm_prev": -2.55,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "WAB": {
    "q": "Q3 2026",
@@ -9418,7 +11618,11 @@
    "ocf_year": 2025,
    "debt": 6379000000,
    "equity": 11333000000,
-   "de": 0.56
+   "de": 0.56,
+   "eps_ttm": 8.05,
+   "eps_ttm_prev": 6.89,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 16.8
   },
   "WCN": {
    "q": "Q3 2026",
@@ -9434,7 +11638,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 7884042000,
-   "de": null
+   "de": null,
+   "eps_ttm": 4.47,
+   "eps_ttm_prev": 2.4,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 86.2
   },
   "WEN": {
    "q": "Q3 2026",
@@ -9450,7 +11658,11 @@
    "ocf_year": 2025,
    "debt": 2742477000,
    "equity": 124453000,
-   "de": 22.04
+   "de": 22.04,
+   "eps_ttm": 0.51,
+   "eps_ttm_prev": 0.94,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -45.7
   },
   "WERN": {
    "q": "Q3 2026",
@@ -9466,7 +11678,11 @@
    "ocf_year": 2025,
    "debt": 803000000,
    "equity": 1359770000,
-   "de": 0.59
+   "de": 0.59,
+   "eps_ttm": -0.31,
+   "eps_ttm_prev": 0.41,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -175.6
   },
   "WEX": {
    "q": "Q3 2026",
@@ -9482,7 +11698,11 @@
    "ocf_year": 2025,
    "debt": 3457600000,
    "equity": 1152100000,
-   "de": 3.0
+   "de": 3.0,
+   "eps_ttm": 11.59,
+   "eps_ttm_prev": 7.69,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 50.7
   },
   "WFC": {
    "q": "Q3 2026",
@@ -9498,7 +11718,11 @@
    "ocf_year": 2025,
    "debt": 182851000000,
    "equity": 175760000000,
-   "de": 1.04
+   "de": 1.04,
+   "eps_ttm": 7.08,
+   "eps_ttm_prev": 6.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 16.6
   },
   "WH": {
    "q": "Q3 2026",
@@ -9514,7 +11738,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 475000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.72,
+   "eps_ttm_prev": 4.33,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -37.2
   },
   "WM": {
    "q": "Q3 2026",
@@ -9530,7 +11758,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 9867000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 7.62,
+   "eps_ttm_prev": 6.36,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 19.8
   },
   "WMB": {
    "q": "Q2 2026",
@@ -9546,7 +11778,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 13190000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 2.51,
+   "eps_ttm_prev": 1.98,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 26.8
   },
   "WMT": {
    "q": "Q3 2026",
@@ -9562,7 +11798,11 @@
    "ocf_year": 2025,
    "debt": 41962000000,
    "equity": 100223000000,
-   "de": 0.42
+   "de": 0.42,
+   "eps_ttm": 2.61,
+   "eps_ttm_prev": 2.86,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -8.7
   },
   "WOOF": {
    "q": "Q3 2026",
@@ -9578,7 +11818,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1207856000,
-   "de": null
+   "de": null,
+   "eps_ttm": 0.07,
+   "eps_ttm_prev": -0.01,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "WPC": {
    "q": "Q3 2026",
@@ -9594,7 +11838,11 @@
    "ocf_year": 2025,
    "debt": 8783517000,
    "equity": 8764579000,
-   "de": 1.0
+   "de": 1.0,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "WPM": {
    "q": "FY 2025",
@@ -9612,6 +11860,10 @@
    "equity": 8690508000,
    "de": null,
    "period": "annual",
+   "eps_ttm": 3.237,
+   "eps_ttm_prev": 1.165,
+   "eps_basis": "last full year",
+   "eps_ttm_g": 177.9,
    "standard": "IFRS"
   },
   "WSFS": {
@@ -9628,7 +11880,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2613043000,
-   "de": null
+   "de": null,
+   "eps_ttm": 6.35,
+   "eps_ttm_prev": 4.84,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 31.2
   },
   "WSM": {
    "q": "Q3 2026",
@@ -9644,7 +11900,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2202154000,
-   "de": null
+   "de": null,
+   "eps_ttm": 10.18,
+   "eps_ttm_prev": 9.07,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 12.2
   },
   "WSO": {
    "q": "Q3 2026",
@@ -9660,7 +11920,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 3029082000,
-   "de": null
+   "de": null,
+   "eps_ttm": 11.46,
+   "eps_ttm_prev": 12.85,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -10.8
   },
   "WWD": {
    "q": "Q2 2026",
@@ -9676,7 +11940,11 @@
    "ocf_year": 2025,
    "debt": 1153185000,
    "equity": 2440275000,
-   "de": 0.47
+   "de": 0.47,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "WYY": {
    "q": "Q3 2026",
@@ -9692,7 +11960,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 11454115,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.08,
+   "eps_ttm_prev": -0.25,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "XENE": {
    "q": "Q3 2026",
@@ -9708,7 +11980,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 1146382000,
-   "de": null
+   "de": null,
+   "eps_ttm": -4.7,
+   "eps_ttm_prev": -3.88,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "XHR": {
    "q": "Q3 2026",
@@ -9724,7 +12000,11 @@
    "ocf_year": 2025,
    "debt": 1358966000,
    "equity": 1094879000,
-   "de": 1.24
+   "de": 1.24,
+   "eps_ttm": 0.04,
+   "eps_ttm_prev": 0.56,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -92.9
   },
   "XOM": {
    "q": "Q3 2026",
@@ -9740,7 +12020,11 @@
    "ocf_year": null,
    "debt": null,
    "equity": 265789000000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "XPEV": {
    "q": "FY 2025",
@@ -9774,7 +12058,11 @@
    "ocf_year": null,
    "debt": 2995000000,
    "equity": 1973000000,
-   "de": 1.52
+   "de": 1.52,
+   "eps_ttm": 4.23,
+   "eps_ttm_prev": 2.78,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 52.2
   },
   "XRN": {
    "q": "Q3 2026",
@@ -9790,7 +12078,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 652638000,
-   "de": null
+   "de": null,
+   "eps_ttm": 3.49,
+   "eps_ttm_prev": -0.39,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "XYZ": {
    "q": "Q3 2026",
@@ -9806,7 +12098,11 @@
    "ocf_year": 2025,
    "debt": 5723027000,
    "equity": 22907354000,
-   "de": 0.25
+   "de": 0.25,
+   "eps_ttm": 0.74,
+   "eps_ttm_prev": 4.97,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -85.1
   },
   "YETI": {
    "q": "Q3 2026",
@@ -9822,7 +12118,11 @@
    "ocf_year": 2025,
    "debt": 65513000,
    "equity": 643711000,
-   "de": 0.1
+   "de": 0.1,
+   "eps_ttm": 2.41,
+   "eps_ttm_prev": 1.91,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 26.2
   },
   "YUM": {
    "q": "Q3 2026",
@@ -9838,7 +12138,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": -6165000000,
-   "de": null
+   "de": null,
+   "eps_ttm": 12.46,
+   "eps_ttm_prev": 5.13,
+   "eps_basis": "12 months",
+   "eps_ttm_g": 142.9
   },
   "Z": {
    "q": "Q3 2026",
@@ -9854,7 +12158,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4229000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.52,
+   "eps_ttm_prev": -0.15,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ZBH": {
    "q": "Q3 2026",
@@ -9870,7 +12178,11 @@
    "ocf_year": 2025,
    "debt": 6216500000,
    "equity": 12715600000,
-   "de": 0.49
+   "de": 0.49,
+   "eps_ttm": 3.96,
+   "eps_ttm_prev": 4.02,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -1.5
   },
   "ZBIO": {
    "q": "Q3 2026",
@@ -9886,7 +12198,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 212308000,
-   "de": null
+   "de": null,
+   "eps_ttm": -10.05,
+   "eps_ttm_prev": 31.98,
+   "eps_basis": "12 months",
+   "eps_ttm_g": -131.4
   },
   "ZETA": {
    "q": "Q3 2026",
@@ -9902,7 +12218,11 @@
    "ocf_year": 2025,
    "debt": 243949000,
    "equity": 998132000,
-   "de": 0.24
+   "de": 0.24,
+   "eps_ttm": 0.15,
+   "eps_ttm_prev": -0.08,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ZG": {
    "q": "Q3 2026",
@@ -9918,7 +12238,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 4229000000,
-   "de": null
+   "de": null,
+   "eps_ttm": -0.52,
+   "eps_ttm_prev": -0.15,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ZS": {
    "q": "Q3 2026",
@@ -9934,7 +12258,11 @@
    "ocf_year": 2025,
    "debt": null,
    "equity": 2793406000,
-   "de": null
+   "de": null,
+   "eps_ttm": null,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   },
   "ZVRA": {
    "q": "Q3 2026",
@@ -9950,7 +12278,11 @@
    "ocf_year": 2025,
    "debt": 0,
    "equity": 238923000,
-   "de": 0.0
+   "de": 0.0,
+   "eps_ttm": 1.21,
+   "eps_ttm_prev": null,
+   "eps_basis": "12 months",
+   "eps_ttm_g": null
   }
  }
 }

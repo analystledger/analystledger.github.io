@@ -102,17 +102,20 @@
     <label>Min. net margin %<br><input type="number" step="0.5" id="fc-mar" value="0.0" style="width:90px"></label>
     <label>Max. debt / equity<br><input type="number" step="0.1" min="0" id="fc-de" value="1.5" style="width:90px"></label>
     <label><input type="checkbox" id="fc-ocf" checked> Require positive operating cash flow</label>
+    <label>Max. PEG<br><input type="number" step="0.1" min="0" id="fc-peg" value="" placeholder="off" style="width:90px"></label>
     <button type="button" class="btn" id="fc-go">Calculate</button>
     <button type="button" class="btn ghost" id="fc-reset">Reset</button>
   </div>
   <div class="tw"><table class="ev"><thead><tr><th>Check</th><th>Value</th><th>Your threshold</th><th>Result</th></tr></thead><tbody id="fc-rows"></tbody></table></div>
   <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
-  <p class="note">For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.<br>Source: SEC EDGAR (US filers only). Data updated 2026-12-20. Revenue and earnings can include one-off items; read the filing before deciding.</p>
-  <script type="application/json" id="fc-data">{"de": null, "debt": null, "eps": 0.56, "eps_g": 9.8, "eps_prev": 0.51, "equity": 2993000000, "margin": 1.8, "ni": 64000000, "ocf": 434000000, "ocf_year": 2025, "q": "Q3 2026", "rev": 3590000000, "rev_g": 5.7, "rev_prev": 3395000000}</script>
-  <script type="application/json" id="fc-i18n">{"de": "Long-term debt / equity", "eps": "Diluted EPS growth (year on year)", "fail": "Fail", "mar": "Net margin", "mixed": "Mixed", "na": "No data", "neg": "negative equity", "ocf": "Operating cash flow (last full year)", "of": "{x} of {n} checks passed", "off": "not required", "pass": "Pass", "pos": "must be positive", "rev": "Revenue growth (year on year)", "strong": "Strong", "weak": "Weak"}</script>
+  <p class="note">PEG here is trailing: today&#39;s price ÷ the last 12 months&#39; earnings per share, divided by how much those earnings grew over the year before. Below 1 is often called cheap for its growth, but for cyclical companies (chips, memory, commodities) a low PEG often appears at peak earnings. It is not part of the Ledger signal.<br>For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.<br>Source: SEC EDGAR (US filers only). Data updated 2026-12-20. Revenue and earnings can include one-off items; read the filing before deciding.</p>
+  <script type="application/json" id="fc-data">{"de": null, "debt": null, "eps": 0.56, "eps_basis": "12 months", "eps_g": 9.8, "eps_prev": 0.51, "eps_ttm": 1.16, "eps_ttm_g": 52.6, "eps_ttm_prev": 0.76, "equity": 2993000000, "margin": 1.8, "ni": 64000000, "ocf": 434000000, "ocf_year": 2025, "q": "Q3 2026", "rev": 3590000000, "rev_g": 5.7, "rev_prev": 3395000000}</script>
+  <script type="application/json" id="fc-peg-data">{"basis": "12 months", "eps": 1.16, "eps_prev": 0.76, "g": 52.6, "pe": 48.3, "peg": 0.92, "why": null}</script>
+  <script type="application/json" id="fc-i18n">{"de": "Long-term debt / equity", "eps": "Diluted EPS growth (year on year)", "fail": "Fail", "loss": "n/a \u2013 loss in the last 12 months", "mar": "Net margin", "mixed": "Mixed", "na": "No data", "neg": "negative equity", "nog": "n/a \u2013 earnings not growing", "ocf": "Operating cash flow (last full year)", "of": "{x} of {n} checks passed", "off": "not required", "pass": "Pass", "pebad": "n/a", "pegl": "Trailing PEG (P/E \u00f7 EPS growth)", "pegoff": "info only", "pos": "must be positive", "rev": "Revenue growth (year on year)", "strong": "Strong", "weak": "Weak"}</script>
   <script>
   (function(){
     var F=JSON.parse(document.getElementById('fc-data').textContent), L=JSON.parse(document.getElementById('fc-i18n').textContent);
+    var P=JSON.parse(document.getElementById('fc-peg-data').textContent);
     var D={rev:0.0,eps:0.0,mar:0.0,de:1.5};
     function $(i){return document.getElementById(i)}
     function big(v){if(v==null)return'—';var a=Math.abs(v),s=v<0?'-':'';return a>=1e9?s+'$'+(a/1e9).toFixed(2)+'B':a>=1e6?s+'$'+(a/1e6).toFixed(1)+'M':s+'$'+a.toFixed(0)}
@@ -128,6 +131,9 @@
         [L.ocf, big(F.ocf)+(F.ocf_year?' <span class="muted small">('+F.ocf_year+')</span>':''), t.ocf?L.pos:L.off, !t.ocf?undefined:(F.ocf==null?null:F.ocf>0)],
         [L.de, F.equity!=null&&F.equity<=0?L.neg:(F.de==null?'—':F.de.toFixed(2)), '≤ '+t.de, F.equity!=null&&F.equity<=0?false:(F.de==null?null:F.de<=t.de)]
       ];
+      var pm=parseFloat($('fc-peg').value), pv;
+      if(P){ pv=P.peg!=null?P.peg.toFixed(2)+' <span class="muted small">(P/E '+P.pe+' ÷ '+P.g+'%)</span>':(P.why=='loss'?L.loss:P.why=='nogrowth'?L.nog+(P.pe?' <span class="muted small">(P/E '+P.pe+')</span>':''):L.pebad);
+        rows.push([L.pegl, pv, isNaN(pm)?L.pegoff:'≤ '+pm, isNaN(pm)?undefined:(P.peg==null?null:P.peg<=pm)]); }
       var h='',x=0,n=0;
       rows.forEach(function(r){var res=r[3]===undefined?'—':r[3]===null?L.na:(r[3]?'<b class="up">'+L.pass+'</b>':'<b class="down">'+L.fail+'</b>');
         if(r[3]===true||r[3]===false){n++;if(r[3])x++}
@@ -137,7 +143,7 @@
       $('fc-sum').textContent=L.of.replace('{x}',x).replace('{n}',n)+(lab?' — '+lab:'');
     }
     $('fc-go').onclick=run;
-    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;run()};
+    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;$('fc-peg').value='';run()};
     run();
   })();
   </script>
@@ -180,7 +186,7 @@
 </main>
 <footer class="wrap foot">
   <p><strong>Disclaimer:</strong> Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.</p>
-  <p>1032 rating changes · 338 analysts · 666 stocks · Updated 2026-12-20 13:21 UTC · <a href="../feed.xml">RSS</a> · <a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a></p>
+  <p>1032 rating changes · 338 analysts · 666 stocks · Updated 2026-12-20 13:47 UTC · <a href="../feed.xml">RSS</a> · <a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a></p>
 </footer>
 <script src="../assets/app.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>

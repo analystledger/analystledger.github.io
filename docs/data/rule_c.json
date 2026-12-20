@@ -27,6 +27,15 @@
     "downgrades": [],
     "top_firm_buys": 3
    },
+   "peg_info_only": {
+    "eps": -2.39,
+    "eps_prev": 0.01,
+    "g": -24000.0,
+    "basis": "12 months",
+    "pe": null,
+    "peg": null,
+    "why": "loss"
+   },
    "pass": false,
    "note": ""
   },
@@ -38,6 +47,7 @@
     "downgrades": [],
     "top_firm_buys": 3
    },
+   "peg_info_only": null,
    "pass": true,
    "note": "no growth data, judged on analysts only"
   },
@@ -52,6 +62,7 @@
     "downgrades": [],
     "top_firm_buys": 4
    },
+   "peg_info_only": null,
    "pass": true,
    "note": ""
   },
@@ -66,6 +77,15 @@
     "downgrades": [],
     "top_firm_buys": 5
    },
+   "peg_info_only": {
+    "eps": 9.31,
+    "eps_prev": 4.03,
+    "g": 131.0,
+    "basis": "12 months",
+    "pe": 15.2,
+    "peg": 0.12,
+    "why": null
+   },
    "pass": true,
    "note": ""
   },
@@ -76,6 +96,15 @@
     "sells": [],
     "downgrades": [],
     "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 0.18,
+    "eps_prev": 1.66,
+    "g": -89.2,
+    "basis": "last full year",
+    "pe": 261.5,
+    "peg": null,
+    "why": "nogrowth"
    },
    "pass": true,
    "note": "no growth data, judged on analysts only"
@@ -91,6 +120,15 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": {
+    "eps": 30.81,
+    "eps_prev": 20.44,
+    "g": 50.7,
+    "basis": "12 months",
+    "pe": 42.7,
+    "peg": 0.84,
+    "why": null
+   },
    "pass": true,
    "note": ""
   },
@@ -104,6 +142,15 @@
     "sells": [],
     "downgrades": [],
     "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 23.85,
+    "eps_prev": 20.2,
+    "g": 18.1,
+    "basis": "12 months",
+    "pe": 12.8,
+    "peg": 0.7,
+    "why": null
    },
    "pass": true,
    "note": ""
@@ -119,6 +166,15 @@
     "downgrades": [],
     "top_firm_buys": 5
    },
+   "peg_info_only": {
+    "eps": 12.37,
+    "eps_prev": 7.08,
+    "g": 74.7,
+    "basis": "12 months",
+    "pe": 21.4,
+    "peg": 0.29,
+    "why": null
+   },
    "pass": true,
    "note": ""
   },
@@ -133,6 +189,7 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": null,
    "pass": true,
    "note": ""
   },
@@ -146,6 +203,15 @@
     "sells": [],
     "downgrades": [],
     "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": -3.15,
+    "eps_prev": 6.46,
+    "g": -148.8,
+    "basis": "12 months",
+    "pe": null,
+    "peg": null,
+    "why": "loss"
    },
    "pass": true,
    "note": ""
@@ -161,6 +227,7 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": null,
    "pass": true,
    "note": ""
   },
@@ -175,6 +242,7 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": null,
    "pass": true,
    "note": ""
   },
@@ -188,6 +256,15 @@
     "sells": [],
     "downgrades": [],
     "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 3.4,
+    "eps_prev": 3.01,
+    "g": 13.0,
+    "basis": "12 months",
+    "pe": 27.5,
+    "peg": 2.11,
+    "why": null
    },
    "pass": true,
    "note": ""
@@ -203,6 +280,7 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": null,
    "pass": true,
    "note": ""
   },
@@ -218,6 +296,7 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": null,
    "pass": true,
    "note": "no growth data, judged on analysts only"
   },
@@ -232,6 +311,7 @@
     "downgrades": [],
     "top_firm_buys": 0
    },
+   "peg_info_only": null,
    "pass": true,
    "note": ""
   }

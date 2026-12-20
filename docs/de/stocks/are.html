@@ -102,17 +102,20 @@
     <label>Min. Nettomarge %<br><input type="number" step="0.5" id="fc-mar" value="0.0" style="width:90px"></label>
     <label>Max. Schulden / Eigenkapital<br><input type="number" step="0.1" min="0" id="fc-de" value="1.5" style="width:90px"></label>
     <label><input type="checkbox" id="fc-ocf" checked> Positiven operativen Cashflow verlangen</label>
+    <label>Max. PEG<br><input type="number" step="0.1" min="0" id="fc-peg" value="" placeholder="aus" style="width:90px"></label>
     <button type="button" class="btn" id="fc-go">Berechnen</button>
     <button type="button" class="btn ghost" id="fc-reset">Zurücksetzen</button>
   </div>
   <div class="tw"><table class="ev"><thead><tr><th>Prüfung</th><th>Wert</th><th>Ihre Schwelle</th><th>Ergebnis</th></tr></thead><tbody id="fc-rows"></tbody></table></div>
   <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
-  <p class="note">Bei Banken und Versicherern funktionieren operativer Cashflow und Verschuldungsquoten anders (Einlagen und Rückstellungen laufen darüber), daher beurteilen Sie sie vor allem nach Umsatz, EPS und Marge.<br>Quelle: SEC EDGAR (nur US-Emittenten). Daten aktualisiert 2026-12-20. Umsatz und Gewinn können Einmaleffekte enthalten; lesen Sie den Bericht, bevor Sie entscheiden.</p>
-  <script type="application/json" id="fc-data">{"de": 0.87, "debt": 12896996000, "eps": -3.74, "eps_g": -171.0, "eps_prev": -1.38, "equity": 14807199000, "margin": -95.0, "ni": -637686000, "ocf": 1414046000, "ocf_year": 2025, "q": "Q3 2026", "rev": 671182000, "rev_g": -10.7, "rev_prev": 751944000}</script>
-  <script type="application/json" id="fc-i18n">{"de": "Langfristige Schulden / Eigenkapital", "eps": "Wachstum verw\u00e4sserter EPS (gg\u00fc. Vorjahr)", "fail": "Nicht bestanden", "mar": "Nettomarge", "mixed": "Gemischt", "na": "Keine Daten", "neg": "negatives Eigenkapital", "ocf": "Operativer Cashflow (letztes volles Jahr)", "of": "{x} von {n} Pr\u00fcfungen bestanden", "off": "nicht verlangt", "pass": "Bestanden", "pos": "muss positiv sein", "rev": "Umsatzwachstum (gg\u00fc. Vorjahr)", "strong": "Stark", "weak": "Schwach"}</script>
+  <p class="note">PEG ist hier nachlaufend: heutiger Kurs ÷ Gewinn je Aktie der letzten 12 Monate, geteilt durch das Gewinnwachstum gegenüber dem Vorjahr. Unter 1 gilt oft als günstig im Verhältnis zum Wachstum, aber bei zyklischen Unternehmen (Chips, Speicher, Rohstoffe) zeigt sich ein niedriges PEG oft am Gewinnhöhepunkt. Es ist nicht Teil des Ledger-Signals.<br>Bei Banken und Versicherern funktionieren operativer Cashflow und Verschuldungsquoten anders (Einlagen und Rückstellungen laufen darüber), daher beurteilen Sie sie vor allem nach Umsatz, EPS und Marge.<br>Quelle: SEC EDGAR (nur US-Emittenten). Daten aktualisiert 2026-12-20. Umsatz und Gewinn können Einmaleffekte enthalten; lesen Sie den Bericht, bevor Sie entscheiden.</p>
+  <script type="application/json" id="fc-data">{"de": 0.87, "debt": 12896996000, "eps": -3.74, "eps_basis": "12 months", "eps_g": -171.0, "eps_prev": -1.38, "eps_ttm": -8.42, "eps_ttm_g": null, "eps_ttm_prev": -2.47, "equity": 14807199000, "margin": -95.0, "ni": -637686000, "ocf": 1414046000, "ocf_year": 2025, "q": "Q3 2026", "rev": 671182000, "rev_g": -10.7, "rev_prev": 751944000}</script>
+  <script type="application/json" id="fc-peg-data">{"basis": "12 months", "eps": -8.42, "eps_prev": -2.47, "g": null, "pe": null, "peg": null, "why": "loss"}</script>
+  <script type="application/json" id="fc-i18n">{"de": "Langfristige Schulden / Eigenkapital", "eps": "Wachstum verw\u00e4sserter EPS (gg\u00fc. Vorjahr)", "fail": "Nicht bestanden", "loss": "n. v. \u2013 Verlust in den letzten 12 Monaten", "mar": "Nettomarge", "mixed": "Gemischt", "na": "Keine Daten", "neg": "negatives Eigenkapital", "nog": "n. v. \u2013 Gewinn w\u00e4chst nicht", "ocf": "Operativer Cashflow (letztes volles Jahr)", "of": "{x} von {n} Pr\u00fcfungen bestanden", "off": "nicht verlangt", "pass": "Bestanden", "pebad": "n. v.", "pegl": "Nachlaufendes PEG (KGV \u00f7 EPS-Wachstum)", "pegoff": "nur zur Info", "pos": "muss positiv sein", "rev": "Umsatzwachstum (gg\u00fc. Vorjahr)", "strong": "Stark", "weak": "Schwach"}</script>
   <script>
   (function(){
     var F=JSON.parse(document.getElementById('fc-data').textContent), L=JSON.parse(document.getElementById('fc-i18n').textContent);
+    var P=JSON.parse(document.getElementById('fc-peg-data').textContent);
     var D={rev:0.0,eps:0.0,mar:0.0,de:1.5};
     function $(i){return document.getElementById(i)}
     function big(v){if(v==null)return'—';var a=Math.abs(v),s=v<0?'-':'';return a>=1e9?s+'$'+(a/1e9).toFixed(2)+'B':a>=1e6?s+'$'+(a/1e6).toFixed(1)+'M':s+'$'+a.toFixed(0)}
@@ -128,6 +131,9 @@
         [L.ocf, big(F.ocf)+(F.ocf_year?' <span class="muted small">('+F.ocf_year+')</span>':''), t.ocf?L.pos:L.off, !t.ocf?undefined:(F.ocf==null?null:F.ocf>0)],
         [L.de, F.equity!=null&&F.equity<=0?L.neg:(F.de==null?'—':F.de.toFixed(2)), '≤ '+t.de, F.equity!=null&&F.equity<=0?false:(F.de==null?null:F.de<=t.de)]
       ];
+      var pm=parseFloat($('fc-peg').value), pv;
+      if(P){ pv=P.peg!=null?P.peg.toFixed(2)+' <span class="muted small">(P/E '+P.pe+' ÷ '+P.g+'%)</span>':(P.why=='loss'?L.loss:P.why=='nogrowth'?L.nog+(P.pe?' <span class="muted small">(P/E '+P.pe+')</span>':''):L.pebad);
+        rows.push([L.pegl, pv, isNaN(pm)?L.pegoff:'≤ '+pm, isNaN(pm)?undefined:(P.peg==null?null:P.peg<=pm)]); }
       var h='',x=0,n=0;
       rows.forEach(function(r){var res=r[3]===undefined?'—':r[3]===null?L.na:(r[3]?'<b class="up">'+L.pass+'</b>':'<b class="down">'+L.fail+'</b>');
         if(r[3]===true||r[3]===false){n++;if(r[3])x++}
@@ -137,7 +143,7 @@
       $('fc-sum').textContent=L.of.replace('{x}',x).replace('{n}',n)+(lab?' — '+lab:'');
     }
     $('fc-go').onclick=run;
-    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;run()};
+    $('fc-reset').onclick=function(){$('fc-rev').value=D.rev;$('fc-eps').value=D.eps;$('fc-mar').value=D.mar;$('fc-de').value=D.de;$('fc-ocf').checked=true;$('fc-peg').value='';run()};
     run();
   })();
   </script>
@@ -192,7 +198,7 @@
 </main>
 <footer class="wrap foot">
   <p><strong>Haftungsausschluss:</strong> Analyst Ledger veröffentlicht sachliche Aufzeichnungen öffentlich gemeldeter Bewertungs- und Kurszieländerungen von Analysten ausschließlich zur Information. Nichts hier ist Anlageberatung oder eine Empfehlung zum Kauf oder Verkauf eines Wertpapiers. Daten können verzögert oder unvollständig sein — prüfen Sie stets die Originalquelle.</p>
-  <p>1032 Bewertungsänderungen · 338 Analysten · 666 Aktien · Aktualisiert 2026-12-20 13:21 UTC · <a href="../../feed.xml">RSS</a> · <a href="../terms.html">Nutzungsbedingungen</a> · <a href="../privacy.html">Datenschutz</a></p>
+  <p>1032 Bewertungsänderungen · 338 Analysten · 666 Aktien · Aktualisiert 2026-12-20 13:47 UTC · <a href="../../feed.xml">RSS</a> · <a href="../terms.html">Nutzungsbedingungen</a> · <a href="../privacy.html">Datenschutz</a></p>
 </footer>
 <script src="../../assets/app.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>
