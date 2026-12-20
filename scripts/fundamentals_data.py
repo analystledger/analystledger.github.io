@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DOCS, load_json, save_json  # noqa: E402
 
 OUT = os.path.join(DATA, "fundamentals.json")
-VERSION = 4   # bump to force a refresh after a method change
+VERSION = 5   # bump to force a refresh after a method change
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
        "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet",
@@ -134,9 +134,10 @@ def annual_fallback(facts):
                     ni.get(end), ocf.get(end), int(end[:4]), inst(m["debt"]), inst(m["equity"]))
         res["q"] = f"FY {end[:4]}" if end[5:7] == "12" else f"FY to {end[:7]}"
         res["period"] = "annual"
-        units = [u for c in m["eps"] for u in tax.get(c, {}).get("units", {}) if "/shares" in u]
-        if units and units[0] == "USD/shares":
-            add_ttm(res, eps.get(end), eps_prev, "last full year")
+        units = [u for c in m["ni"] for u in tax.get(c, {}).get("units", {})]
+        e_now = eps.get(end)
+        if name == "us-gaap" and units and units[0] == "USD" and e_now and ni.get(end):
+            add_ttm(res, ni.get(end), ni.get(prev) if prev else None, ni[end] / e_now, "last full year")
         res["standard"] = "IFRS" if name == "ifrs-full" else "US GAAP"
         return res
     return None
@@ -175,20 +176,63 @@ def company_fallback(c, qs):
             yr = int(r["end"][:4]) if r["end"][5:7] > "06" else int(r["end"][:4]) - 1
             if ocf_year is None or yr > ocf_year:
                 ocf, ocf_year = r["val"], yr
-    ann = {}
-    for r in gaap.get("EarningsPerShareDiluted", {}).get("units", {}).get("USD/shares", []):
-        if "start" in r and 350 <= _days(r["start"], r["end"]) <= 380:
-            ann.setdefault(r["end"], r["val"])
-    ends = sorted(ann, reverse=True)
-    eq_ = [ann[e] for e in ends[:2]] + [None, None]
+    now_, prev_, sh_ = company_ttm(c)
     return add_ttm(build(y, q, rev.get((y, q)), rev.get((y - 1, q)), eps.get((y, q)), eps.get((y - 1, q)),
-                 ni.get((y, q)), ocf, ocf_year, last_instant(DEBT), last_instant(EQUITY)), eq_[0], eq_[1], "last full year")
+                 ni.get((y, q)), ocf, ocf_year, last_instant(DEBT), last_instant(EQUITY)), now_, prev_, sh_, "12 months")
 
 
-def add_ttm(res, now, prev, basis):
-    res["eps_ttm"], res["eps_ttm_prev"], res["eps_basis"] = now, prev, basis
-    res["eps_ttm_g"] = round((now / prev - 1) * 100, 1) if now is not None and prev and prev > 0 else None
+def add_ttm(res, ni_now, ni_prev, shares, basis):
+    """12-month net income now and a year earlier; EPS = net income / latest diluted share count
+    (total income is not distorted by stock splits the way per-share history is)."""
+    res["ni_ttm"], res["ni_ttm_prev"], res["shares"], res["eps_basis"] = ni_now, ni_prev, shares, basis
+    ok = ni_now is not None and shares
+    res["eps_ttm"] = round(ni_now / shares, 4) if ok else None
+    res["eps_ttm_prev"] = round(ni_prev / shares, 4) if ok and ni_prev is not None else None
+    res["eps_ttm_g"] = (round((ni_now / ni_prev - 1) * 100, 1)
+                        if ni_now is not None and ni_prev and ni_prev > 0 else None)
     return res
+
+
+def company_ttm(c):
+    """12-month net income (now and a year earlier) and latest diluted shares from one company's
+    own filings. Works for any financial year: a missing fiscal Q4 = full year minus 9-month YTD."""
+    d = get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{c}.json")
+    gaap = (d or {}).get("facts", {}).get("us-gaap", {})
+    rows = []
+    for cc in ("NetIncomeLoss", "ProfitLoss"):
+        rows = gaap.get(cc, {}).get("units", {}).get("USD", [])
+        if rows:
+            break
+    q3, ytd9, fy = {}, {}, {}
+    for r in rows:
+        if "start" not in r:
+            continue
+        n = _days(r["start"], r["end"])
+        tgt = q3 if 75 <= n <= 105 else ytd9 if 255 <= n <= 285 else fy if 350 <= n <= 380 else None
+        if tgt is not None:
+            tgt.setdefault(r["end"], r["val"])
+    for end, v in fy.items():                       # derive fiscal Q4 where only the year is reported
+        if end not in q3:
+            e9 = next((e for e in ytd9 if 75 <= _days(e, end) <= 105), None)
+            if e9 is not None:
+                q3[end] = v - ytd9[e9]
+    ends = sorted(q3, reverse=True)
+
+    def sum4(i):
+        win = ends[i:i + 4]
+        if len(win) < 4 or any(not 80 <= _days(b, a) <= 100 for a, b in zip(win, win[1:])):
+            return None
+        return float(sum(q3[e] for e in win))
+    now = sum4(0) if ends else None
+    prev = None
+    if ends:
+        j = next((k for k, e in enumerate(ends) if 350 <= _days(e, ends[0]) <= 380), None)
+        prev = sum4(j) if j is not None else None
+    sh = None
+    for r in gaap.get("WeightedAverageNumberOfDilutedSharesOutstanding", {}).get("units", {}).get("shares", []):
+        if "start" in r and 75 <= _days(r["start"], r["end"]) <= 105 and (sh is None or r["end"] > sh[0]):
+            sh = (r["end"], r["val"])
+    return now, prev, sh[1] if sh else None
 
 
 def build(y, q, r_now, r_prev, e_now, e_prev, n_now, ocf, ocf_year, dbt, eq):
@@ -266,24 +310,26 @@ def main():
 
     qs_all = quarters(dt.date.today(), 12)
     qs = qs_all[:6]
-    eps_q = {(y, q): frame("EarningsPerShareDiluted", "USD-per-shares", f"CY{y}Q{q}") for y, q in qs_all}
-    eps_y = {yr: frame("EarningsPerShareDiluted", "USD-per-shares", f"CY{yr}")
-             for yr in range(dt.date.today().year - 3, dt.date.today().year)}
+    ni_q = {(y, q): frame("NetIncomeLoss", "USD", f"CY{y}Q{q}") for y, q in qs_all}
+    ni_y = {yr: frame("NetIncomeLoss", "USD", f"CY{yr}")
+            for yr in range(dt.date.today().year - 3, dt.date.today().year)}
+    sh_q = {(y, q): frame("WeightedAverageNumberOfDilutedSharesOutstanding", "shares", f"CY{y}Q{q}")
+            for y, q in qs_all[:3]}
     rev, eps, ni = {}, {}, {}
     for y, q in qs:
         p = f"CY{y}Q{q}"
         rev[(y, q)] = [frame(c, "USD", p) for c in REV]
         nii, non = frame(BANK[0], "USD", p), frame(BANK[1], "USD", p)
         rev[(y, q)].append({k: nii[k] + non[k] for k in nii if k in non})
-        eps[(y, q)] = eps_q[(y, q)]
-        ni[(y, q)] = frame("NetIncomeLoss", "USD", p)
+        eps[(y, q)] = frame("EarningsPerShareDiluted", "USD-per-shares", p)
+        ni[(y, q)] = ni_q[(y, q)]
     inst = [f"CY{y}Q{q}I" for y, q in qs[:3]]
     debt = [[frame(c, "USD", p) for c in DEBT] for p in inst]
     equity = [[frame(c, "USD", p) for c in EQUITY] for p in inst]
     ocf = {yr: frame("NetCashProvidedByUsedInOperatingActivities", "USD", f"CY{yr}")
            for yr in (dt.date.today().year - 1, dt.date.today().year - 2)}
 
-    stocks, fallback = {}, []
+    stocks, fallback, ttm_fb = {}, [], []
     for t in tickers:
         c = cik.get(t)
         if not c:
@@ -304,14 +350,20 @@ def main():
         yr = next((yr for yr in sorted(ocf, reverse=True) if c in ocf[yr]), None)
         stocks[t] = build(y, q, r_now, r_prev, e_now, e_prev, n_now,
                           ocf[yr][c] if yr else None, yr, dbt, eq)
-        bq = {k: v.get(c) for k, v in eps_q.items() if c in v}
-        by = {k: v.get(c) for k, v in eps_y.items() if c in v}
-        add_ttm(stocks[t], ttm(bq, by, y, q), ttm(bq, by, y - 1, q), "12 months")
+        bq = {k: v.get(c) for k, v in ni_q.items() if c in v}
+        by = {k: v.get(c) for k, v in ni_y.items() if c in v}
+        now, prev = ttm(bq, by, y, q), ttm(bq, by, y - 1, q)
+        sh = (sh_q.get((y, q)) or {}).get(c)
+        if now is None or prev is None or not sh:
+            now, prev, sh = company_ttm(c)
+            ttm_fb.append(t)
+        add_ttm(stocks[t], now, prev, sh, "12 months")
     save_json(OUT, {"updated": dt.date.today().isoformat(), "version": VERSION, "quarter": f"CY{qs[0][0]}Q{qs[0][1]}",
                     "source": "SEC EDGAR XBRL frames", "stocks": stocks})
     us_missing = [t for t in tickers if t in cik and t not in stocks]
     print(f"Fundamentals: {len(stocks)} of {len(tickers)} stocks ({len(fallback)} via company fallback); "
-          f"{len(FAILED)} failed downloads")
+          f"{len(FAILED)} failed downloads; 12-month earnings from company filings for {len(ttm_fb)}; "
+          f"PEG inputs for {sum(1 for v in stocks.values() if v.get('eps_ttm') is not None)}")
     print("Still missing (SEC-registered, mostly foreign 20-F filers):", " ".join(us_missing))
 
 
