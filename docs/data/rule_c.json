@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "top_firms": [
   "Northland",
-  "CICC",
   "China Renaissance",
+  "CICC",
   "MKM Partners",
   "Benchmark",
   "Rosenblatt",
   "New Street Research",
-  "Melius Research",
+  "Tudor Pickering",
   "Craig-Hallum",
   "Atlantic Equities"
  ],
@@ -25,7 +25,7 @@
      "Rosenblatt Sell"
     ],
     "downgrades": [],
-    "top_firm_buys": 4
+    "top_firm_buys": 3
    },
    "pass": false,
    "note": ""
