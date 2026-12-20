@@ -18,7 +18,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from analyst_scores import norm_firm  # noqa: E402
-from common import DOCS, load_json, save_json, stance  # noqa: E402
+from common import DATA, DOCS, load_json, save_json, stance  # noqa: E402
 
 TICKERS = ["INTC", "NBIS", "COHR", "NVDA", "STM", "LLY", "JPM", "AMZN", "BMY", "GILD",
            "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK"]
@@ -99,7 +99,11 @@ def main():
         if t in EXEMPT:
             out["stocks"][t] = {"pass": True, "note": "index fund, exempt"}
             continue
-        g = sec_growth(ciks[t]) if t in ciks else None
+        f = ((load_json(os.path.join(DATA, "fundamentals.json"), {}) or {}).get("stocks") or {}).get(t) or {}
+        g = ({"ok": f["rev_g"] > 0, "how": f"revenue {f['q']} {f['rev_g']:+.1f}% vs a year earlier"}
+             if f.get("rev_g") is not None else None)
+        if g is None and t in ciks:
+            g = sec_growth(ciks[t])
         if g is None:
             g = eps_beat(t)
         a = analyst_check(t, top)
