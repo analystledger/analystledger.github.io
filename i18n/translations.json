@@ -3694,6 +3694,11 @@
    "de": "Die Bewertungshistorie dieser Aktie stammt aus öffentlichen Bewertungsänderungen (Yahoo Finance) der letzten 12 Monate; Analyst Ledger hat noch keine eigenen Bewertungen dafür gesammelt, daher werden keine Analystennamen angezeigt.",
    "sq": "Historia e vlerësimeve për këtë aksion vjen nga ndryshimet publike të vlerësimeve (Yahoo Finance) në 12 muajt e fundit; Analyst Ledger nuk ka mbledhur ende vlerësimet e veta për të, ndaj emrat e analistëve nuk shfaqen.",
    "sr": "Istorija ocena za ovu akciju potiče iz javnih promena ocena (Yahoo Finance) u poslednjih 12 meseci; Analyst Ledger još nije prikupio sopstvene ocene za nju, pa se imena analitičara ne prikazuju."
+  },
+  "Yahoo Finance": {
+   "de": "Yahoo Finance",
+   "sq": "Yahoo Finance",
+   "sr": "Yahoo Finance"
   }
  },
  "js": {
