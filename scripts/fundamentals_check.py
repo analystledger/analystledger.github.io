@@ -2,8 +2,8 @@
 
 A stock passes when all of these hold:
   1. Growth: latest reported quarter's revenue is above the same quarter a year
-     earlier (SEC filings). Foreign filers without US quarterly data fall back to
-     "latest quarter's EPS did not miss the consensus" (Nasdaq).
+     earlier (SEC filings). Annual figures count only if that year ended within
+     ~6 months; otherwise the stock is judged on the analyst checks only.
   2. No top-10 research firm (Analyst Ledger leaderboard) currently rates it
      Sell-type.
   3. No top-10 research firm downgraded it in the last 30 days.
@@ -28,6 +28,23 @@ UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
        "RevenuesNetOfInterestExpense"]
 QFRAME = re.compile(r"^CY(\d{4})Q([1-4])$")
+
+
+ANNUAL_MAX_DAYS = 183   # annual data counts for Rule C only if its year ended within ~6 months
+
+
+def annual_age_days(label):
+    """'FY 2025' -> days since 31 Dec 2025; 'FY to 2025-10' -> days since end of Oct 2025."""
+    m = re.search(r"(\d{4})-(\d{2})", label)
+    if m:
+        y, mo = int(m[1]), int(m[2])
+        end = dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1)
+    else:
+        m = re.search(r"(\d{4})", label)
+        if not m:
+            return 10 ** 6
+        end = dt.date(int(m[1]), 12, 31)
+    return (dt.date.today() - end).days
 
 
 def cik_map():
@@ -100,6 +117,8 @@ def main():
             out["stocks"][t] = {"pass": True, "note": "index fund, exempt"}
             continue
         f = ((load_json(os.path.join(DATA, "fundamentals.json"), {}) or {}).get("stocks") or {}).get(t) or {}
+        if f.get("period") == "annual" and annual_age_days(f.get("q", "")) > ANNUAL_MAX_DAYS:
+            f = {}          # annual figures too old to judge growth now: analysts-only, as before
         g = ({"ok": f["rev_g"] > 0, "how": f"revenue {f['q']} {f['rev_g']:+.1f}% vs a year earlier"}
              if f.get("rev_g") is not None else None)
         if g is None and t in ciks:
