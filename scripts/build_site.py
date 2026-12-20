@@ -58,6 +58,8 @@ MISSING = set()
 
 def make_t(lang):
     def _(text, /, **kw):
+        if not isinstance(text, str):
+            return ""
         out = text
         if lang != "en":
             out = (TR["ui"].get(text) or {}).get(lang)
@@ -145,7 +147,8 @@ def main():
         rows = sorted((a for a in h.get("a", []) if a[0] >= cut12), key=lambda a: a[0], reverse=True)[:60]
         evs = [{"date": a[0], "firm": a[1], "rating_from": a[2] or None, "rating_to": a[3] or None,
                 "action": a[4] or "reiterated", "pt_to": a[5], "pt_from": a[6], "ticker": t, "company": name,
-                "analyst": None, "analyst_slug": None, "ret": None, "from_history": True} for a in rows]
+                "analyst": None, "analyst_slug": None, "ret": None, "from_history": True,
+                "source": "Yahoo Finance"} for a in rows]
         if not evs:
             evs = [{"date": h["p"][-1][0], "firm": "—", "rating_from": None, "rating_to": None, "action": "none",
                     "pt_to": None, "pt_from": None, "ticker": t, "company": name, "analyst": None,
@@ -299,7 +302,7 @@ def main():
     print(f"Built site: {len(events)} events, {len(a_list)} analysts, {len(s_list)} stocks, "
           f"{len(LANGS)} languages")
     if MISSING:
-        print(f"Missing translations ({len(MISSING)}): " + " | ".join(sorted(MISSING)[:40]))
+        print(f"Missing translations ({len(MISSING)}): " + " | ".join(sorted(str(x) for x in MISSING)[:40]))
 
 
 if __name__ == "__main__":
