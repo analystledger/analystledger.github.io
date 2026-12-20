@@ -70,15 +70,18 @@
    "note": ""
   },
   "STM": {
-   "growth": null,
+   "growth": {
+    "ok": false,
+    "how": "revenue FY 2025 -11.1% vs a year earlier"
+   },
    "analysts": {
     "ok": true,
     "sells": [],
     "downgrades": [],
     "top_firm_buys": 1
    },
-   "pass": true,
-   "note": "no growth data, judged on analysts only"
+   "pass": false,
+   "note": ""
   },
   "LLY": {
    "growth": {
