@@ -1203,5 +1203,13 @@
  "digest-2026-12-19-23": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "hold-amzn-2006": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
  }
 }
