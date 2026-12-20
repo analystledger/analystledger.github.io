@@ -398,6 +398,29 @@
    },
    "pass": true,
    "note": ""
+  },
+  "PFE": {
+   "growth": {
+    "ok": false,
+    "how": "revenue Q3 2026 -0.4% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 0.7014,
+    "eps_prev": 1.7089,
+    "g": -59.0,
+    "basis": "12 months",
+    "pe": 36.8,
+    "peg": null,
+    "why": "nogrowth"
+   },
+   "pass": false,
+   "note": ""
   }
  }
 }
