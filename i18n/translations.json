@@ -3634,6 +3634,11 @@
    "de": "1 Haus mit einer Bilanz besser als der S&P 500; seine Einschätzung {v}",
    "sq": "1 firmë me historik që mund S&P 500; qëndrimi i saj {v}",
    "sr": "1 kuća sa istorijom boljom od S&P 500; njen stav {v}"
+  },
+  "Latest full financial year ({q}) compared with the year before, from the company's annual report filed with the SEC ({std}); no recent quarterly figures are available. Set your own thresholds and press Calculate.": {
+   "de": "Letztes volles Geschäftsjahr ({q}) im Vergleich zum Vorjahr, aus dem bei der SEC eingereichten Jahresbericht ({std}); aktuelle Quartalszahlen liegen nicht vor. Legen Sie eigene Schwellen fest und klicken Sie auf Berechnen.",
+   "sq": "Viti i fundit i plotë financiar ({q}) krahasuar me vitin para tij, nga raporti vjetor i dorëzuar në SEC ({std}); nuk ka shifra tremujore të fundit. Vendosni pragjet tuaja dhe shtypni Llogarit.",
+   "sr": "Poslednja puna finansijska godina ({q}) u odnosu na prethodnu, iz godišnjeg izveštaja podnetog SEC-u ({std}); nema skorijih kvartalnih podataka. Postavite svoje pragove i pritisnite Izračunaj."
   }
  },
  "js": {

@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DOCS, load_json, save_json  # noqa: E402
 
 OUT = os.path.join(DATA, "fundamentals.json")
-VERSION = 2   # bump to force a refresh after a method change
+VERSION = 3   # bump to force a refresh after a method change
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
        "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet",
@@ -75,19 +75,84 @@ def company_quarters(gaap, concepts, unit="USD"):
     return out
 
 
+IFRS = {
+    "rev": ["Revenue", "RevenueFromContractsWithCustomers", "RevenueFromSaleOfGoods"],
+    "ni": ["ProfitLossAttributableToOwnersOfParent", "ProfitLoss"],
+    "eps": ["DilutedEarningsLossPerShare", "BasicEarningsLossPerShare"],
+    "equity": ["EquityAttributableToOwnersOfParent", "Equity"],
+    "debt": ["NoncurrentPortionOfNoncurrentBorrowings", "LongtermBorrowings", "NoncurrentFinancialLiabilities"],
+    "ocf": ["CashFlowsFromUsedInOperatingActivities"],
+}
+GAAP = {
+    "rev": REV, "ni": ["NetIncomeLoss", "ProfitLoss"], "eps": ["EarningsPerShareDiluted", "EarningsPerShareBasic"],
+    "equity": EQUITY, "debt": DEBT, "ocf": ["NetCashProvidedByUsedInOperatingActivities"],
+}
+
+
+def _rows(tax, concepts, per_share=False):
+    """Rows for the first concept that has data, in the concept's main unit (any currency)."""
+    for c in concepts:
+        units = tax.get(c, {}).get("units", {})
+        keys = [u for u in units if ("/shares" in u) == per_share]
+        if keys:
+            u = max(keys, key=lambda k: len(units[k]))
+            return units[u]
+    return []
+
+
+def annual_fallback(facts):
+    """Latest full year vs the year before, from US-GAAP (10-K) or IFRS (20-F) facts."""
+    for name, m in (("us-gaap", GAAP), ("ifrs-full", IFRS)):
+        tax = facts.get(name, {})
+        if not tax:
+            continue
+
+        def years(concepts, per_share=False):
+            out = {}
+            for r in _rows(tax, concepts, per_share):
+                if "start" in r and 350 <= _days(r["start"], r["end"]) <= 380:
+                    out.setdefault(r["end"], r["val"])
+            return out
+
+        rev = years(m["rev"])
+        if name == "us-gaap" and not rev:
+            nii, non = years(BANK[:1]), years(BANK[1:])
+            rev = {k: nii[k] + non[k] for k in nii if k in non}
+        if not rev:
+            continue
+        end = max(rev)
+        if _days(end, dt.date.today().isoformat()) > 600:      # older than ~20 months: too stale
+            continue
+        prev = next((e for e in sorted(rev, reverse=True) if 340 <= _days(e, end) <= 390), None)
+        eps, ni, ocf = years(m["eps"], True), years(m["ni"]), years(m["ocf"])
+        eps_prev = eps.get(prev) if prev else None
+
+        def inst(concepts):
+            rows = [r for r in _rows(tax, concepts) if "start" not in r]
+            return max(rows, key=lambda r: r["end"])["val"] if rows else None
+        res = build(int(end[:4]), 0, rev[end], rev.get(prev) if prev else None, eps.get(end), eps_prev,
+                    ni.get(end), ocf.get(end), int(end[:4]), inst(m["debt"]), inst(m["equity"]))
+        res["q"] = f"FY {end[:4]}" if end[5:7] == "12" else f"FY to {end[:7]}"
+        res["period"] = "annual"
+        res["standard"] = "IFRS" if name == "ifrs-full" else "US GAAP"
+        return res
+    return None
+
+
 def company_fallback(c, qs):
     """Read one company's full SEC facts and build the same fields as the frames path."""
     d = get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{c}.json")
-    gaap = (d or {}).get("facts", {}).get("us-gaap", {})
+    facts = (d or {}).get("facts", {})
+    gaap = facts.get("us-gaap", {})
     if not gaap:
-        return None
+        return annual_fallback(facts)
     rev = company_quarters(gaap, REV)
     if not rev:
         nii, non = company_quarters(gaap, BANK[:1]), company_quarters(gaap, BANK[1:])
         rev = {k: nii[k] + non[k] for k in nii if k in non}
     latest = next(((y, q) for y, q in qs[:3] if (y, q) in rev), None)
     if not latest:
-        return None
+        return annual_fallback(facts)
     y, q = latest
     eps = company_quarters(gaap, ["EarningsPerShareDiluted"], "USD/shares")
     ni = company_quarters(gaap, ["NetIncomeLoss", "ProfitLoss"])
