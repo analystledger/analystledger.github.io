@@ -143,7 +143,8 @@
   "CLS": "Celestica Inc.",
   "AVGO": "Broadcom Inc.",
   "RDDT": "Reddit, Inc.",
-  "CRDO": "Credo Technology Group"
+  "CRDO": "Credo Technology Group",
+  "VST": "Vistra Corp."
  },
  "extra_tickers_note": "Stocks covered even without ratings collected by the site: rating history comes from five years of public rating changes (Yahoo Finance)."
 }
