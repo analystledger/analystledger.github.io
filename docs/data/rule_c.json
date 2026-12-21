@@ -421,6 +421,29 @@
    },
    "pass": false,
    "note": ""
+  },
+  "VST": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +27.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 8.0124,
+    "eps_prev": 3.4098,
+    "g": 135.0,
+    "basis": "12 months",
+    "pe": 17.5,
+    "peg": 0.13,
+    "why": null
+   },
+   "pass": true,
+   "note": ""
   }
  }
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "version": 6,
+ "updated": "2026-12-21",
+ "version": 7,
  "quarter": "CY2026Q3",
  "source": "SEC EDGAR XBRL frames",
  "stocks": {
@@ -16,16 +16,16 @@
    "margin": 19.3,
    "ocf": 1559000000,
    "ocf_year": 2025,
-   "debt": 3645000000,
-   "equity": 7363000000,
-   "de": 0.5,
-   "ni_ttm": 1440000000.0,
-   "ni_ttm_prev": 1220000000.0,
+   "debt": 3047000000,
+   "equity": 7806000000,
+   "de": 0.39,
+   "ni_ttm": 1457000000.0,
+   "ni_ttm_prev": 1303000000.0,
    "shares": 283000000,
    "eps_basis": "12 months",
-   "eps_ttm": 5.0883,
-   "eps_ttm_prev": 4.311,
-   "eps_ttm_g": 18.0
+   "eps_ttm": 5.1484,
+   "eps_ttm_prev": 4.6042,
+   "eps_ttm_g": 11.8
   },
   "AA": {
    "q": "Q3 2026",
@@ -13056,6 +13056,29 @@
    "eps_ttm": -0.6968,
    "eps_ttm_prev": -3.7676,
    "eps_ttm_g": null
+  },
+  "VST": {
+   "q": "Q3 2026",
+   "rev": 6347000000,
+   "rev_prev": 4971000000,
+   "rev_g": 27.7,
+   "eps": 3.23,
+   "eps_prev": 1.75,
+   "eps_g": 84.6,
+   "ni": 1140000000,
+   "margin": 18.0,
+   "ocf": 4070000000,
+   "ocf_year": 2025,
+   "debt": 21146000000,
+   "equity": 6306000000,
+   "de": 3.35,
+   "ni_ttm": 2707000000.0,
+   "ni_ttm_prev": 1152000000.0,
+   "shares": 337852657,
+   "eps_basis": "12 months",
+   "eps_ttm": 8.0124,
+   "eps_ttm_prev": 3.4098,
+   "eps_ttm_g": 135.0
   },
   "VSTS": {
    "q": "Q2 2026",
