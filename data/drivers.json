@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "cycle": {
   "direction": "hike",
   "text": "The Fed raised rates to 4.00-4.25% on 9 Dec 2026 and signals two more hikes in 2027.",
@@ -191,7 +191,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "8 positive and 11 negative of 27 NVDA stories in the last 45 days."
+     "text": "8 positive and 12 negative of 28 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -231,6 +231,13 @@
    "next_earnings": null,
    "news": [
     {
+     "date": "2026-12-20",
+     "cat": "Sector alert",
+     "headline": "Senate passes China chip curbs; Tokyo chip-tool makers fall as much as 6.6%",
+     "tone": -1,
+     "id": "semis-senate-chip-export-package-equipment-2026-12-20"
+    },
+    {
      "date": "2026-12-18",
      "cat": "Regulation & legal",
      "headline": "DOJ sought to question US export-control chief in Nvidia smuggling probe, Reuters says",
@@ -257,13 +264,6 @@
      "headline": "Oracle to refund $13.3 billion in customer prepayments after US tightens AI chip rules",
      "tone": 0,
      "id": "orcl-13-3b-prepayment-refunds-chip-rule-2026-12-16"
-    },
-    {
-     "date": "2026-12-16",
-     "cat": "Sector alert",
-     "headline": "China says Trump is open to selling it more chips; AMD gains about 5%, Micron 6%",
-     "tone": 1,
-     "id": "semis-trump-xi-more-chip-exports-china-2026-12-16"
     }
    ],
    "fundamentals": {
