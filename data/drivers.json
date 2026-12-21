@@ -191,7 +191,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "8 positive and 12 negative of 28 NVDA stories in the last 45 days."
+     "text": "8 positive and 12 negative of 29 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -231,6 +231,13 @@
    "next_earnings": null,
    "news": [
     {
+     "date": "2026-12-21",
+     "cat": "Regulation & legal",
+     "headline": "Singapore names inspector to examine Nvidia customer Megaspeed and three related firms",
+     "tone": 0,
+     "id": "nvda-singapore-inspector-megaspeed-2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "cat": "Sector alert",
      "headline": "Senate passes China chip curbs; Tokyo chip-tool makers fall as much as 6.6%",
@@ -257,13 +264,6 @@
      "headline": "New York attorney general probes what Nvidia's board knew about CEO and Megaspeed",
      "tone": 0,
      "id": "nvda-new-york-ag-probe-board-megaspeed-2026-12-16"
-    },
-    {
-     "date": "2026-12-16",
-     "cat": "Regulation & legal",
-     "headline": "Oracle to refund $13.3 billion in customer prepayments after US tightens AI chip rules",
-     "tone": 0,
-     "id": "orcl-13-3b-prepayment-refunds-chip-rule-2026-12-16"
     }
    ],
    "fundamentals": {
@@ -1474,7 +1474,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "0 positive and 1 negative of 2 GOOGL stories in the last 45 days."
+     "text": "0 positive and 1 negative of 3 GOOGL stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1513,6 +1513,13 @@
    "pos": 3,
    "next_earnings": "2027-02-03",
    "news": [
+    {
+     "date": "2026-12-21",
+     "cat": "Products & contracts",
+     "headline": "Alphabet adds 3.6% premarket after leaner Gemini model and larger Army cloud order",
+     "tone": 0,
+     "id": "googl-gemini-helium-army-cloud-premarket-2026-12-21"
+    },
     {
      "date": "2026-12-17",
      "cat": "Regulation & legal",
@@ -1718,7 +1725,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "High",
-     "text": "3 positive and 0 negative of 6 AMZN stories in the last 45 days."
+     "text": "3 positive and 0 negative of 7 AMZN stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1758,6 +1765,13 @@
    "next_earnings": "2027-02-04",
    "news": [
     {
+     "date": "2026-12-21",
+     "cat": "Products & contracts",
+     "headline": "Vistra locks in 20-year Amazon nuclear deal; X-energy up 16% on 12-reactor plan",
+     "tone": 0,
+     "id": "vst-amzn-xe-beaver-valley-nuclear-2026-12-21"
+    },
+    {
      "date": "2026-12-17",
      "cat": "Regulation & legal",
      "headline": "US antitrust agencies move to close 'reverse acquihire' gap used in Big Tech AI deals",
@@ -1784,13 +1798,6 @@
      "headline": "STMicro wins second multibillion-dollar AWS deal, granting warrants on 13.6 million shares",
      "tone": 1,
      "id": "stm-aws-second-laser-deal-warrants-2026-12-16"
-    },
-    {
-     "date": "2026-12-15",
-     "cat": "Products & contracts",
-     "headline": "Nvidia gives Amazon up to 364 days to pay for AI chips, FT says, as shares hit new low",
-     "tone": 0,
-     "id": "nvda-amazon-364-day-payment-terms-2026-12-15"
     }
    ],
    "fundamentals": {
@@ -3188,7 +3195,7 @@
    ],
    "neg": 2,
    "pos": 8,
-   "next_earnings": "2027-01-28",
+   "next_earnings": "2027-01-22",
    "news": [],
    "fundamentals": {
     "cash": 15365000192,
