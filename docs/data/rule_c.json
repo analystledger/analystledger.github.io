@@ -5,12 +5,12 @@
   "CICC",
   "China Renaissance",
   "MKM Partners",
-  "Benchmark",
   "Rosenblatt",
+  "Benchmark",
   "Craig-Hallum",
   "Summit Insights Group",
-  "Melius Research",
-  "New Street Research"
+  "Tudor Pickering",
+  "Melius Research"
  ],
  "stocks": {
   "INTC": {
@@ -24,7 +24,7 @@
      "Rosenblatt Sell"
     ],
     "downgrades": [],
-    "top_firm_buys": 4
+    "top_firm_buys": 3
    },
    "peg_info_only": {
     "eps": -2.2672,
@@ -82,7 +82,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 6
+    "top_firm_buys": 5
    },
    "peg_info_only": {
     "eps": 9.3548,
@@ -171,7 +171,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 5
+    "top_firm_buys": 4
    },
    "peg_info_only": {
     "eps": 12.3322,
