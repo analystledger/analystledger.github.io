@@ -1,5 +1,35 @@
 [
  {
+  "id": "semis-senate-chip-export-package-equipment-2026-12-20",
+  "date": "2026-12-20 19:55 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Senate passes China chip curbs; Tokyo chip-tool makers fall as much as 6.6%",
+  "summary": "The US Senate unanimously passed a package early Sunday that would tighten limits on AI chip sales to China, require tracking of exported advanced chips and press allies to restrict more chipmaking tools, with the House set to take it up on Monday (Reuters, Bloomberg). In Tokyo trading on Monday, Kokusai Electric fell as much as 6.6%, Screen Holdings almost 5% and Tokyo Electron as much as 2.1%, according to secondary reports citing Bloomberg, while broader Asian indexes rose.",
+  "why": "Affected group: chip-equipment makers with China sales (ASML, AMAT, LRCX, KLAC), AI chip designers (NVDA, AMD) and chip ETFs such as SMH. The key open question is whether the package gets the two-thirds House majority its fast-track route requires; it would then still need the president's signature, and US-listed shares have not had a regular session since the vote.",
+  "tickers": [
+   "ASML",
+   "AMAT",
+   "LRCX",
+   "KLAC",
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/us-senate-passes-export-control-195511093.html"
+   },
+   {
+    "name": "Bloomberg via The Spokesman-Review",
+    "url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
+   },
+   {
+    "name": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/6-6-slide-japan-chip-gear-stocks-price-china-curbs"
+   }
+  ]
+ },
+ {
   "id": "macro-sp500-broad-rally-micron-slides-2026-12-18",
   "date": "2026-12-18 20:06 UTC",
   "impact": "high",
