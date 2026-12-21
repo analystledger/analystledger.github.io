@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-nvda-huang-reinstated-2026-11-23",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Nvidia brings back Jensen Huang as CEO",
-  "card_lines": [
-   "$NVDA: Huang reinstated as CEO, effective now",
-   "Stock opened up ~33%, biggest gain since 2003",
-   "$CRWV $NBIS and chip stocks rallied too"
-  ],
-  "short": "Nvidia reinstated Jensen Huang as CEO, 11 days after he resigned. $NVDA opened up ~33%, lifting chip and AI-infrastructure stocks. SEC inquiry still open. https://analystledger.com/news.html #stocks",
-  "long": "Nvidia's board has reinstated co-founder Jensen Huang as president and CEO, effective immediately, 11 days after he resigned.\n\n• $NVDA opened up about 33%, its biggest intraday gain since 2003 (Bloomberg).\n• Chipmakers and AI-infrastructure names rallied, including neocloud providers $CRWV and $NBIS.\n• Still open: an SEC inquiry, shareholder lawsuits and national-security questions.\n\nSources and every analyst rating change: https://analystledger.com/news.html\n\n#stocks #Nvidia",
-  "posted_utc": "2026-11-23 15:14"
- },
- {
   "id": "news-crwd-zscaler-deal-2026-11-23",
   "status": "posted",
   "kicker": "Market news",
@@ -1420,7 +1406,7 @@
  },
  {
   "id": "news-vst-amzn-xe-beaver-valley-nuclear-2026-12-21",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Vistra signs 20-year Amazon nuclear deal",
   "card_lines": [
@@ -1429,6 +1415,7 @@
    "Premarket: $VST +4.3%, $XE about +16%"
   ],
   "short": "Vistra will supply Amazon with 1,872 MW of nuclear power for 20 years. A 960 MW small-reactor plan with X-energy is under study. Premarket: $VST +4.3%, $XE about +16%. https://analystledger.com/news.html #nuclear #stocks",
-  "long": "Big tech's search for round-the-clock power has produced another long-term nuclear contract, this time between Vistra and Amazon in Pennsylvania.\n\n• $VST will supply $AMZN with 1,872 MW from the Beaver Valley plant for 20 years, starting January 2027 and reaching full volume by January 2029\n• Amazon will fund feasibility work on 12 $XE small reactors totaling 960 MW at the site\n• Premarket: Vistra +4.3%, X-energy about +16%\n\nStill open: the new reactors have no final investment decision or operating date, and the contract price was not disclosed.\n\nSources: https://analystledger.com/news.html\n\n#nuclear #energy #stocks #AnalystLedger"
+  "long": "Big tech's search for round-the-clock power has produced another long-term nuclear contract, this time between Vistra and Amazon in Pennsylvania.\n\n• $VST will supply $AMZN with 1,872 MW from the Beaver Valley plant for 20 years, starting January 2027 and reaching full volume by January 2029\n• Amazon will fund feasibility work on 12 $XE small reactors totaling 960 MW at the site\n• Premarket: Vistra +4.3%, X-energy about +16%\n\nStill open: the new reactors have no final investment decision or operating date, and the contract price was not disclosed.\n\nSources: https://analystledger.com/news.html\n\n#nuclear #energy #stocks #AnalystLedger",
+  "posted_utc": "2026-12-21 12:51"
  }
 ]
