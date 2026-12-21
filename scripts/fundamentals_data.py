@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DOCS, load_json, save_json  # noqa: E402
 
 OUT = os.path.join(DATA, "fundamentals.json")
-VERSION = 6   # bump to force a refresh after a method change
+VERSION = 7   # bump to force a refresh after a method change
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
        "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet",
