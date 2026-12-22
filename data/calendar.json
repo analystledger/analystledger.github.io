@@ -166,7 +166,7 @@
   {
    "date": "2027-01-20",
    "ticker": "PNFP",
-   "hour": "",
+   "hour": "amc",
    "quarter": null,
    "year": null
   },
@@ -216,6 +216,13 @@
    "date": "2027-01-21",
    "ticker": "NFLX",
    "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-21",
+   "ticker": "OFG",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -670,13 +677,6 @@
   {
    "date": "2027-01-28",
    "ticker": "MKC",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-28",
-   "ticker": "OFG",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1635,13 +1635,6 @@
   },
   {
    "date": "2027-02-05",
-   "ticker": "KIM",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-02-05",
    "ticker": "MSGR",
    "hour": "",
    "quarter": null,
@@ -2265,6 +2258,13 @@
   },
   {
    "date": "2027-02-11",
+   "ticker": "KIM",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-11",
    "ticker": "LNC",
    "hour": "",
    "quarter": null,
@@ -2385,6 +2385,13 @@
   {
    "date": "2027-02-12",
    "ticker": "WEN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-15",
+   "ticker": "RNW",
    "hour": "",
    "quarter": null,
    "year": null

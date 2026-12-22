@@ -1,16 +1,16 @@
 {
  "updated": "2026-12-22",
  "top_firms": [
-  "Northland",
   "CICC",
+  "Northland",
   "China Renaissance",
   "MKM Partners",
-  "Rosenblatt",
   "Benchmark",
+  "Rosenblatt",
   "Craig-Hallum",
   "Summit Insights Group",
-  "Tudor Pickering",
-  "Melius Research"
+  "Melius Research",
+  "New Street Research"
  ],
  "stocks": {
   "INTC": {
@@ -24,7 +24,7 @@
      "Rosenblatt Sell"
     ],
     "downgrades": [],
-    "top_firm_buys": 3
+    "top_firm_buys": 4
    },
    "peg_info_only": {
     "eps": -2.2672,
@@ -66,8 +66,8 @@
     "eps_prev": 1.2366,
     "g": 285.6,
     "basis": "12 months",
-    "pe": 61.5,
-    "peg": 0.22,
+    "pe": 59.7,
+    "peg": 0.21,
     "why": null
    },
    "pass": true,
@@ -82,7 +82,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 5
+    "top_firm_buys": 6
    },
    "peg_info_only": {
     "eps": 9.3548,
@@ -109,7 +109,7 @@
     "eps_prev": 1.6883,
     "g": -89.3,
     "basis": "last full year",
-    "pe": 261.5,
+    "pe": 261.7,
     "peg": null,
     "why": "nogrowth"
    },
@@ -156,7 +156,7 @@
     "g": 13.6,
     "basis": "12 months",
     "pe": 12.4,
-    "peg": 0.91,
+    "peg": 0.92,
     "why": null
    },
    "pass": true,
@@ -171,15 +171,15 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 4
+    "top_firm_buys": 5
    },
    "peg_info_only": {
     "eps": 12.3322,
     "eps_prev": 6.9981,
     "g": 76.2,
     "basis": "12 months",
-    "pe": 21.4,
-    "peg": 0.28,
+    "pe": 21.9,
+    "peg": 0.29,
     "why": null
    },
    "pass": true,
@@ -254,7 +254,7 @@
     "eps_prev": 6.9641,
     "g": -4.4,
     "basis": "12 months",
-    "pe": 26.2,
+    "pe": 26.0,
     "peg": null,
     "why": "nogrowth"
    },
@@ -277,8 +277,8 @@
     "eps_prev": 3.0206,
     "g": 12.3,
     "basis": "12 months",
-    "pe": 27.5,
-    "peg": 2.24,
+    "pe": 27.4,
+    "peg": 2.22,
     "why": null
    },
    "pass": true,
@@ -369,8 +369,8 @@
     "eps_prev": 0.4256,
     "g": 235.0,
     "basis": "12 months",
-    "pe": 143.3,
-    "peg": 0.61,
+    "pe": 145.2,
+    "peg": 0.62,
     "why": null
    },
    "pass": true,
@@ -392,8 +392,8 @@
     "eps_prev": 1.0803,
     "g": 132.0,
     "basis": "12 months",
-    "pe": 96.0,
-    "peg": 0.73,
+    "pe": 89.6,
+    "peg": 0.68,
     "why": null
    },
    "pass": true,
@@ -415,7 +415,7 @@
     "eps_prev": 1.7089,
     "g": -59.0,
     "basis": "12 months",
-    "pe": 36.8,
+    "pe": 37.2,
     "peg": null,
     "why": "nogrowth"
    },
@@ -438,8 +438,8 @@
     "eps_prev": 3.4098,
     "g": 135.0,
     "basis": "12 months",
-    "pe": 17.5,
-    "peg": 0.13,
+    "pe": 18.6,
+    "peg": 0.14,
     "why": null
    },
    "pass": true,
