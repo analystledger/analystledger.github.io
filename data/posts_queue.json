@@ -1,21 +1,5 @@
 [
  {
-  "id": "video-lesson-01",
-  "status": "posted",
-  "not_before": "2026-11-24T12:00:00+00:00",
-  "kicker": "Options lesson 1/8",
-  "title": "Calls and puts in 60 seconds",
-  "card_lines": [
-   "What an option is, what it costs, and who carries the risk.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 1/8: Calls and puts in 60 seconds. What an option is, what it costs, and who carries the risk.\n▶ https://youtube.com/shorts/N7A0O5HWVcQ\nhttps://analystledger.com/learn.html#basics\n#options #investing",
-  "long": "Options lesson 1 of 8: Calls and puts in 60 seconds\n\nWhat an option is, what it costs, and who carries the risk.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/N7A0O5HWVcQ\n📖 Full lesson, free: https://analystledger.com/learn.html#basics\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-01.mp4",
-  "posted_utc": "2026-11-24 12:51"
- },
- {
   "id": "video-lesson-02",
   "status": "posted",
   "not_before": "2026-11-25T12:00:00+00:00",
@@ -1420,7 +1404,7 @@
  },
  {
   "id": "news-oil-houthi-saudi-energy-strikes-brent-93-2026-12-22",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Oil jumps 3% on Houthi strikes on Saudi sites",
   "card_lines": [
@@ -1429,6 +1413,7 @@
    "In focus: $XOM, $CVX, $OXY; 4 tankers on fire"
   ],
   "short": "Sector alert: Houthis claim strikes on Saudi Aramco and gas sites as Gulf tanker attacks mount. Brent +3.0% to $93.35, WTI +3.2%. In focus: $XOM, $CVX, $OXY. https://analystledger.com/news.html #energy #stocks",
-  "long": "Sector alert for oil and energy stocks.\n\nOil climbed to near three-week highs on Tuesday after new attacks on Saudi energy sites and Gulf shipping.\n\n• Brent +3.0% to $93.35, WTI +3.2% to $84.30 at 13:29 GMT (Reuters)\n• Houthis say they hit Aramco in Riyadh, Jazan port and the Uthmaniyah gas plant\n• Iran's IRGC says four tankers are on fire in the Strait of Hormuz\n• Affected group: $XOM, $CVX, $OXY, $COP, $XLE, $USO, tanker owners\n\nNot confirmed: the Houthi and IRGC claims; Saudi Arabia had not commented and no output loss has been reported.\n\nSources: https://analystledger.com/news.html\n\n#energy #oil #stocks #AnalystLedger"
+  "long": "Sector alert for oil and energy stocks.\n\nOil climbed to near three-week highs on Tuesday after new attacks on Saudi energy sites and Gulf shipping.\n\n• Brent +3.0% to $93.35, WTI +3.2% to $84.30 at 13:29 GMT (Reuters)\n• Houthis say they hit Aramco in Riyadh, Jazan port and the Uthmaniyah gas plant\n• Iran's IRGC says four tankers are on fire in the Strait of Hormuz\n• Affected group: $XOM, $CVX, $OXY, $COP, $XLE, $USO, tanker owners\n\nNot confirmed: the Houthi and IRGC claims; Saudi Arabia had not commented and no output loss has been reported.\n\nSources: https://analystledger.com/news.html\n\n#energy #oil #stocks #AnalystLedger",
+  "posted_utc": "2026-12-22 14:14"
  }
 ]
