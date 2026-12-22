@@ -1415,5 +1415,19 @@
   "short": "Sector alert: Houthis claim strikes on Saudi Aramco and gas sites as Gulf tanker attacks mount. Brent +3.0% to $93.35, WTI +3.2%. In focus: $XOM, $CVX, $OXY. https://analystledger.com/news.html #energy #stocks",
   "long": "Sector alert for oil and energy stocks.\n\nOil climbed to near three-week highs on Tuesday after new attacks on Saudi energy sites and Gulf shipping.\n\n• Brent +3.0% to $93.35, WTI +3.2% to $84.30 at 13:29 GMT (Reuters)\n• Houthis say they hit Aramco in Riyadh, Jazan port and the Uthmaniyah gas plant\n• Iran's IRGC says four tankers are on fire in the Strait of Hormuz\n• Affected group: $XOM, $CVX, $OXY, $COP, $XLE, $USO, tanker owners\n\nNot confirmed: the Houthi and IRGC claims; Saudi Arabia had not commented and no output loss has been reported.\n\nSources: https://analystledger.com/news.html\n\n#energy #oil #stocks #AnalystLedger",
   "posted_utc": "2026-12-22 14:14"
+ },
+ {
+  "id": "move-smh-down-2026-12-22",
+  "status": "pending",
+  "kicker": "Sector move",
+  "title": "Chip stocks fall 5.1% today",
+  "card_lines": [
+   "$SMH -5.1% vs the previous close",
+   "$AMD -6.8%",
+   "$NVDA -4.5%"
+  ],
+  "short": "Sector move: Chip stocks ($SMH) -5.1% vs the previous close; $AMD -6.8%, $NVDA -4.5%, $MU -3.7%. News and context: https://analystledger.com/news.html #semiconductors #stocks",
+  "long": "Sector move: Chip stocks ($SMH) fell 5.1% against the previous close as of 20:35 UTC.\n\n• $AMD -6.8%\n• $NVDA -4.5%\n• $MU -3.7%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
+  "source": "rules"
  }
 ]
