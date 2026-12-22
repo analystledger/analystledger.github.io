@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-crwd-zscaler-deal-2026-11-23",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "CrowdStrike to buy Zscaler for ~$43.9B",
-  "card_lines": [
-   "$CRWD: all-stock deal for $ZS, ~$43.9B",
-   "1.135 CRWD shares per ZS share (~34% premium)",
-   "$CRWD fell ~9% pre-open on dilution worries"
-  ],
-  "short": "CrowdStrike agreed to buy Zscaler in an all-stock deal worth ~$43.9B (1.135 $CRWD per $ZS share, ~34% premium). $CRWD fell ~9% pre-open. https://analystledger.com/news.html #cybersecurity #stocks",
-  "long": "CrowdStrike has agreed to buy Zscaler in an all-stock deal valued at about $43.9 billion (Reuters).\n\n• Zscaler holders get 1.135 $CRWD shares per $ZS share, about a 34% premium.\n• $CRWD fell about 9% before the open as investors weighed dilution; $ZS jumped.\n• The combination creates a stronger rival to $PANW. Shareholder and regulatory approvals are still needed.\n\nSources: https://analystledger.com/news.html\n\n#cybersecurity #stocks",
-  "posted_utc": "2026-11-23 15:14"
- },
- {
   "id": "video-lesson-01",
   "status": "posted",
   "not_before": "2026-11-24T12:00:00+00:00",
@@ -1420,7 +1406,7 @@
  },
  {
   "id": "news-semis-house-passes-chip-export-bill-2026-12-21",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "House sends China chip curbs to Trump",
   "card_lines": [
@@ -1429,6 +1415,7 @@
    "$MRVL -6.4%, $LRCX -5.1%, $ASML -4.5% premarket"
   ],
   "short": "Sector alert: House passes China chip export curbs 331-0, sending the bill to Trump. Premarket: $SMH -4.2%, $NVDA -4.7%, $MRVL -6.4%. https://analystledger.com/news.html #semiconductors #stocks",
-  "long": "Sector alert for semiconductor and AI chip stocks.\n\nThe US House passed the Export Controls Modernization Act 331-0 after unanimous Senate approval, sending it to President Trump.\n\n• It would bar licenses for the most advanced AI chips to China and tighten rules on chipmaking tools\n• Premarket Tuesday: $SMH -4.2%, $MRVL -6.4%, $LRCX -5.1%, $AMD -4.8%, $NVDA -4.7%\n• Affected group: $NVDA, $AMD, $AVGO, $MRVL, $LRCX, $AMAT, $KLAC, $ASML and ETFs such as $SMH\n\nNot known: whether the president will sign; the White House has not stated a position.\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger"
+  "long": "Sector alert for semiconductor and AI chip stocks.\n\nThe US House passed the Export Controls Modernization Act 331-0 after unanimous Senate approval, sending it to President Trump.\n\n• It would bar licenses for the most advanced AI chips to China and tighten rules on chipmaking tools\n• Premarket Tuesday: $SMH -4.2%, $MRVL -6.4%, $LRCX -5.1%, $AMD -4.8%, $NVDA -4.7%\n• Affected group: $NVDA, $AMD, $AVGO, $MRVL, $LRCX, $AMAT, $KLAC, $ASML and ETFs such as $SMH\n\nNot known: whether the president will sign; the White House has not stated a position.\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger",
+  "posted_utc": "2026-12-22 12:14"
  }
 ]
