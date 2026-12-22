@@ -1414,5 +1414,31 @@
   "long": "Sector move: Chip stocks ($SMH) fell 5.1% against the previous close as of 20:35 UTC.\n\n• $AMD -6.8%\n• $NVDA -4.5%\n• $MU -3.7%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
   "source": "rules",
   "posted_utc": "2026-12-22 20:45"
+ },
+ {
+  "id": "news-macro-consumer-confidence-92-2-december-2026-12-22",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Consumer confidence drops 10 points to 92.2",
+  "card_lines": [
+   "December index 92.2 vs ~101.5 expected",
+   "Expectations gauge falls 9.2 points to 73.8",
+   "Vacation plans slip to 40.3% from 45.0%"
+  ],
+  "short": "US consumer confidence fell 10.2 points to 92.2 in December, far below the ~101.5 forecast; the expectations gauge slid to 73.8. In focus: $XLY, $XHB. https://analystledger.com/news.html #economy #stocks",
+  "long": "December's consumer confidence reading came in well below forecasts, adding to signs of a softer consumer heading into 2027.\n\n• Conference Board index fell to 92.2 from 102.4, vs ~101.5 expected\n• Expectations index dropped 9.2 points to 73.8; present situation fell 11.4 to 119.9\n• Plans to buy cars, homes and big-ticket goods weakened; 12-month inflation expectations at 5.4%\n\nSources: https://analystledger.com/news.html\n\n#economy #stocks #AnalystLedger"
+ },
+ {
+  "id": "news-semis-citi-defensive-chip-selloff-broadens-2026-12-22",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Chip rout widens as Citi turns defensive",
+  "card_lines": [
+   "$COHR -14.2%, $CDNS -12.3%, $SNPS -9.8% midday",
+   "$LRCX, $AMAT, $KLAC down 7.2% to 7.8%",
+   "S&P 500 tech sector down 2.7%; $NVDA nearly -5%"
+  ],
+  "short": "The chip selloff spread to design software and optics: $COHR -14.2%, $CDNS -12.3%, $SNPS -9.8% at midday as Citi turned cautious and China export curbs head to the president. https://analystledger.com/news.html #semiconductors",
+  "long": "Tuesday's chip selloff broadened beyond chipmakers after Citi turned defensive on the sector, a day after Congress sent tighter China export curbs to the president.\n\n• Citi says the semiconductor cycle is entering its middle-to-late stages\n• Midday: Coherent -14.2%, Cadence -12.3%, Lumentum -10.2%, Synopsys -9.8%\n• Lam Research, Applied Materials, KLA down 7.2% to 7.8%; AMD -7.2%, Nvidia nearly -5%\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger"
  }
 ]
