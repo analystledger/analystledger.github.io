@@ -6,13 +6,13 @@
   "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
  },
  "sector_move": {
-  "tech": -15.7,
-  "comm": 3.0,
-  "disc": 6.7,
-  "fin": 1.1,
-  "health": 6.1,
-  "staples": 6.6,
-  "spy": -5.2
+  "tech": -15.9,
+  "comm": 3.1,
+  "disc": 6.5,
+  "fin": 1.0,
+  "health": 5.8,
+  "staples": 6.5,
+  "spy": -5.3
  },
  "fed": {
   "date": "2026-12-10",
@@ -211,7 +211,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.7% over about 3 months."
+     "text": "Technology sector down 15.9% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -223,7 +223,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 14,
@@ -476,7 +476,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.7% over about 3 months."
+     "text": "Technology sector down 15.9% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -488,7 +488,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 13,
@@ -734,7 +734,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.7% over about 3 months."
+     "text": "Technology sector down 15.9% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -746,7 +746,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 11,
@@ -999,7 +999,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.7% over about 3 months."
+     "text": "Technology sector down 15.9% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1011,7 +1011,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 10,
@@ -1236,7 +1236,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.7% over about 3 months."
+     "text": "Technology sector down 15.9% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1248,7 +1248,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 8,
@@ -1330,9 +1330,9 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 289.26,
+   "price": 289.45,
    "asof": "2026-12-22",
-   "ma50": 294.99,
+   "ma50": 295.0,
    "diff": -1.9,
    "spark": [
     342.36,
@@ -1397,7 +1397,7 @@
     279.92,
     282.49,
     290.16,
-    289.26
+    289.45
    ],
    "ma_spark": [
     344.5,
@@ -1462,7 +1462,7 @@
     298.81,
     297.49,
     296.26,
-    294.99
+    295.0
    ],
    "left": [
     {
@@ -1501,19 +1501,19 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Communication sector up 3.0% over about 3 months."
+     "text": "Communication sector up 3.1% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "GOOGL is 2% below its 50-day average ($294.99)."
+     "text": "GOOGL is 2% below its 50-day average ($295.00)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 7,
@@ -1752,7 +1752,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer discretionary sector up 6.7% over about 3 months."
+     "text": "Consumer discretionary sector up 6.5% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1764,7 +1764,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 4,
@@ -2017,7 +2017,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.1% over about 3 months."
+     "text": "Health care sector up 5.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2029,7 +2029,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 3,
@@ -2090,7 +2090,7 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 56.22,
+   "price": 56.17,
    "asof": "2026-12-22",
    "ma50": 60.62,
    "diff": -7.3,
@@ -2157,7 +2157,7 @@
     53.93,
     54.98,
     55.75,
-    56.22
+    56.17
    ],
    "ma_spark": [
     64.31,
@@ -2261,7 +2261,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.1% over about 3 months."
+     "text": "Health care sector up 5.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2273,7 +2273,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 8,
@@ -2498,7 +2498,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.1% over about 3 months."
+     "text": "Health care sector up 5.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2510,7 +2510,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 4,
@@ -2727,7 +2727,7 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Financials sector up 1.1% over about 3 months."
+     "text": "Financials sector up 1.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2739,7 +2739,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 6,
@@ -2785,10 +2785,10 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 359.89,
+   "price": 359.25,
    "asof": "2026-12-22",
-   "ma50": 365.4,
-   "diff": -1.5,
+   "ma50": 365.39,
+   "diff": -1.7,
    "spark": [
     334.84,
     333.37,
@@ -2852,7 +2852,7 @@
     352.82,
     354.56,
     355.37,
-    359.89
+    359.25
    ],
    "ma_spark": [
     345.11,
@@ -2917,7 +2917,7 @@
     364.6,
     364.82,
     365.1,
-    365.4
+    365.39
    ],
    "left": [
     {
@@ -2956,19 +2956,19 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Financials sector up 1.1% over about 3 months."
+     "text": "Financials sector up 1.0% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "CB is 2% below its 50-day average ($365.40)."
+     "text": "CB is 2% below its 50-day average ($365.39)."
     },
     {
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 7,
@@ -3185,7 +3185,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 6.6% over about 3 months."
+     "text": "Consumer staples sector up 6.5% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3197,7 +3197,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 2,
@@ -3414,7 +3414,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 6.6% over about 3 months."
+     "text": "Consumer staples sector up 6.5% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3426,7 +3426,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.2% over about 3 months."
+     "text": "S&P 500 down 5.3% over about 3 months."
     }
    ],
    "neg": 3,
