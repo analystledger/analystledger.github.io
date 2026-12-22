@@ -1,5 +1,35 @@
 [
  {
+  "id": "semis-house-passes-chip-export-bill-2026-12-21",
+  "date": "2026-12-21 21:35 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "House sends China chip export curbs to Trump; SMH down 4.2% and Nvidia 4.7% premarket",
+  "summary": "The US House voted 331-0 on Monday to pass the Export Controls Modernization Act, which the Senate had cleared unanimously, sending it to President Trump; it would bar licenses for the most powerful AI data-center chips to China, require diversion-tracking features on exported chips and require licenses for key chipmaking tools sold to China (AP, Congress.gov via StockAnalysis). Chip stocks fell before Tuesday's US open: around 5:37 a.m. ET the SMH ETF was down 4.2%, Marvell 6.4%, Arm 5.5%, Lam Research 5.1%, AMD 4.8%, Nvidia 4.7% and ASML, KLA and Applied Materials 4.5% each, with Nasdaq 100 futures down 1.1%.",
+  "why": "Affected group: AI chip designers (NVDA, AMD, AVGO, MRVL, ARM), chip-equipment makers (LRCX, AMAT, KLAC, ASML), AI data-center component suppliers such as Coherent and Lumentum, and chip ETFs such as SMH. The key open question is whether President Trump signs the bill, as the White House has not stated a position, and how China follows through on its commerce ministry's warning of countermeasures.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "MRVL",
+   "LRCX",
+   "SMH"
+  ],
+  "sources": [
+   {
+    "name": "AP via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/house-passes-bill-tighten-ai-213504001.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+   }
+  ]
+ },
+ {
   "id": "tt-baltimore-aircoil-6-75b-cooling-deal-2026-12-21",
   "date": "2026-12-21 12:38 UTC",
   "impact": "medium",
