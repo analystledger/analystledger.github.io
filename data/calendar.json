@@ -166,7 +166,7 @@
   {
    "date": "2027-01-20",
    "ticker": "PNFP",
-   "hour": "amc",
+   "hour": "",
    "quarter": null,
    "year": null
   },
@@ -216,13 +216,6 @@
    "date": "2027-01-21",
    "ticker": "NFLX",
    "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-21",
-   "ticker": "OFG",
-   "hour": "bmo",
    "quarter": null,
    "year": null
   },
