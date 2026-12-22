@@ -1,5 +1,95 @@
 [
  {
+  "id": "intc-china-crescent-island-commitments-2026-12-22",
+  "date": "2026-12-22 10:30 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Intel lines up $16-22 billion in China AI chip commitments as Nvidia pauses shipments",
+  "summary": "ByteDance, Alibaba and Tencent have committed to buy more than 2 million of Intel's Crescent Island inference chips, which at a reported $8,000 to $11,000 each would be worth $16 billion to $22 billion, Reuters reported citing sources; one source said no firm orders had been placed, while two said major Chinese cloud providers had already ordered. Intel says it can supply over 500,000 chips a year with mass production from the second quarter of 2027, and its shares were still down 3.4% at 4:52 a.m. ET as chip stocks retreated broadly.",
+  "why": "The report points to Chinese buyers shifting demand away from Nvidia's RTX Pro 5500, whose China shipments Nvidia has suspended, and bears on the China revenue outlook for Nvidia and AMD. It remains unclear how binding the commitments are and whether the export-control bill Congress sent to President Trump on Monday would limit Crescent Island sales.",
+  "tickers": [
+   "INTC",
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via CP24",
+    "url": "https://www.cp24.com/news/world/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/"
+   }
+  ]
+ },
+ {
+  "id": "amrz-elliott-significant-stake-2026-12-22",
+  "date": "2026-12-22 06:30 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Elliott takes a major stake in Amrize, saying the cement maker's value is not reflected",
+  "summary": "Activist investor Elliott Investment Management said its funds now rank among the largest investors in Amrize, North America's leading cement producer, arguing the company's strengths are not fully reflected in its share price; it did not disclose the size of the stake. Elliott cited opportunities for sharper business focus and substantial value creation and said it plans to engage with the board and management, and Amrize shares rose 4.8% to $45.42 in premarket trading Tuesday.",
+  "why": "An activist campaign at the Holcim spin-off could put a spotlight on valuations across building-materials names such as Vulcan Materials, Martin Marietta and CRH. Elliott has made no specific demands public, so it is unclear whether it will push for asset sales, a narrower portfolio or capital-return changes.",
+  "tickers": [
+   "AMRZ"
+  ],
+  "sources": [
+   {
+    "name": "Elliott statement (PR Newswire via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
+   }
+  ]
+ },
+ {
+  "id": "rblx-ftc-sues-roblox-ceo-child-safety-2026-12-21",
+  "date": "2026-12-21 22:00 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "FTC, Utah and Pennsylvania sue Roblox and CEO Baszucki over child-safety claims",
+  "summary": "The FTC, joined by Utah and Pennsylvania, sued Roblox and CEO David Baszucki in federal court in Utah on Monday, alleging the platform misled parents about child safety, let adults chat with children by default until November 2024 and collected children's data without parental consent in breach of COPPA. The suit seeks a permanent injunction, civil penalties and consumer refunds without naming an amount; Roblox said it disagrees with the claims, and its shares, which closed up 8.7% Monday before the suit was reported, slipped 0.6% premarket Tuesday.",
+  "why": "The case adds federal pressure on child-focused platforms, days after Google agreed to pay $1 billion to settle FTC claims under the same privacy law, a theme relevant to Meta, Snap and game publishers. The potential penalty is unknown because each violation can be counted separately, and Roblox already faces suits from ten other states and booked $140 million in settlement-related costs in the first nine months of 2026.",
+  "tickers": [
+   "RBLX"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/ftc-sues-roblox-ceo-child-safety/"
+   },
+   {
+    "name": "PPC Land",
+    "url": "https://ppc.land/ftc-sues-roblox-and-its-ceo-over-empty-promises-on-child-safety/"
+   }
+  ]
+ },
+ {
+  "id": "dkng-california-ag-sues-daily-fantasy-2026-12-21",
+  "date": "2026-12-21 19:30 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "California sues to shut DraftKings daily fantasy games, alleging illegal bookmaking",
+  "summary": "California Attorney General Rob Bonta sued DraftKings in Sacramento Superior Court on Monday, alleging its daily fantasy sports contests amount to unlawful bookmaking and pool selling under state penal and unfair-competition laws. The state seeks to end the operation in California plus disgorgement of profits, civil penalties and restitution; DraftKings said it will vigorously defend the contests as legal games of skill, and its shares were little changed overnight at $17.38 after rising 2.1% Monday.",
+  "why": "California does not allow legal online sports betting, so the case tests whether fantasy-style contests can serve as a substitute there, a question also relevant to Flutter's FanDuel and prediction-market operators. No damages figure was given and DraftKings does not disclose California fantasy revenue, so the financial exposure is unclear.",
+  "tickers": [
+   "DKNG",
+   "FLUT"
+  ],
+  "sources": [
+   {
+    "name": "California Attorney General",
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sues-draftkings-operating-illegal-sports-gambling"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/news/sports-betting/26/12/64366124/california-sues-draftkings-illegal-daily-fantasy-sports-only-constant-winner"
+   }
+  ]
+ },
+ {
   "id": "semis-house-passes-chip-export-bill-2026-12-21",
   "date": "2026-12-21 21:35 UTC",
   "impact": "high",
