@@ -5,5 +5,19 @@
   "line": "Sector move: Chip stocks ($SMH) -5.1% vs the previous close; $AMD -6.8%, $NVDA -4.5%, $MU -3.7%. News and context:",
   "image": "social/move-smh-down-2026-12-22.png",
   "added": "2026-12-22T20:35:29.083570+00:00"
+ },
+ {
+  "id": "news-macro-consumer-confidence-92-2-december-2026-12-22",
+  "title": "Consumer confidence drops 10 points to 92.2",
+  "line": "US consumer confidence fell 10.2 points to 92.2 in December, far below the ~101.5 forecast; the expectations gauge slid to 73.8. In focus: $XLY, $XHB.",
+  "image": "social/news-macro-consumer-confidence-92-2-december-2026-12-22.png",
+  "added": "2026-12-22T20:51:34.620650+00:00"
+ },
+ {
+  "id": "news-semis-citi-defensive-chip-selloff-broadens-2026-12-22",
+  "title": "Chip rout widens as Citi turns defensive",
+  "line": "The chip selloff spread to design software and optics: $COHR -14.2%, $CDNS -12.3%, $SNPS -9.8% at midday as Citi turned cautious and China export curbs head to the president.",
+  "image": "social/news-semis-citi-defensive-chip-selloff-broadens-2026-12-22.png",
+  "added": "2026-12-22T20:52:54.687573+00:00"
  }
 ]

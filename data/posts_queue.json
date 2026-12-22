@@ -1,37 +1,5 @@
 [
  {
-  "id": "video-lesson-03",
-  "status": "posted",
-  "not_before": "2026-11-26T12:00:00+00:00",
-  "kicker": "Options lesson 3/8",
-  "title": "Cash-secured puts",
-  "card_lines": [
-   "Get paid while you wait to buy a stock at a lower price.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 3/8: Cash-secured puts. Get paid while you wait to buy a stock at a lower price.\n▶ https://youtube.com/shorts/sp-a0jS4-eQ\nhttps://analystledger.com/learn.html#csp\n#options #investing",
-  "long": "Options lesson 3 of 8: Cash-secured puts\n\nGet paid while you wait to buy a stock at a lower price.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/sp-a0jS4-eQ\n📖 Full lesson, free: https://analystledger.com/learn.html#csp\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-03.mp4",
-  "posted_utc": "2026-11-26 12:56"
- },
- {
-  "id": "video-lesson-04",
-  "status": "posted",
-  "not_before": "2026-11-27T12:00:00+00:00",
-  "kicker": "Options lesson 4/8",
-  "title": "Credit spreads",
-  "card_lines": [
-   "Cap the worst case — and know it before you trade.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 4/8: Credit spreads. Cap the worst case — and know it before you trade.\n▶ https://youtube.com/shorts/z6hNL_3_jXc\nhttps://analystledger.com/learn.html#spreads\n#options #investing",
-  "long": "Options lesson 4 of 8: Credit spreads\n\nCap the worst case — and know it before you trade.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/z6hNL_3_jXc\n📖 Full lesson, free: https://analystledger.com/learn.html#spreads\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-04.mp4",
-  "posted_utc": "2026-11-27 12:49"
- },
- {
   "id": "video-lesson-05",
   "status": "posted",
   "not_before": "2026-11-30T12:00:00+00:00",
@@ -1417,7 +1385,7 @@
  },
  {
   "id": "news-macro-consumer-confidence-92-2-december-2026-12-22",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Consumer confidence drops 10 points to 92.2",
   "card_lines": [
@@ -1426,11 +1394,12 @@
    "Vacation plans slip to 40.3% from 45.0%"
   ],
   "short": "US consumer confidence fell 10.2 points to 92.2 in December, far below the ~101.5 forecast; the expectations gauge slid to 73.8. In focus: $XLY, $XHB. https://analystledger.com/news.html #economy #stocks",
-  "long": "December's consumer confidence reading came in well below forecasts, adding to signs of a softer consumer heading into 2027.\n\n• Conference Board index fell to 92.2 from 102.4, vs ~101.5 expected\n• Expectations index dropped 9.2 points to 73.8; present situation fell 11.4 to 119.9\n• Plans to buy cars, homes and big-ticket goods weakened; 12-month inflation expectations at 5.4%\n\nSources: https://analystledger.com/news.html\n\n#economy #stocks #AnalystLedger"
+  "long": "December's consumer confidence reading came in well below forecasts, adding to signs of a softer consumer heading into 2027.\n\n• Conference Board index fell to 92.2 from 102.4, vs ~101.5 expected\n• Expectations index dropped 9.2 points to 73.8; present situation fell 11.4 to 119.9\n• Plans to buy cars, homes and big-ticket goods weakened; 12-month inflation expectations at 5.4%\n\nSources: https://analystledger.com/news.html\n\n#economy #stocks #AnalystLedger",
+  "posted_utc": "2026-12-22 20:53"
  },
  {
   "id": "news-semis-citi-defensive-chip-selloff-broadens-2026-12-22",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Chip rout widens as Citi turns defensive",
   "card_lines": [
@@ -1439,6 +1408,7 @@
    "S&P 500 tech sector down 2.7%; $NVDA nearly -5%"
   ],
   "short": "The chip selloff spread to design software and optics: $COHR -14.2%, $CDNS -12.3%, $SNPS -9.8% at midday as Citi turned cautious and China export curbs head to the president. https://analystledger.com/news.html #semiconductors",
-  "long": "Tuesday's chip selloff broadened beyond chipmakers after Citi turned defensive on the sector, a day after Congress sent tighter China export curbs to the president.\n\n• Citi says the semiconductor cycle is entering its middle-to-late stages\n• Midday: Coherent -14.2%, Cadence -12.3%, Lumentum -10.2%, Synopsys -9.8%\n• Lam Research, Applied Materials, KLA down 7.2% to 7.8%; AMD -7.2%, Nvidia nearly -5%\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger"
+  "long": "Tuesday's chip selloff broadened beyond chipmakers after Citi turned defensive on the sector, a day after Congress sent tighter China export curbs to the president.\n\n• Citi says the semiconductor cycle is entering its middle-to-late stages\n• Midday: Coherent -14.2%, Cadence -12.3%, Lumentum -10.2%, Synopsys -9.8%\n• Lam Research, Applied Materials, KLA down 7.2% to 7.8%; AMD -7.2%, Nvidia nearly -5%\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #stocks #AnalystLedger",
+  "posted_utc": "2026-12-22 20:53"
  }
 ]
