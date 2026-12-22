@@ -1,7 +1,5 @@
-{"t":"SRPT","src":"Yahoo Finance","updated":"2026-12-19",
+{"t":"SRPT","src":"Yahoo Finance","updated":"2026-12-22",
 "p":[
-["2021-12-20", 89.01],
-["2021-12-21", 91.13],
 ["2021-12-22", 90.87],
 ["2021-12-23", 91.56],
 ["2021-12-27", 91.63],
@@ -1254,7 +1252,8 @@
 ["2026-12-15", 13.3],
 ["2026-12-16", 13.35],
 ["2026-12-17", 14.05],
-["2026-12-18", 13.8]],
+["2026-12-18", 13.8],
+["2026-12-21", 13.6]],
 "a":[
 ["2026-11-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 18.0, 17.0],
 ["2026-10-08", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 17.0, 19.0],
@@ -1580,6 +1579,5 @@
 ["2021-01-08", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 95.0, 182.0],
 ["2021-01-08", "Raymond James", "Outperform", "Market Perform", "downgrade", null, null],
 ["2021-01-08", "Needham", "", "Buy", "pt_change", 166.0, 182.0],
-["2021-01-08", "SVB Leerink", "", "Outperform", "pt_change", 125.0, 197.0],
-["2020-12-18", "B of A Securities", "Buy", "Buy", "pt_change", 194.0, null]],
+["2021-01-08", "SVB Leerink", "", "Outperform", "pt_change", 125.0, 197.0]],
 "r":[["2026-09", 0, 7, 12, 3, 2], ["2026-10", 0, 7, 12, 3, 2], ["2026-11", 0, 7, 13, 2, 2], ["2026-12", 0, 7, 14, 1, 2]]}

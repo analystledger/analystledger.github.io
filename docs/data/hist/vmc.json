@@ -1,7 +1,5 @@
-{"t":"VMC","src":"Yahoo Finance","updated":"2026-12-19",
+{"t":"VMC","src":"Yahoo Finance","updated":"2026-12-22",
 "p":[
-["2021-12-20", 198.78],
-["2021-12-21", 202.35],
 ["2021-12-22", 205.69],
 ["2021-12-23", 206.36],
 ["2021-12-27", 207.49],
@@ -1254,7 +1252,8 @@
 ["2026-12-15", 276.66],
 ["2026-12-16", 278.46],
 ["2026-12-17", 277.35],
-["2026-12-18", 276.44]],
+["2026-12-18", 276.44],
+["2026-12-21", 279.1]],
 "a":[
 ["2026-11-09", "Stifel", "Buy", "Buy", "pt_change", 342.0, 320.0],
 ["2026-11-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 311.0, 321.0],
@@ -1446,6 +1445,5 @@
 ["2021-02-04", "Raymond James", "", "Market Perform", "initiate", null, null],
 ["2021-01-22", "JP Morgan", "Neutral", "Neutral", "pt_change", 180.0, 165.0],
 ["2021-01-22", "Morgan Stanley", "", "Equal-Weight", "pt_change", 161.0, 150.0],
-["2021-01-06", "Stephens & Co.", "Equal-Weight", "Overweight", "upgrade", null, null],
-["2020-12-18", "Morgan Stanley", "", "Equal-Weight", "initiate", 150.0, null]],
+["2021-01-06", "Stephens & Co.", "Equal-Weight", "Overweight", "upgrade", null, null]],
 "r":[["2026-09", 2, 14, 7, 1, 0], ["2026-10", 2, 14, 6, 1, 1], ["2026-11", 2, 14, 6, 1, 1], ["2026-12", 3, 15, 4, 1, 1]]}

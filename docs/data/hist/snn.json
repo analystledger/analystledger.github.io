@@ -1,7 +1,5 @@
-{"t":"SNN","src":"Yahoo Finance","updated":"2026-12-19",
+{"t":"SNN","src":"Yahoo Finance","updated":"2026-12-22",
 "p":[
-["2021-12-20", 32.1],
-["2021-12-21", 33.31],
 ["2021-12-22", 33.84],
 ["2021-12-23", 34.04],
 ["2021-12-27", 34.58],
@@ -1254,7 +1252,8 @@
 ["2026-12-15", 32.0],
 ["2026-12-16", 31.45],
 ["2026-12-17", 31.23],
-["2026-12-18", 30.95]],
+["2026-12-18", 30.95],
+["2026-12-21", 31.6]],
 "a":[
 ["2026-08-31", "BTIG", "", "Neutral", "initiate", null, null],
 ["2026-08-06", "JP Morgan", "Overweight", "Neutral", "downgrade", null, null],
@@ -1271,6 +1270,5 @@
 ["2024-06-05", "UBS", "Neutral", "Buy", "upgrade", null, null],
 ["2023-10-04", "Bernstein", "Outperform", "Outperform", "pt_change", 33.0, 37.0],
 ["2022-03-04", "Redburn Partners", "Sell", "Neutral", "upgrade", null, null],
-["2021-04-30", "Canaccord Genuity", "", "Buy", "pt_change", 55.0, 53.0],
-["2020-12-18", "Bernstein", "Market Perform", "Outperform", "upgrade", 46.5, null]],
+["2021-04-30", "Canaccord Genuity", "", "Buy", "pt_change", 55.0, 53.0]],
 "r":[["2026-09", 1, 0, 5, 0, 0], ["2026-10", 1, 0, 5, 0, 0], ["2026-11", 1, 0, 5, 0, 0], ["2026-12", 1, 0, 5, 0, 0]]}
