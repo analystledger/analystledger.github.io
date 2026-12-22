@@ -6,13 +6,13 @@
   "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
  },
  "sector_move": {
-  "tech": -15.9,
+  "tech": -15.8,
   "comm": 3.1,
-  "disc": 6.5,
-  "fin": 1.0,
+  "disc": 6.6,
+  "fin": 1.2,
   "health": 5.8,
-  "staples": 6.5,
-  "spy": -5.3
+  "staples": 6.7,
+  "spy": -5.2
  },
  "fed": {
   "date": "2026-12-10",
@@ -191,7 +191,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "8 positive and 12 negative of 31 NVDA stories in the last 45 days."
+     "text": "8 positive and 13 negative of 32 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -211,7 +211,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.9% over about 3 months."
+     "text": "Technology sector down 15.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -223,13 +223,20 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 14,
    "pos": 3,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-22",
+     "cat": "Other",
+     "headline": "Chip rout deepens as Citi turns defensive; Cadence, Coherent drop more than 12%",
+     "tone": -1,
+     "id": "semis-citi-defensive-chip-selloff-broadens-2026-12-22"
+    },
     {
      "date": "2026-12-22",
      "cat": "Products & contracts",
@@ -257,13 +264,6 @@
      "headline": "Senate passes China chip curbs; Tokyo chip-tool makers fall as much as 6.6%",
      "tone": -1,
      "id": "semis-senate-chip-export-package-equipment-2026-12-20"
-    },
-    {
-     "date": "2026-12-18",
-     "cat": "Regulation & legal",
-     "headline": "DOJ sought to question US export-control chief in Nvidia smuggling probe, Reuters says",
-     "tone": -1,
-     "id": "nvda-doj-kessler-chip-smuggling-probe-2026-12-18"
     }
    ],
    "fundamentals": {
@@ -476,7 +476,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.9% over about 3 months."
+     "text": "Technology sector down 15.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -488,7 +488,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 13,
@@ -734,7 +734,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.9% over about 3 months."
+     "text": "Technology sector down 15.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -746,7 +746,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 11,
@@ -979,7 +979,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "0 positive and 1 negative of 1 COHR stories in the last 45 days."
+     "text": "0 positive and 2 negative of 2 COHR stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -999,7 +999,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.9% over about 3 months."
+     "text": "Technology sector down 15.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1011,13 +1011,20 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 10,
    "pos": 6,
    "next_earnings": "2027-02-03",
    "news": [
+    {
+     "date": "2026-12-22",
+     "cat": "Other",
+     "headline": "Chip rout deepens as Citi turns defensive; Cadence, Coherent drop more than 12%",
+     "tone": -1,
+     "id": "semis-citi-defensive-chip-selloff-broadens-2026-12-22"
+    },
     {
      "date": "2026-12-10",
      "cat": "Earnings",
@@ -1236,7 +1243,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 15.9% over about 3 months."
+     "text": "Technology sector down 15.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1248,7 +1255,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 8,
@@ -1330,7 +1337,7 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 289.45,
+   "price": 289.42,
    "asof": "2026-12-22",
    "ma50": 295.0,
    "diff": -1.9,
@@ -1397,7 +1404,7 @@
     279.92,
     282.49,
     290.16,
-    289.45
+    289.42
    ],
    "ma_spark": [
     344.5,
@@ -1513,7 +1520,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 7,
@@ -1752,7 +1759,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer discretionary sector up 6.5% over about 3 months."
+     "text": "Consumer discretionary sector up 6.6% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1764,7 +1771,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 4,
@@ -2029,7 +2036,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 3,
@@ -2090,7 +2097,7 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 56.17,
+   "price": 56.19,
    "asof": "2026-12-22",
    "ma50": 60.62,
    "diff": -7.3,
@@ -2157,7 +2164,7 @@
     53.93,
     54.98,
     55.75,
-    56.17
+    56.19
    ],
    "ma_spark": [
     64.31,
@@ -2273,7 +2280,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 8,
@@ -2510,7 +2517,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 4,
@@ -2727,7 +2734,7 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Financials sector up 1.0% over about 3 months."
+     "text": "Financials sector up 1.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2739,7 +2746,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 6,
@@ -2785,10 +2792,10 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 359.25,
+   "price": 359.69,
    "asof": "2026-12-22",
    "ma50": 365.39,
-   "diff": -1.7,
+   "diff": -1.6,
    "spark": [
     334.84,
     333.37,
@@ -2852,7 +2859,7 @@
     352.82,
     354.56,
     355.37,
-    359.25
+    359.69
    ],
    "ma_spark": [
     345.11,
@@ -2956,7 +2963,7 @@
      "name": "Sector trend",
      "dir": "neu",
      "str": "Low",
-     "text": "Financials sector up 1.0% over about 3 months."
+     "text": "Financials sector up 1.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2968,7 +2975,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 7,
@@ -3185,7 +3192,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 6.5% over about 3 months."
+     "text": "Consumer staples sector up 6.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3197,7 +3204,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 2,
@@ -3414,7 +3421,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Consumer staples sector up 6.5% over about 3 months."
+     "text": "Consumer staples sector up 6.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3426,7 +3433,7 @@
      "name": "Market mood",
      "dir": "neg",
      "str": "Medium",
-     "text": "S&P 500 down 5.3% over about 3 months."
+     "text": "S&P 500 down 5.2% over about 3 months."
     }
    ],
    "neg": 3,
