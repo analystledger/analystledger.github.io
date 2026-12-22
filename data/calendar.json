@@ -221,6 +221,13 @@
   },
   {
    "date": "2027-01-21",
+   "ticker": "OFG",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-21",
    "ticker": "TRV",
    "hour": "bmo",
    "quarter": null,
