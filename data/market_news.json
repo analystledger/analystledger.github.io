@@ -1,5 +1,35 @@
 [
  {
+  "id": "oil-houthi-saudi-energy-strikes-brent-93-2026-12-22",
+  "date": "2026-12-22 13:20 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Houthi strikes on Saudi energy sites and new tanker fires lift Brent 3% to about $93",
+  "summary": "Yemen's Houthis said on Tuesday they attacked Saudi Aramco facilities in Riyadh, the Jazan port and the Uthmaniyah gas plant, while Iran's Revolutionary Guard said four tankers were on fire in the Strait of Hormuz and Iraqi officials said a tanker was hit at Basra, Reuters reported; Saudi Arabia did not immediately comment. Brent rose 3.0% to $93.35 a barrel and WTI 3.2% to $84.30 by 13:29 GMT after both gained nearly 4% earlier to near three-week highs, Reuters said, while Nasdaq 100 futures fell 1.5% as a chip selloff and higher oil weighed, per Bloomberg.",
+  "why": "Affected group: oil producers (XOM, CVX, OXY, COP), energy and crude funds (XLE, USO) and tanker owners (FRO, DHT), with airlines and other fuel users exposed on the cost side. The key open question is whether the Houthi and IRGC claims are confirmed and whether Saudi output or Gulf loadings are actually disrupted; Saudi Arabia had not commented when prices moved.",
+  "tickers": [
+   "XOM",
+   "CVX",
+   "OXY",
+   "XLE",
+   "USO"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+   },
+   {
+    "name": "Bloomberg via swissinfo (markets wrap)",
+    "url": "https://www.swissinfo.ch/eng/chip-selloff,-oil-gains-halt-year-end-stock-rally:-markets-wrap/92581178"
+   },
+   {
+    "name": "investingLive",
+    "url": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
+   }
+  ]
+ },
+ {
   "id": "intc-china-crescent-island-commitments-2026-12-22",
   "date": "2026-12-22 10:30 UTC",
   "impact": "medium",
