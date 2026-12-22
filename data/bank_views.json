@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -147,6 +147,40 @@
   }
  ],
  "notes": [
+  {
+   "id": "gs-cta-trigger-7349-buying-2026-12-22",
+   "date": "2026-12-22",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "$7.5 billion: Goldman's desk sees CTA buying this week as the S&P 500 holds its 7,349 trigger",
+   "summary": "Goldman's trading desk estimates trend-following funds will buy about $7.5 billion of US stocks in a flat week, rising to $19.3 billion if markets climb, after the S&P 500 closed on December 21 just above the funds' short-term trigger of 7,349; its next levels are 7,466 above and 7,159 below. The desk puts systematic funds' US stock exposure at about $91 billion, roughly half its six-year average of $167.3 billion, and says pensions placed about $32 billion of buy orders last Friday.",
+   "why": "Light positioning by rules-based funds leaves room for mechanical buying into year-end, adding to pension rebalancing and corporate buybacks. Those flows depend on prices: a drop back below the trigger levels would shrink the buying sharply, and about 40% of S&P 500 companies are expected to be in buyback blackout by midweek.",
+   "sources": [
+    {
+     "name": "Longbridge (Wallstreetcn)",
+     "url": "https://longbridge.com/en/news/309437586"
+    }
+   ]
+  },
+  {
+   "id": "ms-wilson-bull-resumed-add-cyclicals-2026-12-21",
+   "date": "2026-12-21",
+   "bank": "Morgan Stanley",
+   "topic": "Market outlook",
+   "headline": "8,700: Morgan Stanley's Wilson declares the correction over and favors quality cyclicals and chips",
+   "summary": "Mike Wilson says the US stock correction that began in June has ended and the bull market has resumed, keeping his 8,700 S&P 500 target, about 19% above Friday's close and well above the 8,250 average of 22 strategists. He tells clients to add exposure to quality cyclical stocks, especially AI and semiconductors, rather than wait for a pullback, and expects the Fed to begin easing because financial conditions have already tightened enough.",
+   "why": "Wilson is one of the most bullish voices on the Street, and his view rests on falling energy prices and inflation indicators letting the Fed change course. That clashes with many clients' views and with forecasts of further Fed hikes in early 2027, and his earlier buy calls in November and December were followed by further declines before the rebound.",
+   "sources": [
+    {
+     "name": "Financial Advisor (Bloomberg)",
+     "url": "https://www.fa-mag.com/news/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally-89667.html"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/8c3a3286-4b4d-466c-a856-5232696065a7"
+    }
+   ]
+  },
   {
    "id": "bofa-breadth-buy-signal-91pct-2026-12-18",
    "date": "2026-12-18",
