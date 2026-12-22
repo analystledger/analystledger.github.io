@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "min_calls": 10,
  "firms": [
   {
@@ -119,7 +119,7 @@
    "scored": 86,
    "avg_ret": 3.6,
    "hit": 44,
-   "score": 2.95
+   "score": 2.94
   },
   {
    "firm": "Credit Suisse",
