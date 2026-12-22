@@ -1,21 +1,5 @@
 [
  {
-  "id": "video-lesson-02",
-  "status": "posted",
-  "not_before": "2026-11-25T12:00:00+00:00",
-  "kicker": "Options lesson 2/8",
-  "title": "Covered calls",
-  "card_lines": [
-   "Earn income on shares you own — and accept a cap on the upside.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 2/8: Covered calls. Earn income on shares you own — and accept a cap on the upside.\n▶ https://youtube.com/shorts/5tuI9HNyRWQ\nhttps://analystledger.com/learn.html#covered-call\n#options #investing",
-  "long": "Options lesson 2 of 8: Covered calls\n\nEarn income on shares you own — and accept a cap on the upside.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/5tuI9HNyRWQ\n📖 Full lesson, free: https://analystledger.com/learn.html#covered-call\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-02.mp4",
-  "posted_utc": "2026-11-25 12:44"
- },
- {
   "id": "video-lesson-03",
   "status": "posted",
   "not_before": "2026-11-26T12:00:00+00:00",
@@ -1418,7 +1402,7 @@
  },
  {
   "id": "move-smh-down-2026-12-22",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector move",
   "title": "Chip stocks fall 5.1% today",
   "card_lines": [
@@ -1428,6 +1412,7 @@
   ],
   "short": "Sector move: Chip stocks ($SMH) -5.1% vs the previous close; $AMD -6.8%, $NVDA -4.5%, $MU -3.7%. News and context: https://analystledger.com/news.html #semiconductors #stocks",
   "long": "Sector move: Chip stocks ($SMH) fell 5.1% against the previous close as of 20:35 UTC.\n\n• $AMD -6.8%\n• $NVDA -4.5%\n• $MU -3.7%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
-  "source": "rules"
+  "source": "rules",
+  "posted_utc": "2026-12-22 20:45"
  }
 ]
