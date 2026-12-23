@@ -1408,5 +1408,18 @@
   "long": "Sector move: Bitcoin rose 5.7% since 00:00 UTC as of 00:48 UTC.\n\n• $MSTR +6.1%\n• $MARA -0.4%\n• $HOOD +0.3%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#crypto #stocks",
   "source": "rules",
   "posted_utc": "2026-12-23 01:08"
+ },
+ {
+  "id": "news-crypto-anthropic-quantum-notes-bitcoin-rally-2026-12-22",
+  "status": "pending",
+  "kicker": "Sector alert",
+  "title": "Bitcoin jumps 6% on Anthropic crypto notes",
+  "card_lines": [
+   "$BTC +6% to $47,736 at 00:21 UTC",
+   "Briefly above $49,000, highest since early Dec",
+   "After hours: $MSTR +6%, $COIN +4%"
+  ],
+  "short": "Sector alert: Bitcoin jumps about 6% after Anthropic posts Claude research notes on Bitcoin cryptography upgrades. After hours: $MSTR +6%, $COIN +4%, $HOOD +3.7%. https://analystledger.com/news.html #crypto #stocks",
+  "long": "Sector alert for crypto and crypto-linked stocks.\n\nBitcoin rallied late Tuesday after Anthropic published 222 Claude-credited cryptography notes on GitHub, including a review of a proposed Bitcoin upgrade.\n\n• $BTC cleared $48,000 at 21:51 UTC and was up 6% at $47,736 at 00:21 UTC\n• After hours: $MSTR +6%, $COIN +4%, $HOOD and $MARA +3.7% (Investing.com)\n• Affected group: $MSTR, $COIN, $HOOD, $MARA, $CLSK, $IBIT\n\nNot confirmed: that the notes caused the move; Anthropic has not linked them to prices and short liquidations were also cited.\n\nSources: https://analystledger.com/news.html\n\n#crypto #bitcoin #stocks #AnalystLedger"
  }
 ]

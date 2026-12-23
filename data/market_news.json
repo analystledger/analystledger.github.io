@@ -1,5 +1,35 @@
 [
  {
+  "id": "crypto-anthropic-quantum-notes-bitcoin-rally-2026-12-22",
+  "date": "2026-12-22 21:51 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Bitcoin jumps about 6% to near $48,000 after Anthropic posts quantum crypto notes; MSTR rises",
+  "summary": "Anthropic published a GitHub set of 222 cryptography research notes credited to Claude on Tuesday from 18:49 UTC, including a review of a proposed Bitcoin output upgrade that it called unpolished working ideas; traders tied the rally that followed to the release, which Anthropic has not linked to prices, Bitcoin Magazine and CoinDesk reported. Bitcoin climbed from about $45,500 at 20:24 UTC to clear $48,000 by 21:51 UTC, briefly topped $49,000 late Tuesday and stood up 6% at $47,736 at 00:21 UTC, while Strategy rose more than 6% and Coinbase more than 4% after hours, per Investing.com.",
+  "why": "Affected group: bitcoin treasury MSTR, crypto exchanges COIN and HOOD, miners MARA and CLSK, and spot bitcoin ETFs such as IBIT. The open question is whether the move holds once regular trading resumes, since the notes review a proposal rather than deliver an upgrade, have not been shown to be independently reviewed, and short liquidations were also cited as a driver.",
+  "tickers": [
+   "MSTR",
+   "COIN",
+   "HOOD",
+   "MARA",
+   "IBIT"
+  ],
+  "sources": [
+   {
+    "name": "Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+   },
+   {
+    "name": "Investing.com via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+   }
+  ]
+ },
+ {
   "id": "macro-consumer-confidence-92-2-december-2026-12-22",
   "date": "2026-12-22 15:00 UTC",
   "impact": "high",
