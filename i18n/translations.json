@@ -3699,6 +3699,61 @@
    "de": "Yahoo Finance",
    "sq": "Yahoo Finance",
    "sr": "Yahoo Finance"
+  },
+  "Buffett test": {
+   "de": "Buffett-Test",
+   "sq": "Testi Buffett",
+   "sr": "Bafetov test"
+  },
+  "Pass mark": {
+   "de": "Schwelle",
+   "sq": "Pragu",
+   "sr": "Prag"
+  },
+  "both positive": {
+   "de": "beide positiv",
+   "sq": "të dyja pozitive",
+   "sr": "oba pozitivna"
+  },
+  "Price / earnings (last 12 months)": {
+   "de": "Kurs-Gewinn-Verhältnis (letzte 12 Monate)",
+   "sq": "Çmimi / fitimi (12 muajt e fundit)",
+   "sr": "Cena / zarada (poslednjih 12 meseci)"
+  },
+  "Earnings per share growth (year on year)": {
+   "de": "Wachstum des Gewinns je Aktie (zum Vorjahr)",
+   "sq": "Rritja e fitimit për aksion (vit pas viti)",
+   "sr": "Rast zarade po akciji (u odnosu na prethodnu godinu)"
+  },
+  "Profit in each of the last two 12-month periods": {
+   "de": "Gewinn in beiden letzten 12-Monats-Zeiträumen",
+   "sq": "Fitim në secilën nga dy periudhat e fundit 12-mujore",
+   "sr": "Dobit u oba poslednja 12-mesečna perioda"
+  },
+  "No US filing data for this stock, so the Buffett test cannot run.": {
+   "de": "Für diese Aktie gibt es keine US-Meldedaten, daher kann der Buffett-Test nicht laufen.",
+   "sq": "Për këtë aksion nuk ka të dhëna nga raportet në SHBA, ndaj testi Buffett nuk mund të llogaritet.",
+   "sr": "Za ovu akciju nema podataka iz američkih izveštaja, pa se Bafetov test ne može izračunati."
+  },
+  "Buffett test: P/E 15 or less, earnings growing 7% a year or more, and steady (profit both years, positive cash flow, low debt). Information only.": {
+   "de": "Buffett-Test: KGV 15 oder weniger, Gewinnwachstum von mindestens 7 % pro Jahr und stabil (Gewinn in beiden Jahren, positiver Cashflow, geringe Verschuldung). Nur zur Information.",
+   "sq": "Testi Buffett: P/E 15 ose më pak, fitimi rritet 7% në vit ose më shumë, dhe i qëndrueshëm (fitim të dy vitet, rrjedhë parash pozitive, borxh i ulët). Vetëm për informim.",
+   "sr": "Bafetov test: P/E 15 ili manje, rast zarade od 7% godišnje ili više, i stabilnost (dobit obe godine, pozitivan novčani tok, nizak dug). Samo informativno."
+  },
+  "The screen Berkshire Hathaway's Todd Combs described for Apple in 2016: buy only if the stock costs 15 times earnings or less, earnings can grow about 7% a year for five years, and you are very confident earnings will be higher in five years. We measure the first two from the last 12 months' SEC filings and use a steady record (profit both years, positive cash flow, low debt) as a stand-in for the third. Information only; not part of the Ledger signal.": {
+   "de": "Das Raster, das Todd Combs von Berkshire Hathaway 2016 für Apple beschrieb: nur kaufen, wenn die Aktie höchstens das 15-Fache des Gewinns kostet, der Gewinn fünf Jahre lang um etwa 7 % pro Jahr wachsen kann und man sehr sicher ist, dass der Gewinn in fünf Jahren höher ist. Die ersten beiden messen wir anhand der SEC-Meldungen der letzten 12 Monate; für das dritte dient eine stabile Bilanz (Gewinn in beiden Jahren, positiver Cashflow, geringe Verschuldung) als Ersatz. Nur zur Information; nicht Teil des Ledger-Signals.",
+   "sq": "Filtri që Todd Combs i Berkshire Hathaway e përshkroi për Apple në 2016: blej vetëm nëse aksioni kushton 15 herë fitimin ose më pak, fitimi mund të rritet rreth 7% në vit për pesë vjet, dhe je shumë i sigurt se fitimi do të jetë më i lartë pas pesë vjetësh. Dy të parat i matim nga raportet SEC të 12 muajve të fundit; për të tretin përdorim një histori të qëndrueshme (fitim të dy vitet, rrjedhë parash pozitive, borxh i ulët). Vetëm për informim; nuk është pjesë e sinjalit Ledger.",
+   "sr": "Filter koji je Tod Koms iz Berkshire Hathaway opisao za Apple 2016: kupuj samo ako akcija košta 15 puta zaradu ili manje, zarada može rasti oko 7% godišnje pet godina, i vrlo si siguran da će zarada za pet godina biti veća. Prva dva merimo iz SEC izveštaja za poslednjih 12 meseci; za treći koristimo stabilan rezultat (dobit obe godine, pozitivan novčani tok, nizak dug). Samo informativno; nije deo Ledger signala."
+  },
+  "A low P/E on cyclical companies (chips, memory, commodities) often appears at peak earnings, and one year of growth says little about five; growth above 200% usually comes from a near-zero base and is not counted as steady. Buffett's third test is judgement: would you bet this company earns more in five years? For banks and insurers, cash flow and debt are not tested.": {
+   "de": "Ein niedriges KGV bei zyklischen Firmen (Chips, Speicher, Rohstoffe) zeigt sich oft auf dem Gewinnhöhepunkt, und ein Jahr Wachstum sagt wenig über fünf; Wachstum über 200 % kommt meist von einer Basis nahe null und zählt nicht als stabil. Buffetts dritter Test ist Urteilssache: Würden Sie wetten, dass diese Firma in fünf Jahren mehr verdient? Bei Banken und Versicherern werden Cashflow und Verschuldung nicht geprüft.",
+   "sq": "Një P/E e ulët te kompanitë ciklike (çipa, memorie, lëndë të para) shpesh shfaqet në kulmin e fitimeve, dhe një vit rritje tregon pak për pesë; rritja mbi 200% zakonisht vjen nga një bazë afër zeros dhe nuk llogaritet si e qëndrueshme. Testi i tretë i Buffett është gjykim: a do të vije bast që kjo kompani do të fitojë më shumë pas pesë vjetësh? Për bankat dhe siguruesit, rrjedha e parasë dhe borxhi nuk testohen.",
+   "sr": "Nizak P/E kod cikličnih kompanija (čipovi, memorija, sirovine) često se javlja na vrhuncu zarade, a jedna godina rasta malo govori o pet; rast iznad 200% obično dolazi sa osnove blizu nule i ne računa se kao stabilan. Bafetov treći test je procena: da li biste se kladili da će ova kompanija za pet godina zarađivati više? Kod banaka i osiguravača novčani tok i dug se ne testiraju."
+  },
+  "not tested for banks and insurers": {
+   "de": "bei Banken und Versicherern nicht geprüft",
+   "sq": "nuk testohet për bankat dhe siguruesit",
+   "sr": "ne testira se za banke i osiguravače"
   }
  },
  "js": {

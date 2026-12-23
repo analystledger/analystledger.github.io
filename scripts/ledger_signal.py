@@ -118,3 +118,39 @@ def peg(f, close):
         return out
     out["peg"] = round(pe / g, 2)
     return out
+
+
+BUFFETT = {"pe_max": 15, "g_min": 7, "g_max": 200, "de_max": 1.0}
+
+
+def buffett(f, close, financial=False):
+    """Buffett-style test (from the screen Todd Combs described for Apple, 2016):
+    cheap (P/E <= 15), earnings growing >= 7%/yr, and steady (profit this year and last,
+    positive operating cash flow, debt/equity < 1). Information only, NOT part of the Ledger signal.
+    Uses trailing 12-month EPS; one year of growth is only a proxy for 5-year confidence."""
+    if not f or close is None:
+        return None
+    e, ep, g = f.get("eps_ttm"), f.get("eps_ttm_prev"), f.get("eps_ttm_g")
+    ni, nip, ocf, de = f.get("ni_ttm"), f.get("ni_ttm_prev"), f.get("ocf"), f.get("de")
+    if e is None:
+        return None
+    pe = round(close / e, 1) if e > 0 else None
+    pe_ok = False if e <= 0 else (None if pe < 3 else pe <= BUFFETT["pe_max"])  # P/E under 3 = data problem
+    # growth above 200% comes from a near-zero base (turnaround or one-off), not the steady growth Buffett wants
+    g_ok = None if g is None or ep is None else (ep > 0 and BUFFETT["g_min"] <= g <= BUFFETT["g_max"])
+    checks = {
+        "pe": (pe, pe_ok),
+        "g": (g, g_ok),
+        "profit": (None, None if ni is None or nip is None else (ni > 0 and nip > 0)),
+        "ocf": (ocf, None if ocf is None or financial else ocf > 0),
+        "de": (de, None if de is None or financial else (de >= 0 and de < BUFFETT["de_max"])),
+    }
+    vals = [v[1] for v in checks.values()]
+    if any(v is False for v in vals):
+        res = "Fail"
+    elif checks["pe"][1] and checks["g"][1] and checks["profit"][1]:
+        res = "Pass"
+    else:
+        res = "No data"
+    return {"result": res, "pe": pe, "financial": financial, "checks": {k: {"v": v[0], "ok": v[1]} for k, v in checks.items()},
+            "passed": sum(1 for v in vals if v), "n": sum(1 for v in vals if v is not None)}
