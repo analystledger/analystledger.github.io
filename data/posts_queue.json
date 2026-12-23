@@ -1,49 +1,5 @@
 [
  {
-  "id": "video-lesson-08",
-  "status": "posted",
-  "not_before": "2026-12-03T12:00:00+00:00",
-  "kicker": "Options lesson 8/8",
-  "title": "7 beginner mistakes",
-  "card_lines": [
-   "Avoid these and you're ahead of most new traders.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 8/8: 7 beginner mistakes. Avoid these and you're ahead of most new traders.\n▶ https://youtube.com/shorts/p9qqkiVv3Lo\nhttps://analystledger.com/learn.html#mistakes\n#options #investing",
-  "long": "Options lesson 8 of 8: 7 beginner mistakes\n\nAvoid these and you're ahead of most new traders.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/p9qqkiVv3Lo\n📖 Full lesson, free: https://analystledger.com/learn.html#mistakes\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-08.mp4",
-  "posted_utc": "2026-12-03 12:52"
- },
- {
-  "id": "news-market-ai-rebound-rally-2026-11-23",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "US stocks rebound after last week's rout",
-  "card_lines": [
-   "Nasdaq up ~6.7%, S&P 500 ~4.9% by midday",
-   "Chip index up ~13%; energy only sector down",
-   "Follows an 8.6% weekly drop in the S&P 500"
-  ],
-  "short": "US stocks bounced Monday: Nasdaq up ~6.7%, S&P 500 ~4.9% by midday, chip stocks up ~13% after last week's 8.6% S&P drop. A December Fed hike is still priced in. https://analystledger.com/news.html #stocks #markets",
-  "long": "US stocks staged a sharp rebound on Monday after one of the worst weeks in years.\n\n• By midday the Nasdaq Composite was up about 6.7% and the S&P 500 about 4.9%\n• The Philadelphia semiconductor index rose roughly 13%; energy was the only sector lower\n• Last week the S&P 500 fell 8.6% and confirmed a correction; futures still price a likely December Fed hike\n\nSources: https://analystledger.com/news.html\n\n#stocks #markets #AnalystLedger",
-  "posted_utc": "2026-11-23 20:54"
- },
- {
-  "id": "news-arm-haas-contract-2033-2026-11-23",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Arm keeps CEO Rene Haas through 2033",
-  "card_lines": [
-   "$ARM extends Haas's contract through 2033",
-   "He also becomes SoftBank vice chairman Dec 1",
-   "Shares up about 16% on Monday"
-  ],
-  "short": "$ARM extended CEO Rene Haas's contract through 2033; he also becomes SoftBank vice chairman Dec 1. Nvidia had reportedly approached him earlier this month. Shares rose ~16%. https://analystledger.com/news.html #Arm #semiconductors",
-  "long": "Arm said on Monday that CEO Rene Haas, who has run the chip designer since 2022, will stay in the role through 2033.\n\n• Haas also becomes vice chairman of majority owner SoftBank Group from December 1\n• Nvidia's board had reportedly approached him earlier this month during its CEO search\n• $ARM shares rose about 16% on Monday\n\nSources: https://analystledger.com/news.html\n\n#Arm #semiconductors #AnalystLedger",
-  "posted_utc": "2026-11-23 20:54"
- },
- {
   "id": "news-tsla-spacex-merger-talk-rally-2026-11-23",
   "status": "posted",
   "kicker": "Market news",
@@ -1409,7 +1365,7 @@
  },
  {
   "id": "news-macro-core-pce-3-4-pct-hike-odds-2026-12-23",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Core PCE hits 3.4%, a three-year high",
   "card_lines": [
@@ -1418,11 +1374,12 @@
    "~85% odds of a January Fed hike (CME)"
   ],
   "short": "Core PCE inflation rose to 3.4% in November, above the 3.3% forecast and the highest since Nov 2023. Futures now price about an 85% chance of a January Fed hike. https://analystledger.com/news.html #Fed #inflation",
-  "long": "The Fed's preferred inflation gauge moved further from target in November, raising the stakes for the January 26-27 meeting.\n\n• Core PCE rose 3.4% year over year vs 3.3% expected, the fastest since November 2023\n• Headline PCE ran at 3.8% vs 3.7% expected, despite a 7.9% drop in gasoline prices\n• CME FedWatch showed roughly an 85% chance of a 25-basis-point hike; Q3 GDP was confirmed at 4.3%\n\nSources: https://analystledger.com/news.html\n\n#Fed #inflation #stocks #AnalystLedger"
+  "long": "The Fed's preferred inflation gauge moved further from target in November, raising the stakes for the January 26-27 meeting.\n\n• Core PCE rose 3.4% year over year vs 3.3% expected, the fastest since November 2023\n• Headline PCE ran at 3.8% vs 3.7% expected, despite a 7.9% drop in gasoline prices\n• CME FedWatch showed roughly an 85% chance of a 25-basis-point hike; Q3 GDP was confirmed at 4.3%\n\nSources: https://analystledger.com/news.html\n\n#Fed #inflation #stocks #AnalystLedger",
+  "posted_utc": "2026-12-23 20:52"
  },
  {
   "id": "news-semis-trump-signals-veto-chip-export-bill-2026-12-23",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Trump says chip bill risks a trade war",
   "card_lines": [
@@ -1431,11 +1388,12 @@
    "$LRCX and $AMAT each -1.9% around midday"
   ],
   "short": "Trump told the WSJ the chip export bill passed 331-0 by the House would likely cause a large-scale trade war. He has until Jan 1 to act. $NVDA $LRCX $AMAT https://analystledger.com/news.html #semiconductors",
-  "long": "Trump's comments put a possible veto of the Export Controls Modernization Act in play, a key variable for AI chipmakers and equipment suppliers.\n\n• The bill passed the House 331-0 and the Senate without objection; Trump has until January 1 to act\n• $NVDA was up about 3.6% midafternoon Wednesday after a 4.6% drop Tuesday; $LRCX and $AMAT were each down 1.9% around midday\n• Democrats, who take control of Congress January 3, have signaled they would re-pass it\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #China #AnalystLedger"
+  "long": "Trump's comments put a possible veto of the Export Controls Modernization Act in play, a key variable for AI chipmakers and equipment suppliers.\n\n• The bill passed the House 331-0 and the Senate without objection; Trump has until January 1 to act\n• $NVDA was up about 3.6% midafternoon Wednesday after a 4.6% drop Tuesday; $LRCX and $AMAT were each down 1.9% around midday\n• Democrats, who take control of Congress January 3, have signaled they would re-pass it\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #China #AnalystLedger",
+  "posted_utc": "2026-12-23 20:52"
  },
  {
   "id": "news-mp-china-weighs-rare-earth-export-ban-2026-12-23",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "China weighs rare earth ban; miners rally",
   "card_lines": [
@@ -1444,6 +1402,7 @@
    "China: ~91% of refined magnet rare earths (IEA)"
   ],
   "short": "Reuters: China is weighing broad rare earth export curbs, possibly a ban, if the US chip bill becomes law. $MP rose about 10% after a 14% jump Tuesday; $USAR +21%. https://analystledger.com/news.html #rareearths",
-  "long": "A possible Chinese response to the US chip export bill is putting critical-mineral supply chains back in focus.\n\n• Reuters reported Beijing is weighing broad rare earth export curbs, possibly an outright ban, if the bill becomes law\n• $MP was up about 10% after a 14% gain Tuesday; $USAR rose about 21% and $CRML about 37%\n• China produced about 91% of refined rare earths used in magnets in 2024 (IEA); a trade truce suspension expires January 10\n\nSources: https://analystledger.com/news.html\n\n#rareearths #China #AnalystLedger"
+  "long": "A possible Chinese response to the US chip export bill is putting critical-mineral supply chains back in focus.\n\n• Reuters reported Beijing is weighing broad rare earth export curbs, possibly an outright ban, if the bill becomes law\n• $MP was up about 10% after a 14% gain Tuesday; $USAR rose about 21% and $CRML about 37%\n• China produced about 91% of refined rare earths used in magnets in 2024 (IEA); a trade truce suspension expires January 10\n\nSources: https://analystledger.com/news.html\n\n#rareearths #China #AnalystLedger",
+  "posted_utc": "2026-12-23 20:52"
  }
 ]
