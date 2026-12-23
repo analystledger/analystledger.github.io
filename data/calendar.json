@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-22",
- "earnings_updated": "2026-12-22",
+ "updated": "2026-12-23",
+ "earnings_updated": "2026-12-23",
  "earnings": [
-  {
-   "date": "2026-12-22",
-   "ticker": "BHP",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-22",
-   "ticker": "DAVA",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-22",
-   "ticker": "KBH",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-22",
-   "ticker": "PAYX",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2027-01-06",
    "ticker": "JEF",
