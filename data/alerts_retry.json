@@ -248,5 +248,10 @@
   "id": "8543e320ae55",
   "reason": "price target moved 20%",
   "queued": "2026-12-22"
+ },
+ {
+  "id": "b38a1566ac5b",
+  "reason": "upgrade on a major stock",
+  "queued": "2026-12-23"
  }
 ]
