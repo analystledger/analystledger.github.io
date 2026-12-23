@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -99,14 +99,14 @@
   },
   {
    "bank": "UBS Global Wealth Management",
-   "strategist": "",
-   "target": 8200,
+   "strategist": "Ulrike Hoffmann-Burchardi",
+   "target": 7700,
    "horizon": "end-2027",
-   "date": "2026-11-18",
-   "note": "Expects gains but a volatile path.",
+   "date": "2026-12-18",
+   "note": "Cut from 8,200 on a lower valuation multiple and a tighter Fed outlook; neutral on US stocks.",
    "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/no-bear-sight-major-wall-130611909.html"
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/ubs-cuts-global-equity-target-but-sees-more-gains-what-investors-need-to-know-5094915"
    }
   },
   {
@@ -960,6 +960,25 @@
     {
      "name": "HedgeCo.Net",
      "url": "https://hedgeco.net/news/12/2026/hedge-funds-cut-gross-leverage-to-a-one-year-low-and-sell-tech-in-every-region-goldman-prime-data-shows.html"
+    }
+   ]
+  },
+  {
+   "id": "ubs-gwm-sp500-cut-7700-2026-12-18",
+   "date": "2026-12-18",
+   "bank": "UBS Global Wealth Management",
+   "topic": "Market outlook",
+   "headline": "7,700: UBS Wealth Management cuts its end-2027 S&P 500 target from 8,200",
+   "summary": "UBS Global Wealth Management, led on equities by Ulrike Hoffmann-Burchardi, lowered its S&P 500 target to 7,700, matching JPMorgan's Street-low forecast, and trimmed its MSCI ACWI target to 1,400 for December 2027. The cut mainly reflects a lower assumed price-to-earnings multiple, tied to a more restrictive Fed outlook and 2028 earnings estimates that sit below consensus.",
+   "why": "UBS still expects stocks to rise but stays neutral on US equities, prefers the eurozone, and suggests investors check portfolios for concentrated US tech positions and rebalance toward other sectors and bonds. The main uncertainty is how far the Fed tightens and whether that keeps valuations under pressure.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/ubs-cuts-global-equity-target-but-sees-more-gains-what-investors-need-to-know-5094915"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html"
     }
    ]
   }
