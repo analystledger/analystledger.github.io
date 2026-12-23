@@ -451,17 +451,17 @@
    "score": -2.28
   },
   {
-   "firm": "CFRA",
-   "scored": 24,
-   "avg_ret": -4.5,
-   "hit": 50,
-   "score": -2.44
-  },
-  {
    "firm": "Tigress Financial",
    "scored": 80,
    "avg_ret": -3.0,
    "hit": 45,
+   "score": -2.44
+  },
+  {
+   "firm": "CFRA",
+   "scored": 24,
+   "avg_ret": -4.5,
+   "hit": 50,
    "score": -2.44
   },
   {
