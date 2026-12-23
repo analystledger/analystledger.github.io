@@ -1406,5 +1406,44 @@
   "short": "Sector alert: Bitcoin jumps about 6% after Anthropic posts Claude research notes on Bitcoin cryptography upgrades. After hours: $MSTR +6%, $COIN +4%, $HOOD +3.7%. https://analystledger.com/news.html #crypto #stocks",
   "long": "Sector alert for crypto and crypto-linked stocks.\n\nBitcoin rallied late Tuesday after Anthropic published 222 Claude-credited cryptography notes on GitHub, including a review of a proposed Bitcoin upgrade.\n\n• $BTC cleared $48,000 at 21:51 UTC and was up 6% at $47,736 at 00:21 UTC\n• After hours: $MSTR +6%, $COIN +4%, $HOOD and $MARA +3.7% (Investing.com)\n• Affected group: $MSTR, $COIN, $HOOD, $MARA, $CLSK, $IBIT\n\nNot confirmed: that the notes caused the move; Anthropic has not linked them to prices and short liquidations were also cited.\n\nSources: https://analystledger.com/news.html\n\n#crypto #bitcoin #stocks #AnalystLedger",
   "posted_utc": "2026-12-23 06:13"
+ },
+ {
+  "id": "news-macro-core-pce-3-4-pct-hike-odds-2026-12-23",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Core PCE hits 3.4%, a three-year high",
+  "card_lines": [
+   "Core PCE 3.4% y/y vs 3.3% expected",
+   "Headline PCE 3.8% vs 3.7% expected",
+   "~85% odds of a January Fed hike (CME)"
+  ],
+  "short": "Core PCE inflation rose to 3.4% in November, above the 3.3% forecast and the highest since Nov 2023. Futures now price about an 85% chance of a January Fed hike. https://analystledger.com/news.html #Fed #inflation",
+  "long": "The Fed's preferred inflation gauge moved further from target in November, raising the stakes for the January 26-27 meeting.\n\n• Core PCE rose 3.4% year over year vs 3.3% expected, the fastest since November 2023\n• Headline PCE ran at 3.8% vs 3.7% expected, despite a 7.9% drop in gasoline prices\n• CME FedWatch showed roughly an 85% chance of a 25-basis-point hike; Q3 GDP was confirmed at 4.3%\n\nSources: https://analystledger.com/news.html\n\n#Fed #inflation #stocks #AnalystLedger"
+ },
+ {
+  "id": "news-semis-trump-signals-veto-chip-export-bill-2026-12-23",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Trump says chip bill risks a trade war",
+  "card_lines": [
+   "House passed export bill 331-0; deadline Jan 1",
+   "$NVDA +3.6% midafternoon after -4.6% Tuesday",
+   "$LRCX and $AMAT each -1.9% around midday"
+  ],
+  "short": "Trump told the WSJ the chip export bill passed 331-0 by the House would likely cause a large-scale trade war. He has until Jan 1 to act. $NVDA $LRCX $AMAT https://analystledger.com/news.html #semiconductors",
+  "long": "Trump's comments put a possible veto of the Export Controls Modernization Act in play, a key variable for AI chipmakers and equipment suppliers.\n\n• The bill passed the House 331-0 and the Senate without objection; Trump has until January 1 to act\n• $NVDA was up about 3.6% midafternoon Wednesday after a 4.6% drop Tuesday; $LRCX and $AMAT were each down 1.9% around midday\n• Democrats, who take control of Congress January 3, have signaled they would re-pass it\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #China #AnalystLedger"
+ },
+ {
+  "id": "news-mp-china-weighs-rare-earth-export-ban-2026-12-23",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "China weighs rare earth ban; miners rally",
+  "card_lines": [
+   "$MP up ~10% after a 14% gain on Tuesday",
+   "$USAR +21%, $CRML +37% by midafternoon",
+   "China: ~91% of refined magnet rare earths (IEA)"
+  ],
+  "short": "Reuters: China is weighing broad rare earth export curbs, possibly a ban, if the US chip bill becomes law. $MP rose about 10% after a 14% jump Tuesday; $USAR +21%. https://analystledger.com/news.html #rareearths",
+  "long": "A possible Chinese response to the US chip export bill is putting critical-mineral supply chains back in focus.\n\n• Reuters reported Beijing is weighing broad rare earth export curbs, possibly an outright ban, if the bill becomes law\n• $MP was up about 10% after a 14% gain Tuesday; $USAR rose about 21% and $CRML about 37%\n• China produced about 91% of refined rare earths used in magnets in 2024 (IEA); a trade truce suspension expires January 10\n\nSources: https://analystledger.com/news.html\n\n#rareearths #China #AnalystLedger"
  }
 ]
