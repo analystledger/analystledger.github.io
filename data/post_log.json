@@ -1287,5 +1287,13 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "error: image not live yet: https://analystledger.com/social/move-btc-up-2026-12-23.jpg"
+ },
+ "news-crypto-anthropic-quantum-notes-bitcoin-rally-2026-12-22": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
  }
 }

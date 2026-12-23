@@ -1,21 +1,5 @@
 [
  {
-  "id": "video-lesson-07",
-  "status": "posted",
-  "not_before": "2026-12-02T12:00:00+00:00",
-  "kicker": "Options lesson 7/8",
-  "title": "Event risk & expiry day",
-  "card_lines": [
-   "Why many option sellers close before big news.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 7/8: Event risk & expiry day. Why many option sellers close before big news.\n▶ https://youtube.com/shorts/KT6bUyoZ1tI\nhttps://analystledger.com/learn.html#events\n#options #investing",
-  "long": "Options lesson 7 of 8: Event risk & expiry day\n\nWhy many option sellers close before big news.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/KT6bUyoZ1tI\n📖 Full lesson, free: https://analystledger.com/learn.html#events\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-07.mp4",
-  "posted_utc": "2026-12-02 12:51"
- },
- {
   "id": "video-lesson-08",
   "status": "posted",
   "not_before": "2026-12-03T12:00:00+00:00",
@@ -1411,7 +1395,7 @@
  },
  {
   "id": "news-crypto-anthropic-quantum-notes-bitcoin-rally-2026-12-22",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Bitcoin jumps 6% on Anthropic crypto notes",
   "card_lines": [
@@ -1420,6 +1404,7 @@
    "After hours: $MSTR +6%, $COIN +4%"
   ],
   "short": "Sector alert: Bitcoin jumps about 6% after Anthropic posts Claude research notes on Bitcoin cryptography upgrades. After hours: $MSTR +6%, $COIN +4%, $HOOD +3.7%. https://analystledger.com/news.html #crypto #stocks",
-  "long": "Sector alert for crypto and crypto-linked stocks.\n\nBitcoin rallied late Tuesday after Anthropic published 222 Claude-credited cryptography notes on GitHub, including a review of a proposed Bitcoin upgrade.\n\n• $BTC cleared $48,000 at 21:51 UTC and was up 6% at $47,736 at 00:21 UTC\n• After hours: $MSTR +6%, $COIN +4%, $HOOD and $MARA +3.7% (Investing.com)\n• Affected group: $MSTR, $COIN, $HOOD, $MARA, $CLSK, $IBIT\n\nNot confirmed: that the notes caused the move; Anthropic has not linked them to prices and short liquidations were also cited.\n\nSources: https://analystledger.com/news.html\n\n#crypto #bitcoin #stocks #AnalystLedger"
+  "long": "Sector alert for crypto and crypto-linked stocks.\n\nBitcoin rallied late Tuesday after Anthropic published 222 Claude-credited cryptography notes on GitHub, including a review of a proposed Bitcoin upgrade.\n\n• $BTC cleared $48,000 at 21:51 UTC and was up 6% at $47,736 at 00:21 UTC\n• After hours: $MSTR +6%, $COIN +4%, $HOOD and $MARA +3.7% (Investing.com)\n• Affected group: $MSTR, $COIN, $HOOD, $MARA, $CLSK, $IBIT\n\nNot confirmed: that the notes caused the move; Anthropic has not linked them to prices and short liquidations were also cited.\n\nSources: https://analystledger.com/news.html\n\n#crypto #bitcoin #stocks #AnalystLedger",
+  "posted_utc": "2026-12-23 06:13"
  }
 ]
