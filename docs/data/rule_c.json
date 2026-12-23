@@ -34,7 +34,16 @@
     "why": "loss"
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": null,
+    "failed": [
+     "pe",
+     "g",
+     "profit"
+    ]
+   }
   },
   "NBIS": {
    "growth": null,
@@ -46,7 +55,8 @@
    },
    "peg_info_only": null,
    "pass": true,
-   "note": "no growth data, judged on analysts only"
+   "note": "no growth data, judged on analysts only",
+   "buffett_info_only": null
   },
   "COHR": {
    "growth": {
@@ -69,7 +79,15 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 59.7,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   }
   },
   "NVDA": {
    "growth": {
@@ -92,7 +110,14 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 15.1,
+    "failed": [
+     "pe"
+    ]
+   }
   },
   "STM": {
    "growth": null,
@@ -112,7 +137,15 @@
     "why": "nogrowth"
    },
    "pass": true,
-   "note": "no growth data, judged on analysts only"
+   "note": "no growth data, judged on analysts only",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 261.7,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   }
   },
   "LLY": {
    "growth": {
@@ -135,7 +168,15 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 42.6,
+    "failed": [
+     "pe",
+     "de"
+    ]
+   }
   },
   "JPM": {
    "growth": {
@@ -158,7 +199,12 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 12.4,
+    "failed": []
+   }
   },
   "AMZN": {
    "growth": {
@@ -181,7 +227,14 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 21.9,
+    "failed": [
+     "pe"
+    ]
+   }
   },
   "BMY": {
    "growth": {
@@ -196,7 +249,8 @@
    },
    "peg_info_only": null,
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": null
   },
   "GILD": {
    "growth": {
@@ -219,7 +273,17 @@
     "why": "loss"
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": null,
+    "failed": [
+     "pe",
+     "g",
+     "profit",
+     "de"
+    ]
+   }
   },
   "RTX": {
    "growth": {
@@ -234,7 +298,8 @@
    },
    "peg_info_only": null,
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": null
   },
   "PG": {
    "growth": {
@@ -257,7 +322,15 @@
     "why": "nogrowth"
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 26.0,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   }
   },
   "KO": {
    "growth": {
@@ -280,7 +353,14 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 27.4,
+    "failed": [
+     "pe"
+    ]
+   }
   },
   "CB": {
    "growth": {
@@ -295,7 +375,8 @@
    },
    "peg_info_only": null,
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": null
   },
   "QQQ": {
    "pass": true,
@@ -311,7 +392,8 @@
    },
    "peg_info_only": null,
    "pass": true,
-   "note": "no growth data, judged on analysts only"
+   "note": "no growth data, judged on analysts only",
+   "buffett_info_only": null
   },
   "MRK": {
    "growth": {
@@ -326,7 +408,8 @@
    },
    "peg_info_only": null,
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": null
   },
   "CLS": {
    "growth": {
@@ -349,7 +432,14 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 23.8,
+    "failed": [
+     "pe"
+    ]
+   }
   },
   "PLTR": {
    "growth": {
@@ -372,7 +462,15 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 145.2,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   }
   },
   "ALAB": {
    "growth": {
@@ -395,7 +493,14 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 89.6,
+    "failed": [
+     "pe"
+    ]
+   }
   },
   "PFE": {
    "growth": {
@@ -418,7 +523,15 @@
     "why": "nogrowth"
    },
    "pass": false,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 37.2,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   }
   },
   "VST": {
    "growth": {
@@ -441,7 +554,15 @@
     "why": null
    },
    "pass": true,
-   "note": ""
+   "note": "",
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 18.6,
+    "failed": [
+     "pe",
+     "de"
+    ]
+   }
   }
  }
 }
