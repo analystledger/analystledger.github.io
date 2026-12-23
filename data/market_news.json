@@ -1,5 +1,61 @@
 [
  {
+  "id": "nvda-sp-cuts-rating-aa-minus-governance-2026-12-22",
+  "date": "2026-12-22 17:05 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "S&P strips Nvidia of its AA rating over oversight lapses and warns of a further cut",
+  "summary": "S&P Global Ratings lowered Nvidia's long-term issuer rating one notch to AA- from AA on Tuesday with a negative outlook, the first downgrade by a major agency, citing weak executive oversight and internal controls after senior managers failed to disclose relationships as company policy requires; the short-term A-1+ rating was kept. Nvidia shares closed down 4.6% at $134.93, but roughly 93% of that decline came before the headline crossed around 12:05 p.m. ET, and the stock was little changed in Wednesday premarket trading.",
+  "why": "The cut matters for AI-infrastructure financing because Nvidia has guaranteed up to $118 billion of partner data-center projects, and S&P said leverage above 1.5 times EBITDA could trigger another downgrade, while Moody's still rates the company Aa1. The key open question is the outcome of congressional and other investigations into whether export restrictions were breached, which S&P flagged as a possible reason for a further cut.",
+  "tickers": [
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-/"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64399188/nvidia-credit-rating-succession-plan"
+   },
+   {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/nvidia-credit-rating-downgrade-sp-aa-minus-nvda-stock/"
+   }
+  ]
+ },
+ {
+  "id": "kbh-q4-fy26-miss-orders-drop-24-2026-12-22",
+  "date": "2026-12-22 21:05 UTC",
+  "impact": "medium",
+  "category": "Earnings",
+  "headline": "KB Home misses as net orders sink 24% and it guides Q1 margin as low as 11.2%",
+  "summary": "KB Home's fiscal fourth-quarter EPS of $1.07 and revenue of $1.54 billion, down 9% year over year, fell short of consensus of $1.23 and $1.56 billion, as net orders dropped 24% to 1,827 homes, the cancellation rate rose to 25% from 18% and housing gross margin slid to 14.1% from 17.0%. For the first quarter of fiscal 2027 it guided to 2,000-2,100 deliveries, $900-950 million of housing revenue and an 11.2%-12.8% gross margin excluding charges, which the CEO called the year's expected low point; shares fell 4.8% after hours Tuesday and were down about 3% in Wednesday premarket trading.",
+  "why": "The results are an early read on entry-level housing demand with 10-year Treasury yields near 5%, relevant to peers such as Lennar, D.R. Horton, PulteGroup and Toll Brothers. The open question is whether the margin trough in early 2027 is temporary, since the plan relies on narrowing its premium to resale homes and cutting costs while backlog value is down 5% to $1.34 billion.",
+  "tickers": [
+   "KBH",
+   "LEN",
+   "DHI",
+   "PHM",
+   "TOL"
+  ],
+  "sources": [
+   {
+    "name": "KB Home (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+   },
+   {
+    "name": "Invezz",
+    "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64398307/stock-market-today-dow-sp-500-futures-rise-ahead-of-pce-inflation-data-spcx-ant-kodk-in-focus"
+   }
+  ]
+ },
+ {
   "id": "crypto-anthropic-quantum-notes-bitcoin-rally-2026-12-22",
   "date": "2026-12-22 21:51 UTC",
   "impact": "high",
