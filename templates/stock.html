@@ -91,6 +91,28 @@
   <p class="muted">{{ _("No US quarterly filing data for this stock. Foreign companies such as TSMC or STMicroelectronics file annual reports in a different format, so this calculator cannot run for them yet.") }}</p>
   {% endif %}
 </section>
+
+<section class="card" id="buffett" style="margin-top:16px">
+  <h2 style="margin-top:0">{{ _("Buffett test") }}</h2>
+  {% set b = s.buffett %}
+  {% if b %}
+  <p class="muted small">{{ _("The screen Berkshire Hathaway's Todd Combs described for Apple in 2016: buy only if the stock costs 15 times earnings or less, earnings can grow about 7% a year for five years, and you are very confident earnings will be higher in five years. We measure the first two from the last 12 months' SEC filings and use a steady record (profit both years, positive cash flow, low debt) as a stand-in for the third. Information only; not part of the Ledger signal.") }}</p>
+  {% set B = fund_meta.buffett %}
+  {% macro res(ok) %}{% if ok is none %}<span class="muted">{{ _("No data") }}</span>{% elif ok %}<span class="up">{{ _("Pass") }}</span>{% else %}<span class="down">{{ _("Fail") }}</span>{% endif %}{% endmacro %}
+  <div class="tw"><table class="ev"><thead><tr><th>{{ _("Check") }}</th><th>{{ _("Value") }}</th><th>{{ _("Pass mark") }}</th><th>{{ _("Result") }}</th></tr></thead><tbody>
+  {% set c = b.checks %}
+  <tr><td>{{ _("Price / earnings (last 12 months)") }}</td><td>{% if b.pe %}{{ b.pe }}{% else %}{{ _("n/a – loss in the last 12 months") }}{% endif %}</td><td>≤ {{ B.pe_max }}</td><td>{{ res(c.pe.ok) }}</td></tr>
+  <tr><td>{{ _("Earnings per share growth (year on year)") }}</td><td>{% if c.g.v is not none %}{{ "%.1f"|format(c.g.v) }}%{% else %}—{% endif %}</td><td>{{ B.g_min }}–{{ B.g_max }}%</td><td>{{ res(c.g.ok) }}</td></tr>
+  <tr><td>{{ _("Profit in each of the last two 12-month periods") }}</td><td>—</td><td>{{ _("both positive") }}</td><td>{{ res(c.profit.ok) }}</td></tr>
+  <tr><td>{{ _("Operating cash flow (last full year)") }}</td>{% if b.financial %}<td>—</td><td colspan="2" class="muted">{{ _("not tested for banks and insurers") }}</td>{% else %}<td>{% if c.ocf.v is not none %}{{ "-" if c.ocf.v < 0 }}${{ "%.1f"|format((c.ocf.v / 1e9)|abs) }}bn{% else %}—{% endif %}</td><td>{{ _("must be positive") }}</td><td>{{ res(c.ocf.ok) }}</td>{% endif %}</tr>
+  <tr><td>{{ _("Long-term debt / equity") }}</td>{% if b.financial %}<td>—</td><td colspan="2" class="muted">{{ _("not tested for banks and insurers") }}</td>{% else %}<td>{% if c.de.v is not none %}{{ c.de.v }}{% else %}—{% endif %}</td><td>&lt; {{ B.de_max }}</td><td>{{ res(c.de.ok) }}</td>{% endif %}</tr>
+  </tbody></table></div>
+  <p><strong>{{ _("Result") }}: {% if b.result == "Pass" %}<span class="up">{{ _("Pass") }}</span>{% elif b.result == "Fail" %}<span class="down">{{ _("Fail") }}</span>{% else %}{{ _("No data") }}{% endif %}</strong></p>
+  <p class="note">{{ _("A low P/E on cyclical companies (chips, memory, commodities) often appears at peak earnings, and one year of growth says little about five; growth above 200% usually comes from a near-zero base and is not counted as steady. Buffett's third test is judgement: would you bet this company earns more in five years? For banks and insurers, cash flow and debt are not tested.") }}</p>
+  {% else %}
+  <p class="muted">{{ _("No US filing data for this stock, so the Buffett test cannot run.") }}</p>
+  {% endif %}
+</section>
 {% if s.news %}
 <h2>{{ _("Recent market news") }}</h2>
 <ul class="list">

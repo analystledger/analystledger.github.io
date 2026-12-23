@@ -12,7 +12,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from articles import load_articles  # noqa: E402
 from analyst_scores import MIN_CALLS, norm_firm, score_all  # noqa: E402
-from ledger_signal import DEFAULTS, fundamentals_checks, peg, signal  # noqa: E402
+import re as _re  # noqa: E402
+from ledger_signal import BUFFETT, DEFAULTS, buffett, fundamentals_checks, peg, signal  # noqa: E402
 from common import ACTIONS, DATA, DOCS, ROOT, config, load_json, save_json, slugify, stance  # noqa: E402
 
 CFG = config()
@@ -193,6 +194,10 @@ def main():
     save_json(os.path.join(DOCS, "data", "firm_ranking.json"),
               {"updated": __import__("datetime").date.today().isoformat(), "min_calls": MIN_CALLS,
                "firms": [{k: f.get(k) for k in ("firm", "scored", "avg_ret", "hit", "score")} for f in ranked]})
+    # Banks/insurers: cash flow and debt ratios don't apply in the Buffett test
+    FIN_TICKERS = {"JPM", "BAC", "WFC", "C", "GS", "MS", "SCHW", "USB", "PNC", "TFC", "COF", "AXP", "BK", "STT",
+                   "CB", "TRV", "ALL", "PGR", "AIG", "MET", "PRU", "AFL", "HIG", "BRK.B", "BRK-B", "MMC", "AON", "BLK"}
+    FIN_RE = _re.compile(r"\b(Bank|Bancorp|Bancshares|Financial|Insurance|Assurance|Capital One)\b", _re.I)
     # Ledger signal + fundamentals for each stock page (see scripts/ledger_signal.py)
     fund_all = load_json(os.path.join(DATA, "fundamentals.json"), {}) or {}
     firm_scores = {f["firm"]: f["score"] for f in ranked if (f.get("score") or 0) > 0}
@@ -204,7 +209,9 @@ def main():
         s["fund"] = f
         s["fund_checks"] = dict(fundamentals_checks(f))
         s["peg"] = peg(f, hist["p"][-1][1] if hist.get("p") else None)
-    fund_meta = {"updated": fund_all.get("updated"), "defaults": DEFAULTS}
+        fin = s["ticker"] in FIN_TICKERS or bool(FIN_RE.search(s.get("company") or ""))
+        s["buffett"] = buffett(f, hist["p"][-1][1] if hist.get("p") else None, financial=fin)
+    fund_meta = {"updated": fund_all.get("updated"), "defaults": DEFAULTS, "buffett": BUFFETT}
     ranked_analysts = sorted([a for a in a_list if a["ranked"]], key=lambda a: a["score"], reverse=True)
 
     common = dict(updated=meta.get("updated_utc", ""), total=len(events),
