@@ -1,5 +1,110 @@
 [
  {
+  "id": "macro-core-pce-3-4-pct-hike-odds-2026-12-23",
+  "date": "2026-12-23 13:30 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "Core PCE climbs to 3.4%, a three-year high, cementing bets on a January Fed hike",
+  "summary": "The Fed's preferred inflation gauge, core PCE, rose 3.4% year over year in November, up from 3.3% in October and above the 3.3% consensus, the fastest pace since November 2023, while headline PCE ran at 3.8% versus 3.7% expected even as gasoline prices fell 7.9% on the month. Monthly core prices rose 0.2% as forecast, real consumer spending grew 0.3%, and third-quarter GDP was confirmed at a 4.3% annualized pace; futures afterwards priced roughly an 83%-85% chance of a 25-basis-point hike at the January 26-27 meeting, while stocks traded slightly higher at midday.",
+  "why": "A third Fed hike would raise funding costs further for rate-sensitive groups already under pressure, including homebuilders after November new home sales sank 26% year over year to 562,000 and banks, whose KBW index is more than 20% below its August peak. The open question is whether softer signals, such as a surprise 1.5% drop in core capital goods orders and fourth-quarter growth estimates of just 1.5%-2.4%, persuade policymakers to pause despite sticky services inflation.",
+  "tickers": [
+   "SPY",
+   "XHB",
+   "KBE"
+  ],
+  "sources": [
+   {
+    "name": "Reuters (via KWSN)",
+    "url": "https://kwsn.com/2026/12/23/monthly-us-inflation-slows-as-expected-in-november/"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   }
+  ]
+ },
+ {
+  "id": "semis-trump-signals-veto-chip-export-bill-2026-12-23",
+  "date": "2026-12-23 12:10 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Trump warns chip export bill risks a large-scale trade war, hinting at a veto",
+  "summary": "President Trump told the Wall Street Journal the Export Controls Modernization Act, passed 331-0 by the House and without objection by the Senate, would likely spark a large-scale trade war and could drive chip stocks down substantially, adding that only Nvidia's Blackwell and future elite chips should be withheld from China. He has until January 1 to act, and Nvidia, which fell 4.6% on Tuesday, was up about 3.6% by mid-afternoon Wednesday, while equipment makers Lam Research and Applied Materials were each down 1.9% around midday.",
+  "why": "The bill's limits on advanced AI chips and chipmaking tools sold to China, and its pressure on allies such as the Netherlands and Japan, matter most for Nvidia, AMD and equipment suppliers including Lam, Applied Materials and KLA. A veto may only delay matters, because Democrats who take control of Congress on January 3 have signaled they would re-pass the bill with enough support to override, and the key limits would in any case phase in over 150 days plus a possible 90-day waiver.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "LRCX",
+   "AMAT",
+   "KLAC"
+  ],
+  "sources": [
+   {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+   }
+  ]
+ },
+ {
+  "id": "mp-china-weighs-rare-earth-export-ban-2026-12-23",
+  "date": "2026-12-23 09:25 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "China weighs a rare earth export ban over US chip bill, extending miners' rally",
+  "summary": "Reuters reported that Beijing is considering broad new rare earth export curbs, possibly an outright ban, if the US chip export bill becomes law, including controls on foreign-made chipmaking equipment that contains Chinese rare earths; China supplied an estimated 91% of refined rare earths used in magnets in 2024. US producers extended Tuesday's gains, with MP Materials up about 10% by early afternoon after a 14% jump the prior session, while USA Rare Earth rose about 21% and Critical Metals about 37% by mid-afternoon.",
+  "why": "Wider curbs would hit magnet-dependent makers of EVs, defense systems and chip equipment, and Reuters said several US firms are still waiting on renewals of licenses for Chinese magnets that lapsed in November. Reuters could not confirm whether Beijing has decided on any measure, and a suspension of China's broader October 2025 rules expires January 10 while the two sides discuss extending the truce.",
+  "tickers": [
+   "MP",
+   "USAR",
+   "CRML",
+   "REMX"
+  ],
+  "sources": [
+   {
+    "name": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html"
+   },
+   {
+    "name": "US News (Reuters)",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   }
+  ]
+ },
+ {
+  "id": "hubg-ey-declines-reappointment-auditor-2026-12-22",
+  "date": "2026-12-22 22:00 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Hub Group drops as much as 20% after EY quits as auditor, citing independence concerns",
+  "summary": "Hub Group disclosed in a Tuesday evening 8-K that Ernst & Young will not stand for reappointment to audit its 2026 statements, with EY citing the removal of independent directors who oversaw the company's restatement and doubts about its commitment to timely fixes. The freight broker, which has not reported results since the third quarter of 2025 and is restating figures back to 2023, has hired BDO USA and asked Nasdaq for more time to file; shares fell about 20% in early trading Wednesday and were down about 13% in mid-afternoon.",
+  "why": "An auditor exit on governance grounds is a rare signal that raises scrutiny of the board and of disclosure quality in the truckload and intermodal sector, where Hub competes with J.B. Hunt. The key risk is listing status: the company said Nasdaq's panel may refuse its extension request and suspend or delist the shares, and the exception cannot run beyond March 12.",
+  "tickers": [
+   "HUBG"
+  ],
+  "sources": [
+   {
+    "name": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000940942/000119312526506924/d191954d8k.htm"
+   },
+   {
+    "name": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil"
+   }
+  ]
+ },
+ {
   "id": "nvda-sp-cuts-rating-aa-minus-governance-2026-12-22",
   "date": "2026-12-22 17:05 UTC",
   "impact": "medium",
