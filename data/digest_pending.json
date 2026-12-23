@@ -33,5 +33,19 @@
   "line": "📉 Cuts target: Argus (Jim Kelleher) cuts target on $MU — Buy; PT $1,500 → $1,200.",
   "image": "social/alert-8543e320ae55.png",
   "added": "2026-12-22T21:56:08.010404+00:00"
+ },
+ {
+  "id": "move-smh-down-2026-12-23",
+  "title": "Chip stocks fall 4.7% today",
+  "line": "Sector move: Chip stocks ($SMH) -4.7% vs the previous close; $AMD -5.8%, $NVDA -4.6%, $MU -3.3%. News and context:",
+  "image": "social/move-smh-down-2026-12-23.png",
+  "added": "2026-12-23T00:48:14.037317+00:00"
+ },
+ {
+  "id": "move-btc-up-2026-12-23",
+  "title": "Bitcoin rises 5.7% today",
+  "line": "Sector move: Bitcoin +5.7% since 00:00 UTC; $MSTR +6.1%, $MARA -0.4%, $HOOD +0.3%. News and context:",
+  "image": "social/move-btc-up-2026-12-23.png",
+  "added": "2026-12-23T00:58:24.494663+00:00"
  }
 ]

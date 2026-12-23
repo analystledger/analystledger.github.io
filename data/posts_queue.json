@@ -1,37 +1,5 @@
 [
  {
-  "id": "video-lesson-05",
-  "status": "posted",
-  "not_before": "2026-11-30T12:00:00+00:00",
-  "kicker": "Options lesson 5/8",
-  "title": "Expected move & sigma bands",
-  "card_lines": [
-   "What option prices imply — and why real markets break the bell curve.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 5/8: Expected move & sigma bands. What option prices imply — and why real markets break the bell curve.\n▶ https://youtube.com/shorts/fWcrZIj2tTc\nhttps://analystledger.com/learn.html#sigma\n#options #investing",
-  "long": "Options lesson 5 of 8: Expected move & sigma bands\n\nWhat option prices imply — and why real markets break the bell curve.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/fWcrZIj2tTc\n📖 Full lesson, free: https://analystledger.com/learn.html#sigma\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-05.mp4",
-  "posted_utc": "2026-12-01 03:24"
- },
- {
-  "id": "video-lesson-06",
-  "status": "posted",
-  "not_before": "2026-12-01T12:00:00+00:00",
-  "kicker": "Options lesson 6/8",
-  "title": "Position sizing: the 1–2% rule",
-  "card_lines": [
-   "Decide your maximum loss before you trade.",
-   "1-minute video on YouTube",
-   "Full lesson free at analystledger.com"
-  ],
-  "short": "Options lesson 6/8: Position sizing: the 1–2% rule. Decide your maximum loss before you trade.\n▶ https://youtube.com/shorts/l0joOHtLydo\nhttps://analystledger.com/learn.html#sizing\n#options #investing",
-  "long": "Options lesson 6 of 8: Position sizing: the 1–2% rule\n\nDecide your maximum loss before you trade.\n\n▶ Watch the 1-minute video: https://youtube.com/shorts/l0joOHtLydo\n📖 Full lesson, free: https://analystledger.com/learn.html#sizing\n\nAll lessons: https://www.youtube.com/@AnalystLedger\n\n#options #investing #AnalystLedger",
-  "video": "videos/lesson-06.mp4",
-  "posted_utc": "2026-12-01 12:50"
- },
- {
   "id": "video-lesson-07",
   "status": "posted",
   "not_before": "2026-12-02T12:00:00+00:00",
@@ -1413,7 +1381,7 @@
  },
  {
   "id": "move-smh-down-2026-12-23",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector move",
   "title": "Chip stocks fall 4.7% today",
   "card_lines": [
@@ -1423,11 +1391,12 @@
   ],
   "short": "Sector move: Chip stocks ($SMH) -4.7% vs the previous close; $AMD -5.8%, $NVDA -4.6%, $MU -3.3%. News and context: https://analystledger.com/news.html #semiconductors #stocks",
   "long": "Sector move: Chip stocks ($SMH) fell 4.7% against the previous close as of 00:48 UTC.\n\n• $AMD -5.8%\n• $NVDA -4.6%\n• $MU -3.3%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#semiconductors #stocks",
-  "source": "rules"
+  "source": "rules",
+  "posted_utc": "2026-12-23 01:08"
  },
  {
   "id": "move-btc-up-2026-12-23",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector move",
   "title": "Bitcoin rises 5.7% today",
   "card_lines": [
@@ -1437,6 +1406,7 @@
   ],
   "short": "Sector move: Bitcoin +5.7% since 00:00 UTC; $MSTR +6.1%, $MARA -0.4%, $HOOD +0.3%. News and context: https://analystledger.com/news.html #crypto #stocks",
   "long": "Sector move: Bitcoin rose 5.7% since 00:00 UTC as of 00:48 UTC.\n\n• $MSTR +6.1%\n• $MARA -0.4%\n• $HOOD +0.3%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#crypto #stocks",
-  "source": "rules"
+  "source": "rules",
+  "posted_utc": "2026-12-23 01:08"
  }
 ]
