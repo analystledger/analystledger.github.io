@@ -3,14 +3,14 @@
  "top_firms": [
   "Northland",
   "CICC",
-  "China Renaissance",
   "MKM Partners",
+  "China Renaissance",
   "Summit Insights Group",
   "Benchmark",
   "Craig-Hallum",
   "Tudor Pickering",
   "New Street Research",
-  "Melius Research"
+  "Rosenblatt"
  ],
  "stocks": {
   "INTC": {
@@ -19,10 +19,12 @@
     "how": "revenue Q3 2026 +20.9% vs a year earlier"
    },
    "analysts": {
-    "ok": true,
-    "sells": [],
+    "ok": false,
+    "sells": [
+     "Rosenblatt Sell"
+    ],
     "downgrades": [],
-    "top_firm_buys": 4
+    "top_firm_buys": 3
    },
    "peg_info_only": {
     "eps": -2.2672,
@@ -42,7 +44,7 @@
      "profit"
     ]
    },
-   "pass": true,
+   "pass": false,
    "note": ""
   },
   "NBIS": {
@@ -51,7 +53,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 2
+    "top_firm_buys": 3
    },
    "peg_info_only": null,
    "buffett_info_only": null,
@@ -67,7 +69,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 3
+    "top_firm_buys": 4
    },
    "peg_info_only": {
     "eps": 4.7683,
@@ -98,7 +100,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 5
+    "top_firm_buys": 6
    },
    "peg_info_only": {
     "eps": 9.3548,
@@ -215,7 +217,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 4
+    "top_firm_buys": 5
    },
    "peg_info_only": {
     "eps": 12.3322,
@@ -450,7 +452,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 1
+    "top_firm_buys": 2
    },
    "peg_info_only": {
     "eps": 1.4255,
