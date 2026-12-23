@@ -1275,5 +1275,17 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "ok"
+ },
+ "move-smh-down-2026-12-23": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "error: image not live yet: https://analystledger.com/social/move-smh-down-2026-12-23.jpg"
+ },
+ "move-btc-up-2026-12-23": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "error: image not live yet: https://analystledger.com/social/move-btc-up-2026-12-23.jpg"
  }
 }
