@@ -3,6 +3,13 @@
  "earnings_updated": "2026-12-23",
  "earnings": [
   {
+   "date": "2026-12-24",
+   "ticker": "HUBG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2026-12-29",
    "ticker": "BHP",
    "hour": "",
@@ -27,6 +34,13 @@
    "date": "2027-01-06",
    "ticker": "MSM",
    "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-06",
+   "ticker": "STZ",
+   "hour": "amc",
    "quarter": null,
    "year": null
   },
@@ -248,6 +262,13 @@
    "year": null
   },
   {
+   "date": "2027-01-22",
+   "ticker": "SLB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2027-01-25",
    "ticker": "AGNC",
    "hour": "",
@@ -321,6 +342,13 @@
    "date": "2027-01-26",
    "ticker": "BXP",
    "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-26",
+   "ticker": "HAL",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -704,6 +732,13 @@
   },
   {
    "date": "2027-01-29",
+   "ticker": "BEP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
    "ticker": "BEPC",
    "hour": "",
    "quarter": null,
@@ -755,6 +790,13 @@
    "date": "2027-01-29",
    "ticker": "MOG.A",
    "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "REGN",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -915,6 +957,13 @@
   {
    "date": "2027-02-02",
    "ticker": "HUBB",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
+   "ticker": "INNV",
    "hour": "",
    "quarter": null,
    "year": null
@@ -2125,6 +2174,13 @@
   },
   {
    "date": "2027-02-10",
+   "ticker": "NE",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-10",
    "ticker": "ROL",
    "hour": "",
    "quarter": null,
@@ -2224,6 +2280,13 @@
   {
    "date": "2027-02-11",
    "ticker": "ALNY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-11",
+   "ticker": "AVLN",
    "hour": "",
    "quarter": null,
    "year": null
@@ -2342,6 +2405,13 @@
   },
   {
    "date": "2027-02-11",
+   "ticker": "IA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-11",
    "ticker": "IR",
    "hour": "",
    "quarter": null,
@@ -2364,6 +2434,13 @@
   {
    "date": "2027-02-11",
    "ticker": "MLCO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-11",
+   "ticker": "MVBF",
    "hour": "",
    "quarter": null,
    "year": null
