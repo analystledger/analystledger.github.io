@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-23 02:45 UTC",
+ "updated_utc": "2026-12-23 06:10 UTC",
  "total_events": 1095,
  "new_events": 0,
  "log": [
   "FMP: no FMP_API_KEY set - skipped",
   "Finnhub: no FINNHUB_API_KEY set - skipped",
   "News (Claude): 1095 events",
-  "Prices: 706 tickers updated, 15 rating prices filled, 0 failed",
+  "Prices: 0 tickers updated, 0 rating prices filled, 0 failed",
   "Alerts queued: 0 pending"
  ]
 }

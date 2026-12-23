@@ -197,7 +197,7 @@
      "name": "Analyst ratings",
      "dir": "pos",
      "str": "High",
-     "text": "78% of 65 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "text": "78% of 65 analysts say buy; 2 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -2489,9 +2489,9 @@
     },
     {
      "name": "Analyst ratings",
-     "dir": "pos",
+     "dir": "neu",
      "str": "High",
-     "text": "76% of 29 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "text": "76% of 29 analysts say buy; 0 upgrades and 1 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -2521,7 +2521,7 @@
     }
    ],
    "neg": 4,
-   "pos": 7,
+   "pos": 4,
    "next_earnings": "2027-02-09",
    "news": [],
    "fundamentals": {
@@ -3178,7 +3178,7 @@
      "name": "Analyst ratings",
      "dir": "pos",
      "str": "Medium",
-     "text": "64% of 25 analysts say buy; 0 upgrades and 0 downgrades in the last 30 days."
+     "text": "64% of 25 analysts say buy; 1 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
