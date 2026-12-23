@@ -1,6 +1,5 @@
-{"t":"AXTA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"AXTA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 31.53],
 ["2021-12-23", 31.82],
 ["2021-12-27", 32.42],
 ["2021-12-28", 32.8],
@@ -1255,12 +1254,15 @@
 ["2026-12-18", 36.74],
 ["2026-12-21", 37.24]],
 "a":[
+["2026-12-03", "UBS", "Neutral", "Buy", "upgrade", 45.0, 36.0],
+["2026-11-30", "Deutsche Bank", "Hold", "Buy", "upgrade", 46.0, 37.0],
 ["2026-11-02", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 35.0, 36.0],
 ["2026-10-30", "JP Morgan", "Neutral", "Neutral", "pt_change", 34.0, 33.0],
 ["2026-10-30", "Barclays", "Overweight", "Overweight", "pt_change", 44.0, 45.0],
 ["2026-10-13", "Barclays", "", "Overweight", "initiate", 45.0, null],
 ["2026-10-05", "UBS", "Neutral", "Neutral", "pt_change", 36.0, 39.0],
 ["2026-09-11", "Keybanc", "", "Overweight", "initiate", 47.0, null],
+["2026-07-29", "UBS", "Neutral", "Neutral", "pt_change", 39.0, 37.0],
 ["2026-07-29", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 39.0, 35.0],
 ["2026-07-29", "Baird", "Neutral", "Neutral", "pt_change", 37.0, 35.0],
 ["2026-07-08", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 36.0, 34.0],

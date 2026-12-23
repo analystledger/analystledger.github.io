@@ -1,6 +1,5 @@
-{"t":"CADL","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"CADL","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 7.84],
 ["2021-12-23", 8.4],
 ["2021-12-27", 7.81],
 ["2021-12-28", 7.45],
@@ -1255,6 +1254,15 @@
 ["2026-12-18", 2.66],
 ["2026-12-21", 2.42]],
 "a":[
+["2026-12-01", "Jefferies", "Buy", "Hold", "downgrade", 4.0, 22.0],
+["2026-12-01", "B of A Securities", "Buy", "Underperform", "downgrade", 1.0, 15.0],
+["2026-12-01", "Stifel", "Buy", "Buy", "pt_change", 9.0, 19.0],
+["2026-12-01", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 8.0, 18.0],
+["2026-11-30", "LifeSci Capital", "Outperform", "Market Perform", "downgrade", null, null],
+["2026-11-16", "Citigroup", "Buy", "Buy", "pt_change", 20.0, 26.0],
+["2026-11-13", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 18.0, 23.0],
+["2026-11-13", "Canaccord Genuity", "Buy", "Buy", "pt_change", 13.0, 25.0],
+["2026-11-13", "Stifel", "Buy", "Buy", "pt_change", 19.0, 22.0],
 ["2026-10-22", "Jefferies", "", "Buy", "initiate", 25.0, null],
 ["2026-09-21", "B of A Securities", "Neutral", "Buy", "upgrade", 18.0, 12.0],
 ["2026-08-14", "B of A Securities", "Neutral", "Neutral", "pt_change", 12.0, 9.0],

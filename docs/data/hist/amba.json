@@ -1,6 +1,5 @@
-{"t":"AMBA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"AMBA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 197.35],
 ["2021-12-23", 200.58],
 ["2021-12-27", 209.4],
 ["2021-12-28", 203.71],
@@ -1255,6 +1254,14 @@
 ["2026-12-18", 34.71],
 ["2026-12-21", 34.92]],
 "a":[
+["2026-11-25", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 42.0, 70.0],
+["2026-11-25", "Roth Capital", "Neutral", "Neutral", "pt_change", 35.0, 65.0],
+["2026-11-25", "Stifel", "Buy", "Buy", "pt_change", 50.0, 80.0],
+["2026-11-25", "Susquehanna", "Positive", "Positive", "pt_change", 50.0, 110.0],
+["2026-11-25", "Rosenblatt", "Buy", "Buy", "pt_change", 55.0, 120.0],
+["2026-11-25", "Needham", "Buy", "Buy", "reiterate", 45.0, null],
+["2026-11-23", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 70.0, 96.0],
+["2026-11-23", "Rosenblatt", "Buy", "Buy", "pt_change", 120.0, 120.0],
 ["2026-09-16", "Rosenblatt", "Buy", "Buy", "pt_change", 120.0, 120.0],
 ["2026-09-04", "Roth Capital", "Neutral", "Neutral", "pt_change", 65.0, 90.0],
 ["2026-09-04", "Stifel", "Buy", "Buy", "pt_change", 90.0, 106.0],

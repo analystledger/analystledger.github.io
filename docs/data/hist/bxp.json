@@ -1,6 +1,5 @@
-{"t":"BXP","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"BXP","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 114.67],
 ["2021-12-23", 114.26],
 ["2021-12-27", 115.9],
 ["2021-12-28", 115.31],
@@ -1255,8 +1254,12 @@
 ["2026-12-18", 62.75],
 ["2026-12-21", 62.99]],
 "a":[
+["2026-12-04", "JP Morgan", "Overweight", "Overweight", "pt_change", 80.0, 81.0],
+["2026-12-02", "Wells Fargo", "Overweight", "Overweight", "pt_change", 70.0, 82.0],
+["2026-11-13", "UBS", "Neutral", "Neutral", "pt_change", 66.0, 70.0],
 ["2026-10-29", "Piper Sandler", "Neutral", "Neutral", "pt_change", 65.0, 64.0],
 ["2026-10-28", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 66.0, 65.0],
+["2026-10-19", "Piper Sandler", "Overweight", "Neutral", "downgrade", 64.0, 72.0],
 ["2026-10-12", "Piper Sandler", "Overweight", "Overweight", "pt_change", 72.0, 88.0],
 ["2026-09-21", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 67.0, 71.0],
 ["2026-09-17", "Scotiabank", "Sector Outperform", "Sector Outperform", "pt_change", 73.0, 76.0],
@@ -1452,6 +1455,5 @@
 ["2021-05-04", "Argus Research", "", "Buy", "pt_change", 120.0, 100.0],
 ["2021-04-19", "Deutsche Bank", "", "Hold", "pt_change", 107.0, 103.0],
 ["2021-04-14", "Mizuho", "", "Neutral", "pt_change", 107.0, 86.0],
-["2021-03-15", "Truist Securities", "Buy", "Hold", "downgrade", 109.0, null],
-["2020-12-21", "JP Morgan", "Neutral", "Underweight", "downgrade", null, 94.0]],
+["2021-03-15", "Truist Securities", "Buy", "Hold", "downgrade", 109.0, null]],
 "r":[["2026-09", 5, 7, 10, 0, 0], ["2026-10", 4, 7, 11, 0, 0], ["2026-11", 4, 7, 11, 0, 0], ["2026-12", 3, 7, 12, 0, 0]]}

@@ -1,6 +1,5 @@
-{"t":"MRNA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"MRNA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 251.36],
 ["2021-12-23", 249.99],
 ["2021-12-27", 246.88],
 ["2021-12-28", 241.44],
@@ -1255,6 +1254,9 @@
 ["2026-12-18", 240.76],
 ["2026-12-21", 245.66]],
 "a":[
+["2026-12-03", "Deutsche Bank", "Hold", "Sell", "downgrade", 175.0, null],
+["2026-11-17", "JP Morgan", "Underweight", "Underweight", "pt_change", 102.0, 77.0],
+["2026-11-17", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 200.0, 95.0],
 ["2026-11-09", "Goldman Sachs", "Neutral", "Neutral", "pt_change", 195.0, 137.0],
 ["2026-11-09", "Piper Sandler", "Overweight", "Overweight", "reiterate", 305.0, 230.0],
 ["2026-10-27", "William Blair", "Outperform", "Market Perform", "downgrade", null, null],

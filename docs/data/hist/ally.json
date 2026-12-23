@@ -1,6 +1,5 @@
-{"t":"ALLY","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"ALLY","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 47.24],
 ["2021-12-23", 47.58],
 ["2021-12-27", 47.63],
 ["2021-12-28", 47.9],
@@ -1255,6 +1254,9 @@
 ["2026-12-18", 36.43],
 ["2026-12-21", 36.96]],
 "a":[
+["2026-12-08", "JP Morgan", "Overweight", "Overweight", "pt_change", 40.0, 44.0],
+["2026-12-08", "Piper Sandler", "", "Overweight", "initiate", 44.0, null],
+["2026-12-07", "Citizens", "", "Market Outperform", "initiate", 47.0, null],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 48.0, 50.0],
 ["2026-10-26", "Truist Securities", "Buy", "Buy", "pt_change", 48.0, 50.0],
 ["2026-10-21", "JP Morgan", "Overweight", "Overweight", "pt_change", 44.0, 43.0],
@@ -1456,6 +1458,5 @@
 ["2021-04-01", "Morgan Stanley", "", "Overweight", "pt_change", 56.0, 51.0],
 ["2021-01-25", "Morgan Stanley", "", "Overweight", "pt_change", 51.0, 47.0],
 ["2021-01-13", "Credit Suisse", "", "Outperform", "pt_change", 42.0, 34.0],
-["2021-01-04", "Barclays", "Equal-Weight", "Overweight", "upgrade", null, null],
-["2020-12-21", "RBC Capital", "", "Outperform", "initiate", 41.0, null]],
+["2021-01-04", "Barclays", "Equal-Weight", "Overweight", "upgrade", null, null]],
 "r":[["2026-09", 5, 10, 3, 0, 0], ["2026-10", 4, 9, 5, 0, 0], ["2026-11", 4, 9, 5, 0, 0], ["2026-12", 6, 9, 5, 0, 0]]}

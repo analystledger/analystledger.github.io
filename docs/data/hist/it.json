@@ -1,6 +1,5 @@
-{"t":"IT","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"IT","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 324.66],
 ["2021-12-23", 325.53],
 ["2021-12-27", 335.58],
 ["2021-12-28", 332.84],
@@ -1266,6 +1265,7 @@
 ["2026-10-13", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 212.0, 206.0],
 ["2026-10-08", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 182.0, 177.0],
 ["2026-10-05", "UBS", "Neutral", "Neutral", "pt_change", 208.0, 196.0],
+["2026-09-04", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 198.0, 164.0],
 ["2026-08-18", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 206.0, 214.0],
 ["2026-08-05", "UBS", "Neutral", "Neutral", "pt_change", 196.0, 164.0],
 ["2026-08-05", "Goldman Sachs", "Neutral", "Neutral", "pt_change", 181.0, 162.0],

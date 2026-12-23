@@ -1,6 +1,5 @@
-{"t":"CSX","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"CSX","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 36.08],
 ["2021-12-23", 36.79],
 ["2021-12-27", 37.19],
 ["2021-12-28", 37.42],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 48.13],
 ["2026-12-21", 48.1]],
 "a":[
+["2026-12-08", "Jefferies", "Buy", "Hold", "downgrade", 55.0, 58.0],
 ["2026-10-27", "Susquehanna", "Positive", "Positive", "pt_change", 60.0, 55.0],
 ["2026-10-23", "Citigroup", "Neutral", "Neutral", "pt_change", 54.0, 53.0],
 ["2026-10-22", "UBS", "Buy", "Buy", "pt_change", 60.0, 54.0],
@@ -1265,6 +1265,7 @@
 ["2026-10-07", "Citigroup", "Neutral", "Neutral", "pt_change", 53.0, 54.0],
 ["2026-10-05", "JP Morgan", "Overweight", "Overweight", "pt_change", 57.0, 58.0],
 ["2026-10-02", "Susquehanna", "Positive", "Positive", "pt_change", 55.0, 59.0],
+["2026-09-24", "RBC Capital", "Outperform", "Outperform", "pt_change", 53.0, 54.0],
 ["2026-09-18", "B of A Securities", "Buy", "Buy", "pt_change", 55.0, 56.0],
 ["2026-07-24", "Citigroup", "Neutral", "Neutral", "pt_change", 54.0, 53.0],
 ["2026-07-23", "JP Morgan", "Overweight", "Overweight", "pt_change", 58.0, 56.0],
@@ -1285,6 +1286,7 @@
 ["2026-07-06", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 32.0, 30.0],
 ["2026-06-25", "Barclays", "Overweight", "Overweight", "pt_change", 55.0, 47.0],
 ["2026-06-25", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 47.0, 46.0],
+["2026-06-24", "RBC Capital", "Outperform", "Outperform", "pt_change", 51.0, 47.0],
 ["2026-06-17", "B of A Securities", "Buy", "Buy", "pt_change", 53.0, 51.0],
 ["2026-05-19", "B of A Securities", "Buy", "Buy", "pt_change", 51.0, 49.0],
 ["2026-04-24", "Baird", "Outperform", "Outperform", "pt_change", 47.0, 40.0],

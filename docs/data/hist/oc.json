@@ -1,6 +1,5 @@
-{"t":"OC","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"OC","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 87.3],
 ["2021-12-23", 88.83],
 ["2021-12-27", 89.72],
 ["2021-12-28", 90.16],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 129.94],
 ["2026-12-21", 129.63]],
 "a":[
+["2026-12-09", "Wells Fargo", "Overweight", "Overweight", "pt_change", 144.0, 133.0],
 ["2026-11-09", "Citigroup", "Buy", "Buy", "pt_change", 156.0, 177.0],
 ["2026-11-05", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 119.0, 127.0],
 ["2026-11-05", "Wells Fargo", "Overweight", "Overweight", "pt_change", 133.0, 125.0],
@@ -1267,6 +1267,7 @@
 ["2026-10-07", "RBC Capital", "Outperform", "Sector Perform", "downgrade", 127.0, 172.0],
 ["2026-10-06", "Barclays", "Overweight", "Overweight", "pt_change", 162.0, 177.0],
 ["2026-10-01", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 185.0, 194.0],
+["2026-09-28", "B of A Securities", "Buy", "Buy", "pt_change", 155.0, 174.0],
 ["2026-09-11", "Wells Fargo", "Overweight", "Overweight", "pt_change", 150.0, 172.0],
 ["2026-08-25", "DA Davidson", "", "Buy", "initiate", 190.0, null],
 ["2026-08-07", "Citigroup", "Buy", "Buy", "pt_change", 177.0, 149.0],

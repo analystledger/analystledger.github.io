@@ -1,6 +1,5 @@
-{"t":"MUSA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"MUSA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 193.56],
 ["2021-12-23", 191.63],
 ["2021-12-27", 195.49],
 ["2021-12-28", 196.14],
@@ -1255,10 +1254,13 @@
 ["2026-12-18", 493.41],
 ["2026-12-21", 480.5]],
 "a":[
+["2026-12-07", "UBS", "", "Neutral", "initiate", 540.0, null],
+["2026-11-17", "Stifel", "", "Hold", "initiate", 545.0, null],
 ["2026-10-29", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 621.0, 612.0],
 ["2026-10-22", "JP Morgan", "Overweight", "Overweight", "pt_change", 626.0, 633.0],
 ["2026-10-15", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 612.0, 619.0],
 ["2026-08-07", "JP Morgan", "Overweight", "Overweight", "pt_change", 633.0, 655.0],
+["2026-07-29", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 619.0, 517.0],
 ["2026-07-20", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 570.0, 520.0],
 ["2026-07-10", "B of A Securities", "Neutral", "Neutral", "pt_change", 625.0, 600.0],
 ["2026-07-06", "Goldman Sachs", "Sell", "Neutral", "upgrade", 550.0, 380.0],

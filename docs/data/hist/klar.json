@@ -1,4 +1,4 @@
-{"t":"KLAR","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"KLAR","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
 ["2025-09-11", 42.74],
 ["2025-09-12", 42.92],
@@ -323,6 +323,13 @@
 ["2026-12-18", 15.39],
 ["2026-12-21", 15.24]],
 "a":[
+["2026-12-03", "B. Riley Securities", "", "Neutral", "initiate", 14.0, null],
+["2026-12-03", "Jefferies", "", "Buy", "initiate", 20.0, null],
+["2026-11-18", "B of A Securities", "Buy", "Buy", "pt_change", 20.0, 19.0],
+["2026-11-18", "JP Morgan", "Neutral", "Neutral", "pt_change", 17.0, 18.0],
+["2026-11-18", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 13.0, 14.0],
+["2026-11-18", "Freedom Capital Markets", "Buy", "Buy", "pt_change", 20.0, 17.0],
+["2026-11-18", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 14.0, 17.0],
 ["2026-10-06", "TD Cowen", "Hold", "Hold", "pt_change", 16.0, 18.0],
 ["2026-09-02", "Scotiabank", "", "Sector Perform", "initiate", 16.0, null],
 ["2026-08-25", "Wolfe Research", "Outperform", "Peer Perform", "downgrade", null, null],

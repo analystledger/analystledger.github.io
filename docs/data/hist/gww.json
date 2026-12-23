@@ -1,6 +1,5 @@
-{"t":"GWW","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"GWW","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 499.17],
 ["2021-12-23", 503.01],
 ["2021-12-27", 516.15],
 ["2021-12-28", 520.87],
@@ -1255,6 +1254,10 @@
 ["2026-12-18", 1427.24],
 ["2026-12-21", 1421.31]],
 "a":[
+["2026-12-04", "Jefferies", "Hold", "Buy", "upgrade", 1800.0, 1500.0],
+["2026-11-20", "Baird", "Outperform", "Neutral", "downgrade", 1500.0, 1600.0],
+["2026-11-16", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 1590.0, 1400.0],
+["2026-11-16", "Barclays", "Underweight", "Underweight", "pt_change", 1355.0, 1172.0],
 ["2026-11-05", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 1582.0, 1427.0],
 ["2026-11-05", "Oppenheimer", "Outperform", "Outperform", "pt_change", 1645.0, 1375.0],
 ["2026-11-05", "Stephens & Co.", "Equal-Weight", "Equal-Weight", "pt_change", 1380.0, 1355.0],

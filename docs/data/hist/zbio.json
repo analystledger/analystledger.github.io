@@ -1,4 +1,4 @@
-{"t":"ZBIO","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"ZBIO","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
 ["2024-09-13", 18.15],
 ["2024-09-16", 17.97],
@@ -571,6 +571,8 @@
 ["2026-12-18", 26.53],
 ["2026-12-21", 25.89]],
 "a":[
+["2026-12-08", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 44.0, 32.0],
+["2026-12-01", "Citigroup", "Buy", "Buy", "pt_change", 46.0, 48.0],
 ["2026-10-13", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 44.0, 44.0],
 ["2026-09-30", "Citigroup", "Buy", "Buy", "pt_change", 48.0, 41.0],
 ["2026-09-30", "Wedbush", "Outperform", "Outperform", "reiterate", 45.0, 45.0],

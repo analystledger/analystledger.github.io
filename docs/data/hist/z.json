@@ -1,6 +1,5 @@
-{"t":"Z","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"Z","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 62.14],
 ["2021-12-23", 63.74],
 ["2021-12-27", 62.39],
 ["2021-12-28", 61.73],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 26.95],
 ["2026-12-21", 27.98]],
 "a":[
+["2026-12-01", "Morgan Stanley", "Equal-Weight", "Underweight", "downgrade", 26.0, 32.0],
 ["2026-11-05", "Needham", "Hold", "Hold", "reiterate", null, null],
 ["2026-10-16", "Needham", "Hold", "Hold", "reiterate", null, null],
 ["2026-10-13", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 35.0, 60.0],

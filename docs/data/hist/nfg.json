@@ -1,6 +1,5 @@
-{"t":"NFG","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"NFG","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 63.06],
 ["2021-12-23", 63.11],
 ["2021-12-27", 63.88],
 ["2021-12-28", 64.14],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 67.84],
 ["2026-12-21", 68.63]],
 "a":[
+["2026-11-20", "Argus Research", "Buy", "Hold", "downgrade", null, null],
 ["2026-11-11", "Keybanc", "Overweight", "Overweight", "pt_change", 91.0, 95.0],
 ["2026-04-07", "Keybanc", "", "Overweight", "initiate", 110.0, null],
 ["2025-10-09", "Scotiabank", "Sector Outperform", "Sector Perform", "downgrade", 106.0, 102.0],

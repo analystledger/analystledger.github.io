@@ -1,4 +1,4 @@
-{"t":"FLY","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"FLY","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
 ["2025-08-07", 60.35],
 ["2025-08-08", 50.17],
@@ -347,6 +347,10 @@
 ["2026-12-18", 21.27],
 ["2026-12-21", 22.13]],
 "a":[
+["2026-11-25", "Needham", "", "Buy", "initiate", 35.0, null],
+["2026-11-24", "Mizuho", "", "Outperform", "initiate", 36.0, null],
+["2026-11-20", "JP Morgan", "Overweight", "Overweight", "pt_change", 32.0, 40.0],
+["2026-11-13", "Jefferies", "Buy", "Buy", "pt_change", 30.0, 35.0],
 ["2026-11-11", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 35.0, 34.0],
 ["2026-11-11", "B. Riley Securities", "Buy", "Buy", "pt_change", 54.0, 40.0],
 ["2026-11-04", "B. Riley Securities", "Buy", "Buy", "pt_change", 40.0, 50.0],

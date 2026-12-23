@@ -1,6 +1,5 @@
-{"t":"CRK","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"CRK","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 8.67],
 ["2021-12-23", 8.46],
 ["2021-12-27", 8.81],
 ["2021-12-28", 8.75],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 10.66],
 ["2026-12-21", 10.32]],
 "a":[
+["2026-11-18", "Morgan Stanley", "Equal-Weight", "Underweight", "downgrade", 13.0, 13.0],
 ["2026-11-06", "Truist Securities", "Hold", "Hold", "reiterate", 15.0, 16.0],
 ["2026-10-16", "Mizuho", "Neutral", "Neutral", "pt_change", 17.0, 20.0],
 ["2026-10-15", "Scotiabank", "", "Sector Underperform", "initiate", 11.0, null],

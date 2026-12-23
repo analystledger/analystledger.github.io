@@ -1,6 +1,5 @@
-{"t":"SUPN","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"SUPN","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 17.15],
 ["2021-12-23", 17.73],
 ["2021-12-27", 18.0],
 ["2021-12-28", 17.25],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 31.91],
 ["2026-12-21", 33.21]],
 "a":[
+["2026-12-07", "Barclays", "Overweight", "Overweight", "pt_change", 42.0, 45.0],
+["2026-11-20", "Wells Fargo", "", "Overweight", "initiate", 54.0, null],
 ["2026-11-09", "B of A Securities", "", "Buy", "initiate", 47.0, null],
 ["2026-11-04", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 87.0, 67.0],
 ["2026-10-28", "Barclays", "Overweight", "Overweight", "pt_change", 45.0, 43.0],

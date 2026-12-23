@@ -1,6 +1,5 @@
-{"t":"FTNT","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"FTNT","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 69.63],
 ["2021-12-23", 69.8],
 ["2021-12-27", 73.53],
 ["2021-12-28", 73.2],
@@ -1255,6 +1254,10 @@
 ["2026-12-18", 189.82],
 ["2026-12-21", 195.13]],
 "a":[
+["2026-12-08", "Wedbush", "Neutral", "Neutral", "pt_change", 170.0, 140.0],
+["2026-12-07", "Mizuho", "Underperform", "Underperform", "pt_change", 140.0, 118.0],
+["2026-12-04", "Scotiabank", "Sector Perform", "Sector Outperform", "upgrade", 240.0, 140.0],
+["2026-12-04", "BTIG", "Buy", "Buy", "pt_change", 199.0, 186.0],
 ["2026-11-02", "Amerx", "Overweight", "Overweight", "pt_change", 173.0, 240.0],
 ["2026-10-30", "Wells Fargo", "Underweight", "Underweight", "pt_change", 115.0, 160.0],
 ["2026-10-30", "Susquehanna", "Neutral", "Neutral", "pt_change", 145.0, 160.0],

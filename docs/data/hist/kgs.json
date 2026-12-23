@@ -1,4 +1,4 @@
-{"t":"KGS","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"KGS","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
 ["2023-06-29", 15.7],
 ["2023-06-30", 16.24],
@@ -875,6 +875,9 @@
 ["2026-12-18", 45.61],
 ["2026-12-21", 46.75]],
 "a":[
+["2026-12-09", "Barclays", "Overweight", "Overweight", "pt_change", 78.0, 67.0],
+["2026-12-03", "UBS", "", "Buy", "initiate", 61.0, null],
+["2026-11-13", "Wells Fargo", "Overweight", "Overweight", "pt_change", 66.0, 93.0],
 ["2026-11-12", "Citigroup", "Buy", "Buy", "pt_change", 75.0, 82.0],
 ["2026-11-10", "Jefferies", "Buy", "Buy", "pt_change", 52.0, 53.0],
 ["2026-11-10", "Mizuho", "Outperform", "Outperform", "pt_change", 68.0, 72.0],

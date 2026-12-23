@@ -1,6 +1,5 @@
-{"t":"ASAN","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"ASAN","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 79.33],
 ["2021-12-23", 77.9],
 ["2021-12-27", 76.41],
 ["2021-12-28", 74.68],
@@ -1255,6 +1254,14 @@
 ["2026-12-18", 7.44],
 ["2026-12-21", 7.63]],
 "a":[
+["2026-12-03", "DA Davidson", "Neutral", "Neutral", "pt_change", 12.0, 9.0],
+["2026-12-02", "Citigroup", "Buy", "Buy", "pt_change", 13.0, 12.0],
+["2026-12-02", "Jefferies", "Hold", "Hold", "pt_change", 10.0, 9.0],
+["2026-12-02", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 8.0, 7.0],
+["2026-12-02", "UBS", "Neutral", "Neutral", "pt_change", 10.5, 10.0],
+["2026-12-02", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 10.0, 9.5],
+["2026-12-02", "BTIG", "Neutral", "Neutral", "reiterate", null, null],
+["2026-12-02", "Piper Sandler", "Neutral", "Neutral", "pt_change", 10.0, 9.0],
 ["2026-09-04", "DA Davidson", "Neutral", "Neutral", "pt_change", 9.0, 8.0],
 ["2026-09-04", "Baird", "Neutral", "Neutral", "pt_change", 10.0, 9.0],
 ["2026-09-04", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 9.5, 8.0],

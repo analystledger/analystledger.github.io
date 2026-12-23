@@ -1,6 +1,5 @@
-{"t":"EXP","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"EXP","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 161.92],
 ["2021-12-23", 163.58],
 ["2021-12-27", 166.23],
 ["2021-12-28", 166.25],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 168.79],
 ["2026-12-21", 168.24]],
 "a":[
+["2026-12-02", "RBC Capital", "Sector Perform", "Underperform", "downgrade", 148.0, 170.0],
+["2026-11-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 190.0, 200.0],
 ["2026-11-06", "Citigroup", "Neutral", "Neutral", "pt_change", 214.0, 190.0],
 ["2026-11-06", "Stephens & Co.", "Equal-Weight", "Equal-Weight", "pt_change", 200.0, 190.0],
 ["2026-11-05", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 189.0, 188.0],

@@ -1,6 +1,5 @@
-{"t":"PYXS","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"PYXS","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 8.62],
 ["2021-12-23", 9.81],
 ["2021-12-27", 9.61],
 ["2021-12-28", 9.64],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 2.1],
 ["2026-12-21", 2.08]],
 "a":[
+["2026-11-20", "William Blair", "Market Perform", "Outperform", "upgrade", null, null],
+["2026-11-20", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 8.0, 8.0],
 ["2026-11-06", "RBC Capital", "Outperform", "Outperform", "pt_change", 7.0, 6.0],
 ["2026-11-06", "Wedbush", "Outperform", "Outperform", "pt_change", 7.0, 8.0],
 ["2026-09-10", "Wedbush", "Outperform", "Outperform", "pt_change", 8.0, 6.0],

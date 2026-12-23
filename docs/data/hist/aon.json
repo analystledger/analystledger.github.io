@@ -1,6 +1,5 @@
-{"t":"AON","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"AON","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 294.02],
 ["2021-12-23", 292.41],
 ["2021-12-27", 298.43],
 ["2021-12-28", 297.0],
@@ -1255,6 +1254,12 @@
 ["2026-12-18", 320.01],
 ["2026-12-21", 319.74]],
 "a":[
+["2026-12-09", "TD Cowen", "Buy", "Buy", "reiterate", 420.0, 420.0],
+["2026-12-09", "Piper Sandler", "Neutral", "Neutral", "pt_change", 335.0, 325.0],
+["2026-11-19", "Wells Fargo", "Overweight", "Equal-Weight", "downgrade", 364.0, 364.0],
+["2026-11-16", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 385.0, 350.0],
+["2026-11-13", "Mizuho", "Outperform", "Outperform", "pt_change", 373.0, 363.0],
+["2026-11-13", "Keefe, Bruyette & Woods", "Outperform", "Outperform", "pt_change", 376.0, 342.0],
 ["2026-11-03", "BMO Capital", "Market Perform", "Outperform", "upgrade", 380.0, 319.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 356.0, 387.0],
 ["2026-11-02", "Wells Fargo", "Overweight", "Overweight", "pt_change", 364.0, 323.0],

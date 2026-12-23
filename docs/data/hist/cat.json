@@ -1,6 +1,5 @@
-{"t":"CAT","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"CAT","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 202.15],
 ["2021-12-23", 206.2],
 ["2021-12-27", 206.38],
 ["2021-12-28", 206.62],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 571.11],
 ["2026-12-21", 581.44]],
 "a":[
+["2026-11-18", "DA Davidson", "Neutral", "Neutral", "pt_change", 685.0, 685.0],
 ["2026-11-10", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 833.0, 1045.0],
 ["2026-11-02", "Freedom Broker", "Buy", "Buy", "pt_change", 800.0, 980.0],
 ["2026-11-02", "DA Davidson", "Neutral", "Neutral", "pt_change", 685.0, 882.0],

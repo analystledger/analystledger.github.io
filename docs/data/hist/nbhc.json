@@ -1,6 +1,5 @@
-{"t":"NBHC","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"NBHC","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 43.23],
 ["2021-12-23", 43.53],
 ["2021-12-27", 43.92],
 ["2021-12-28", 43.96],
@@ -1255,10 +1254,13 @@
 ["2026-12-18", 30.19],
 ["2026-12-21", 30.13]],
 "a":[
+["2026-11-20", "DA Davidson", "Buy", "Neutral", "downgrade", 38.0, 43.0],
+["2026-11-16", "Hovde Group", "", "Outperform", "initiate", 42.0, null],
 ["2026-11-02", "Stephens & Co.", "Equal-Weight", "Equal-Weight", "pt_change", 39.0, 44.0],
 ["2026-10-15", "Piper Sandler", "Overweight", "Overweight", "pt_change", 45.0, 49.0],
 ["2026-10-05", "DA Davidson", "Buy", "Buy", "pt_change", 43.0, 45.0],
 ["2026-10-01", "Piper Sandler", "Overweight", "Overweight", "pt_change", 49.0, 51.0],
+["2026-08-06", "Stephens & Co.", "Overweight", "Equal-Weight", "downgrade", 46.0, 46.0],
 ["2026-07-27", "Piper Sandler", "Overweight", "Overweight", "pt_change", 51.0, 52.0],
 ["2026-07-23", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 46.0, 49.0],
 ["2026-04-27", "Piper Sandler", "Overweight", "Overweight", "pt_change", 52.0, 48.0],

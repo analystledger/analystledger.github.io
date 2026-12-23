@@ -1,6 +1,5 @@
-{"t":"HUM","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"HUM","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 456.04],
 ["2021-12-23", 460.54],
 ["2021-12-27", 464.23],
 ["2021-12-28", 466.5],
@@ -1255,6 +1254,13 @@
 ["2026-12-18", 431.75],
 ["2026-12-21", 439.91]],
 "a":[
+["2026-12-08", "Leerink Partners", "Outperform", "Outperform", "pt_change", 562.0, 583.0],
+["2026-12-07", "Barclays", "Overweight", "Overweight", "pt_change", 552.0, 587.0],
+["2026-12-04", "Argus Research", "Hold", "Buy", "upgrade", 480.0, null],
+["2026-12-03", "Raymond James", "Outperform", "Strong Buy", "upgrade", 520.0, 520.0],
+["2026-11-24", "Keybanc", "Sector Weight", "Overweight", "upgrade", 500.0, null],
+["2026-11-20", "TD Cowen", "Hold", "Buy", "upgrade", 485.0, 430.0],
+["2026-11-19", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 475.0, 370.0],
 ["2026-11-12", "Wells Fargo", "Overweight", "Overweight", "pt_change", 602.0, 502.0],
 ["2026-11-11", "TD Cowen", "Hold", "Hold", "pt_change", 430.0, 370.0],
 ["2026-11-10", "JP Morgan", "Neutral", "Neutral", "pt_change", 484.0, 393.0],

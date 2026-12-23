@@ -1,6 +1,5 @@
-{"t":"IVA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"IVA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 13.76],
 ["2021-12-23", 13.71],
 ["2021-12-27", 13.78],
 ["2021-12-28", 13.51],
@@ -1255,6 +1254,12 @@
 ["2026-12-18", 0.66],
 ["2026-12-21", 0.61]],
 "a":[
+["2026-12-09", "Guggenheim", "Buy", "Neutral", "downgrade", null, null],
+["2026-12-09", "LifeSci Capital", "Outperform", "Market Perform", "downgrade", null, null],
+["2026-12-09", "Canaccord Genuity", "Buy", "Hold", "downgrade", 3.0, 21.0],
+["2026-12-09", "UBS", "Buy", "Neutral", "downgrade", 0.5, 12.0],
+["2026-12-09", "Stifel", "Buy", "Buy", "pt_change", 12.0, 15.0],
+["2026-12-09", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 14.0, 14.0],
 ["2026-11-05", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 14.0, 24.0],
 ["2026-10-02", "Truist Securities", "Buy", "Buy", "pt_change", 18.0, 13.0],
 ["2026-09-29", "Canaccord Genuity", "Buy", "Buy", "pt_change", 21.0, 20.0],

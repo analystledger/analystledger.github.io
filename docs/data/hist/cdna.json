@@ -1,6 +1,5 @@
-{"t":"CDNA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"CDNA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 44.9],
 ["2021-12-23", 44.93],
 ["2021-12-27", 44.12],
 ["2021-12-28", 44.25],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 88.1],
 ["2026-12-21", 92.89]],
 "a":[
+["2026-12-09", "Wells Fargo", "", "Overweight", "initiate", 110.0, null],
+["2026-12-08", "BTIG", "Buy", "Buy", "pt_change", 105.0, 92.0],
 ["2026-11-11", "Piper Sandler", "", "Overweight", "initiate", 100.0, null],
 ["2026-10-30", "BTIG", "Buy", "Buy", "pt_change", 92.0, 81.0],
 ["2026-10-27", "BTIG", "Buy", "Buy", "pt_change", 81.0, 74.0],

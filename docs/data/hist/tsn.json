@@ -1,6 +1,5 @@
-{"t":"TSN","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"TSN","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 84.93],
 ["2021-12-23", 85.22],
 ["2021-12-27", 86.16],
 ["2021-12-28", 86.67],
@@ -1255,6 +1254,13 @@
 ["2026-12-18", 62.48],
 ["2026-12-21", 62.22]],
 "a":[
+["2026-12-08", "StoneX", "", "Buy", "initiate", 80.0, null],
+["2026-12-08", "Barclays", "Overweight", "Overweight", "pt_change", 78.0, 75.0],
+["2026-11-18", "B of A Securities", "Neutral", "Neutral", "pt_change", 65.0, 56.0],
+["2026-11-17", "Bernstein", "Market Perform", "Market Perform", "pt_change", 72.0, 66.0],
+["2026-11-17", "BMO Capital", "Outperform", "Outperform", "pt_change", 75.0, 65.0],
+["2026-11-17", "Piper Sandler", "Overweight", "Overweight", "pt_change", 72.0, 56.0],
+["2026-11-17", "JP Morgan", "Overweight", "Neutral", "downgrade", 65.0, 63.0],
 ["2026-10-07", "Piper Sandler", "Overweight", "Overweight", "pt_change", 56.0, 66.0],
 ["2026-09-18", "JP Morgan", "Neutral", "Overweight", "upgrade", 63.0, 65.0],
 ["2026-09-10", "Piper Sandler", "Overweight", "Overweight", "pt_change", 66.0, 78.0],

@@ -1,6 +1,5 @@
-{"t":"INFY","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"INFY","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 24.53],
 ["2021-12-23", 24.73],
 ["2021-12-27", 25.33],
 ["2021-12-28", 25.3],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 12.01],
 ["2026-12-21", 12.13]],
 "a":[
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 15.0, null],
 ["2026-10-26", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 13.0, 12.0],
 ["2026-10-26", "TD Cowen", "Hold", "Hold", "pt_change", 11.0, 9.0],
 ["2026-07-24", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 12.0, 13.0],

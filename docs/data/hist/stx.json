@@ -1,6 +1,5 @@
-{"t":"STX","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"STX","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 110.31],
 ["2021-12-23", 111.42],
 ["2021-12-27", 113.61],
 ["2021-12-28", 113.84],
@@ -1255,6 +1254,10 @@
 ["2026-12-18", 613.57],
 ["2026-12-21", 611.68]],
 "a":[
+["2026-12-07", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 1073.0, 1148.0],
+["2026-12-03", "Goldman Sachs", "Buy", "Neutral", "downgrade", 700.0, 900.0],
+["2026-11-24", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 700.0, 1000.0],
+["2026-11-23", "Rosenblatt", "Buy", "Buy", "pt_change", 1100.0, 1100.0],
 ["2026-10-28", "UBS", "Neutral", "Neutral", "pt_change", 750.0, 780.0],
 ["2026-10-28", "Citigroup", "Buy", "Buy", "pt_change", 1050.0, 1300.0],
 ["2026-10-28", "Wells Fargo", "Overweight", "Overweight", "pt_change", 820.0, 865.0],

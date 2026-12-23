@@ -1,6 +1,5 @@
-{"t":"ROL","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"ROL","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 32.64],
 ["2021-12-23", 32.78],
 ["2021-12-27", 33.1],
 ["2021-12-28", 33.52],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 37.21],
 ["2026-12-21", 37.8]],
 "a":[
+["2026-12-02", "JP Morgan", "Neutral", "Neutral", "pt_change", 45.0, 35.0],
 ["2026-11-09", "Wells Fargo", "Underweight", "Underweight", "pt_change", 30.0, 26.0],
 ["2026-11-09", "Citigroup", "Neutral", "Buy", "upgrade", 49.0, 32.0],
 ["2026-10-23", "UBS", "Neutral", "Neutral", "pt_change", 37.0, 36.0],
@@ -1274,6 +1274,7 @@
 ["2026-07-25", "UBS", "Neutral", "Neutral", "pt_change", 43.0, 50.0],
 ["2026-07-25", "Canaccord Genuity", "Hold", "Hold", "pt_change", 45.0, 51.0],
 ["2026-07-24", "BNP Paribas", "Neutral", "Neutral", "pt_change", 44.0, 63.0],
+["2026-07-24", "Bernstein", "Market Perform", "Market Perform", "pt_change", 42.0, 52.0],
 ["2026-07-24", "Barclays", "Overweight", "Overweight", "pt_change", 45.0, 72.0],
 ["2026-07-24", "Piper Sandler", "Overweight", "Overweight", "pt_change", 46.0, 72.0],
 ["2026-07-24", "Wells Fargo", "Equal-Weight", "Underweight", "downgrade", 32.0, 46.0],

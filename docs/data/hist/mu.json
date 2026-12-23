@@ -1,6 +1,5 @@
-{"t":"MU","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"MU","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 90.34],
 ["2021-12-23", 94.42],
 ["2021-12-27", 94.43],
 ["2021-12-28", 92.94],
@@ -1255,6 +1254,12 @@
 ["2026-12-18", 806.37],
 ["2026-12-21", 800.0]],
 "a":[
+["2026-12-09", "RBC Capital", "Outperform", "Outperform", "pt_change", 1000.0, 1500.0],
+["2026-12-08", "Stifel", "Buy", "Buy", "pt_change", 1000.0, 1500.0],
+["2026-12-07", "Mizuho", "Outperform", "Outperform", "pt_change", 1100.0, 1400.0],
+["2026-12-07", "Bernstein", "Outperform", "Market Perform", "downgrade", 760.0, 1300.0],
+["2026-12-03", "Goldman Sachs", "Neutral", "Buy", "upgrade", 1100.0, 1250.0],
+["2026-11-18", "RBC Capital", "Outperform", "Outperform", "reiterate", 1500.0, 1500.0],
 ["2026-10-22", "Rosenblatt", "Buy", "Buy", "pt_change", 1900.0, 1900.0],
 ["2026-10-22", "Needham", "Buy", "Buy", "reiterate", 1650.0, 1650.0],
 ["2026-10-13", "Rosenblatt", "Buy", "Buy", "pt_change", 1900.0, 1900.0],

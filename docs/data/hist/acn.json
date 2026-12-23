@@ -1,6 +1,5 @@
-{"t":"ACN","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"ACN","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 403.69],
 ["2021-12-23", 403.31],
 ["2021-12-27", 415.33],
 ["2021-12-28", 415.27],
@@ -1255,6 +1254,11 @@
 ["2026-12-18", 222.15],
 ["2026-12-21", 218.71]],
 "a":[
+["2026-12-09", "TD Cowen", "Hold", "Hold", "pt_change", 230.0, 201.0],
+["2026-12-07", "Stifel", "Buy", "Buy", "pt_change", 270.0, 242.0],
+["2026-12-01", "Citigroup", "Neutral", "Neutral", "pt_change", 245.0, 220.0],
+["2026-12-01", "JP Morgan", "Overweight", "Overweight", "pt_change", 265.0, 242.0],
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 266.0, null],
 ["2026-10-26", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 252.0, 210.0],
 ["2026-10-21", "Baird", "Outperform", "Neutral", "downgrade", 252.0, 245.0],
 ["2026-10-15", "TD Cowen", "Hold", "Hold", "pt_change", 201.0, 193.0],
@@ -1635,6 +1639,5 @@
 ["2021-03-11", "Morgan Stanley", "", "Overweight", "pt_change", 297.0, 288.0],
 ["2021-03-08", "Susquehanna", "Neutral", "Positive", "upgrade", 290.0, 267.0],
 ["2021-02-02", "Berenberg", "", "Buy", "pt_change", 285.0, 258.0],
-["2021-01-06", "B of A Securities", "Underperform", "Neutral", "upgrade", 261.0, null],
-["2020-12-21", "Barclays", "Overweight", "Overweight", "pt_change", 300.0, 245.0]],
-"r":[["2026-09", 3, 9, 15, 0, 0], ["2026-10", 2, 8, 17, 0, 0], ["2026-11", 2, 9, 17, 0, 0], ["2026-12", 2, 11, 14, 0, 0]]}
+["2021-01-06", "B of A Securities", "Underperform", "Neutral", "upgrade", 261.0, null]],
+"r":[["2026-09", 3, 9, 15, 0, 0], ["2026-10", 2, 8, 17, 0, 0], ["2026-11", 2, 9, 17, 0, 0], ["2026-12", 2, 10, 15, 0, 0]]}

@@ -1,6 +1,5 @@
-{"t":"FAST","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"FAST","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 31.02],
 ["2021-12-23", 31.3],
 ["2021-12-27", 31.79],
 ["2021-12-28", 31.94],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 52.16],
 ["2026-12-21", 51.45]],
 "a":[
+["2026-12-04", "Jefferies", "Buy", "Hold", "downgrade", 56.0, 60.0],
+["2026-11-20", "Baird", "Outperform", "Neutral", "downgrade", 56.0, 61.0],
 ["2026-10-21", "Argus Research", "Buy", "Buy", "pt_change", 59.0, 55.0],
 ["2026-10-15", "DA Davidson", "Neutral", "Neutral", "pt_change", 51.0, 51.0],
 ["2026-10-15", "Bernstein", "Underperform", "Underperform", "pt_change", 47.0, 42.0],

@@ -1,6 +1,5 @@
-{"t":"MS","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"MS","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 98.3],
 ["2021-12-23", 99.34],
 ["2021-12-27", 100.4],
 ["2021-12-28", 99.97],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 168.21],
 ["2026-12-21", 168.4]],
 "a":[
+["2026-12-08", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 195.0, 217.0],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 240.0, 236.0],
 ["2026-10-19", "BMO Capital", "Outperform", "Outperform", "pt_change", 210.0, 215.0],
 ["2026-10-16", "JP Morgan", "Neutral", "Neutral", "pt_change", 198.0, 195.0],
@@ -1273,6 +1273,7 @@
 ["2026-09-25", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 223.0, 240.0],
 ["2026-08-03", "UBS", "Buy", "Buy", "pt_change", 260.0, 255.0],
 ["2026-07-21", "HSBC", "Hold", "Hold", "pt_change", 215.0, 190.0],
+["2026-07-20", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 243.0, 207.0],
 ["2026-07-17", "BMO Capital", "Outperform", "Outperform", "pt_change", 250.0, 240.0],
 ["2026-07-17", "Freedom Broker", "Hold", "Buy", "upgrade", 245.0, 200.0],
 ["2026-07-17", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 240.0, 233.0],

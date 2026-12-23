@@ -1,6 +1,5 @@
-{"t":"LEU","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"LEU","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 54.03],
 ["2021-12-23", 53.91],
 ["2021-12-27", 53.81],
 ["2021-12-28", 49.19],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 79.69],
 ["2026-12-21", 79.84]],
 "a":[
+["2026-11-20", "Guggenheim", "Buy", "Buy", "pt_change", 172.0, 167.0],
+["2026-11-16", "Cantor Fitzgerald", "", "Overweight", "initiate", 130.0, null],
 ["2026-11-07", "JP Morgan", "Neutral", "Neutral", "pt_change", 100.0, 120.0],
 ["2026-11-06", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 149.0, 150.0],
 ["2026-11-06", "Roth Capital", "Neutral", "Buy", "upgrade", 115.0, 115.0],

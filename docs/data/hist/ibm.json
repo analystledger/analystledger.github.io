@@ -1,6 +1,5 @@
-{"t":"IBM","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"IBM","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 129.75],
 ["2021-12-23", 130.63],
 ["2021-12-27", 131.62],
 ["2021-12-28", 132.63],
@@ -1255,6 +1254,9 @@
 ["2026-12-18", 276.58],
 ["2026-12-21", 281.44]],
 "a":[
+["2026-12-08", "RBC Capital", "Outperform", "Outperform", "pt_change", 300.0, 270.0],
+["2026-12-07", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 217.0, 240.0],
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 276.0, null],
 ["2026-10-22", "Jefferies", "Buy", "Buy", "pt_change", 280.0, 270.0],
 ["2026-10-22", "UBS", "Neutral", "Neutral", "pt_change", 243.0, 236.0],
 ["2026-10-22", "Citigroup", "Buy", "Buy", "pt_change", 280.0, 245.0],

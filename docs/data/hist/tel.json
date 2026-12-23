@@ -1,6 +1,5 @@
-{"t":"TEL","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"TEL","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 156.76],
 ["2021-12-23", 158.45],
 ["2021-12-27", 162.79],
 ["2021-12-28", 162.59],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 214.4],
 ["2026-12-21", 217.94]],
 "a":[
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 235.0, 250.0],
 ["2026-11-02", "Barclays", "Overweight", "Overweight", "pt_change", 304.0, 300.0],
 ["2026-10-29", "Citigroup", "Buy", "Buy", "pt_change", 260.0, 230.0],
 ["2026-10-29", "UBS", "Buy", "Buy", "pt_change", 263.0, 253.0],
@@ -1452,6 +1452,5 @@
 ["2021-01-28", "Morgan Stanley", "", "Equal-Weight", "pt_change", 127.0, 121.0],
 ["2021-01-27", "Goldman Sachs", "Buy", "Buy", "pt_change", 141.0, 132.0],
 ["2021-01-12", "Jefferies", "Buy", "Buy", "pt_change", 156.0, 126.0],
-["2021-01-07", "RBC Capital", "Outperform", "Outperform", "pt_change", 142.0, null],
-["2020-12-21", "RBC Capital", "Outperform", "Outperform", "pt_change", 137.0, null]],
-"r":[["2026-09", 1, 12, 6, 0, 0], ["2026-10", 1, 12, 6, 0, 0], ["2026-11", 1, 12, 6, 0, 0], ["2026-12", 1, 12, 6, 0, 0]]}
+["2021-01-07", "RBC Capital", "Outperform", "Outperform", "pt_change", 142.0, null]],
+"r":[["2026-09", 1, 12, 6, 0, 0], ["2026-10", 1, 12, 6, 0, 0], ["2026-11", 1, 12, 6, 0, 0], ["2026-12", 0, 12, 7, 0, 0]]}

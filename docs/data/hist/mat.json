@@ -1,6 +1,5 @@
-{"t":"MAT","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"MAT","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 20.32],
 ["2021-12-23", 20.69],
 ["2021-12-27", 21.11],
 ["2021-12-28", 20.97],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 14.02],
 ["2026-12-21", 13.67]],
 "a":[
+["2026-12-01", "Jefferies", "Buy", "Hold", "downgrade", 14.0, 19.0],
+["2026-11-25", "UBS", "Buy", "Buy", "pt_change", 26.0, 28.0],
 ["2026-11-06", "Citigroup", "Neutral", "Neutral", "pt_change", 15.0, 17.0],
 ["2026-10-13", "Citigroup", "Neutral", "Neutral", "pt_change", 17.0, 15.0],
 ["2026-10-12", "Seaport Global", "Neutral", "Buy", "upgrade", 20.0, null],

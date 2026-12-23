@@ -1,6 +1,5 @@
-{"t":"BE","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"BE","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 21.62],
 ["2021-12-23", 22.0],
 ["2021-12-27", 21.99],
 ["2021-12-28", 21.45],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 212.87],
 ["2026-12-21", 210.72]],
 "a":[
+["2026-12-01", "Jefferies", "Hold", "Hold", "pt_change", 227.0, 242.0],
 ["2026-11-09", "RBC Capital", "Outperform", "Outperform", "reiterate", 335.0, 335.0],
 ["2026-11-03", "Barclays", "Equal-Weight", "Overweight", "upgrade", 289.0, 316.0],
 ["2026-10-29", "Citigroup", "Neutral", "Neutral", "pt_change", 284.0, 281.0],
@@ -1270,11 +1270,11 @@
 ["2026-10-15", "Baird", "Outperform", "Outperform", "pt_change", 351.0, 310.0],
 ["2026-10-07", "UBS", "Buy", "Buy", "pt_change", 350.0, 325.0],
 ["2026-10-07", "Bernstein", "Market Perform", "Market Perform", "reiterate", 282.0, 282.0],
-["2026-10-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 308.0, 276.0],
 ["2026-10-01", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 308.0, 276.0],
 ["2026-09-29", "Jefferies", "Hold", "Hold", "pt_change", 264.0, 229.0],
 ["2026-09-28", "RBC Capital", "Outperform", "Outperform", "pt_change", 335.0, 335.0],
 ["2026-09-14", "Mizuho", "Outperform", "Outperform", "pt_change", 351.0, 242.0],
+["2026-09-07", "UBS", "Buy", "Buy", "pt_change", 325.0, 300.0],
 ["2026-08-27", "Bernstein", "Market Perform", "Market Perform", "reiterate", 282.0, 282.0],
 ["2026-08-14", "Jefferies", "Hold", "Hold", "pt_change", 229.0, 188.0],
 ["2026-07-30", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 176.0, 217.0],

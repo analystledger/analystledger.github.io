@@ -1,6 +1,5 @@
-{"t":"AME","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"AME","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 141.05],
 ["2021-12-23", 142.57],
 ["2021-12-27", 145.33],
 ["2021-12-28", 146.36],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 240.0],
 ["2026-12-21", 241.49]],
 "a":[
+["2026-12-07", "JP Morgan", "", "Neutral", "initiate", 262.0, null],
+["2026-11-13", "Truist Securities", "Buy", "Buy", "reiterate", 329.0, 316.0],
 ["2026-11-04", "Citigroup", "Neutral", "Neutral", "pt_change", 270.0, 263.0],
 ["2026-11-04", "RBC Capital", "Outperform", "Outperform", "pt_change", 308.0, 291.0],
 ["2026-11-04", "Mizuho", "Outperform", "Outperform", "pt_change", 275.0, 285.0],
@@ -1270,6 +1271,7 @@
 ["2026-08-05", "Keybanc", "Overweight", "Overweight", "pt_change", 295.0, 260.0],
 ["2026-08-05", "Baird", "Neutral", "Neutral", "pt_change", 275.0, 244.0],
 ["2026-08-05", "BMO Capital", "Outperform", "Outperform", "pt_change", 282.0, 262.0],
+["2026-08-05", "Mizuho", "Outperform", "Outperform", "pt_change", 285.0, 270.0],
 ["2026-07-10", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 245.0, 235.0],
 ["2026-07-02", "Truist Securities", "Buy", "Buy", "pt_change", 303.0, 275.0],
 ["2026-06-15", "Citigroup", "", "Neutral", "initiate", 257.0, null],

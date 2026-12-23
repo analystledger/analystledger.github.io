@@ -1,6 +1,5 @@
-{"t":"HRL","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"HRL","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 47.7],
 ["2021-12-23", 47.77],
 ["2021-12-27", 47.98],
 ["2021-12-28", 48.43],
@@ -1255,6 +1254,11 @@
 ["2026-12-18", 18.31],
 ["2026-12-21", 18.41]],
 "a":[
+["2026-12-09", "Goldman Sachs", "Buy", "Neutral", "downgrade", 21.0, 26.0],
+["2026-12-08", "Barclays", "Overweight", "Equal-Weight", "downgrade", 22.0, 28.0],
+["2026-12-04", "JP Morgan", "Neutral", "Neutral", "pt_change", 20.0, 24.0],
+["2026-12-04", "Piper Sandler", "Neutral", "Neutral", "pt_change", 21.0, 26.0],
+["2026-11-24", "JP Morgan", "Neutral", "Neutral", "pt_change", 24.0, 23.0],
 ["2026-10-14", "Barclays", "Overweight", "Overweight", "pt_change", 28.0, 30.0],
 ["2026-10-07", "BNP Paribas", "Neutral", "Neutral", "pt_change", 23.0, 26.0],
 ["2026-08-28", "BNP Paribas", "Neutral", "Neutral", "pt_change", 26.0, 27.0],

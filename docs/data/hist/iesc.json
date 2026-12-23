@@ -1,6 +1,5 @@
-{"t":"IESC","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"IESC","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 25.23],
 ["2021-12-23", 25.5],
 ["2021-12-27", 26.12],
 ["2021-12-28", 25.79],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 184.0],
 ["2026-12-21", 182.88]],
 "a":[
+["2026-12-03", "Jefferies", "", "Hold", "initiate", 232.0, null],
+["2026-11-24", "Freedom Broker", "Buy", "Buy", "pt_change", 400.0, 440.0],
 ["2026-09-11", "Freedom Broker", "Hold", "Buy", "upgrade", 440.0, null],
 ["2026-05-05", "Freedom Broker", "Buy", "Hold", "downgrade", 350.0, null],
 ["2026-02-03", "Freedom Broker", "Buy", "Buy", "pt_change", 229.0, 220.0],

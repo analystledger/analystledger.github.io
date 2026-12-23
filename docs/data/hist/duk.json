@@ -1,6 +1,5 @@
-{"t":"DUK","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"DUK","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 103.16],
 ["2021-12-23", 102.97],
 ["2021-12-27", 103.29],
 ["2021-12-28", 104.57],
@@ -1255,6 +1254,10 @@
 ["2026-12-18", 125.48],
 ["2026-12-21", 125.64]],
 "a":[
+["2026-11-25", "Truist Securities", "Buy", "Buy", "pt_change", 142.0, 130.0],
+["2026-11-23", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 138.0, 128.0],
+["2026-11-19", "BMO Capital", "Outperform", "Outperform", "pt_change", 138.0, 128.0],
+["2026-11-16", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 141.0, 140.0],
 ["2026-10-22", "HSBC", "", "Hold", "initiate", 123.0, null],
 ["2026-10-21", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 128.0, 127.0],
 ["2026-10-13", "JP Morgan", "Neutral", "Neutral", "pt_change", 130.0, 137.0],

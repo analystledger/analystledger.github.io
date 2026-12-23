@@ -1,6 +1,5 @@
-{"t":"CRI","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"CRI","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 98.11],
 ["2021-12-23", 98.71],
 ["2021-12-27", 99.72],
 ["2021-12-28", 99.77],
@@ -1255,6 +1254,8 @@
 ["2026-12-18", 33.73],
 ["2026-12-21", 33.49]],
 "a":[
+["2026-12-09", "BMO Capital", "Outperform", "Market Perform", "downgrade", 30.0, 40.0],
+["2026-12-07", "Wells Fargo", "Equal-Weight", "Underweight", "downgrade", 30.0, 30.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 33.0, 38.0],
 ["2026-11-02", "B of A Securities", "Underperform", "Underperform", "pt_change", 28.0, 30.0],
 ["2026-10-19", "UBS", "Neutral", "Neutral", "pt_change", 38.0, 41.0],

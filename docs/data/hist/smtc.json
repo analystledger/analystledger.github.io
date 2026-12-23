@@ -1,6 +1,5 @@
-{"t":"SMTC","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"SMTC","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 86.26],
 ["2021-12-23", 86.91],
 ["2021-12-27", 90.2],
 ["2021-12-28", 89.05],
@@ -1255,6 +1254,13 @@
 ["2026-12-18", 125.22],
 ["2026-12-21", 122.74]],
 "a":[
+["2026-11-24", "Craig-Hallum", "Buy", "Buy", "pt_change", 160.0, 205.0],
+["2026-11-24", "TD Cowen", "Buy", "Buy", "reiterate", 145.0, 145.0],
+["2026-11-24", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 157.0, 176.0],
+["2026-11-24", "Needham", "Buy", "Buy", "pt_change", 185.0, 200.0],
+["2026-11-19", "Susquehanna", "Positive", "Positive", "pt_change", 170.0, 200.0],
+["2026-11-16", "UBS", "Buy", "Buy", "pt_change", 200.0, 230.0],
+["2026-11-16", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 176.0, 205.0],
 ["2026-11-09", "B. Riley Securities", "Buy", "Buy", "pt_change", 190.0, 210.0],
 ["2026-10-16", "TD Cowen", "Buy", "Buy", "reiterate", 215.0, 215.0],
 ["2026-10-16", "Northland Capital Markets", "Market Perform", "Outperform", "upgrade", 186.0, null],

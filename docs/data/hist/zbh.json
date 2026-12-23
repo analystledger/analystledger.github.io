@@ -1,6 +1,5 @@
-{"t":"ZBH","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"ZBH","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 121.1],
 ["2021-12-23", 123.29],
 ["2021-12-27", 124.09],
 ["2021-12-28", 124.48],
@@ -1255,6 +1254,13 @@
 ["2026-12-18", 103.7],
 ["2026-12-21", 102.88]],
 "a":[
+["2026-12-09", "Citigroup", "Neutral", "Buy", "upgrade", 126.0, 117.0],
+["2026-12-01", "Wolfe Research", "Peer Perform", "Underperform", "downgrade", null, null],
+["2026-11-30", "TD Cowen", "Buy", "Buy", "pt_change", 134.0, 125.0],
+["2026-11-23", "Jefferies", "Hold", "Buy", "upgrade", 125.0, 120.0],
+["2026-11-17", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 123.0, 113.0],
+["2026-11-16", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 101.0, 102.0],
+["2026-11-16", "Stifel", "Buy", "Buy", "pt_change", 140.0, 125.0],
 ["2026-11-09", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 115.0, 100.0],
 ["2026-11-06", "UBS", "Buy", "Buy", "pt_change", 130.0, 120.0],
 ["2026-11-05", "JP Morgan", "Neutral", "Neutral", "pt_change", 120.0, 117.0],

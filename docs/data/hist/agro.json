@@ -1,6 +1,5 @@
-{"t":"AGRO","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"AGRO","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 7.17],
 ["2021-12-23", 7.25],
 ["2021-12-27", 7.54],
 ["2021-12-28", 7.63],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 8.38],
 ["2026-12-21", 8.55]],
 "a":[
+["2026-11-25", "Citigroup", "Neutral", "Buy", "upgrade", 9.75, 10.5],
 ["2026-08-27", "UBS", "Buy", "Buy", "pt_change", 13.2, 15.2],
 ["2026-06-15", "JP Morgan", "Underweight", "Underweight", "pt_change", 10.5, 7.0],
 ["2026-04-15", "Citigroup", "Buy", "Neutral", "downgrade", 15.0, 13.0],

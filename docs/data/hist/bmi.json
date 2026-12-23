@@ -1,6 +1,5 @@
-{"t":"BMI","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"BMI","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 105.55],
 ["2021-12-23", 105.19],
 ["2021-12-27", 106.53],
 ["2021-12-28", 106.48],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 158.04],
 ["2026-12-21", 159.22]],
 "a":[
+["2026-12-08", "Stifel", "Buy", "Buy", "pt_change", 183.0, 168.0],
 ["2026-10-27", "Argus Research", "Hold", "Buy", "upgrade", 170.0, null],
 ["2026-10-23", "RBC Capital", "Outperform", "Outperform", "pt_change", 187.0, 162.0],
 ["2026-10-23", "Barclays", "Underweight", "Underweight", "pt_change", 112.0, 111.0],

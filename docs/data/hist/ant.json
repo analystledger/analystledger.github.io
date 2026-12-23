@@ -1,4 +1,4 @@
-{"t":"ANT","src":"Analyst Ledger","updated":"2026-12-22",
+{"t":"ANT","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
 ["2026-11-19", 97.17],
 ["2026-11-20", 88.91],
@@ -23,8 +23,16 @@
 ["2026-12-18", 155.07],
 ["2026-12-21", 148.5]],
 "a":[
-["2026-12-16", "Piper Sandler", "", "Overweight", "initiate", 170.0, null],
-["2026-12-14", "Goldman Sachs", "", "Buy", "initiate", 164.0, null],
-["2026-12-14", "Morgan Stanley", "", "Overweight", "initiate", 175.0, null],
-["2026-12-14", "BTIG", "", "Buy", "initiate", 155.0, null]],
+["2026-12-01", "CLSA", "", "Hold", "initiate", 105.0, null],
+["2026-12-01", "Wedbush", "Outperform", "Outperform", "reiterate", 120.0, 120.0],
+["2026-12-01", "Baird", "", "Outperform", "initiate", 125.0, null],
+["2026-12-01", "HSBC", "", "Hold", "initiate", 90.0, null],
+["2026-11-24", "Canaccord Genuity", "", "Buy", "initiate", 135.0, null],
+["2026-11-24", "Oppenheimer", "", "Outperform", "initiate", 150.0, null],
+["2026-11-24", "Wedbush", "", "Outperform", "initiate", 120.0, null],
+["2026-11-20", "William Blair", "", "Outperform", "initiate", null, null],
+["2026-11-20", "Seaport Global", "", "Neutral", "initiate", null, null],
+["2026-11-19", "Citizens", "", "Market Outperform", "initiate", 125.0, null],
+["2026-11-19", "Wolfe Research", "", "Outperform", "initiate", 135.0, null],
+["2026-11-19", "Needham", "", "Buy", "initiate", 150.0, null]],
 "r":[["2026-10", 0, 0, 0, 0, 0], ["2026-11", 3, 12, 3, 0, 0], ["2026-12", 11, 31, 4, 0, 1]]}

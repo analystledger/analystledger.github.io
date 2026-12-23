@@ -1,6 +1,5 @@
-{"t":"RBA","src":"Yahoo Finance","updated":"2026-12-22",
+{"t":"RBA","src":"Yahoo Finance","updated":"2026-12-23",
 "p":[
-["2021-12-22", 60.71],
 ["2021-12-23", 61.25],
 ["2021-12-27", 62.08],
 ["2021-12-28", 61.67],
@@ -1255,6 +1254,7 @@
 ["2026-12-18", 90.68],
 ["2026-12-21", 90.56]],
 "a":[
+["2026-12-02", "JP Morgan", "", "Overweight", "initiate", 120.0, null],
 ["2026-11-11", "Barclays", "Overweight", "Overweight", "pt_change", 112.0, 110.0],
 ["2026-11-10", "RBC Capital", "Outperform", "Outperform", "pt_change", 134.0, 152.0],
 ["2026-10-06", "Barclays", "Overweight", "Overweight", "pt_change", 110.0, 121.0],
