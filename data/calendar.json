@@ -95,13 +95,6 @@
   },
   {
    "date": "2027-01-15",
-   "ticker": "MTB",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-15",
    "ticker": "PNC",
    "hour": "bmo",
    "quarter": null,
@@ -146,6 +139,13 @@
    "date": "2027-01-19",
    "ticker": "FNB",
    "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-19",
+   "ticker": "MTB",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -264,7 +264,7 @@
   {
    "date": "2027-01-22",
    "ticker": "SLB",
-   "hour": "",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -453,7 +453,7 @@
   {
    "date": "2027-01-27",
    "ticker": "ADP",
-   "hour": "",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -726,20 +726,6 @@
   {
    "date": "2027-01-29",
    "ticker": "AON",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-29",
-   "ticker": "BEP",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-29",
-   "ticker": "BEPC",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1264,13 +1250,6 @@
   },
   {
    "date": "2027-02-03",
-   "ticker": "SWK",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-02-03",
    "ticker": "SYM",
    "hour": "",
    "quarter": null,
@@ -1672,6 +1651,13 @@
    "date": "2027-02-04",
    "ticker": "STM",
    "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "SWK",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -2728,6 +2714,181 @@
   {
    "date": "2027-02-16",
    "ticker": "WSO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "BLCO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "BORR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "CAMT",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "CF",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "CLH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "CRH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "CVI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "EBAY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "FIG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "FPI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "GPN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "INVH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "MCO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "NDSN",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "OBDC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "OGS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "OXY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "PERI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "PODD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "PRG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "SEDG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "TAP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "VRSK",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "WH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "WING",
    "hour": "",
    "quarter": null,
    "year": null
