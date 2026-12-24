@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-tsla-spacex-merger-talk-rally-2026-11-23",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Tesla jumps on SpaceX merger reports",
-  "card_lines": [
-   "$TSLA up as much as 13.9% on Monday",
-   "Bloomberg: SpaceX deal could come in December",
-   "HSBC upgrades to hold, target $359 from $157"
-  ],
-  "short": "$TSLA rose as much as 13.9% Monday after Bloomberg reported a possible SpaceX merger as soon as December and HSBC upgraded to hold. No deal has been announced. https://analystledger.com/news.html #Tesla #stocks",
-  "long": "Tesla shares rose sharply on Monday amid merger reports and a broad tech rebound.\n\n• $TSLA gained as much as 13.9% intraday\n• Bloomberg reported a possible Tesla-SpaceX merger could come as soon as December; nothing has been officially announced\n• HSBC upgraded the stock to hold from reduce and lifted its target to $359 from $157\n\nSources: https://analystledger.com/news.html\n\n#Tesla #stocks #AnalystLedger",
-  "posted_utc": "2026-11-23 20:54"
- },
- {
   "id": "news-insm-sanofi-buyout-41b-2026-11-24",
   "status": "posted",
   "kicker": "Market news",
@@ -1407,7 +1393,7 @@
  },
  {
   "id": "news-macro-us-china-trade-truce-extended-july-2026-12-23",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "US-China truce extended; rare earths slide",
   "card_lines": [
@@ -1416,6 +1402,7 @@
    "S&P 500 +0.8%; Dow closes above 50,000"
   ],
   "short": "The US-China trade truce, due to lapse Jan 10, now runs to July 10, 2027. Rare earth miners slid premarket: $USAR -9%, $MP -5%. The chip export bill remains unresolved. https://analystledger.com/news.html #China #tariffs",
-  "long": "A six-month extension of the US-China trade truce removes a January cliff for tariffs and rare earth supply, but leaves the chip export fight unresolved.\n\n• Bessent and Greer extended the truce from January 10 to July 10, 2027; China's Commerce Ministry confirmed it\n• $USAR fell nearly 9%, $MP about 5% and $CRML 4.5% premarket Thursday as supply fears eased\n• The S&P 500 rose 0.8% Wednesday and the Dow closed above 50,000\n\nSources: https://analystledger.com/news.html\n\n#China #tariffs #AnalystLedger"
+  "long": "A six-month extension of the US-China trade truce removes a January cliff for tariffs and rare earth supply, but leaves the chip export fight unresolved.\n\n• Bessent and Greer extended the truce from January 10 to July 10, 2027; China's Commerce Ministry confirmed it\n• $USAR fell nearly 9%, $MP about 5% and $CRML 4.5% premarket Thursday as supply fears eased\n• The S&P 500 rose 0.8% Wednesday and the Dow closed above 50,000\n\nSources: https://analystledger.com/news.html\n\n#China #tariffs #AnalystLedger",
+  "posted_utc": "2026-12-24 12:52"
  }
 ]
