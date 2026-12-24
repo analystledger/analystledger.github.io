@@ -1323,5 +1323,9 @@
   "mastodon": "ok",
   "telegram": "ok",
   "tiktok": "ok"
+ },
+ "digest-2026-12-24-00": {
+  "facebook": "ok",
+  "instagram": "ok"
  }
 }
