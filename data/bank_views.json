@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -147,6 +147,40 @@
   }
  ],
  "notes": [
+  {
+   "id": "gs-retail-336bn-cta-16bn-2026-12-23",
+   "date": "2026-12-23",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "$336.4 billion: Goldman's desk says retail investors' 2026 stock buying is 16% above last year",
+   "summary": "Goldman's trading desk puts retail investors' net US stock purchases this year at $336.4 billion, 16.2% more than the $289.5 billion bought in all of 2025, and lists them alongside pensions, trend-following funds and hedge-fund short covering as year-end buyers. It sees trend funds buying about $2.75 billion this week and about $16.5 billion over the next month in a range-bound market, up to $62.2 billion if the uptrend continues, while pensions are expected to buy about $32 billion by month-end.",
+   "why": "Several mechanical and steady buyers lining up at once can support prices into the turn of the year, after the S&P 500 gained 6.6% in four sessions and the VIX fell from 25.4 to 17. These flows follow price moves, so a renewed drop, for example on hotter inflation or Fed hike fears, could quickly shrink them.",
+   "sources": [
+    {
+     "name": "Longbridge (Zhitong)",
+     "url": "https://longbridge.com/en/news/309528951"
+    }
+   ]
+  },
+  {
+   "id": "citi-40pct-stocks-down-20pct-2026-12-22",
+   "date": "2026-12-22",
+   "bank": "Citi",
+   "topic": "Market outlook",
+   "headline": "40% of the S&P 500 down 20%+: Citi keeps its 8,300 target but flags damage under the surface",
+   "summary": "Citi's strategy team counts roughly 40% of S&P 500 members as having fallen at least 20% from their highs in the second half of 2026, even though those companies still deliver about 42% of the index's 2026 earnings. It sticks with an 8,300 end-2027 target, about 13% above the 7,315 level at the time, backed by 11% earnings growth and some help from Fed easing later in the year.",
+   "why": "The gap between beaten-down share prices and still-large earnings contributions suggests much of the recent bad news may already be reflected in many stocks, not only the index leaders. Citi itself expects a bumpy path, and its call relies on earnings holding up while the Fed is still raising rates early in 2027.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html"
+    },
+    {
+     "name": "Longbridge (Zhitong)",
+     "url": "https://longbridge.com/en/news/309588179"
+    }
+   ]
+  },
   {
    "id": "gs-cta-trigger-7349-buying-2026-12-22",
    "date": "2026-12-22",
