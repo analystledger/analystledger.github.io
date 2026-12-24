@@ -191,7 +191,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "8 positive and 16 negative of 36 NVDA stories in the last 45 days."
+     "text": "8 positive and 17 negative of 37 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -231,6 +231,13 @@
    "next_earnings": null,
    "news": [
     {
+     "date": "2026-12-24",
+     "cat": "Regulation & legal",
+     "headline": "Trump drops veto threat, says he will sign sweeping AI chip export bill",
+     "tone": -1,
+     "id": "semis-trump-will-sign-chip-export-bill-2026-12-24"
+    },
+    {
      "date": "2026-12-23",
      "cat": "Regulation & legal",
      "headline": "US and China extend trade truce to July 10, knocking rare earth stocks lower",
@@ -257,13 +264,6 @@
      "headline": "S&P strips Nvidia of its AA rating over oversight lapses and warns of a further cut",
      "tone": -1,
      "id": "nvda-sp-cuts-rating-aa-minus-governance-2026-12-22"
-    },
-    {
-     "date": "2026-12-22",
-     "cat": "Other",
-     "headline": "Chip rout deepens as Citi turns defensive; Cadence, Coherent drop more than 12%",
-     "tone": -1,
-     "id": "semis-citi-defensive-chip-selloff-broadens-2026-12-22"
     }
    ],
    "fundamentals": {

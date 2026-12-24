@@ -1656,13 +1656,6 @@
   },
   {
    "date": "2027-02-04",
-   "ticker": "SWK",
-   "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-02-04",
    "ticker": "SYK",
    "hour": "",
    "quarter": null,
@@ -2357,13 +2350,6 @@
   {
    "date": "2027-02-11",
    "ticker": "FBIN",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-02-11",
-   "ticker": "FRT",
    "hour": "",
    "quarter": null,
    "year": null
