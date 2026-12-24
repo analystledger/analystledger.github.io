@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-insm-sanofi-buyout-41b-2026-11-24",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Sanofi to buy Insmed for ~$41B",
-  "card_lines": [
-   "$INSM: $175 per share in cash from $SNY",
-   "About 46% premium to Nov. 18 unaffected close",
-   "Expected to close in first half of 2027"
-  ],
-  "short": "Sanofi ($SNY) agreed to buy Insmed ($INSM) for $175/share in cash, about $41B, a ~46% premium to the unaffected price. Needs shareholder and regulatory approval. https://analystledger.com/news.html #biotech #stocks",
-  "long": "Sanofi has agreed to acquire Insmed in an all-cash deal announced Tuesday.\n\n• $INSM holders would receive $175 per share, an equity value of about $41.0 billion\n• The price is about a 46% premium to Insmed's Nov. 18 unaffected close\n• $SNY expects to close in the first half of 2027, subject to Insmed shareholder approval and regulatory clearances\n\nSources: https://analystledger.com/news.html\n\n#biotech #MergersAndAcquisitions #AnalystLedger",
-  "posted_utc": "2026-11-24 12:51"
- },
- {
   "id": "news-hpe-q4-beat-margin-warning-2026-11-24",
   "status": "posted",
   "kicker": "Market news",
@@ -1407,7 +1393,7 @@
  },
  {
   "id": "news-semis-trump-will-sign-chip-export-bill-2026-12-24",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Trump drops veto threat on chip export bill",
   "card_lines": [
@@ -1416,6 +1402,7 @@
    "$AMD -1.34%, $MU -1.41%; SOX -0.9%"
   ],
   "short": "Trump says he will sign the AI chip export bill he warned could sink chip stocks. $NVDA closed +0.72% but slipped ~0.7% after hours; $AMD fell 1.34%. https://analystledger.com/news.html #semiconductors #China",
-  "long": "A day after hinting at a veto, President Trump said he will sign the Export Controls Modernization Act, the broadest chip export-control law in years, shifting attention to how China responds.\n\n• The bill passed the House 331-0 and the Senate by unanimous consent\n• Chip stocks hit session lows on the report; $NVDA closed +0.72% Thursday but traded ~0.7% lower after hours\n• $AMD fell 1.34% and $MU 1.41%; the PHLX Semiconductor index lost 0.9%\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #China #AnalystLedger"
+  "long": "A day after hinting at a veto, President Trump said he will sign the Export Controls Modernization Act, the broadest chip export-control law in years, shifting attention to how China responds.\n\n• The bill passed the House 331-0 and the Senate by unanimous consent\n• Chip stocks hit session lows on the report; $NVDA closed +0.72% Thursday but traded ~0.7% lower after hours\n• $AMD fell 1.34% and $MU 1.41%; the PHLX Semiconductor index lost 0.9%\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #China #AnalystLedger",
+  "posted_utc": "2026-12-24 20:51"
  }
 ]
