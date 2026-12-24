@@ -77,13 +77,13 @@
 
 
 <section class="card" id="signal" style="margin-top:16px">
-  <h2 style="margin-top:0">Ledger signal <span class="pill ">Neutral</span> <span class="muted small">(-1)</span></h2>
+  <h2 style="margin-top:0">Ledger signal <span class="pill ">Neutral</span> <span class="muted small">(+1)</span></h2>
   <p class="muted small">Calculated by fixed rules from ratings, prices and SEC filings — not an opinion and not a recommendation. <a href="../about.html#signal">How it works</a></p>
   <div class="tw"><table class="ev">
   <thead><tr><th>Part</th><th>Reading</th><th>Points</th></tr></thead>
   <tbody>
   <tr><td>Top-ranked firms</td><td>No top-ranked firm has rated it in the last 12 months</td><td>+0</td></tr>
-  <tr><td>Trend</td><td>Close $348.00 vs 50-day average $352.23 (-1.2%)</td><td>-1</td></tr>
+  <tr><td>Trend</td><td>Close $352.25 vs 50-day average $352.16 (+0.0%)</td><td>+1</td></tr>
   <tr><td>Fundamentals</td><td>3 of 4 checks passed (Q3 2026) — <a href="#fundamentals">details</a></td><td>+0</td></tr>
   <tr><td>Recent downgrades</td><td>None by top-10 firms in the last 30 days</td><td>+0</td></tr>
   </tbody></table></div>
@@ -110,7 +110,7 @@
   <p id="fc-sum" style="font-weight:700;margin:10px 0 4px"></p>
   <p class="note">PEG here is trailing: today&#39;s price ÷ the last 12 months&#39; earnings per share, divided by how much those earnings grew over the year before. Below 1 is often called cheap for its growth, but for cyclical companies (chips, memory, commodities) a low PEG often appears at peak earnings. It is not part of the Ledger signal.<br>For banks and insurers, operating cash flow and debt ratios work differently (deposits and policy reserves move through them), so judge those mainly on revenue, EPS and margin.<br>Source: SEC EDGAR (US filers only). Data updated 2026-12-21. Revenue and earnings can include one-off items; read the filing before deciding.</p>
   <script type="application/json" id="fc-data">{"de": null, "debt": null, "eps": 6.41, "eps_basis": "12 months", "eps_g": -13.1, "eps_prev": 7.38, "eps_ttm": 21.7362, "eps_ttm_g": -13.3, "eps_ttm_prev": 25.0812, "equity": 1316900000, "margin": 14.1, "ni": 221200000, "ni_ttm": 749900000.0, "ni_ttm_prev": 865300000.0, "ocf": 757600000, "ocf_year": 2025, "q": "Q3 2026", "rev": 1572500000, "rev_g": 10.2, "rev_prev": 1426800000, "shares": 34500000}</script>
-  <script type="application/json" id="fc-peg-data">{"basis": "12 months", "eps": 21.7362, "eps_prev": 25.0812, "g": -13.3, "pe": 16.0, "peg": null, "why": "nogrowth"}</script>
+  <script type="application/json" id="fc-peg-data">{"basis": "12 months", "eps": 21.7362, "eps_prev": 25.0812, "g": -13.3, "pe": 16.2, "peg": null, "why": "nogrowth"}</script>
   <script type="application/json" id="fc-i18n">{"de": "Long-term debt / equity", "eps": "Diluted EPS growth (year on year)", "fail": "Fail", "loss": "n/a \u2013 loss in the last 12 months", "mar": "Net margin", "mixed": "Mixed", "na": "No data", "neg": "negative equity", "nog": "n/a \u2013 earnings not growing", "ocf": "Operating cash flow (last full year)", "of": "{x} of {n} checks passed", "off": "not required", "pass": "Pass", "pebad": "n/a", "pegl": "Trailing PEG (P/E \u00f7 EPS growth)", "pegoff": "info only", "pos": "must be positive", "rev": "Revenue growth (year on year)", "strong": "Strong", "weak": "Weak"}</script>
   <script>
   (function(){
@@ -159,7 +159,7 @@
   
   <div class="tw"><table class="ev"><thead><tr><th>Check</th><th>Value</th><th>Pass mark</th><th>Result</th></tr></thead><tbody>
   
-  <tr><td>Price / earnings (last 12 months)</td><td>16.0</td><td>≤ 15</td><td><span class="down">Fail</span></td></tr>
+  <tr><td>Price / earnings (last 12 months)</td><td>16.2</td><td>≤ 15</td><td><span class="down">Fail</span></td></tr>
   <tr><td>Earnings per share growth (year on year)</td><td>-13.3%</td><td>7–200%</td><td><span class="down">Fail</span></td></tr>
   <tr><td>Profit in each of the last two 12-month periods</td><td>—</td><td>both positive</td><td><span class="up">Pass</span></td></tr>
   <tr><td>Operating cash flow (last full year)</td><td>$0.8bn</td><td>must be positive</td><td><span class="up">Pass</span></td></tr>
@@ -207,7 +207,7 @@
 </main>
 <footer class="wrap foot">
   <p><strong>Disclaimer:</strong> Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.</p>
-  <p>1138 rating changes · 385 analysts · 730 stocks · Updated 2026-12-24 02:54 UTC · <a href="../feed.xml">RSS</a> · <a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a></p>
+  <p>1138 rating changes · 385 analysts · 730 stocks · Updated 2026-12-24 12:49 UTC · <a href="../feed.xml">RSS</a> · <a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a></p>
 </footer>
 <script src="../assets/app.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>

@@ -2531,6 +2531,13 @@
   },
   {
    "date": "2027-02-12",
+   "ticker": "FRT",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-12",
    "ticker": "HELP",
    "hour": "",
    "quarter": null,

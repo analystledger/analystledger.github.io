@@ -3,14 +3,14 @@
  "top_firms": [
   "Northland",
   "CICC",
-  "MKM Partners",
   "China Renaissance",
+  "MKM Partners",
   "Summit Insights Group",
-  "Benchmark",
-  "Craig-Hallum",
+  "Atlantic Equities",
+  "Melius Research",
   "Tudor Pickering",
-  "New Street Research",
-  "Rosenblatt"
+  "Craig-Hallum",
+  "New Street Research"
  ],
  "stocks": {
   "INTC": {
@@ -21,7 +21,7 @@
    "analysts": {
     "ok": false,
     "sells": [
-     "Rosenblatt Sell"
+     "Atlantic Equities Underweight"
     ],
     "downgrades": [],
     "top_firm_buys": 3
@@ -53,7 +53,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 3
+    "top_firm_buys": 2
    },
    "peg_info_only": null,
    "buffett_info_only": null,
@@ -69,20 +69,20 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 4
+    "top_firm_buys": 2
    },
    "peg_info_only": {
     "eps": 4.7683,
     "eps_prev": 1.2366,
     "g": 285.6,
     "basis": "12 months",
-    "pe": 59.7,
-    "peg": 0.21,
+    "pe": 54.9,
+    "peg": 0.19,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 59.7,
+    "pe": 54.9,
     "failed": [
      "pe",
      "g"
@@ -100,7 +100,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 6
+    "top_firm_buys": 4
    },
    "peg_info_only": {
     "eps": 9.3548,
@@ -134,13 +134,13 @@
     "eps_prev": 1.6883,
     "g": -89.3,
     "basis": "last full year",
-    "pe": 261.7,
+    "pe": 251.6,
     "peg": null,
     "why": "nogrowth"
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 261.7,
+    "pe": 251.6,
     "failed": [
      "pe",
      "g"
@@ -165,13 +165,13 @@
     "eps_prev": 20.6098,
     "g": 49.8,
     "basis": "12 months",
-    "pe": 42.6,
+    "pe": 43.1,
     "peg": 0.86,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 42.6,
+    "pe": 43.1,
     "failed": [
      "pe",
      "de"
@@ -196,13 +196,13 @@
     "eps_prev": 21.6388,
     "g": 13.6,
     "basis": "12 months",
-    "pe": 12.4,
+    "pe": 12.6,
     "peg": 0.92,
     "why": null
    },
    "buffett_info_only": {
     "result": "Pass",
-    "pe": 12.4,
+    "pe": 12.6,
     "failed": []
    },
    "pass": true,
@@ -217,20 +217,20 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 5
+    "top_firm_buys": 3
    },
    "peg_info_only": {
     "eps": 12.3322,
     "eps_prev": 6.9981,
     "g": 76.2,
     "basis": "12 months",
-    "pe": 21.9,
+    "pe": 22.2,
     "peg": 0.29,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 21.9,
+    "pe": 22.2,
     "failed": [
      "pe"
     ]
@@ -319,13 +319,13 @@
     "eps_prev": 6.9641,
     "g": -4.4,
     "basis": "12 months",
-    "pe": 26.0,
+    "pe": 26.3,
     "peg": null,
     "why": "nogrowth"
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 26.0,
+    "pe": 26.3,
     "failed": [
      "pe",
      "g"
@@ -350,13 +350,13 @@
     "eps_prev": 3.0206,
     "g": 12.3,
     "basis": "12 months",
-    "pe": 27.4,
-    "peg": 2.22,
+    "pe": 27.6,
+    "peg": 2.24,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 27.4,
+    "pe": 27.6,
     "failed": [
      "pe"
     ]
@@ -373,7 +373,7 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 1
+    "top_firm_buys": 2
    },
    "peg_info_only": null,
    "buffett_info_only": null,
@@ -429,13 +429,13 @@
     "eps_prev": 5.8842,
     "g": 73.8,
     "basis": "12 months",
-    "pe": 23.8,
-    "peg": 0.32,
+    "pe": 22.3,
+    "peg": 0.3,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 23.8,
+    "pe": 22.3,
     "failed": [
      "pe"
     ]
@@ -452,20 +452,20 @@
     "ok": true,
     "sells": [],
     "downgrades": [],
-    "top_firm_buys": 2
+    "top_firm_buys": 0
    },
    "peg_info_only": {
     "eps": 1.4255,
     "eps_prev": 0.4256,
     "g": 235.0,
     "basis": "12 months",
-    "pe": 145.2,
-    "peg": 0.62,
+    "pe": 144.3,
+    "peg": 0.61,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 145.2,
+    "pe": 144.3,
     "failed": [
      "pe",
      "g"
@@ -490,13 +490,13 @@
     "eps_prev": 1.0803,
     "g": 132.0,
     "basis": "12 months",
-    "pe": 89.6,
-    "peg": 0.68,
+    "pe": 83.1,
+    "peg": 0.63,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 89.6,
+    "pe": 83.1,
     "failed": [
      "pe"
     ]
@@ -520,13 +520,13 @@
     "eps_prev": 1.7089,
     "g": -59.0,
     "basis": "12 months",
-    "pe": 37.2,
+    "pe": 37.7,
     "peg": null,
     "why": "nogrowth"
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 37.2,
+    "pe": 37.7,
     "failed": [
      "pe",
      "g"
@@ -551,13 +551,13 @@
     "eps_prev": 3.4098,
     "g": 135.0,
     "basis": "12 months",
-    "pe": 18.6,
+    "pe": 18.5,
     "peg": 0.14,
     "why": null
    },
    "buffett_info_only": {
     "result": "Fail",
-    "pe": 18.6,
+    "pe": 18.5,
     "failed": [
      "pe",
      "de"

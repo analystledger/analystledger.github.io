@@ -3631,11 +3631,6 @@
  },
  {
   "t": "s",
-  "n": "RDDT Reddit, Inc.",
-  "u": "stocks/rddt.html"
- },
- {
-  "t": "s",
   "n": "ULTA Ulta Beauty",
   "u": "stocks/ulta.html"
  },
@@ -4153,11 +4148,6 @@
   "t": "s",
   "n": "AEO American Eagle Outfitters",
   "u": "stocks/aeo.html"
- },
- {
-  "t": "s",
-  "n": "CRDO Credo Technology Group",
-  "u": "stocks/crdo.html"
  },
  {
   "t": "s",
@@ -5481,6 +5471,11 @@
  },
  {
   "t": "s",
+  "n": "RDDT Reddit, Inc.",
+  "u": "stocks/rddt.html"
+ },
+ {
+  "t": "s",
   "n": "TM Toyota Motor",
   "u": "stocks/tm.html"
  },
@@ -5573,5 +5568,10 @@
   "t": "s",
   "n": "GIL Gildan Activewear",
   "u": "stocks/gil.html"
+ },
+ {
+  "t": "s",
+  "n": "CRDO Credo Technology Group",
+  "u": "stocks/crdo.html"
  }
 ]
