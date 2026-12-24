@@ -1,5 +1,109 @@
 [
  {
+  "id": "mo-imperial-minded-to-recommend-40-pound-bid-2026-12-24",
+  "date": "2026-12-24 07:00 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Imperial Brands signals support for Altria and Japan Tobacco's £40 'final' bid",
+  "summary": "Imperial Brands said its board would be minded to recommend the £40-per-share cash proposal from Altria and Japan Tobacco, worth about £30 billion (roughly $38 billion), after rejecting four earlier approaches between £36.40 and £38.50; the price is a 32% premium to the November 25 close and 47.5% above the three-month volume-weighted average. The takeover deadline was pushed from December 24 to January 15 to allow talks on regulatory approvals and deal risk, and Imperial shares rose 4.9% in London on Thursday after a 6.7% gain on Wednesday.",
+  "why": "A firm offer would make Altria a joint owner of a major international tobacco business while Japan Tobacco takes Imperial's US assets, reshaping competition with Philip Morris International and British American Tobacco. The open questions are whether a binding Rule 2.7 offer emerges by January 15 and how regulators and the chair's stated focus on deliverability affect the final terms.",
+  "tickers": [
+   "MO",
+   "IMBBY",
+   "PM",
+   "BTI"
+  ],
+  "sources": [
+   {
+    "name": "Proactive (via Yahoo Finance)",
+    "url": "https://uk.finance.yahoo.com/news/imperial-brands-poised-back-30-071800963.html"
+   },
+   {
+    "name": "Reuters (via Virginia Business)",
+    "url": "https://virginiabusiness.com/altria-japan-tobacco-raise-imperial-brands-bid-to-38-37b-in-cash/"
+   },
+   {
+    "name": "Newsquawk",
+    "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "cmrc-haveli-4-15-cash-buyout-2026-12-23",
+  "date": "2026-12-23 22:15 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Haveli agrees to buy Commerce.com for $4.15 a share, a 28% premium",
+  "summary": "Commerce.com, formerly BigCommerce, agreed to be taken private by Haveli Investments for $4.15 per share in cash, a 28% premium to Wednesday's close and 34% above its 90-day volume-weighted average, valuing the e-commerce software company at about $380 million including debt. The board unanimously backs the deal, which will run as a tender offer needing majority acceptance and antitrust clearance with closing expected in the first quarter of 2027, and the shares rose about 25% in after-hours trading.",
+  "why": "The deal adds to a wave of private-equity take-privates of smaller software companies trading at depressed valuations, a read-across for listed e-commerce platform peers. Key uncertainties are whether a rival bidder surfaces, given an earlier unsolicited approach this year, and the timing of the tender and HSR clearance.",
+  "tickers": [
+   "CMRC"
+  ],
+  "sources": [
+   {
+    "name": "Commerce.com press release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   }
+  ]
+ },
+ {
+  "id": "macro-us-china-trade-truce-extended-july-2026-12-23",
+  "date": "2026-12-23 20:50 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "US and China extend trade truce to July 10, knocking rare earth stocks lower",
+  "summary": "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said the US-China trade truce, due to lapse on January 10, will run six more months to July 10, 2027, preserving the reduced tariff levels and China's pause on some critical-mineral export curbs; China's Commerce Ministry confirmed the extension on Thursday. The S&P 500 closed up 0.8% and the Dow ended above 50,000 on Wednesday, US futures were up about 0.3% early Thursday, while USA Rare Earth fell nearly 9%, MP Materials about 5% and Critical Metals 4.5% in premarket trading as supply-disruption fears eased.",
+  "why": "The extension removes a January deadline that had threatened tariff snapbacks and tighter rare earth supply for exporters, chipmakers, automakers and agricultural traders, while undercutting the scarcity premium in domestic rare earth miners. The main open issue is the bipartisan AI chip export-control bill on President Trump's desk, which Beijing has threatened to answer with countermeasures, and China has yet to publish implementation details.",
+  "tickers": [
+   "SPY",
+   "MP",
+   "USAR",
+   "CRML",
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://ng.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-2876158"
+   }
+  ]
+ },
+ {
+  "id": "nvda-spcx-250b-chip-purchases-2027-report-2026-12-23",
+  "date": "2026-12-23 17:30 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "SpaceX reportedly plans about $250 billion of Nvidia chip purchases in 2027",
+  "summary": "SpaceX is on track to buy roughly $250 billion of Nvidia AI chips in 2027, the New York Times reported citing a person familiar with the companies, a sum equal to about a third of the roughly $700 billion in 2027 sales projected for Nvidia. Neither SpaceX nor Musk responded to requests for comment and no order has been confirmed; Nvidia closed up 4.4% on Wednesday in a broad chip rally, and SpaceX shares rose about 1.3% premarket on Thursday.",
+  "why": "A commitment of that size would make SpaceX's AI unit, which already runs about 2 million Nvidia chips and leases capacity to other AI developers, one of Nvidia's largest customers and a read-through for networking, memory and data-center power suppliers. The figure is unconfirmed, and it raises questions about customer concentration and how SpaceX would fund such spending.",
+  "tickers": [
+   "NVDA",
+   "SPCX"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-plans-buy-250-174430370.html"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://benzinga.com/markets/equities/26/12/64426722/stock-market-today-dow-sp-500-nasdaq-futures-rise-on-trade-truce-extension-with-china-blin-spcx-ctrx-in-focus"
+   }
+  ]
+ },
+ {
   "id": "macro-core-pce-3-4-pct-hike-odds-2026-12-23",
   "date": "2026-12-23 13:30 UTC",
   "impact": "high",
