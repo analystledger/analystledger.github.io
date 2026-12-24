@@ -1,6 +1,5 @@
-{"t":"SNN","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"SNN","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 34.04],
 ["2021-12-27", 34.58],
 ["2021-12-28", 34.46],
 ["2021-12-29", 34.64],
@@ -1252,9 +1251,10 @@
 ["2026-12-16", 31.45],
 ["2026-12-17", 31.23],
 ["2026-12-18", 30.95],
-["2026-12-21", 31.6]],
+["2026-12-21", 31.6],
+["2026-12-22", 31.99],
+["2026-12-23", 32.1]],
 "a":[
-["2026-11-23", "BTIG", "Neutral", "Neutral", "reiterate", null, null],
 ["2026-08-31", "BTIG", "", "Neutral", "initiate", null, null],
 ["2026-08-06", "JP Morgan", "Overweight", "Neutral", "downgrade", null, null],
 ["2026-08-05", "Barclays", "Equal-Weight", "Underweight", "downgrade", null, null],

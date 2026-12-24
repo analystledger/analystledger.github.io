@@ -1,6 +1,5 @@
-{"t":"DUOL","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"DUOL","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 108.96],
 ["2021-12-27", 110.25],
 ["2021-12-28", 108.11],
 ["2021-12-29", 102.38],
@@ -1252,7 +1251,8 @@
 ["2026-12-16", 164.4],
 ["2026-12-17", 172.18],
 ["2026-12-18", 176.68],
-["2026-12-21", 177.41]],
+["2026-12-21", 177.41],
+["2026-12-22", 172.66]],
 "a":[
 ["2026-11-09", "Jefferies", "Hold", "Hold", "pt_change", 175.0, 145.0],
 ["2026-11-05", "Truist Securities", "Hold", "Hold", "pt_change", 170.0, 120.0],
@@ -1266,7 +1266,6 @@
 ["2026-11-04", "Wells Fargo", "Underweight", "Equal-Weight", "upgrade", 120.0, 80.0],
 ["2026-11-04", "Needham", "Buy", "Buy", "pt_change", 165.0, 145.0],
 ["2026-10-26", "Goldman Sachs", "Neutral", "Neutral", "pt_change", 135.0, 114.0],
-["2026-10-09", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 140.0, 125.0],
 ["2026-09-29", "DA Davidson", "Buy", "Buy", "pt_change", 175.0, 175.0],
 ["2026-09-14", "DA Davidson", "Buy", "Buy", "pt_change", 175.0, 175.0],
 ["2026-09-01", "Evercore ISI Group", "In-Line", "Outperform", "upgrade", 210.0, 105.0],

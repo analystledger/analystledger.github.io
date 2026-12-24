@@ -1,4 +1,4 @@
-{"t":"USAR","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"USAR","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
 ["2023-07-17", 10.07],
 ["2023-07-18", 10.09],
@@ -862,10 +862,9 @@
 ["2026-12-16", 4.46],
 ["2026-12-17", 4.95],
 ["2026-12-18", 5.09],
-["2026-12-21", 5.2]],
+["2026-12-21", 5.2],
+["2026-12-22", 5.58]],
 "a":[
-["2026-12-01", "StoneX", "Buy", "Hold", "downgrade", null, null],
-["2026-11-16", "William Blair", "Outperform", "Market Perform", "downgrade", null, null],
 ["2026-11-10", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 30.0, 40.0],
 ["2026-09-02", "Jefferies", "", "Buy", "initiate", 21.0, null],
 ["2026-07-22", "Needham", "Buy", "Buy", "pt_change", 33.0, 39.0],

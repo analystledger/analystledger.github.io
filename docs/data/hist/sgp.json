@@ -1,4 +1,4 @@
-{"t":"SGP","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"SGP","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
 ["2026-02-06", 26.4],
 ["2026-02-09", 26.18],
@@ -219,11 +219,9 @@
 ["2026-12-16", 28.05],
 ["2026-12-17", 31.4],
 ["2026-12-18", 29.13],
-["2026-12-21", 29.63]],
+["2026-12-21", 29.63],
+["2026-12-22", 27.48]],
 "a":[
-["2026-12-04", "Cantor Fitzgerald", "", "Overweight", "initiate", 64.0, null],
-["2026-11-13", "Citigroup", "Buy", "Buy", "pt_change", 45.0, 42.0],
-["2026-11-13", "Stifel", "Buy", "Buy", "pt_change", 44.0, 42.0],
 ["2026-11-12", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 43.0, 37.0],
 ["2026-10-21", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 37.0, 37.0],
 ["2026-10-05", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 37.0, 37.0],

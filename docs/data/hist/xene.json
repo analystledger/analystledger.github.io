@@ -1,6 +1,5 @@
-{"t":"XENE","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"XENE","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 30.5],
 ["2021-12-27", 31.22],
 ["2021-12-28", 31.5],
 ["2021-12-29", 31.41],
@@ -1252,9 +1251,9 @@
 ["2026-12-16", 52.86],
 ["2026-12-17", 56.17],
 ["2026-12-18", 52.14],
-["2026-12-21", 51.53]],
+["2026-12-21", 51.53],
+["2026-12-22", 51.39]],
 "a":[
-["2026-11-17", "JP Morgan", "Overweight", "Overweight", "pt_change", 80.0, 82.0],
 ["2026-09-18", "RBC Capital", "Outperform", "Outperform", "pt_change", 70.0, 81.0],
 ["2026-09-18", "Wedbush", "Outperform", "Outperform", "pt_change", 55.0, 71.0],
 ["2026-09-18", "Wells Fargo", "Overweight", "Overweight", "pt_change", 64.0, 69.0],

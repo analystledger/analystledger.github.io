@@ -1,6 +1,5 @@
-{"t":"CB","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"CB","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 190.64],
 ["2021-12-27", 193.48],
 ["2021-12-28", 193.43],
 ["2021-12-29", 194.36],
@@ -1252,10 +1251,10 @@
 ["2026-12-16", 348.48],
 ["2026-12-17", 352.82],
 ["2026-12-18", 354.56],
-["2026-12-21", 355.37]],
+["2026-12-21", 355.37],
+["2026-12-22", 359.12],
+["2026-12-23", 360.47]],
 "a":[
-["2026-11-20", "Mizuho", "Neutral", "Neutral", "pt_change", 368.0, 350.0],
-["2026-11-16", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 380.0, 360.0],
 ["2026-10-28", "TD Cowen", "Hold", "Hold", "pt_change", 379.0, 360.0],
 ["2026-10-27", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 360.0, 350.0],
 ["2026-10-26", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 350.0, 333.0],
@@ -1270,7 +1269,6 @@
 ["2026-10-07", "Mizuho", "Neutral", "Neutral", "pt_change", 336.0, 347.0],
 ["2026-10-07", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 333.0, 330.0],
 ["2026-10-06", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 350.0, 360.0],
-["2026-10-06", "TD Cowen", "Hold", "Hold", "pt_change", 360.0, 306.0],
 ["2026-09-16", "Mizuho", "Neutral", "Neutral", "pt_change", 347.0, 352.0],
 ["2026-08-19", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 360.0, 340.0],
 ["2026-07-23", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 356.0, 358.0],
@@ -1486,4 +1484,4 @@
 ["2021-02-05", "Raymond James", "", "Strong Buy", "pt_change", 190.0, 180.0],
 ["2021-01-12", "Morgan Stanley", "", "Equal-Weight", "pt_change", 172.0, 149.0],
 ["2021-01-04", "JP Morgan", "Overweight", "Neutral", "downgrade", 155.0, 152.0]],
-"r":[["2026-09", 2, 7, 14, 0, 2], ["2026-10", 2, 7, 13, 0, 3], ["2026-11", 2, 7, 13, 0, 3], ["2026-12", 2, 7, 13, 0, 3]]}
+"r":[["2026-09", 2, 7, 14, 0, 2], ["2026-10", 2, 7, 13, 0, 3], ["2026-11", 2, 7, 13, 0, 3], ["2026-12", 3, 6, 13, 0, 3]]}

@@ -1,6 +1,5 @@
-{"t":"UPST","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"UPST","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 148.14],
 ["2021-12-27", 160.04],
 ["2021-12-28", 148.97],
 ["2021-12-29", 147.9],
@@ -1252,10 +1251,9 @@
 ["2026-12-16", 16.46],
 ["2026-12-17", 17.42],
 ["2026-12-18", 17.97],
-["2026-12-21", 18.49]],
+["2026-12-21", 18.49],
+["2026-12-22", 18.22]],
 "a":[
-["2026-12-04", "Citizens", "Market Underperform", "Market Perform", "upgrade", null, null],
-["2026-12-03", "Needham", "Buy", "Buy", "pt_change", 28.0, 30.0],
 ["2026-11-04", "Citigroup", "Buy", "Buy", "pt_change", 46.0, 61.0],
 ["2026-11-04", "Stephens & Co.", "Equal-Weight", "Equal-Weight", "pt_change", 24.0, 26.0],
 ["2026-11-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 24.0, 35.0],

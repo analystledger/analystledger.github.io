@@ -1,4 +1,4 @@
-{"t":"MBLY","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"MBLY","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
 ["2022-10-26", 28.97],
 ["2022-10-27", 27.4],
@@ -1041,11 +1041,9 @@
 ["2026-12-16", 4.42],
 ["2026-12-17", 4.52],
 ["2026-12-18", 4.8],
-["2026-12-21", 4.9]],
+["2026-12-21", 4.9],
+["2026-12-22", 4.77]],
 "a":[
-["2026-12-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 6.0, 9.0],
-["2026-11-24", "Seaport Global", "", "Buy", "initiate", 9.0, null],
-["2026-11-17", "Citigroup", "Buy", "Buy", "pt_change", 10.0, 11.0],
 ["2026-11-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 7.0, 9.0],
 ["2026-11-02", "BNP Paribas", "Neutral", "Neutral", "pt_change", 6.5, 7.5],
 ["2026-11-02", "JP Morgan", "Neutral", "Neutral", "pt_change", 7.5, 9.0],

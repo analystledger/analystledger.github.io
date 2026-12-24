@@ -1,6 +1,5 @@
-{"t":"BRO","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"BRO","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 68.03],
 ["2021-12-27", 69.46],
 ["2021-12-28", 69.34],
 ["2021-12-29", 69.83],
@@ -1252,11 +1251,10 @@
 ["2026-12-16", 71.61],
 ["2026-12-17", 71.37],
 ["2026-12-18", 72.68],
-["2026-12-21", 72.81]],
+["2026-12-21", 72.81],
+["2026-12-22", 72.5],
+["2026-12-23", 73.06]],
 "a":[
-["2026-11-19", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 82.0, 68.0],
-["2026-11-16", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 60.0, 55.0],
-["2026-11-13", "Mizuho", "Outperform", "Outperform", "pt_change", 84.0, 81.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 72.0, 73.0],
 ["2026-10-28", "Citigroup", "Neutral", "Neutral", "pt_change", 76.0, 79.0],
 ["2026-10-28", "Truist Securities", "Buy", "Buy", "pt_change", 85.0, 90.0],

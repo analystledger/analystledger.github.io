@@ -1,6 +1,5 @@
-{"t":"OMAB","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"OMAB","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 52.95],
 ["2021-12-27", 53.36],
 ["2021-12-28", 53.73],
 ["2021-12-29", 53.56],
@@ -1252,9 +1251,10 @@
 ["2026-12-16", 95.99],
 ["2026-12-17", 97.72],
 ["2026-12-18", 97.49],
-["2026-12-21", 98.7]],
+["2026-12-21", 98.7],
+["2026-12-22", 98.71],
+["2026-12-23", 99.74]],
 "a":[
-["2026-11-24", "Barclays", "", "Overweight", "initiate", null, null],
 ["2026-11-06", "Citigroup", "Buy", "Neutral", "downgrade", null, null],
 ["2026-07-22", "JP Morgan", "Underweight", "Neutral", "upgrade", null, null],
 ["2026-05-08", "Citigroup", "Neutral", "Buy", "upgrade", null, null],

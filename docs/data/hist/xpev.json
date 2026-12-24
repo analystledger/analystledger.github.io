@@ -1,6 +1,5 @@
-{"t":"XPEV","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"XPEV","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 46.09],
 ["2021-12-27", 46.07],
 ["2021-12-28", 45.39],
 ["2021-12-29", 44.47],
@@ -1252,12 +1251,9 @@
 ["2026-12-16", 8.62],
 ["2026-12-17", 8.82],
 ["2026-12-18", 9.35],
-["2026-12-21", 10.08]],
+["2026-12-21", 10.08],
+["2026-12-22", 9.9]],
 "a":[
-["2026-11-20", "HSBC", "Buy", "Hold", "downgrade", 10.1, null],
-["2026-11-18", "Barclays", "Underweight", "Underweight", "pt_change", 12.0, 14.0],
-["2026-11-17", "Freedom Broker", "Buy", "Buy", "pt_change", 20.0, 22.0],
-["2026-11-17", "Bernstein", "Market Perform", "Market Perform", "pt_change", 15.0, 18.0],
 ["2026-10-26", "JP Morgan", "Neutral", "Neutral", "pt_change", 10.0, 11.5],
 ["2026-09-29", "JP Morgan", "Overweight", "Neutral", "downgrade", 11.5, 24.0],
 ["2026-08-26", "Barclays", "Underweight", "Underweight", "pt_change", 14.0, 15.0],

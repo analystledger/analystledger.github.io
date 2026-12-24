@@ -1,6 +1,5 @@
-{"t":"LYFT","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"LYFT","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 44.18],
 ["2021-12-27", 44.03],
 ["2021-12-28", 43.52],
 ["2021-12-29", 43.24],
@@ -1252,10 +1251,9 @@
 ["2026-12-16", 14.48],
 ["2026-12-17", 14.56],
 ["2026-12-18", 14.92],
-["2026-12-21", 15.11]],
+["2026-12-21", 15.11],
+["2026-12-22", 15.56]],
 "a":[
-["2026-12-08", "MoffettNathanson", "Neutral", "Sell", "downgrade", 13.0, 19.0],
-["2026-12-08", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 20.0, 18.0],
 ["2026-11-09", "Canaccord Genuity", "Hold", "Hold", "pt_change", 17.0, 16.0],
 ["2026-11-06", "Scotiabank", "Sector Perform", "Sector Perform", "pt_change", 16.0, 17.0],
 ["2026-11-06", "Truist Securities", "Hold", "Hold", "pt_change", 18.0, 16.0],

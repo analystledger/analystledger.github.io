@@ -1,6 +1,5 @@
-{"t":"CRC","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"CRC","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 41.65],
 ["2021-12-27", 43.56],
 ["2021-12-28", 42.86],
 ["2021-12-29", 43.19],
@@ -1252,11 +1251,9 @@
 ["2026-12-16", 40.16],
 ["2026-12-17", 39.02],
 ["2026-12-18", 39.06],
-["2026-12-21", 40.26]],
+["2026-12-21", 40.26],
+["2026-12-22", 40.95]],
 "a":[
-["2026-12-09", "JP Morgan", "Overweight", "Underweight", "downgrade", 50.0, 83.0],
-["2026-11-20", "Wells Fargo", "Overweight", "Overweight", "pt_change", 77.0, 76.0],
-["2026-11-13", "Barclays", "Overweight", "Overweight", "pt_change", 68.0, 74.0],
 ["2026-10-12", "UBS", "Buy", "Buy", "pt_change", 68.0, 73.0],
 ["2026-09-18", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 91.0, 93.0],
 ["2026-09-17", "Roth Capital", "Buy", "Buy", "pt_change", 59.0, 58.0],

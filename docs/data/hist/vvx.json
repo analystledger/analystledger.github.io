@@ -1,6 +1,5 @@
-{"t":"VVX","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"VVX","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 45.82],
 ["2021-12-27", 45.9],
 ["2021-12-28", 46.38],
 ["2021-12-29", 45.94],
@@ -1252,9 +1251,9 @@
 ["2026-12-16", 71.93],
 ["2026-12-17", 72.38],
 ["2026-12-18", 76.35],
-["2026-12-21", 77.92]],
+["2026-12-21", 77.92],
+["2026-12-22", 77.95]],
 "a":[
-["2026-11-23", "B of A Securities", "Buy", "Underperform", "downgrade", 73.0, 93.0],
 ["2026-11-10", "Citigroup", "Neutral", "Neutral", "pt_change", 83.0, 75.0],
 ["2026-11-04", "BTIG", "Buy", "Buy", "pt_change", 95.0, 90.0],
 ["2026-11-03", "Truist Securities", "Hold", "Hold", "reiterate", 87.0, 85.0],
@@ -1263,7 +1262,6 @@
 ["2026-08-04", "Truist Securities", "Hold", "Hold", "reiterate", 85.0, 70.0],
 ["2026-08-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 90.0, 80.0],
 ["2026-08-04", "Baird", "Outperform", "Neutral", "downgrade", 94.0, 94.0],
-["2026-08-03", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 88.0, 75.0],
 ["2026-07-28", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 102.0, 90.0],
 ["2026-07-01", "Citigroup", "Neutral", "Neutral", "pt_change", 75.0, 72.0],
 ["2026-06-24", "Raymond James", "Outperform", "Market Perform", "downgrade", null, null],

@@ -1,6 +1,5 @@
-{"t":"LIVN","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"LIVN","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 85.24],
 ["2021-12-27", 87.28],
 ["2021-12-28", 87.75],
 ["2021-12-29", 87.8],
@@ -1252,10 +1251,9 @@
 ["2026-12-16", 96.75],
 ["2026-12-17", 97.62],
 ["2026-12-18", 97.15],
-["2026-12-21", 95.47]],
+["2026-12-21", 95.47],
+["2026-12-22", 96.26]],
 "a":[
-["2026-12-09", "Keybanc", "Overweight", "Overweight", "pt_change", 108.0, 103.0],
-["2026-11-20", "Freedom Capital Markets", "Hold", "Hold", "pt_change", 89.0, 75.0],
 ["2026-11-09", "Barclays", "Overweight", "Overweight", "pt_change", 120.0, 105.0],
 ["2026-11-05", "Baird", "Outperform", "Outperform", "pt_change", 111.0, 95.0],
 ["2026-11-04", "Needham", "Buy", "Buy", "pt_change", 112.0, 93.0],
@@ -1263,7 +1261,6 @@
 ["2026-09-02", "Piper Sandler", "Overweight", "Overweight", "reiterate", 90.0, 87.0],
 ["2026-08-05", "Needham", "Buy", "Buy", "pt_change", 93.0, 81.0],
 ["2026-07-15", "Mizuho", "Outperform", "Outperform", "pt_change", 95.0, 90.0],
-["2026-07-14", "Baird", "Outperform", "Outperform", "pt_change", 95.0, 76.0],
 ["2026-07-01", "Freedom Capital Markets", "", "Hold", "initiate", 81.0, null],
 ["2026-06-22", "Keybanc", "Overweight", "Overweight", "pt_change", 92.0, 83.0],
 ["2026-05-07", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 76.0, 73.0],

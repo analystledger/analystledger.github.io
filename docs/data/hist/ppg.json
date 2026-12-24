@@ -1,6 +1,5 @@
-{"t":"PPG","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"PPG","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 167.06],
 ["2021-12-27", 169.74],
 ["2021-12-28", 171.19],
 ["2021-12-29", 171.21],
@@ -1252,7 +1251,9 @@
 ["2026-12-16", 113.2],
 ["2026-12-17", 113.99],
 ["2026-12-18", 115.92],
-["2026-12-21", 115.28]],
+["2026-12-21", 115.28],
+["2026-12-22", 115.65],
+["2026-12-23", 116.04]],
 "a":[
 ["2026-10-29", "JP Morgan", "Overweight", "Overweight", "pt_change", 130.0, 125.0],
 ["2026-10-29", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 123.0, 115.0],
@@ -1261,7 +1262,6 @@
 ["2026-10-29", "Barclays", "Overweight", "Overweight", "pt_change", 137.0, 136.0],
 ["2026-10-29", "Wells Fargo", "Overweight", "Overweight", "pt_change", 135.0, 130.0],
 ["2026-10-29", "Keybanc", "Overweight", "Overweight", "pt_change", 131.0, 128.0],
-["2026-10-20", "Keybanc", "Overweight", "Overweight", "pt_change", 128.0, 133.0],
 ["2026-10-13", "Barclays", "", "Overweight", "initiate", 136.0, null],
 ["2026-10-09", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 115.0, 122.0],
 ["2026-10-05", "UBS", "Neutral", "Neutral", "pt_change", 116.0, 125.0],

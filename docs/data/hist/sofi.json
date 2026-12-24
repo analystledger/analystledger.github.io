@@ -1,6 +1,5 @@
-{"t":"SOFI","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"SOFI","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 15.09],
 ["2021-12-27", 15.39],
 ["2021-12-28", 14.85],
 ["2021-12-29", 14.47],
@@ -1252,7 +1251,8 @@
 ["2026-12-16", 11.98],
 ["2026-12-17", 12.61],
 ["2026-12-18", 13.13],
-["2026-12-21", 13.06]],
+["2026-12-21", 13.06],
+["2026-12-22", 12.98]],
 "a":[
 ["2026-11-03", "Truist Securities", "Hold", "Hold", "pt_change", 17.0, 16.0],
 ["2026-10-29", "UBS", "Neutral", "Neutral", "pt_change", 22.0, 21.0],
@@ -1264,7 +1264,6 @@
 ["2026-10-28", "Needham", "Buy", "Buy", "reiterate", 24.0, 24.0],
 ["2026-10-23", "Truist Securities", "Hold", "Hold", "pt_change", 16.0, 19.0],
 ["2026-10-13", "StoneX", "", "Buy", "initiate", 25.0, null],
-["2026-10-12", "Keefe, Bruyette & Woods", "Underperform", "Underperform", "pt_change", 15.0, 16.0],
 ["2026-10-06", "TD Cowen", "Hold", "Hold", "pt_change", 17.5, 18.0],
 ["2026-09-09", "Loop Capital", "", "Hold", "initiate", 22.0, null],
 ["2026-09-02", "Scotiabank", "", "Sector Outperform", "initiate", 25.0, null],

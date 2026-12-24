@@ -1,6 +1,5 @@
-{"t":"QXO","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"QXO","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 36.48],
 ["2021-12-27", 38.56],
 ["2021-12-28", 37.28],
 ["2021-12-29", 35.12],
@@ -1252,11 +1251,9 @@
 ["2026-12-16", 10.21],
 ["2026-12-17", 10.65],
 ["2026-12-18", 11.03],
-["2026-12-21", 10.86]],
+["2026-12-21", 10.86],
+["2026-12-22", 10.53]],
 "a":[
-["2026-11-23", "BTIG", "", "Buy", "initiate", 16.0, null],
-["2026-11-13", "DA Davidson", "Buy", "Buy", "pt_change", 19.0, 20.0],
-["2026-11-13", "Keybanc", "Overweight", "Overweight", "pt_change", 19.0, 28.0],
 ["2026-10-16", "Wells Fargo", "Overweight", "Overweight", "pt_change", 15.0, 16.0],
 ["2026-10-13", "Wells Fargo", "Overweight", "Overweight", "pt_change", 16.0, 18.0],
 ["2026-10-08", "Truist Securities", "Buy", "Buy", "pt_change", 15.0, 26.0],

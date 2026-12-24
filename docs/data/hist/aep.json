@@ -1,6 +1,5 @@
-{"t":"AEP","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"AEP","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 86.52],
 ["2021-12-27", 87.08],
 ["2021-12-28", 88.21],
 ["2021-12-29", 88.58],
@@ -1252,11 +1251,10 @@
 ["2026-12-16", 121.53],
 ["2026-12-17", 123.54],
 ["2026-12-18", 124.0],
-["2026-12-21", 124.05]],
+["2026-12-21", 124.05],
+["2026-12-22", 124.81],
+["2026-12-23", 125.46]],
 "a":[
-["2026-11-23", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 139.0, 130.0],
-["2026-11-16", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 154.0, 153.0],
-["2026-11-03", "Jefferies", "Buy", "Buy", "pt_change", 153.0, 146.0],
 ["2026-11-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 132.0, 120.0],
 ["2026-10-29", "Wells Fargo", "Overweight", "Overweight", "pt_change", 149.0, 148.0],
 ["2026-10-22", "Jefferies", "Buy", "Buy", "pt_change", 146.0, 148.0],

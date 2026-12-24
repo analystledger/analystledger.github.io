@@ -1,6 +1,5 @@
-{"t":"AR","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"AR","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 18.06],
 ["2021-12-27", 19.07],
 ["2021-12-28", 18.77],
 ["2021-12-29", 18.71],
@@ -1252,12 +1251,9 @@
 ["2026-12-16", 31.95],
 ["2026-12-17", 32.36],
 ["2026-12-18", 32.71],
-["2026-12-21", 32.76]],
+["2026-12-21", 32.76],
+["2026-12-22", 33.73]],
 "a":[
-["2026-12-09", "JP Morgan", "Neutral", "Overweight", "upgrade", 45.0, null],
-["2026-12-01", "Evercore ISI Group", "", "Outperform", "initiate", 50.0, null],
-["2026-11-18", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 52.0, 51.0],
-["2026-10-31", "Jefferies", "Buy", "Buy", "pt_change", 57.0, 56.0],
 ["2026-10-30", "Citigroup", "Buy", "Buy", "pt_change", 50.0, 45.0],
 ["2026-10-30", "Wells Fargo", "Overweight", "Overweight", "pt_change", 58.0, 57.0],
 ["2026-10-30", "Truist Securities", "Buy", "Buy", "pt_change", 52.0, 46.0],

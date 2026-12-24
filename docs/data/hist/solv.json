@@ -1,4 +1,4 @@
-{"t":"SOLV","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"SOLV","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
 ["2024-03-26", 80.0],
 ["2024-03-27", 75.0],
@@ -687,9 +687,9 @@
 ["2026-12-16", 86.86],
 ["2026-12-17", 86.62],
 ["2026-12-18", 88.56],
-["2026-12-21", 87.78]],
+["2026-12-21", 87.78],
+["2026-12-22", 88.32]],
 "a":[
-["2026-12-03", "BMO Capital", "Market Perform", "Outperform", "upgrade", 103.0, 92.0],
 ["2026-11-06", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 95.0, 89.0],
 ["2026-11-06", "Piper Sandler", "Overweight", "Overweight", "reiterate", 110.0, 105.0],
 ["2026-09-14", "BTIG", "Buy", "Buy", "reiterate", 95.0, 95.0],

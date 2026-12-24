@@ -1,6 +1,5 @@
-{"t":"NXPI","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"NXPI","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 227.35],
 ["2021-12-27", 232.78],
 ["2021-12-28", 231.02],
 ["2021-12-29", 230.52],
@@ -1252,10 +1251,10 @@
 ["2026-12-16", 252.66],
 ["2026-12-17", 272.76],
 ["2026-12-18", 273.59],
-["2026-12-21", 272.35]],
+["2026-12-21", 272.35],
+["2026-12-22", 265.04],
+["2026-12-23", 269.74]],
 "a":[
-["2026-12-03", "Goldman Sachs", "Buy", "Neutral", "downgrade", 300.0, 325.0],
-["2026-11-19", "StoneX", "", "Buy", "initiate", 340.0, null],
 ["2026-10-28", "Jefferies", "Buy", "Buy", "pt_change", 350.0, 370.0],
 ["2026-10-28", "Citigroup", "Neutral", "Neutral", "pt_change", 250.0, 260.0],
 ["2026-10-28", "Truist Securities", "Buy", "Buy", "pt_change", 300.0, 310.0],
@@ -1277,7 +1276,6 @@
 ["2026-07-29", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 280.0, 290.0],
 ["2026-07-29", "Mizuho", "Underperform", "Underperform", "pt_change", 190.0, 200.0],
 ["2026-07-29", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 400.0, 400.0],
-["2026-07-29", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 338.0, 335.0],
 ["2026-07-29", "Needham", "Buy", "Buy", "reiterate", 300.0, 300.0],
 ["2026-07-24", "Oppenheimer", "Outperform", "Outperform", "pt_change", 325.0, 300.0],
 ["2026-07-20", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 290.0, 305.0],
@@ -1533,4 +1531,4 @@
 ["2021-01-26", "Barclays", "", "Overweight", "pt_change", 200.0, 150.0],
 ["2021-01-19", "Raymond James", "", "Outperform", "pt_change", 210.0, 150.0],
 ["2021-01-06", "KeyBanc", "", "Overweight", "pt_change", 195.0, 190.0]],
-"r":[["2026-09", 6, 16, 7, 1, 0], ["2026-10", 6, 15, 8, 1, 0], ["2026-11", 6, 15, 8, 1, 0], ["2026-12", 5, 15, 9, 1, 0]]}
+"r":[["2026-09", 6, 16, 7, 1, 0], ["2026-10", 6, 15, 8, 1, 0], ["2026-11", 6, 15, 8, 1, 0], ["2026-12", 4, 15, 10, 1, 0]]}

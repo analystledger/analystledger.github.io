@@ -1,6 +1,5 @@
-{"t":"TAP","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"TAP","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
-["2021-12-23", 45.59],
 ["2021-12-27", 45.68],
 ["2021-12-28", 45.77],
 ["2021-12-29", 45.95],
@@ -1252,11 +1251,10 @@
 ["2026-12-16", 36.53],
 ["2026-12-17", 37.12],
 ["2026-12-18", 36.95],
-["2026-12-21", 36.48]],
+["2026-12-21", 36.48],
+["2026-12-22", 36.06],
+["2026-12-23", 36.34]],
 "a":[
-["2026-12-07", "Jefferies", "Hold", "Hold", "pt_change", 38.0, 40.0],
-["2026-11-25", "Bernstein", "Market Perform", "Market Perform", "pt_change", 41.5, 45.0],
-["2026-11-18", "Wolfe Research", "", "Peer Perform", "initiate", null, null],
 ["2026-11-09", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 42.0, 46.0],
 ["2026-11-09", "Barclays", "Underweight", "Underweight", "pt_change", 40.0, 36.0],
 ["2026-11-09", "JP Morgan", "Neutral", "Underweight", "downgrade", 37.0, 41.0],

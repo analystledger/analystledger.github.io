@@ -1,4 +1,4 @@
-{"t":"FIGR","src":"Yahoo Finance","updated":"2026-12-23",
+{"t":"FIGR","src":"Yahoo Finance","updated":"2026-12-24",
 "p":[
 ["2025-09-11", 31.11],
 ["2025-09-12", 32.5],
@@ -321,15 +321,9 @@
 ["2026-12-16", 25.13],
 ["2026-12-17", 26.8],
 ["2026-12-18", 26.55],
-["2026-12-21", 26.06]],
+["2026-12-21", 26.06],
+["2026-12-22", 24.98]],
 "a":[
-["2026-12-09", "Needham", "Buy", "Buy", "reiterate", 50.0, 50.0],
-["2026-12-07", "Compass Point", "", "Buy", "initiate", 40.0, null],
-["2026-12-03", "William Blair", "", "Outperform", "initiate", null, null],
-["2026-11-25", "Wedbush", "", "Neutral", "initiate", 28.0, null],
-["2026-11-19", "Needham", "Buy", "Buy", "reiterate", 50.0, 50.0],
-["2026-11-16", "Mizuho", "Outperform", "Outperform", "pt_change", 46.0, 55.0],
-["2026-11-13", "Needham", "Buy", "Buy", "pt_change", 50.0, 55.0],
 ["2026-11-09", "Keefe, Bruyette & Woods", "Outperform", "Outperform", "pt_change", 37.0, 45.0],
 ["2026-10-15", "Freedom Capital Markets", "", "Buy", "initiate", 40.0, null],
 ["2026-09-09", "B of A Securities", "Underperform", "Neutral", "upgrade", 49.0, 31.0],
