@@ -4360,5 +4360,83 @@
   "date": "2026-12-22",
   "checked": "2026-12-24",
   "source": "Yahoo/Stooq"
+ },
+ "APPN": {
+  "price": 56.74,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "BL": {
+  "price": 26.51,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "CHRW": {
+  "price": 147.33,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "CMRC": {
+  "price": 4.16,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "CWST": {
+  "price": 97.67,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "FOUR": {
+  "price": 43.0,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "GFL": {
+  "price": 39.74,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "IRT": {
+  "price": 16.04,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "NNOX": {
+  "price": 0.13,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "NOAH": {
+  "price": 4.95,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "NUAI": {
+  "price": 5.63,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "PGY": {
+  "price": 14.89,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
+ },
+ "SECZ": {
+  "price": 5.98,
+  "date": "2026-12-24",
+  "checked": "2026-12-24",
+  "source": "Yahoo/Stooq"
  }
 }
