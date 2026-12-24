@@ -1,5 +1,62 @@
 [
  {
+  "id": "semis-trump-will-sign-chip-export-bill-2026-12-24",
+  "date": "2026-12-24 18:33 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Trump drops veto threat, says he will sign sweeping AI chip export bill",
+  "summary": "President Trump told NBC News he will sign the Export Controls Modernization Act and will not veto it, a day after warning the bill could push chip stocks down substantially; the package, which merges the AI Overwatch Act, Chip Security Act and MATCH Act, passed the Senate by unanimous consent and the House 331-0. Chip stocks hit session lows after the report before paring losses, with Nvidia closing the shortened Christmas Eve session up 0.72% but trading about 0.7% lower after hours, while AMD fell 1.34%, Micron 1.41% and the PHLX Semiconductor index 0.9%.",
+  "why": "Described as the broadest export-control law since 2018, the bill tightens limits on advanced AI chips bound for China and expands congressional oversight of Commerce Department licensing, which matters most for Nvidia, AMD, Broadcom and chip-equipment suppliers. The key open questions are whether and how Beijing retaliates, just after the US-China trade truce was extended to July 10, and how quickly the restrictions phase in once signed.",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "MU"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+   },
+   {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+   }
+  ]
+ },
+ {
+  "id": "xifr-ares-11-cash-take-private-2026-12-24",
+  "date": "2026-12-24 12:30 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Ares to take XPLR Infrastructure private at $11 a unit, double Wednesday's close",
+  "summary": "An Ares Management fund agreed to buy all publicly held XPLR Infrastructure common units for $11.00 in cash, a roughly 100% premium to the $5.51 close on December 23 and about 79% above the 30-day volume-weighted average, with the Ares fund ending up with about 70% of the operating company and a NextEra Energy subsidiary keeping about 30% and continuing to run the renewables portfolio. Financing includes a roughly $1.5 billion Ares equity investment and a $1.9 billion term loan to retire about $3.3 billion of convertible portfolio financings, XPLR withdrew all guidance and expects no distributions before closing, and the units closed the shortened session up about 96%.",
+  "why": "The deal puts a private-market value on contracted US wind, solar and storage assets and resolves a costly financing overhang for NextEra Energy's former yieldco, a read-across for listed renewable owners such as Clearway and Brookfield Renewable. Closing, targeted for the second quarter of 2027, needs a majority of unaffiliated unitholders plus HSR, FERC and New York PSC approvals, and a 45-day go-shop could still draw a competing bid.",
+  "tickers": [
+   "XIFR",
+   "NEE",
+   "ARES"
+  ],
+  "sources": [
+   {
+    "name": "XPLR Infrastructure press release",
+    "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+   },
+   {
+    "name": "Nasdaq",
+    "url": "https://www.nasdaq.com/articles/why-xplr-infrastructure-stock-nearly-doubled-today"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+   }
+  ]
+ },
+ {
   "id": "mo-imperial-minded-to-recommend-40-pound-bid-2026-12-24",
   "date": "2026-12-24 07:00 UTC",
   "impact": "medium",
