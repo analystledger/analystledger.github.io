@@ -1,6 +1,101 @@
 [
  {
   "t": "a",
+  "n": "Steven Enders",
+  "u": "analysts/steven-enders-citi.html"
+ },
+ {
+  "t": "a",
+  "n": "Jon Windham",
+  "u": "analysts/jon-windham-ubs.html"
+ },
+ {
+  "t": "a",
+  "n": "Ken Hoexter",
+  "u": "analysts/ken-hoexter-bofa.html"
+ },
+ {
+  "t": "a",
+  "n": "John Todaro",
+  "u": "analysts/john-todaro-needham.html"
+ },
+ {
+  "t": "a",
+  "n": "James Faucette",
+  "u": "analysts/james-faucette-morgan-stanley.html"
+ },
+ {
+  "t": "a",
+  "n": "Bryan Baratian",
+  "u": "analysts/bryan-baratian-roth-capital.html"
+ },
+ {
+  "t": "a",
+  "n": "Buck Horne",
+  "u": "analysts/buck-horne-raymond-james.html"
+ },
+ {
+  "t": "a",
+  "n": "Alinur Beisenbay",
+  "u": "analysts/alinur-beisenbay-freedom-broker.html"
+ },
+ {
+  "t": "a",
+  "n": "Hal Goetsch",
+  "u": "analysts/hal-goetsch-b-riley-securities.html"
+ },
+ {
+  "t": "a",
+  "n": "Kevin Pimental",
+  "u": "analysts/kevin-pimental-alliance-global-partners.html"
+ },
+ {
+  "t": "a",
+  "n": "Helen Li",
+  "u": "analysts/helen-li-ubs.html"
+ },
+ {
+  "t": "a",
+  "n": "Jeffrey Cohen",
+  "u": "analysts/jeffrey-cohen-ladenburg-thalmann.html"
+ },
+ {
+  "t": "a",
+  "n": "Susan Maklari",
+  "u": "analysts/susan-maklari-goldman-sachs.html"
+ },
+ {
+  "t": "a",
+  "n": "Robert Salmon",
+  "u": "analysts/robert-salmon-wells-fargo.html"
+ },
+ {
+  "t": "a",
+  "n": "Ronald Epstein",
+  "u": "analysts/ronald-epstein-bofa.html"
+ },
+ {
+  "t": "a",
+  "n": "Peter Heckmann",
+  "u": "analysts/peter-heckmann-da-davidson.html"
+ },
+ {
+  "t": "a",
+  "n": "Chris Zhang",
+  "u": "analysts/chris-zhang-ubs.html"
+ },
+ {
+  "t": "a",
+  "n": "Scott Berg",
+  "u": "analysts/scott-berg-needham.html"
+ },
+ {
+  "t": "a",
+  "n": "Rudy Kessinger",
+  "u": "analysts/rudy-kessinger-da-davidson.html"
+ },
+ {
+  "t": "a",
   "n": "Morgan Stanley (research team)",
   "u": "analysts/morgan-stanley-research.html"
  },
@@ -351,11 +446,6 @@
  },
  {
   "t": "a",
-  "n": "Bryan Baratian",
-  "u": "analysts/bryan-baratian-roth-capital.html"
- },
- {
-  "t": "a",
   "n": "Rob Simone",
   "u": "analysts/rob-simone-compass-point.html"
  },
@@ -526,11 +616,6 @@
  },
  {
   "t": "a",
-  "n": "James Faucette",
-  "u": "analysts/james-faucette-morgan-stanley.html"
- },
- {
-  "t": "a",
   "n": "Citi (research team)",
   "u": "analysts/citi-research.html"
  },
@@ -668,11 +753,6 @@
   "t": "a",
   "n": "Adam Seiden",
   "u": "analysts/adam-seiden-barclays.html"
- },
- {
-  "t": "a",
-  "n": "Ken Hoexter",
-  "u": "analysts/ken-hoexter-bofa.html"
  },
  {
   "t": "a",
@@ -1263,11 +1343,6 @@
   "t": "a",
   "n": "Mark Li",
   "u": "analysts/mark-li-bernstein.html"
- },
- {
-  "t": "a",
-  "n": "Buck Horne",
-  "u": "analysts/buck-horne-raymond-james.html"
  },
  {
   "t": "a",
@@ -1926,6 +2001,121 @@
  },
  {
   "t": "s",
+  "n": "KBH KB Home",
+  "u": "stocks/kbh.html"
+ },
+ {
+  "t": "s",
+  "n": "PAYX Paychex",
+  "u": "stocks/payx.html"
+ },
+ {
+  "t": "s",
+  "n": "VC Visteon",
+  "u": "stocks/vc.html"
+ },
+ {
+  "t": "s",
+  "n": "HOOD Robinhood",
+  "u": "stocks/hood.html"
+ },
+ {
+  "t": "s",
+  "n": "AKAM Akamai Technologies",
+  "u": "stocks/akam.html"
+ },
+ {
+  "t": "s",
+  "n": "RSG Republic Services",
+  "u": "stocks/rsg.html"
+ },
+ {
+  "t": "s",
+  "n": "NUAI New Era Energy & Digital",
+  "u": "stocks/nuai.html"
+ },
+ {
+  "t": "s",
+  "n": "INTU Intuit",
+  "u": "stocks/intu.html"
+ },
+ {
+  "t": "s",
+  "n": "HUBG Hub Group",
+  "u": "stocks/hubg.html"
+ },
+ {
+  "t": "s",
+  "n": "HEI HEICO",
+  "u": "stocks/hei.html"
+ },
+ {
+  "t": "s",
+  "n": "CMRC Commerce.com",
+  "u": "stocks/cmrc.html"
+ },
+ {
+  "t": "s",
+  "n": "ASAN Asana",
+  "u": "stocks/asan.html"
+ },
+ {
+  "t": "s",
+  "n": "SECZ Securitize",
+  "u": "stocks/secz.html"
+ },
+ {
+  "t": "s",
+  "n": "PGY Pagaya Technologies",
+  "u": "stocks/pgy.html"
+ },
+ {
+  "t": "s",
+  "n": "NOAH Noah Holdings",
+  "u": "stocks/noah.html"
+ },
+ {
+  "t": "s",
+  "n": "NNOX Nano-X Imaging",
+  "u": "stocks/nnox.html"
+ },
+ {
+  "t": "s",
+  "n": "IRT Independence Realty Trust",
+  "u": "stocks/irt.html"
+ },
+ {
+  "t": "s",
+  "n": "GFL GFL Environmental",
+  "u": "stocks/gfl.html"
+ },
+ {
+  "t": "s",
+  "n": "FOUR Shift4 Payments",
+  "u": "stocks/four.html"
+ },
+ {
+  "t": "s",
+  "n": "CWST Casella Waste Systems",
+  "u": "stocks/cwst.html"
+ },
+ {
+  "t": "s",
+  "n": "CHRW C.H. Robinson Worldwide",
+  "u": "stocks/chrw.html"
+ },
+ {
+  "t": "s",
+  "n": "BL BlackLine",
+  "u": "stocks/bl.html"
+ },
+ {
+  "t": "s",
+  "n": "APPN Appian",
+  "u": "stocks/appn.html"
+ },
+ {
+  "t": "s",
   "n": "NVDA NVIDIA",
   "u": "stocks/nvda.html"
  },
@@ -1941,18 +2131,8 @@
  },
  {
   "t": "s",
-  "n": "KBH KB Home",
-  "u": "stocks/kbh.html"
- },
- {
-  "t": "s",
   "n": "ANT Anthropic",
   "u": "stocks/ant.html"
- },
- {
-  "t": "s",
-  "n": "PAYX Paychex",
-  "u": "stocks/payx.html"
  },
  {
   "t": "s",
@@ -2038,11 +2218,6 @@
   "t": "s",
   "n": "IA Innovative Solutions",
   "u": "stocks/ia.html"
- },
- {
-  "t": "s",
-  "n": "HUBG Hub Group",
-  "u": "stocks/hubg.html"
  },
  {
   "t": "s",
@@ -2576,11 +2751,6 @@
  },
  {
   "t": "s",
-  "n": "ASAN Asana",
-  "u": "stocks/asan.html"
- },
- {
-  "t": "s",
   "n": "AME Ametek",
   "u": "stocks/ame.html"
  },
@@ -2658,11 +2828,6 @@
   "t": "s",
   "n": "ASO Academy Sports and Outdoors",
   "u": "stocks/aso.html"
- },
- {
-  "t": "s",
-  "n": "AKAM Akamai Technologies",
-  "u": "stocks/akam.html"
  },
  {
   "t": "s",
@@ -2888,11 +3053,6 @@
   "t": "s",
   "n": "SNDK SanDisk",
   "u": "stocks/sndk.html"
- },
- {
-  "t": "s",
-  "n": "RSG Republic Services",
-  "u": "stocks/rsg.html"
  },
  {
   "t": "s",
@@ -3511,11 +3671,6 @@
  },
  {
   "t": "s",
-  "n": "HOOD Robinhood",
-  "u": "stocks/hood.html"
- },
- {
-  "t": "s",
   "n": "DEO Diageo",
   "u": "stocks/deo.html"
  },
@@ -3826,11 +3981,6 @@
  },
  {
   "t": "s",
-  "n": "HEI HEICO",
-  "u": "stocks/hei.html"
- },
- {
-  "t": "s",
   "n": "FPI Farmland Partners",
   "u": "stocks/fpi.html"
  },
@@ -3868,11 +4018,6 @@
   "t": "s",
   "n": "VSTS Vestis",
   "u": "stocks/vsts.html"
- },
- {
-  "t": "s",
-  "n": "VC Visteon",
-  "u": "stocks/vc.html"
  },
  {
   "t": "s",
@@ -4768,11 +4913,6 @@
   "t": "s",
   "n": "JBLU JetBlue Airways",
   "u": "stocks/jblu.html"
- },
- {
-  "t": "s",
-  "n": "INTU Intuit",
-  "u": "stocks/intu.html"
  },
  {
   "t": "s",
