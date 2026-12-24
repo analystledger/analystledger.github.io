@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "cycle": {
   "direction": "hike",
   "text": "The Fed raised rates to 4.00-4.25% on 9 Dec 2026 and signals two more hikes in 2027.",
   "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
  },
  "sector_move": {
-  "tech": -14.6,
-  "comm": 3.6,
-  "disc": 7.0,
+  "tech": -14.3,
+  "comm": 3.3,
+  "disc": 7.3,
   "fin": 1.8,
-  "health": 6.5,
-  "staples": 7.2,
+  "health": 5.8,
+  "staples": 8.2,
   "spy": -4.3
  },
  "fed": {
@@ -197,7 +197,7 @@
      "name": "Analyst ratings",
      "dir": "pos",
      "str": "High",
-     "text": "78% of 65 analysts say buy; 2 upgrades and 0 downgrades in the last 30 days."
+     "text": "78% of 65 analysts say buy; 1 upgrades and 0 downgrades in the last 30 days."
     }
    ],
    "right": [
@@ -211,7 +211,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.6% over about 3 months."
+     "text": "Technology sector down 14.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -476,7 +476,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.6% over about 3 months."
+     "text": "Technology sector down 14.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -734,7 +734,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.6% over about 3 months."
+     "text": "Technology sector down 14.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -999,7 +999,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.6% over about 3 months."
+     "text": "Technology sector down 14.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1243,7 +1243,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 14.6% over about 3 months."
+     "text": "Technology sector down 14.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1339,10 +1339,9 @@
    "sector": "Communication",
    "price": 289.42,
    "asof": "2026-12-23",
-   "ma50": 295.0,
-   "diff": -1.9,
+   "ma50": 293.72,
+   "diff": -1.5,
    "spark": [
-    342.36,
     343.92,
     342.75,
     340.92,
@@ -1404,10 +1403,10 @@
     279.92,
     282.49,
     290.16,
+    289.92,
     289.42
    ],
    "ma_spark": [
-    344.5,
     344.29,
     344.21,
     343.99,
@@ -1469,7 +1468,8 @@
     298.81,
     297.49,
     296.26,
-    295.0
+    295.01,
+    293.72
    ],
    "left": [
     {
@@ -1508,13 +1508,13 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Communication sector up 3.6% over about 3 months."
+     "text": "Communication sector up 3.3% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "GOOGL is 2% below its 50-day average ($295.00)."
+     "text": "GOOGL is 2% below its 50-day average ($293.72)."
     },
     {
      "name": "Market mood",
@@ -1759,7 +1759,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer discretionary sector up 7.0% over about 3 months."
+     "text": "Consumer discretionary sector up 7.3% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2024,7 +2024,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.5% over about 3 months."
+     "text": "Health care sector up 5.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2099,10 +2099,9 @@
    "sector": "Health care",
    "price": 56.1,
    "asof": "2026-12-23",
-   "ma50": 60.62,
-   "diff": -7.5,
+   "ma50": 60.6,
+   "diff": -7.4,
    "spark": [
-    61.5,
     62.86,
     63.88,
     62.86,
@@ -2164,10 +2163,10 @@
     53.93,
     54.98,
     55.75,
+    56.06,
     56.1
    ],
    "ma_spark": [
-    64.31,
     64.35,
     64.42,
     64.47,
@@ -2229,7 +2228,8 @@
     60.81,
     60.71,
     60.65,
-    60.62
+    60.62,
+    60.6
    ],
    "left": [
     {
@@ -2268,13 +2268,13 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.5% over about 3 months."
+     "text": "Health care sector up 5.8% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "BMY is 8% below its 50-day average ($60.62)."
+     "text": "BMY is 7% below its 50-day average ($60.60)."
     },
     {
      "name": "Market mood",
@@ -2505,7 +2505,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.5% over about 3 months."
+     "text": "Health care sector up 5.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3192,7 +3192,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 7.2% over about 3 months."
+     "text": "Consumer staples sector up 8.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3421,7 +3421,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 7.2% over about 3 months."
+     "text": "Consumer staples sector up 8.2% over about 3 months."
     },
     {
      "name": "Price trend",
