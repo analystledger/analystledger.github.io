@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-24",
- "earnings_updated": "2026-12-24",
+ "updated": "2026-12-25",
+ "earnings_updated": "2026-12-25",
  "earnings": [
-  {
-   "date": "2026-12-24",
-   "ticker": "HUBG",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-29",
    "ticker": "BHP",
