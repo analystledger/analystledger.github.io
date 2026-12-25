@@ -1,6 +1,11 @@
 [
  {
   "t": "a",
+  "n": "William Blair (research team)",
+  "u": "analysts/william-blair-research.html"
+ },
+ {
+  "t": "a",
   "n": "Steven Enders",
   "u": "analysts/steven-enders-citi.html"
  },
@@ -41,6 +46,11 @@
  },
  {
   "t": "a",
+  "n": "Joseph Pantginis",
+  "u": "analysts/joseph-pantginis-hc-wainwright-co.html"
+ },
+ {
+  "t": "a",
   "n": "Hal Goetsch",
   "u": "analysts/hal-goetsch-b-riley-securities.html"
  },
@@ -58,6 +68,11 @@
   "t": "a",
   "n": "Jeffrey Cohen",
   "u": "analysts/jeffrey-cohen-ladenburg-thalmann.html"
+ },
+ {
+  "t": "a",
+  "n": "Raghuram Selvaraju",
+  "u": "analysts/raghuram-selvaraju-hc-wainwright-co.html"
  },
  {
   "t": "a",
@@ -151,8 +166,18 @@
  },
  {
   "t": "a",
+  "n": "Jason McCarthy",
+  "u": "analysts/jason-mccarthy-maxim-group.html"
+ },
+ {
+  "t": "a",
   "n": "Freedom Broker (research team)",
   "u": "analysts/freedom-broker-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Bryan Bergin",
+  "u": "analysts/bryan-bergin-td-cowen.html"
  },
  {
   "t": "a",
@@ -178,6 +203,11 @@
   "t": "a",
   "n": "Tigress Financial Partners (research team)",
   "u": "analysts/tigress-financial-partners-research.html"
+ },
+ {
+  "t": "a",
+  "n": "Michael Okunewitch",
+  "u": "analysts/michael-okunewitch-maxim-group.html"
  },
  {
   "t": "a",
@@ -216,8 +246,23 @@
  },
  {
   "t": "a",
-  "n": "Bryan Bergin",
-  "u": "analysts/bryan-bergin-td-cowen.html"
+  "n": "Ryan Langston",
+  "u": "analysts/ryan-langston-td-cowen.html"
+ },
+ {
+  "t": "a",
+  "n": "Brett Rabatin",
+  "u": "analysts/brett-rabatin-stonex.html"
+ },
+ {
+  "t": "a",
+  "n": "Patrick McCann",
+  "u": "analysts/patrick-mccann-d-boral-capital.html"
+ },
+ {
+  "t": "a",
+  "n": "Mike Hickey",
+  "u": "analysts/mike-hickey-stonex.html"
  },
  {
   "t": "a",
@@ -228,6 +273,11 @@
   "t": "a",
   "n": "Vasundhara Govil",
   "u": "analysts/vasundhara-govil-keefe-bruyette-woods.html"
+ },
+ {
+  "t": "a",
+  "n": "Douglas Tsao",
+  "u": "analysts/douglas-tsao-hc-wainwright-co.html"
  },
  {
   "t": "a",
@@ -488,11 +538,6 @@
   "t": "a",
   "n": "RBC Capital (research team)",
   "u": "analysts/rbc-capital-research.html"
- },
- {
-  "t": "a",
-  "n": "William Blair (research team)",
-  "u": "analysts/william-blair-research.html"
  },
  {
   "t": "a",
@@ -2001,6 +2046,11 @@
  },
  {
   "t": "s",
+  "n": "SPCX SpaceX",
+  "u": "stocks/spcx.html"
+ },
+ {
+  "t": "s",
   "n": "KBH KB Home",
   "u": "stocks/kbh.html"
  },
@@ -2028,6 +2078,11 @@
   "t": "s",
   "n": "RSG Republic Services",
   "u": "stocks/rsg.html"
+ },
+ {
+  "t": "s",
+  "n": "PHAR Pharming Group",
+  "u": "stocks/phar.html"
  },
  {
   "t": "s",
@@ -2081,8 +2136,18 @@
  },
  {
   "t": "s",
+  "n": "MBOT Microbot Medical",
+  "u": "stocks/mbot.html"
+ },
+ {
+  "t": "s",
   "n": "IRT Independence Realty Trust",
   "u": "stocks/irt.html"
+ },
+ {
+  "t": "s",
+  "n": "INTA Intapp",
+  "u": "stocks/inta.html"
  },
  {
   "t": "s",
@@ -2126,13 +2191,18 @@
  },
  {
   "t": "s",
-  "n": "SPCX SpaceX",
-  "u": "stocks/spcx.html"
+  "n": "ANT Anthropic",
+  "u": "stocks/ant.html"
  },
  {
   "t": "s",
-  "n": "ANT Anthropic",
-  "u": "stocks/ant.html"
+  "n": "HUM Humana",
+  "u": "stocks/hum.html"
+ },
+ {
+  "t": "s",
+  "n": "DKNG DraftKings",
+  "u": "stocks/dkng.html"
  },
  {
   "t": "s",
@@ -2156,6 +2226,16 @@
  },
  {
   "t": "s",
+  "n": "EXLS ExlService",
+  "u": "stocks/exls.html"
+ },
+ {
+  "t": "s",
+  "n": "EPAM EPAM Systems",
+  "u": "stocks/epam.html"
+ },
+ {
+  "t": "s",
   "n": "BKR Baker Hughes",
   "u": "stocks/bkr.html"
  },
@@ -2176,6 +2256,11 @@
  },
  {
   "t": "s",
+  "n": "TELO Telomir Pharmaceuticals",
+  "u": "stocks/telo.html"
+ },
+ {
+  "t": "s",
   "n": "STZ Constellation Brands",
   "u": "stocks/stz.html"
  },
@@ -2186,8 +2271,23 @@
  },
  {
   "t": "s",
+  "n": "SCYX SCYNEXIS",
+  "u": "stocks/scyx.html"
+ },
+ {
+  "t": "s",
   "n": "REGN Regeneron Pharmaceuticals",
   "u": "stocks/regn.html"
+ },
+ {
+  "t": "s",
+  "n": "PYPL PayPal Holdings",
+  "u": "stocks/pypl.html"
+ },
+ {
+  "t": "s",
+  "n": "OSTX OS Therapies",
+  "u": "stocks/ostx.html"
  },
  {
   "t": "s",
@@ -2211,8 +2311,18 @@
  },
  {
   "t": "s",
+  "n": "KPRX Kiora Pharmaceuticals",
+  "u": "stocks/kprx.html"
+ },
+ {
+  "t": "s",
   "n": "INNV InnovAge Holding",
   "u": "stocks/innv.html"
+ },
+ {
+  "t": "s",
+  "n": "INMB INmune Bio",
+  "u": "stocks/inmb.html"
  },
  {
   "t": "s",
@@ -2231,13 +2341,38 @@
  },
  {
   "t": "s",
+  "n": "GANX Gain Therapeutics",
+  "u": "stocks/ganx.html"
+ },
+ {
+  "t": "s",
+  "n": "FINW FinWise Bancorp",
+  "u": "stocks/finw.html"
+ },
+ {
+  "t": "s",
+  "n": "EVEX Eve Holding",
+  "u": "stocks/evex.html"
+ },
+ {
+  "t": "s",
   "n": "EBAY eBay",
   "u": "stocks/ebay.html"
  },
  {
   "t": "s",
+  "n": "CTOR Citius Oncology",
+  "u": "stocks/ctor.html"
+ },
+ {
+  "t": "s",
   "n": "CIG Cemig",
   "u": "stocks/cig.html"
+ },
+ {
+  "t": "s",
+  "n": "CABA Cabaletta Bio",
+  "u": "stocks/caba.html"
  },
  {
   "t": "s",
@@ -2258,6 +2393,16 @@
   "t": "s",
   "n": "AVGO Broadcom",
   "u": "stocks/avgo.html"
+ },
+ {
+  "t": "s",
+  "n": "ATHE Alterity Therapeutics",
+  "u": "stocks/athe.html"
+ },
+ {
+  "t": "s",
+  "n": "APRE Aprea Therapeutics",
+  "u": "stocks/apre.html"
  },
  {
   "t": "s",
@@ -4611,11 +4756,6 @@
  },
  {
   "t": "s",
-  "n": "PHAR Pharming Group",
-  "u": "stocks/phar.html"
- },
- {
-  "t": "s",
   "n": "OHI Omega Healthcare Investors",
   "u": "stocks/ohi.html"
  },
@@ -4756,16 +4896,6 @@
  },
  {
   "t": "s",
-  "n": "EXLS ExlService",
-  "u": "stocks/exls.html"
- },
- {
-  "t": "s",
-  "n": "EPAM EPAM Systems",
-  "u": "stocks/epam.html"
- },
- {
-  "t": "s",
   "n": "DIOD Diodes",
   "u": "stocks/diod.html"
  },
@@ -4798,11 +4928,6 @@
   "t": "s",
   "n": "PAC Grupo Aeroportuario del Pacifico",
   "u": "stocks/pac.html"
- },
- {
-  "t": "s",
-  "n": "HUM Humana",
-  "u": "stocks/hum.html"
  },
  {
   "t": "s",
@@ -4983,11 +5108,6 @@
   "t": "s",
   "n": "PRU Prudential Financial",
   "u": "stocks/pru.html"
- },
- {
-  "t": "s",
-  "n": "DKNG DraftKings",
-  "u": "stocks/dkng.html"
  },
  {
   "t": "s",
