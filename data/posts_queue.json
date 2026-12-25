@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-hpe-q4-beat-margin-warning-2026-11-24",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "HPE slides despite Q4 beat",
-  "card_lines": [
-   "$HPE Q4 revenue $14.5B, up 50%",
-   "FY27 EPS outlook raised; $5B more in buybacks",
-   "CFO flags AI server margin pressure in 2H FY27"
-  ],
-  "short": "$HPE fell premarket despite a Q4 beat (revenue $14.5B, +50%), a raised FY27 outlook and a new $5B buyback, after warning AI server sales could weigh on margins. https://analystledger.com/news.html #HPE #AI",
-  "long": "Hewlett Packard Enterprise shares dropped before Tuesday's open even though results beat expectations.\n\n• $HPE fiscal Q4 revenue rose 50% to $14.5 billion; non-GAAP EPS was $1.43\n• Fiscal 2027 non-GAAP EPS outlook raised to $5.05-$5.35, plus an extra $5 billion buyback\n• The CFO warned rising AI server sales could weigh on margins in the second half of fiscal 2027\n\nSources: https://analystledger.com/news.html\n\n#HPE #AI #earnings #AnalystLedger",
-  "posted_utc": "2026-11-24 12:51"
- },
- {
   "id": "news-dltr-q3-beat-raises-outlook-2026-11-24",
   "status": "posted",
   "kicker": "Market news",
@@ -1407,7 +1393,7 @@
  },
  {
   "id": "move-btc-up-2026-12-25",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector move",
   "title": "Bitcoin rises 5.1% today",
   "card_lines": [
@@ -1417,6 +1403,7 @@
   ],
   "short": "Sector move: Bitcoin +5.1% since 00:00 UTC; $MSTR +7.3%, $COIN +3.6%, $MARA +2.7%. News and context: https://analystledger.com/news.html #crypto #stocks",
   "long": "Sector move: Bitcoin rose 5.1% since 00:00 UTC as of 00:52 UTC.\n\n• $MSTR +7.3%\n• $COIN +3.6%\n• $MARA +2.7%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#crypto #stocks",
-  "source": "rules"
+  "source": "rules",
+  "posted_utc": "2026-12-25 01:02"
  }
 ]
