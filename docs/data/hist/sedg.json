@@ -1,4 +1,4 @@
-{"t":"SEDG","src":"Yahoo Finance","updated":"2026-12-24",
+{"t":"SEDG","src":"Yahoo Finance","updated":"2026-12-25",
 "p":[
 ["2021-12-27", 285.6],
 ["2021-12-28", 278.82],
@@ -1252,7 +1252,9 @@
 ["2026-12-17", 19.98],
 ["2026-12-18", 21.83],
 ["2026-12-21", 21.58],
-["2026-12-22", 20.88]],
+["2026-12-22", 20.88],
+["2026-12-23", 20.2],
+["2026-12-24", 20.58]],
 "a":[
 ["2026-11-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 25.0, 30.0],
 ["2026-11-05", "JP Morgan", "Neutral", "Neutral", "pt_change", 31.0, 38.0],
@@ -1627,6 +1629,5 @@
 ["2021-01-20", "Credit Suisse", "", "Neutral", "pt_change", 284.0, 235.0],
 ["2021-01-20", "JP Morgan", "Overweight", "Overweight", "pt_change", 387.0, 371.0],
 ["2021-01-12", "Truist Securities", "", "Buy", "initiate", 435.0, null],
-["2021-01-07", "Susquehanna", "Positive", "Neutral", "downgrade", 340.0, null],
-["2020-12-23", "JP Morgan", "Overweight", "Overweight", "pt_change", 371.0, 315.0]],
+["2021-01-07", "Susquehanna", "Positive", "Neutral", "downgrade", 340.0, null]],
 "r":[["2026-09", 0, 3, 19, 3, 1], ["2026-10", 0, 2, 19, 3, 1], ["2026-11", 0, 2, 18, 3, 1], ["2026-12", 0, 2, 17, 4, 1]]}
