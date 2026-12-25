@@ -17,6 +17,13 @@
    "year": null
   },
   {
+   "date": "2026-12-31",
+   "ticker": "HUBG",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
    "date": "2027-01-06",
    "ticker": "JEF",
    "hour": "amc",
@@ -970,6 +977,13 @@
   },
   {
    "date": "2027-02-02",
+   "ticker": "INTA",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
    "ticker": "IP",
    "hour": "bmo",
    "quarter": null,
@@ -1041,6 +1055,13 @@
   {
    "date": "2027-02-02",
    "ticker": "PRU",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
+   "ticker": "PYPL",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1468,6 +1489,13 @@
   {
    "date": "2027-02-04",
    "ticker": "EXP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-04",
+   "ticker": "FINW",
    "hour": "",
    "quarter": null,
    "year": null
@@ -2553,6 +2581,13 @@
   {
    "date": "2027-02-12",
    "ticker": "ATMU",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-12",
+   "ticker": "CTOR",
    "hour": "",
    "quarter": null,
    "year": null

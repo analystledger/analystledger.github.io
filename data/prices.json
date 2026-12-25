@@ -4438,5 +4438,95 @@
   "date": "2026-12-24",
   "checked": "2026-12-25",
   "source": "Yahoo/Stooq"
+ },
+ "APRE": {
+  "price": 1.66,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "ATHE": {
+  "price": 1.42,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "CABA": {
+  "price": 0.43,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "CTOR": {
+  "price": 0.55,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "EVEX": {
+  "price": 1.34,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "FINW": {
+  "price": 14.21,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "GANX": {
+  "price": 0.78,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "INMB": {
+  "price": 0.83,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "INTA": {
+  "price": 41.35,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "KPRX": {
+  "price": 0.76,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "MBOT": {
+  "price": 0.73,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "OSTX": {
+  "price": 0.85,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "PYPL": {
+  "price": 57.17,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "SCYX": {
+  "price": 2.9,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
+ },
+ "TELO": {
+  "price": 0.23,
+  "date": "2026-12-24",
+  "checked": "2026-12-25",
+  "source": "Yahoo/Stooq"
  }
 }
