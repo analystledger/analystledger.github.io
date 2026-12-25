@@ -1,5 +1,50 @@
 [
  {
+  "id": "sftby-sb-energy-ipo-paused-ohio-2026-12-25",
+  "date": "2026-12-25 06:00 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "SoftBank pauses SB Energy's $5–7 billion IPO behind $500 billion Ohio AI campus",
+  "summary": "SoftBank has paused the planned listing of SB Energy, the developer of an 8-gigawatt AI data-center campus in Ohio that had aimed to raise $5 billion to $7 billion at a valuation of roughly $50 billion, Bloomberg reported; the unit had just under $1 billion of unrestricted cash at end-September against about $176 billion of contracted projects over six years. An SB Energy executive said the company still intends to list when conditions allow and that the first phase remains slated for 2028, though a wetlands permit decision slipped 37 days to January 29, and SoftBank shares fell about 2.5%–3.7% in Friday morning Tokyo trading.",
+  "why": "The campus is largely earmarked for OpenAI and backed by an Nvidia credit guarantee of up to $105 billion, so its funding path is a read-through for AI infrastructure spending tied to NVDA, OpenAI-linked suppliers and other debt-funded data-center builders such as Nscale. It is unclear whether SB Energy can raise the roughly 90% debt share its prospectus assumes without public equity, and SoftBank is reportedly preparing for possible multi-year delays with Malaysia as a fallback site.",
+  "tickers": [
+   "SFTBY",
+   "NVDA"
+  ],
+  "sources": [
+   {
+    "name": "The Next Web (citing Bloomberg)",
+    "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+   },
+   {
+    "name": "Longbridge",
+    "url": "https://longbridge.com/en/news/309748721"
+   }
+  ]
+ },
+ {
+  "id": "f-bronco-escape-co-leak-while-moving-2026-12-24",
+  "date": "2026-12-24 17:55 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Ford widens warning on recalled Bronco Sport and Escape: CO leak can occur while driving",
+  "summary": "Ford said carbon monoxide from a defective exhaust component on Bronco Sport and Escape SUVs can enter the cabin while the vehicles are moving, not only while idling, broadening the risk description for a recall of nearly 800,000 vehicles worldwide that it announced earlier this month and that is linked to two deaths this year. The company told drivers to contact dealers immediately if they notice an exhaust smell, unusually loud exhaust or a check-engine light; the update came on Christmas Eve as US markets closed early, so shares have not yet traded on it.",
+  "why": "The update adds to a heavy recall year for Ford, whose campaigns made up about 44% of US vehicle recalls through September, keeping warranty costs and quality spending in focus for F and the wider auto group including GM and STLA. Key unknowns are the timing and cost of a remedy and whether US safety regulators expand scrutiny of the issue.",
+  "tickers": [
+   "F"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via GV Wire",
+    "url": "https://gvwire.com/2026/12/24/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving/"
+   },
+   {
+    "name": "Yahoo Autos (Reuters)",
+    "url": "https://autos.yahoo.com/safety-and-recalls/articles/ford-warns-gas-leak-tied-171955820.html"
+   }
+  ]
+ },
+ {
   "id": "semis-trump-will-sign-chip-export-bill-2026-12-24",
   "date": "2026-12-24 18:33 UTC",
   "impact": "high",
