@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -1013,6 +1013,40 @@
     {
      "name": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html"
+    }
+   ]
+  },
+  {
+   "id": "citi-ms-fed-paths-125bp-2026-12-23",
+   "date": "2026-12-23",
+   "bank": "Citi",
+   "topic": "Fed & economy",
+   "headline": "125 bp apart: Citi sees Fed cuts to 3.50%–3.75% by end-2027, Morgan Stanley more hikes to 5%",
+   "summary": "Nearly all big banks expect the Fed to raise rates again in January, but their end-2027 paths diverge: Citi pencils in cuts in June, September and November that would take the policy range to 3.50%–3.75%, while Morgan Stanley sees hikes in January, March and April lifting it to 4.75%–5.00%. JPMorgan, Bank of America, Deutsche Bank, Barclays, UBS and Wells Fargo expect hikes in January and March, Goldman sees a final January hike followed by a November cut, and HSBC expects a single hike in March.",
+   "why": "The gap between the most dovish and most hawkish bank calls is a full 125 basis points, which matters for stock valuations because many 2027 S&P 500 targets assume the Fed eventually eases. These forecasts were made before the hotter-than-expected November core inflation data and may be revised.",
+   "sources": [
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027"
+    }
+   ]
+  },
+  {
+   "id": "gs-asset-managers-futures-supply-2026-12-25",
+   "date": "2026-12-25",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "$13.5 billion: Goldman says asset managers sold S&P futures right before the mid-December low",
+   "summary": "Goldman futures strategist Robert Quinn says asset managers sold about $13.5 billion of S&P 500 futures between December 8 and 16, roughly three quarters of it in new short bets, just before the index's December 15 closing low and a 5%-plus rebound. Separately, Goldman's Jacob Malmstrom puts IPO proceeds at about 0.34% of start-of-year market value, the most since 2013, with share lock-up expiries near 1.5% of Russell 3000 value, the most since 2021, as company buybacks slow.",
+   "why": "Fresh short positions can add buying fuel if the rebound continues and they are closed, which fits the desk's view of a slow grind higher into year-end. Against that, a heavier pipeline of new shares and fewer buybacks means more stock to absorb in early 2027, while Goldman's desk still warns of a pullback after the sharp rally.",
+   "sources": [
+    {
+     "name": "Longbridge (Wallstreetcn)",
+     "url": "https://longbridge.com/en/news/309725815"
+    },
+    {
+     "name": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/real-money-shorted-hole-asset-managers-dumped-135-billion-sp-futures-just-melt"
     }
    ]
   }
