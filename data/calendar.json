@@ -732,6 +732,20 @@
   },
   {
    "date": "2027-01-29",
+   "ticker": "BAH",
+   "hour": "bmo",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
+   "ticker": "BEP",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-29",
    "ticker": "CHD",
    "hour": "",
    "quarter": null,
