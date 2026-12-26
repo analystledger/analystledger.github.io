@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "earnings_updated": "2026-12-25",
+ "updated": "2026-12-26",
+ "earnings_updated": "2026-12-26",
  "earnings": [
   {
    "date": "2026-12-29",
@@ -244,13 +244,6 @@
    "date": "2027-01-22",
    "ticker": "ALLY",
    "hour": "bmo",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-22",
-   "ticker": "BAH",
-   "hour": "",
    "quarter": null,
    "year": null
   },
