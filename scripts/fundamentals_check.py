@@ -22,7 +22,8 @@ from common import DATA, DOCS, load_json, save_json, stance  # noqa: E402
 from ledger_signal import buffett, peg  # noqa: E402
 
 TICKERS = ["INTC", "NBIS", "COHR", "NVDA", "STM", "LLY", "JPM", "AMZN", "BMY", "GILD",
-           "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK", "CLS", "PLTR", "ALAB", "PFE", "VST"]
+           "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK", "CLS", "PLTR", "ALAB", "PFE", "VST",
+           "CTSH", "CRM", "USB"]
 EXEMPT = {"QQQ"}
 TOP_N, DAYS = 10, 30
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
@@ -120,7 +121,7 @@ def main():
         f = ((load_json(os.path.join(DATA, "fundamentals.json"), {}) or {}).get("stocks") or {}).get(t) or {}
         hist = load_json(os.path.join(DOCS, "data", "hist", t.lower() + ".json"), {}) or {}
         peg_info = peg(f, hist["p"][-1][1] if hist.get("p") else None)
-        b = buffett(f, hist["p"][-1][1] if hist.get("p") else None, financial=t in {"JPM", "CB"})
+        b = buffett(f, hist["p"][-1][1] if hist.get("p") else None, financial=t in {"JPM", "CB", "USB"})
         buffett_info = ({"result": b["result"], "pe": b["pe"],
                          "failed": [k for k, v in b["checks"].items() if v["ok"] is False]} if b else None)
         if f.get("period") == "annual" and annual_age_days(f.get("q", "")) > ANNUAL_MAX_DAYS:
