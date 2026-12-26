@@ -1353,5 +1353,11 @@
  "digest-2026-12-25-17": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "weekly-2026-12-26": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }
