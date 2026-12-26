@@ -1,4 +1,4 @@
-{"t":"TXN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TXN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 191.84],
 ["2021-12-28", 191.1],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 293.7],
 ["2026-12-24", 293.69]],
 "a":[
+["2026-12-03", "Goldman Sachs", "Sell", "Neutral", "upgrade", 325.0, 250.0],
+["2026-11-23", "Cantor Fitzgerald", "Neutral", "Overweight", "upgrade", 385.0, 340.0],
 ["2026-10-22", "Jefferies", "Hold", "Hold", "pt_change", 300.0, 260.0],
 ["2026-10-22", "Freedom Broker", "Hold", "Buy", "upgrade", 330.0, 260.0],
 ["2026-10-22", "UBS", "Buy", "Buy", "pt_change", 360.0, 380.0],

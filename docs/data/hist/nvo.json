@@ -1,4 +1,4 @@
-{"t":"NVO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NVO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 55.81],
 ["2021-12-28", 55.39],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 39.28],
 ["2026-12-24", 39.61]],
 "a":[
+["2026-12-01", "B of A Securities", "Neutral", "Underperform", "downgrade", null, null],
+["2026-11-30", "Scotiabank", "", "Sector Outperform", "initiate", null, null],
 ["2026-10-12", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 40.0, 47.0],
 ["2026-09-11", "Morgan Stanley", "Equal-Weight", "Underweight", "downgrade", 40.0, 40.0],
 ["2026-03-02", "Goldman Sachs", "Buy", "Neutral", "downgrade", 41.0, 63.0],

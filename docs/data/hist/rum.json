@@ -1,4 +1,4 @@
-{"t":"RUM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RUM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 11.27],
 ["2021-12-28", 11.06],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 4.1],
 ["2026-12-24", 4.16]],
 "a":[
+["2026-12-09", "Canaccord Genuity", "", "Buy", "initiate", 7.5, null],
 ["2026-10-06", "Lake Street", "", "Hold", "initiate", 25.0, null],
 ["2025-03-26", "Wedbush", "Neutral", "Neutral", "pt_change", 10.0, 13.0],
 ["2025-01-15", "Maxim Group", "", "Buy", "initiate", 20.0, null],

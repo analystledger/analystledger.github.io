@@ -1,4 +1,4 @@
-{"t":"VMC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VMC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 207.49],
 ["2021-12-28", 208.84],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 283.45],
 ["2026-12-24", 286.24]],
 "a":[
+["2026-12-02", "Argus Research", "Buy", "Buy", "pt_change", 315.0, 300.0],
 ["2026-11-09", "Stifel", "Buy", "Buy", "pt_change", 342.0, 320.0],
 ["2026-11-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 311.0, 321.0],
 ["2026-11-02", "Citigroup", "Buy", "Buy", "pt_change", 326.0, 300.0],
@@ -1266,6 +1267,7 @@
 ["2026-10-30", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 257.0, 256.0],
 ["2026-10-28", "Stifel", "Buy", "Buy", "pt_change", 320.0, 333.0],
 ["2026-10-16", "Raymond James", "Outperform", "Outperform", "pt_change", 308.0, 320.0],
+["2026-10-16", "B. Riley Securities", "Buy", "Buy", "pt_change", 300.0, 345.0],
 ["2026-10-13", "JP Morgan", "Neutral", "Neutral", "pt_change", 300.0, 320.0],
 ["2026-10-09", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 256.0, 300.0],
 ["2026-10-08", "UBS", "Buy", "Buy", "pt_change", 326.0, 349.0],

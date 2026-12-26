@@ -1,4 +1,4 @@
-{"t":"ASTS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ASTS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 8.31],
 ["2021-12-28", 8.02],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 28.56],
 ["2026-12-24", 27.83]],
 "a":[
+["2026-11-30", "Barclays", "Underweight", "Equal-Weight", "upgrade", 30.0, 60.0],
+["2026-11-19", "B. Riley Securities", "Neutral", "Buy", "upgrade", 48.0, 48.0],
 ["2026-11-10", "UBS", "Neutral", "Neutral", "pt_change", 43.0, 78.0],
 ["2026-11-10", "B. Riley Securities", "Neutral", "Neutral", "pt_change", 48.0, 65.0],
 ["2026-10-23", "Scotiabank", "Sector Perform", "Sector Outperform", "upgrade", 55.7, 50.8],

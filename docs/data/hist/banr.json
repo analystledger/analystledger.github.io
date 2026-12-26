@@ -1,4 +1,4 @@
-{"t":"BANR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BANR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 61.68],
 ["2021-12-28", 61.44],
@@ -1256,9 +1256,11 @@
 ["2026-12-23", 60.91],
 ["2026-12-24", 61.31]],
 "a":[
+["2026-11-20", "DA Davidson", "Neutral", "Buy", "upgrade", 82.0, 76.0],
 ["2026-10-26", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 78.0, 77.0],
 ["2026-10-23", "DA Davidson", "Neutral", "Neutral", "pt_change", 76.0, 74.0],
 ["2026-10-01", "Piper Sandler", "Neutral", "Neutral", "pt_change", 71.0, 74.0],
+["2026-07-28", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 77.0, 74.0],
 ["2026-07-27", "Keefe, Bruyette & Woods", "Market Perform", "Market Perform", "pt_change", 78.0, 75.0],
 ["2026-07-27", "DA Davidson", "Neutral", "Neutral", "pt_change", 76.0, 72.0],
 ["2026-07-09", "Benchmark", "", "Hold", "initiate", null, null],

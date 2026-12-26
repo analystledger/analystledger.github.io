@@ -1,4 +1,4 @@
-{"t":"VRSK","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VRSK","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 227.41],
 ["2021-12-28", 228.08],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 212.48],
 ["2026-12-24", 215.45]],
 "a":[
+["2026-12-08", "RBC Capital", "Outperform", "Outperform", "pt_change", 238.0, 230.0],
 ["2026-11-06", "Barclays", "Overweight", "Overweight", "pt_change", 250.0, 225.0],
 ["2026-11-06", "Wells Fargo", "Overweight", "Overweight", "pt_change", 265.0, 260.0],
 ["2026-10-13", "BMO Capital", "Outperform", "Outperform", "pt_change", 217.0, 248.0],

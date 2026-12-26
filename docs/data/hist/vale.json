@@ -1,4 +1,4 @@
-{"t":"VALE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VALE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 14.05],
 ["2021-12-28", 13.6],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 9.73],
 ["2026-12-24", 9.71]],
 "a":[
+["2026-12-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 14.0, 14.5],
+["2026-12-02", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 11.0, 13.0],
 ["2026-11-03", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 13.0, 15.0],
 ["2026-11-02", "Freedom Broker", "Buy", "Buy", "pt_change", 9.5, 12.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 13.5, 14.5],

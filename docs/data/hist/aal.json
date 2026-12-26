@@ -1,4 +1,4 @@
-{"t":"AAL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AAL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 18.17],
 ["2021-12-28", 18.54],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 12.28],
 ["2026-12-24", 12.32]],
 "a":[
+["2026-12-08", "TD Cowen", "Buy", "Buy", "pt_change", 17.0, 15.0],
+["2026-11-17", "UBS", "Buy", "Buy", "pt_change", 17.0, 16.0],
 ["2026-10-28", "Freedom Broker", "Buy", "Buy", "pt_change", 17.0, 18.0],
 ["2026-10-23", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 22.0, 24.0],
 ["2026-10-16", "UBS", "Buy", "Buy", "pt_change", 16.0, 17.0],

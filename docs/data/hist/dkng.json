@@ -1,4 +1,4 @@
-{"t":"DKNG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"DKNG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 28.2],
 ["2021-12-28", 27.32],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 17.25],
 ["2026-12-24", 17.7]],
 "a":[
+["2026-11-23", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 23.0, 31.0],
 ["2026-11-10", "Citigroup", "Buy", "Buy", "pt_change", 22.0, 28.0],
 ["2026-11-10", "Guggenheim", "Buy", "Buy", "pt_change", 28.0, 30.0],
 ["2026-11-10", "Wells Fargo", "Overweight", "Equal-Weight", "downgrade", 21.0, 30.0],

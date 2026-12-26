@@ -1,4 +1,4 @@
-{"t":"VSAT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VSAT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 44.98],
 ["2021-12-28", 44.76],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 63.92],
 ["2026-12-24", 60.96]],
 "a":[
+["2026-11-30", "Barclays", "Equal-Weight", "Overweight", "upgrade", 100.0, 49.0],
 ["2026-11-09", "JP Morgan", "Overweight", "Overweight", "pt_change", 120.0, 130.0],
 ["2026-11-06", "Needham", "Buy", "Buy", "pt_change", 85.0, 105.0],
 ["2026-08-05", "Needham", "Buy", "Buy", "pt_change", 105.0, 90.0],

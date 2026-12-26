@@ -1,4 +1,4 @@
-{"t":"SAFE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SAFE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 123.1],
 ["2021-12-28", 123.0],
@@ -1263,6 +1263,7 @@
 ["2026-09-28", "Truist Securities", "Hold", "Hold", "pt_change", 13.0, 17.0],
 ["2026-09-24", "JP Morgan", "Neutral", "Underweight", "downgrade", 14.0, null],
 ["2026-09-17", "Mizuho", "Neutral", "Neutral", "pt_change", 14.0, 16.0],
+["2026-07-21", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 13.0, 14.0],
 ["2026-05-15", "Goldman Sachs", "Buy", "Buy", "pt_change", 23.0, 27.0],
 ["2026-05-04", "RBC Capital", "Outperform", "Sector Perform", "downgrade", 16.0, 18.0],
 ["2026-03-11", "Mizuho", "Neutral", "Neutral", "pt_change", 16.0, 15.0],

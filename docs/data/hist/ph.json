@@ -1,4 +1,4 @@
-{"t":"PH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 316.53],
 ["2021-12-28", 317.42],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 954.22],
 ["2026-12-24", 955.7]],
 "a":[
+["2026-12-08", "Stifel", "Hold", "Hold", "pt_change", 1009.0, 1002.0],
+["2026-12-08", "Wolfe Research", "Peer Perform", "Outperform", "upgrade", null, null],
+["2026-11-17", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 1050.0, 1038.0],
 ["2026-11-10", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 1200.0, 1217.0],
 ["2026-10-14", "TD Cowen", "Hold", "Hold", "pt_change", 950.0, 850.0],
 ["2026-10-12", "Citigroup", "Buy", "Buy", "pt_change", 1234.0, 1232.0],

@@ -1,4 +1,4 @@
-{"t":"OPTU","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"OPTU","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 16.08],
 ["2021-12-28", 16.31],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 0.51],
 ["2026-12-24", 0.53]],
 "a":[
+["2026-12-01", "Raymond James", "Market Perform", "Underperform", "downgrade", null, null],
 ["2026-08-11", "Wells Fargo", "Underweight", "Underweight", "pt_change", 0.75, 1.0],
 ["2026-05-15", "Citigroup", "Neutral", "Sell", "downgrade", 0.5, 1.5],
 ["2026-05-14", "UBS", "Neutral", "Neutral", "pt_change", 1.0, 2.0],

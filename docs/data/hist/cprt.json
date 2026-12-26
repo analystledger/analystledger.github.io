@@ -1,4 +1,4 @@
-{"t":"CPRT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CPRT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 37.18],
 ["2021-12-28", 37.44],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 33.83],
 ["2026-12-24", 34.14]],
 "a":[
+["2026-12-03", "Barclays", "Underweight", "Underweight", "pt_change", 23.0, 25.0],
+["2026-11-24", "JP Morgan", "", "Overweight", "initiate", 36.0, null],
+["2026-11-16", "Stephens & Co.", "Equal-Weight", "Equal-Weight", "reiterate", 35.0, 35.0],
 ["2026-09-28", "BNP Paribas", "Outperform", "Outperform", "reiterate", 43.0, 40.0],
 ["2026-09-17", "HSBC", "Buy", "Hold", "downgrade", 36.0, null],
 ["2026-09-14", "Freedom Broker", "Buy", "Buy", "pt_change", 36.0, 39.0],

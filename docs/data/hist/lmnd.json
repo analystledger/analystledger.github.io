@@ -1,4 +1,4 @@
-{"t":"LMND","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"LMND","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 42.56],
 ["2021-12-28", 40.66],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 43.33],
 ["2026-12-24", 43.35]],
 "a":[
+["2026-11-23", "Piper Sandler", "Neutral", "Neutral", "pt_change", 37.0, 47.0],
+["2026-11-16", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 45.0, 48.0],
 ["2026-11-09", "Keefe, Bruyette & Woods", "Market Perform", "Market Perform", "pt_change", 45.0, 48.0],
 ["2026-11-06", "Truist Securities", "Buy", "Buy", "pt_change", 60.0, 70.0],
 ["2026-11-06", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 75.0, 80.0],

@@ -1,4 +1,4 @@
-{"t":"RGEN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RGEN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 267.86],
 ["2021-12-28", 253.77],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 181.99],
 ["2026-12-24", 183.26]],
 "a":[
+["2026-12-09", "Wells Fargo", "", "Overweight", "initiate", 220.0, null],
+["2026-11-24", "Jefferies", "Hold", "Buy", "upgrade", 200.0, 175.0],
 ["2026-10-28", "RBC Capital", "Outperform", "Outperform", "pt_change", 200.0, 185.0],
 ["2026-10-19", "Canaccord Genuity", "Hold", "Hold", "pt_change", 180.0, 145.0],
 ["2026-10-07", "Barclays", "Overweight", "Overweight", "pt_change", 225.0, 175.0],

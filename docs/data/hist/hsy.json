@@ -1,4 +1,4 @@
-{"t":"HSY","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HSY","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 189.88],
 ["2021-12-28", 190.97],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 172.0],
 ["2026-12-24", 174.74]],
 "a":[
+["2026-11-18", "TD Cowen", "Hold", "Hold", "reiterate", 173.0, 173.0],
 ["2026-11-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 171.0, 178.0],
 ["2026-10-31", "UBS", "Neutral", "Neutral", "pt_change", 175.0, 178.0],
 ["2026-10-30", "JP Morgan", "Neutral", "Neutral", "pt_change", 166.0, 183.0],

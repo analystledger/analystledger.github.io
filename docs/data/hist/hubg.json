@@ -1,4 +1,4 @@
-{"t":"HUBG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HUBG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 41.22],
 ["2021-12-28", 41.59],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 18.16],
 ["2026-12-24", 18.74]],
 "a":[
+["2026-12-08", "Stifel", "Hold", "Hold", "pt_change", 23.0, 29.0],
 ["2026-10-12", "Baird", "Neutral", "Outperform", "upgrade", 29.0, 29.0],
 ["2026-10-06", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 28.0, 35.0],
 ["2026-10-05", "JP Morgan", "Neutral", "Neutral", "pt_change", 46.0, 50.0],

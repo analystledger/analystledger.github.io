@@ -1,4 +1,4 @@
-{"t":"HUBS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HUBS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 675.69],
 ["2021-12-28", 666.16],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 156.91],
 ["2026-12-24", 160.99]],
 "a":[
+["2026-11-27", "Argus Research", "Buy", "Hold", "downgrade", null, null],
+["2026-11-19", "Macquarie", "Neutral", "Neutral", "pt_change", 190.0, 190.0],
 ["2026-11-06", "Citigroup", "Neutral", "Neutral", "pt_change", 230.0, 287.0],
 ["2026-11-06", "UBS", "Neutral", "Neutral", "pt_change", 240.0, 310.0],
 ["2026-11-05", "JP Morgan", "Neutral", "Neutral", "pt_change", 224.0, 240.0],

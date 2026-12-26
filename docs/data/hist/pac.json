@@ -1,4 +1,4 @@
-{"t":"PAC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PAC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 136.85],
 ["2021-12-28", 136.3],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 223.17],
 ["2026-12-24", 223.65]],
 "a":[
+["2026-11-24", "Barclays", "", "Overweight", "initiate", null, null],
+["2026-11-20", "Goldman Sachs", "Buy", "Sell", "downgrade", 231.0, 263.0],
 ["2026-11-06", "Citigroup", "Buy", "Neutral", "downgrade", null, null],
 ["2026-10-05", "HSBC", "Hold", "Buy", "upgrade", 277.0, null],
 ["2026-08-05", "Morgan Stanley", "Underweight", "Equal-Weight", "upgrade", 225.0, 210.0],

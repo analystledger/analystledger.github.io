@@ -1,4 +1,4 @@
-{"t":"LEGN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"LEGN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 49.48],
 ["2021-12-28", 48.35],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 16.9],
 ["2026-12-24", 16.88]],
 "a":[
+["2026-12-08", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 65.0, 65.0],
+["2026-11-23", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 65.0, 65.0],
+["2026-11-16", "Evercore ISI Group", "Outperform", "In-Line", "downgrade", 20.0, null],
 ["2026-11-11", "Oppenheimer", "Perform", "Perform", "pt_change", 25.0, 40.0],
 ["2026-11-11", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 43.0, 49.0],
 ["2026-11-11", "Barclays", "Overweight", "Overweight", "pt_change", 61.0, 68.0],

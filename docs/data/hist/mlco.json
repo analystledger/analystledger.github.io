@@ -1,4 +1,4 @@
-{"t":"MLCO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MLCO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 10.45],
 ["2021-12-28", 10.24],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 3.63],
 ["2026-12-24", 3.76]],
 "a":[
+["2026-11-23", "CLSA", "Outperform", "Hold", "downgrade", 4.0, 5.0],
 ["2026-11-12", "UBS", "Buy", "Sell", "downgrade", null, null],
 ["2026-11-05", "Susquehanna", "Positive", "Neutral", "downgrade", 4.0, 5.0],
 ["2026-08-14", "Susquehanna", "Positive", "Positive", "pt_change", 7.0, 8.0],

@@ -1,4 +1,4 @@
-{"t":"JNJ","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"JNJ","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 169.67],
 ["2021-12-28", 170.35],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 256.17],
 ["2026-12-24", 257.76]],
 "a":[
+["2026-12-09", "JP Morgan", "Neutral", "Neutral", "pt_change", 305.0, 300.0],
+["2026-12-09", "Wells Fargo", "Overweight", "Overweight", "pt_change", 296.0, 287.0],
+["2026-11-20", "JP Morgan", "Neutral", "Neutral", "pt_change", 300.0, 285.0],
 ["2026-10-16", "Wells Fargo", "Overweight", "Overweight", "pt_change", 287.0, 275.0],
 ["2026-10-15", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 292.0, 294.0],
 ["2026-10-14", "Leerink Partners", "Outperform", "Outperform", "pt_change", 272.0, 276.0],

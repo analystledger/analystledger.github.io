@@ -1,4 +1,4 @@
-{"t":"FBP","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FBP","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 13.71],
 ["2021-12-28", 13.72],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 21.38],
 ["2026-12-24", 21.52]],
 "a":[
+["2026-11-16", "UBS", "", "Neutral", "initiate", 27.0, null],
 ["2026-11-09", "Piper Sandler", "Neutral", "Neutral", "reiterate", 28.0, 30.0],
 ["2026-11-09", "Wells Fargo", "Overweight", "Overweight", "pt_change", 30.0, 32.0],
 ["2026-10-26", "StoneX", "Buy", "Buy", "pt_change", 32.0, 33.0],

@@ -1,4 +1,4 @@
-{"t":"NXT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NXT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2023-02-09", 30.46],
 ["2023-02-10", 31.01],
@@ -974,6 +974,14 @@
 ["2026-12-23", 75.22],
 ["2026-12-24", 74.97]],
 "a":[
+["2026-12-03", "Piper Sandler", "Overweight", "Overweight", "reiterate", 108.0, 115.0],
+["2026-12-02", "Needham", "Buy", "Buy", "pt_change", 127.0, 143.0],
+["2026-11-24", "GLJ Research", "Buy", "Buy", "pt_change", 89.0, 158.0],
+["2026-11-23", "Truist Securities", "Buy", "Buy", "pt_change", 130.0, 145.0],
+["2026-11-20", "Citigroup", "Buy", "Buy", "pt_change", 124.0, 126.0],
+["2026-11-18", "Mizuho", "Neutral", "Neutral", "pt_change", 104.0, 98.0],
+["2026-11-17", "JP Morgan", "Overweight", "Overweight", "pt_change", 133.0, 134.0],
+["2026-11-17", "BMO Capital", "Outperform", "Outperform", "pt_change", 108.0, 114.0],
 ["2026-11-12", "RBC Capital", "Outperform", "Outperform", "pt_change", 120.0, 116.0],
 ["2026-11-10", "Citigroup", "Buy", "Buy", "pt_change", 126.0, 119.0],
 ["2026-11-09", "Piper Sandler", "Overweight", "Overweight", "pt_change", 115.0, 110.0],

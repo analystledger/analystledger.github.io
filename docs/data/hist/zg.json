@@ -1,4 +1,4 @@
-{"t":"ZG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ZG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 60.99],
 ["2021-12-28", 60.0],
@@ -1282,6 +1282,7 @@
 ["2026-08-06", "Canaccord Genuity", "Hold", "Hold", "pt_change", 40.0, 52.0],
 ["2026-08-06", "Citigroup", "Buy", "Buy", "pt_change", 52.0, 68.0],
 ["2026-08-06", "RBC Capital", "Outperform", "Outperform", "pt_change", 55.0, 70.0],
+["2026-08-06", "Keybanc", "Overweight", "Overweight", "pt_change", 48.0, 57.0],
 ["2026-08-06", "Bernstein", "Outperform", "Market Perform", "downgrade", 38.0, 50.0],
 ["2026-08-06", "Evercore ISI Group", "Outperform", "In-Line", "downgrade", 40.0, 80.0],
 ["2026-08-06", "Benchmark", "Buy", "Buy", "pt_change", 80.0, 110.0],

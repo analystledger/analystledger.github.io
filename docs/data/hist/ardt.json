@@ -1,4 +1,4 @@
-{"t":"ARDT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ARDT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2024-07-18", 16.06],
 ["2024-07-19", 17.3],
@@ -614,6 +614,9 @@
 ["2026-12-23", 17.94],
 ["2026-12-24", 18.04]],
 "a":[
+["2026-12-02", "JP Morgan", "Neutral", "Neutral", "pt_change", 16.0, 12.0],
+["2026-11-17", "Truist Securities", "Buy", "Buy", "pt_change", 22.0, 13.0],
+["2026-11-13", "B of A Securities", "Underperform", "Underperform", "pt_change", 14.0, 12.0],
 ["2026-11-06", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 21.0, 13.0],
 ["2026-11-06", "RBC Capital", "Outperform", "Outperform", "pt_change", 18.0, 13.0],
 ["2026-09-23", "BMO Capital", "", "Market Perform", "initiate", 11.0, null],

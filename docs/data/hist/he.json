@@ -1,4 +1,4 @@
-{"t":"HE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 40.69],
 ["2021-12-28", 41.26],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 7.73],
 ["2026-12-24", 7.8]],
 "a":[
+["2026-12-08", "Jefferies", "Underperform", "Hold", "upgrade", 8.25, 7.0],
+["2026-12-01", "Ladenburg Thalmann", "Sell", "Neutral", "upgrade", 7.5, null],
 ["2026-10-07", "Jefferies", "Underperform", "Underperform", "pt_change", 7.0, 8.75],
 ["2026-09-30", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 9.0, 12.0],
 ["2026-09-08", "Ladenburg Thalmann", "", "Sell", "initiate", 7.0, null],

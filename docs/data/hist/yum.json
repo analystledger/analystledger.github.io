@@ -1,4 +1,4 @@
-{"t":"YUM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"YUM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 138.01],
 ["2021-12-28", 137.98],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 165.73],
 ["2026-12-24", 167.88]],
 "a":[
+["2026-11-24", "BNP Paribas", "", "Outperform", "initiate", 189.0, null],
 ["2026-11-05", "Guggenheim", "Buy", "Buy", "pt_change", 180.0, 155.0],
 ["2026-11-04", "Citigroup", "Neutral", "Neutral", "pt_change", 171.0, 163.0],
 ["2026-11-04", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 180.0, 170.0],

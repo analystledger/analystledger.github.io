@@ -1,4 +1,4 @@
-{"t":"PR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 6.48],
 ["2021-12-28", 6.28],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 20.42],
 ["2026-12-24", 20.69]],
 "a":[
+["2026-12-09", "Jefferies", "", "Buy", "initiate", 29.0, null],
+["2026-11-16", "Seaport Global", "Buy", "Buy", "pt_change", 27.0, 29.0],
 ["2026-11-12", "Wells Fargo", "Overweight", "Overweight", "pt_change", 28.0, 27.0],
 ["2026-11-06", "Wells Fargo", "Overweight", "Overweight", "pt_change", 27.0, 28.0],
 ["2026-10-20", "Susquehanna", "Positive", "Positive", "pt_change", 30.0, 25.0],

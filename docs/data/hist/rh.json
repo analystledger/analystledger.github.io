@@ -1,4 +1,4 @@
-{"t":"RH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 541.78],
 ["2021-12-28", 528.99],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 56.53],
 ["2026-12-24", 56.89]],
 "a":[
+["2026-12-07", "Telsey Advisory Group", "Market Perform", "Market Perform", "pt_change", 125.0, 155.0],
 ["2026-11-06", "Citigroup", "Neutral", "Neutral", "pt_change", 155.0, 166.0],
 ["2026-10-20", "Goldman Sachs", "Neutral", "Neutral", "pt_change", 140.0, 164.0],
 ["2026-09-28", "Stifel", "Hold", "Hold", "pt_change", 120.0, 130.0],

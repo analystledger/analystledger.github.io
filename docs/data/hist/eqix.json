@@ -1,4 +1,4 @@
-{"t":"EQIX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"EQIX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 835.11],
 ["2021-12-28", 838.01],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 1061.93],
 ["2026-12-24", 1072.96]],
 "a":[
+["2026-12-08", "TD Cowen", "Buy", "Buy", "pt_change", 1117.0, 1210.0],
 ["2026-10-29", "JP Morgan", "Overweight", "Overweight", "pt_change", 1350.0, 1300.0],
 ["2026-10-29", "Citigroup", "Buy", "Buy", "pt_change", 1320.0, 1260.0],
 ["2026-10-29", "TD Cowen", "Buy", "Buy", "pt_change", 1210.0, 1166.0],

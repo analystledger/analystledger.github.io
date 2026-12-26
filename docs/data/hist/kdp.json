@@ -1,4 +1,4 @@
-{"t":"KDP","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"KDP","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 36.11],
 ["2021-12-28", 36.37],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 33.16],
 ["2026-12-24", 33.41]],
 "a":[
+["2026-11-18", "Wolfe Research", "", "Outperform", "initiate", 42.0, null],
 ["2026-11-05", "Barclays", "Overweight", "Overweight", "pt_change", 41.0, 38.0],
 ["2026-11-04", "UBS", "Buy", "Buy", "pt_change", 42.0, 39.0],
 ["2026-11-04", "Citigroup", "Buy", "Buy", "pt_change", 40.0, 37.0],
@@ -1273,6 +1274,7 @@
 ["2026-07-23", "JP Morgan", "Overweight", "Overweight", "pt_change", 38.0, 33.0],
 ["2026-07-16", "UBS", "Buy", "Buy", "pt_change", 38.0, 34.0],
 ["2026-07-14", "Citigroup", "Buy", "Buy", "pt_change", 37.0, 32.0],
+["2026-07-08", "TD Cowen", "Hold", "Hold", "pt_change", 33.0, 31.0],
 ["2026-06-25", "Barclays", "Equal-Weight", "Overweight", "upgrade", 36.0, 30.0],
 ["2026-06-12", "Bernstein", "", "Outperform", "initiate", 38.0, null],
 ["2026-06-11", "Bernstein", "", "Outperform", "initiate", 38.0, null],

@@ -1,4 +1,4 @@
-{"t":"SYF","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SYF","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 46.18],
 ["2021-12-28", 46.46],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 63.49],
 ["2026-12-24", 64.11]],
 "a":[
+["2026-12-08", "JP Morgan", "Neutral", "Neutral", "pt_change", 71.0, 77.0],
+["2026-12-08", "Piper Sandler", "", "Overweight", "initiate", 77.0, null],
+["2026-11-30", "Rothschild & Co", "Neutral", "Sell", "downgrade", 63.0, 78.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 80.0, 81.0],
 ["2026-10-21", "JP Morgan", "Neutral", "Neutral", "pt_change", 77.0, 74.0],
 ["2026-10-21", "Evercore ISI Group", "Outperform", "In-Line", "downgrade", 78.0, 80.0],

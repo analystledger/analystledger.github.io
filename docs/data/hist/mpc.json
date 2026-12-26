@@ -1,4 +1,4 @@
-{"t":"MPC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MPC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 64.08],
 ["2021-12-28", 64.37],
@@ -1256,6 +1256,10 @@
 ["2026-12-23", 364.73],
 ["2026-12-24", 366.14]],
 "a":[
+["2026-12-03", "TD Cowen", "Buy", "Buy", "pt_change", 465.0, 478.0],
+["2026-12-02", "Goldman Sachs", "Buy", "Neutral", "downgrade", 415.0, 510.0],
+["2026-11-23", "Citigroup", "Neutral", "Neutral", "pt_change", 415.0, 518.0],
+["2026-11-13", "Mizuho", "Neutral", "Neutral", "pt_change", 440.0, 457.0],
 ["2026-11-05", "Piper Sandler", "Overweight", "Overweight", "pt_change", 466.0, 462.0],
 ["2026-11-04", "Wells Fargo", "Overweight", "Overweight", "pt_change", 564.0, 560.0],
 ["2026-11-04", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 458.0, 453.0],
@@ -1266,6 +1270,7 @@
 ["2026-10-12", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 420.0, 330.0],
 ["2026-10-08", "Mizuho", "Neutral", "Neutral", "pt_change", 457.0, 304.0],
 ["2026-10-02", "B of A Securities", "Neutral", "Neutral", "pt_change", 426.0, 410.0],
+["2026-10-01", "TD Cowen", "Buy", "Buy", "pt_change", 450.0, 375.0],
 ["2026-09-22", "Jefferies", "Buy", "Hold", "downgrade", 413.0, null],
 ["2026-09-21", "Goldman Sachs", "Buy", "Buy", "pt_change", 472.0, 376.0],
 ["2026-09-14", "Raymond James", "Outperform", "Outperform", "pt_change", 445.0, 350.0],

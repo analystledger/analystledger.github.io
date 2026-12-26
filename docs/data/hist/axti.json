@@ -1,4 +1,4 @@
-{"t":"AXTI","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AXTI","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 8.77],
 ["2021-12-28", 8.59],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 36.6],
 ["2026-12-24", 35.21]],
 "a":[
+["2026-11-17", "B. Riley Securities", "Neutral", "Neutral", "pt_change", 43.0, 56.0],
 ["2026-10-30", "B. Riley Securities", "Neutral", "Neutral", "pt_change", 56.0, 55.0],
 ["2026-07-31", "B. Riley Securities", "Neutral", "Neutral", "pt_change", 55.0, 52.0],
 ["2026-07-31", "Needham", "Hold", "Buy", "upgrade", 90.0, null],

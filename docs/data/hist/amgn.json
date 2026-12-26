@@ -1,4 +1,4 @@
-{"t":"AMGN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AMGN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 225.17],
 ["2021-12-28", 225.77],
@@ -1256,6 +1256,11 @@
 ["2026-12-23", 473.88],
 ["2026-12-24", 476.44]],
 "a":[
+["2026-12-02", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 550.0, 460.0],
+["2026-11-24", "CICC", "", "Outperform", "initiate", 550.0, null],
+["2026-11-23", "Mizuho", "Neutral", "Neutral", "pt_change", 388.0, 352.0],
+["2026-11-19", "Piper Sandler", "Overweight", "Overweight", "reiterate", 542.0, 457.0],
+["2026-11-16", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 430.0, 400.0],
 ["2026-11-12", "Argus Research", "Buy", "Buy", "pt_change", 515.0, 460.0],
 ["2026-11-06", "Freedom Broker", "Buy", "Hold", "downgrade", 470.0, 450.0],
 ["2026-11-05", "Leerink Partners", "Market Perform", "Market Perform", "pt_change", 464.0, 395.0],

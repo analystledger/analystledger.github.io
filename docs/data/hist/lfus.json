@@ -1,4 +1,4 @@
-{"t":"LFUS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"LFUS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 314.11],
 ["2021-12-28", 315.02],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 394.5],
 ["2026-12-24", 393.56]],
 "a":[
+["2026-11-24", "Freedom Capital Markets", "", "Buy", "initiate", 475.0, null],
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 455.0, 550.0],
 ["2026-11-11", "Jefferies", "", "Buy", "initiate", 471.0, null],
 ["2026-10-28", "Needham", "Buy", "Buy", "reiterate", 520.0, 520.0],
 ["2026-06-05", "Baird", "Outperform", "Outperform", "pt_change", 535.0, 500.0],

@@ -1,4 +1,4 @@
-{"t":"DKS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"DKS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 107.48],
 ["2021-12-28", 107.39],
@@ -1256,6 +1256,15 @@
 ["2026-12-23", 127.09],
 ["2026-12-24", 127.23]],
 "a":[
+["2026-12-08", "Piper Sandler", "", "Neutral", "initiate", 150.0, null],
+["2026-11-25", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 190.0, 180.0],
+["2026-11-25", "UBS", "Buy", "Buy", "pt_change", 190.0, 178.0],
+["2026-11-25", "Wells Fargo", "Overweight", "Overweight", "pt_change", 200.0, 195.0],
+["2026-11-25", "Truist Securities", "Hold", "Hold", "pt_change", 150.0, 128.0],
+["2026-11-25", "BMO Capital", "Underperform", "Underperform", "pt_change", 120.0, 110.0],
+["2026-11-25", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 151.0, 146.0],
+["2026-11-25", "BTIG", "Buy", "Buy", "reiterate", 180.0, 180.0],
+["2026-11-13", "Wells Fargo", "Overweight", "Overweight", "pt_change", 195.0, 185.0],
 ["2026-11-10", "Cantor Fitzgerald", "", "Neutral", "initiate", 146.0, null],
 ["2026-10-22", "Wolfe Research", "", "Outperform", "initiate", 181.0, null],
 ["2026-10-01", "Truist Securities", "Hold", "Hold", "pt_change", 128.0, 135.0],

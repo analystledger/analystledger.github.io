@@ -1,4 +1,4 @@
-{"t":"VFF","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VFF","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 6.54],
 ["2021-12-28", 6.32],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 2.11],
 ["2026-12-24", 2.18]],
 "a":[
+["2026-11-20", "Canaccord Genuity", "", "Buy", "initiate", 5.5, null],
 ["2025-06-09", "Zelman & Assoc", "Overweight", "Overweight", "reiterate", null, null],
 ["2025-04-30", "Zuanic & Associates", "Overweight", "Overweight", "reiterate", null, null],
 ["2024-08-21", "Zuanic & Associates", "", "Overweight", "reiterate", null, null],

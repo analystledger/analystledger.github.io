@@ -1,4 +1,4 @@
-{"t":"IMUX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IMUX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 95.7],
 ["2021-12-28", 95.0],
@@ -1256,6 +1256,13 @@
 ["2026-12-23", 0.89],
 ["2026-12-24", 0.88]],
 "a":[
+["2026-12-09", "Guggenheim", "Buy", "Neutral", "downgrade", null, null],
+["2026-12-09", "B. Riley Securities", "Buy", "Neutral", "downgrade", 2.0, 26.0],
+["2026-12-09", "Wedbush", "Outperform", "Neutral", "downgrade", 1.25, 45.0],
+["2026-12-09", "Wolfe Research", "Outperform", "Peer Perform", "downgrade", null, null],
+["2026-12-08", "William Blair", "Outperform", "Market Perform", "downgrade", null, null],
+["2026-12-08", "Guggenheim", "Buy", "Neutral", "downgrade", null, null],
+["2026-12-08", "HC Wainwright & Co.", "Buy", "Neutral", "downgrade", 2.0, 22.0],
 ["2026-10-23", "Cantor Fitzgerald", "", "Overweight", "initiate", null, null],
 ["2026-09-10", "Wedbush", "Outperform", "Outperform", "reiterate", 45.0, 45.0],
 ["2026-09-10", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 22.0, 22.0],

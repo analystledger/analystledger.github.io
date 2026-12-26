@@ -1,4 +1,4 @@
-{"t":"CLF","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CLF","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 20.68],
 ["2021-12-28", 20.89],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 13.49],
 ["2026-12-24", 13.65]],
 "a":[
+["2026-12-03", "Jefferies", "Hold", "Buy", "upgrade", 14.0, 14.0],
+["2026-11-18", "Wells Fargo", "Overweight", "Overweight", "pt_change", 18.0, 17.0],
 ["2026-11-12", "Barclays", "Underweight", "Equal-Weight", "upgrade", 15.0, 12.0],
 ["2026-10-30", "Citigroup", "Neutral", "Neutral", "pt_change", 14.0, 12.0],
 ["2026-10-22", "B. Riley Securities", "Buy", "Buy", "pt_change", 18.0, 15.0],

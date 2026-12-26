@@ -1,4 +1,4 @@
-{"t":"NIO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NIO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 29.96],
 ["2021-12-28", 29.63],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 2.63],
 ["2026-12-24", 2.66]],
 "a":[
+["2026-12-03", "Barclays", "Underweight", "Underweight", "pt_change", 3.5, 4.0],
+["2026-12-03", "Freedom Broker", "Hold", "Buy", "upgrade", 4.0, 4.0],
 ["2026-10-26", "JP Morgan", "Neutral", "Neutral", "pt_change", 3.7, 4.5],
 ["2026-09-02", "JP Morgan", "Overweight", "Neutral", "downgrade", 4.5, 7.0],
 ["2026-09-02", "Bernstein", "Market Perform", "Market Perform", "pt_change", 5.0, 6.0],

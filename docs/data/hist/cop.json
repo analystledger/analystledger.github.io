@@ -1,4 +1,4 @@
-{"t":"COP","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"COP","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 73.21],
 ["2021-12-28", 73.12],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 135.37],
 ["2026-12-24", 136.24]],
 "a":[
+["2026-12-03", "Piper Sandler", "Neutral", "Neutral", "pt_change", 184.0, 157.0],
+["2026-11-18", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 160.0, 159.0],
+["2026-11-13", "Barclays", "Overweight", "Overweight", "pt_change", 165.0, 150.0],
 ["2026-11-12", "Bernstein", "Outperform", "Market Perform", "downgrade", 122.0, 129.0],
 ["2026-11-11", "Freedom Broker", "Buy", "Hold", "downgrade", 138.0, 132.0],
 ["2026-11-09", "Truist Securities", "Hold", "Hold", "pt_change", 142.0, 136.0],

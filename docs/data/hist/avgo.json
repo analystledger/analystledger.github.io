@@ -1,4 +1,4 @@
-{"t":"AVGO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AVGO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 67.43],
 ["2021-12-28", 66.9],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 399.65],
 ["2026-12-24", 398.38]],
 "a":[
+["2026-12-02", "Mizuho", "Outperform", "Outperform", "pt_change", 475.0, 530.0],
+["2026-11-13", "Rothschild & Co", "Buy", "Neutral", "downgrade", 398.0, 595.0],
 ["2026-10-27", "Rosenblatt", "Buy", "Buy", "pt_change", 600.0, 600.0],
 ["2026-10-27", "DA Davidson", "Neutral", "Buy", "upgrade", 400.0, 350.0],
 ["2026-10-22", "Tigress Financial", "", "Buy", "initiate", 600.0, null],

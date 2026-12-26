@@ -1,4 +1,4 @@
-{"t":"FOUR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FOUR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 57.96],
 ["2021-12-28", 57.48],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 42.35],
 ["2026-12-24", 43.0]],
 "a":[
+["2026-11-23", "Citizens", "", "Market Perform", "initiate", null, null],
+["2026-11-17", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 40.0, 45.0],
 ["2026-11-12", "Truist Securities", "Hold", "Hold", "pt_change", 43.0, 42.0],
 ["2026-11-10", "Mizuho", "Outperform", "Outperform", "pt_change", 56.0, 46.0],
 ["2026-11-06", "RBC Capital", "Outperform", "Outperform", "pt_change", 49.0, 67.0],

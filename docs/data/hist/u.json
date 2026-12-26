@@ -1,4 +1,4 @@
-{"t":"U","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"U","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 148.01],
 ["2021-12-28", 143.52],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 51.38],
 ["2026-12-24", 53.49]],
 "a":[
+["2026-12-08", "Stifel", "", "Buy", "initiate", 65.0, null],
+["2026-12-04", "JP Morgan", "", "Overweight", "initiate", 64.0, null],
+["2026-12-01", "Susquehanna", "", "Positive", "initiate", 72.0, null],
 ["2026-11-06", "Freedom Capital Markets", "Buy", "Buy", "pt_change", 62.0, 48.0],
 ["2026-11-06", "UBS", "Neutral", "Neutral", "pt_change", 56.0, 49.0],
 ["2026-11-06", "Citigroup", "Buy", "Buy", "pt_change", 59.0, 48.0],
@@ -1278,6 +1281,7 @@
 ["2026-08-07", "UBS", "Neutral", "Neutral", "pt_change", 48.0, 32.0],
 ["2026-08-07", "Piper Sandler", "Overweight", "Overweight", "pt_change", 55.0, 45.0],
 ["2026-08-07", "Benchmark", "Hold", "Buy", "upgrade", null, null],
+["2026-08-07", "Wedbush", "Outperform", "Outperform", "pt_change", 50.0, 36.0],
 ["2026-08-07", "HSBC", "Hold", "Buy", "upgrade", null, null],
 ["2026-08-07", "Oppenheimer", "Outperform", "Outperform", "pt_change", 47.0, 38.0],
 ["2026-08-07", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 45.0, 37.0],

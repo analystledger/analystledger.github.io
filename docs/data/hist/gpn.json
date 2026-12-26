@@ -1,4 +1,4 @@
-{"t":"GPN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"GPN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 133.54],
 ["2021-12-28", 135.15],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 89.46],
 ["2026-12-24", 90.33]],
 "a":[
+["2026-12-01", "Guggenheim", "", "Buy", "initiate", 120.0, null],
+["2026-11-23", "Citizens", "", "Market Perform", "initiate", null, null],
 ["2026-11-11", "Bernstein", "Market Perform", "Market Perform", "pt_change", 100.0, 86.0],
 ["2026-11-10", "Mizuho", "Outperform", "Outperform", "pt_change", 115.0, 110.0],
 ["2026-11-09", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 97.0, 89.0],

@@ -1,4 +1,4 @@
-{"t":"ECG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ECG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2024-10-28", 49.0],
 ["2024-10-29", 50.0],
@@ -543,12 +543,14 @@
 ["2026-12-23", 91.69],
 ["2026-12-24", 91.91]],
 "a":[
+["2026-12-08", "Stifel", "Buy", "Buy", "pt_change", 112.0, 139.0],
 ["2026-11-10", "Stifel", "Buy", "Buy", "pt_change", 139.0, 172.0],
 ["2026-11-10", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 123.0, 152.0],
 ["2026-11-05", "Oppenheimer", "Outperform", "Outperform", "pt_change", 170.0, 200.0],
 ["2026-08-21", "DA Davidson", "", "Buy", "initiate", 168.0, null],
 ["2026-08-13", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 152.0, 174.0],
 ["2026-08-06", "Guggenheim", "Buy", "Buy", "pt_change", 184.0, 160.0],
+["2026-08-06", "Oppenheimer", "Outperform", "Outperform", "pt_change", 200.0, 185.0],
 ["2026-05-11", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 174.0, 115.0],
 ["2026-05-07", "Oppenheimer", "Outperform", "Outperform", "pt_change", 180.0, 120.0],
 ["2026-04-30", "Guggenheim", "Neutral", "Buy", "upgrade", 160.0, null],

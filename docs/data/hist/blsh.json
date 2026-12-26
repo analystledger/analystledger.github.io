@@ -1,4 +1,4 @@
-{"t":"BLSH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BLSH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-08-13", 68.0],
 ["2025-08-14", 74.63],
@@ -346,6 +346,12 @@
 ["2026-12-23", 25.8],
 ["2026-12-24", 26.2]],
 "a":[
+["2026-11-20", "Keefe, Bruyette & Woods", "Market Perform", "Market Perform", "pt_change", 30.0, 40.0],
+["2026-11-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 26.0, 28.0],
+["2026-11-19", "Rosenblatt", "Neutral", "Neutral", "pt_change", 22.0, 30.0],
+["2026-11-19", "Canaccord Genuity", "Buy", "Buy", "pt_change", 40.0, 45.0],
+["2026-11-19", "Freedom Capital Markets", "Hold", "Hold", "pt_change", 23.0, 25.0],
+["2026-11-16", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 28.0, 35.0],
 ["2026-11-11", "JP Morgan", "Neutral", "Neutral", "pt_change", 28.0, 25.0],
 ["2026-11-09", "StoneX", "", "Buy", "initiate", 42.0, null],
 ["2026-10-14", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 35.0, 38.0],

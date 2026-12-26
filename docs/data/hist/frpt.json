@@ -1,4 +1,4 @@
-{"t":"FRPT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FRPT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 94.99],
 ["2021-12-28", 93.79],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 62.41],
 ["2026-12-24", 62.55]],
 "a":[
+["2026-12-04", "Truist Securities", "", "Hold", "initiate", 70.0, null],
 ["2026-11-05", "JP Morgan", "Overweight", "Overweight", "pt_change", 78.0, 76.0],
 ["2026-11-05", "Wells Fargo", "Overweight", "Overweight", "pt_change", 84.0, 77.0],
 ["2026-10-26", "JP Morgan", "Overweight", "Overweight", "pt_change", 76.0, 78.0],

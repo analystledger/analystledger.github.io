@@ -1,4 +1,4 @@
-{"t":"MSA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MSA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 149.99],
 ["2021-12-28", 151.8],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 190.29],
 ["2026-12-24", 190.66]],
 "a":[
+["2026-12-08", "Baird", "Neutral", "Outperform", "upgrade", 235.0, 210.0],
+["2026-12-02", "JP Morgan", "Neutral", "Overweight", "upgrade", 230.0, 220.0],
 ["2026-11-09", "DA Davidson", "Buy", "Buy", "pt_change", 216.0, 223.0],
 ["2026-08-03", "JP Morgan", "Neutral", "Neutral", "pt_change", 220.0, 210.0],
 ["2026-08-03", "Baird", "Neutral", "Neutral", "pt_change", 215.0, 197.0],

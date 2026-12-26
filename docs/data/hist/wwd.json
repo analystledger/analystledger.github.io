@@ -1,4 +1,4 @@
-{"t":"WWD","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WWD","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 108.99],
 ["2021-12-28", 109.68],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 376.19],
 ["2026-12-24", 377.28]],
 "a":[
+["2026-11-20", "Guggenheim", "Buy", "Buy", "pt_change", 410.0, 404.0],
+["2026-11-19", "UBS", "Buy", "Buy", "pt_change", 467.0, 455.0],
 ["2026-10-28", "RBC Capital", "Outperform", "Outperform", "pt_change", 380.0, 430.0],
 ["2026-10-09", "TD Cowen", "Hold", "Hold", "pt_change", 380.0, 420.0],
 ["2026-10-02", "Jefferies", "Buy", "Buy", "pt_change", 420.0, 450.0],

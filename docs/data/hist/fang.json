@@ -1,4 +1,4 @@
-{"t":"FANG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FANG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 111.14],
 ["2021-12-28", 110.16],
@@ -1256,6 +1256,11 @@
 ["2026-12-23", 172.18],
 ["2026-12-24", 174.95]],
 "a":[
+["2026-12-04", "Wells Fargo", "Overweight", "Overweight", "pt_change", 251.0, 250.0],
+["2026-11-20", "Raymond James", "Strong Buy", "Strong Buy", "pt_change", 246.0, 256.0],
+["2026-11-20", "Wells Fargo", "Overweight", "Overweight", "pt_change", 250.0, 244.0],
+["2026-11-17", "Truist Securities", "Buy", "Buy", "pt_change", 242.0, 232.0],
+["2026-11-13", "Barclays", "Overweight", "Overweight", "pt_change", 223.0, 221.0],
 ["2026-11-12", "Bernstein", "Outperform", "Market Perform", "downgrade", 192.0, 221.0],
 ["2026-11-11", "UBS", "Buy", "Buy", "pt_change", 263.0, 260.0],
 ["2026-11-04", "UBS", "Buy", "Buy", "pt_change", 260.0, 256.0],

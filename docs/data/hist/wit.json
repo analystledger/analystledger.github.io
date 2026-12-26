@@ -1,4 +1,4 @@
-{"t":"WIT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WIT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 4.82],
 ["2021-12-28", 4.82],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 2.08],
 ["2026-12-24", 2.05]],
 "a":[
+["2026-11-25", "Wedbush", "", "Underperform", "initiate", 1.72, null],
 ["2026-06-24", "JP Morgan", "Underweight", "Underweight", "pt_change", 1.7, 2.2],
 ["2025-01-02", "UBS", "Sell", "Neutral", "upgrade", null, null],
 ["2024-01-16", "Wedbush", "Underperform", "Underperform", "pt_change", 3.0, 2.0],

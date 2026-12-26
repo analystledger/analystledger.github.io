@@ -1,4 +1,4 @@
-{"t":"IONQ","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IONQ","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 18.3],
 ["2021-12-28", 17.07],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 31.21],
 ["2026-12-24", 31.02]],
 "a":[
+["2026-12-09", "Canaccord Genuity", "", "Buy", "initiate", 50.0, null],
 ["2026-11-07", "Jefferies", "Buy", "Buy", "pt_change", 65.0, 80.0],
 ["2026-11-06", "B. Riley Securities", "Buy", "Buy", "reiterate", 70.0, 75.0],
 ["2026-11-06", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 60.0, 70.0],

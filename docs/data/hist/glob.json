@@ -1,4 +1,4 @@
-{"t":"GLOB","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"GLOB","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 314.56],
 ["2021-12-28", 314.03],
@@ -1256,6 +1256,12 @@
 ["2026-12-23", 40.32],
 ["2026-12-24", 40.9]],
 "a":[
+["2026-11-24", "UBS", "Neutral", "Neutral", "pt_change", 47.0, 43.0],
+["2026-11-20", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 44.0, 48.0],
+["2026-11-20", "TD Cowen", "Buy", "Buy", "pt_change", 46.0, 45.0],
+["2026-11-20", "Truist Securities", "Hold", "Hold", "pt_change", 44.0, 38.0],
+["2026-11-20", "Susquehanna", "Positive", "Positive", "pt_change", 66.0, 70.0],
+["2026-11-20", "Needham", "Buy", "Buy", "pt_change", 50.0, 45.0],
 ["2026-11-11", "Guggenheim", "Buy", "Neutral", "downgrade", null, null],
 ["2026-10-26", "Citigroup", "Neutral", "Neutral", "pt_change", 46.0, 37.0],
 ["2026-10-26", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 48.0, 39.0],

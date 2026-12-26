@@ -1,4 +1,4 @@
-{"t":"SPCX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SPCX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-06-12", 160.95],
 ["2026-06-15", 192.5],
@@ -137,6 +137,11 @@
 ["2026-12-23", 154.91],
 ["2026-12-24", 155.15]],
 "a":[
+["2026-12-07", "Macquarie", "Outperform", "Outperform", "pt_change", 265.0, 265.0],
+["2026-11-23", "Jefferies", "", "Buy", "initiate", 210.0, null],
+["2026-11-20", "HSBC", "Hold", "Hold", "reiterate", 150.0, 150.0],
+["2026-11-17", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 345.0, 345.0],
+["2026-11-16", "RBC Capital", "Outperform", "Outperform", "reiterate", 225.0, 225.0],
 ["2026-11-05", "China Renaissance", "", "Buy", "initiate", 194.2, null],
 ["2026-10-22", "B of A Securities", "Buy", "Buy", "pt_change", 275.0, 235.0],
 ["2026-10-22", "Pivotal Research", "Buy", "Buy", "pt_change", 260.0, 230.0],

@@ -1,4 +1,4 @@
-{"t":"AGNC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AGNC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 15.47],
 ["2021-12-28", 15.49],
@@ -1256,10 +1256,12 @@
 ["2026-12-23", 8.11],
 ["2026-12-24", 8.24]],
 "a":[
+["2026-12-08", "JP Morgan", "Neutral", "Neutral", "pt_change", 8.0, 8.5],
 ["2026-10-23", "JP Morgan", "Neutral", "Neutral", "pt_change", 8.5, 8.0],
 ["2026-10-21", "RBC Capital", "Outperform", "Outperform", "pt_change", 10.0, 12.0],
 ["2026-10-21", "Wells Fargo", "Overweight", "Overweight", "pt_change", 10.0, 11.0],
 ["2026-10-21", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 9.0, 10.0],
+["2026-10-16", "JP Morgan", "Neutral", "Neutral", "pt_change", 8.0, 11.0],
 ["2026-10-09", "Piper Sandler", "Overweight", "Overweight", "pt_change", 10.0, 12.0],
 ["2026-07-23", "Wells Fargo", "Overweight", "Overweight", "pt_change", 11.0, 12.0],
 ["2026-07-22", "JP Morgan", "Neutral", "Neutral", "pt_change", 11.0, 12.0],

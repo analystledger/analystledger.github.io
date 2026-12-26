@@ -1,4 +1,4 @@
-{"t":"WH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 88.83],
 ["2021-12-28", 89.22],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 75.9],
 ["2026-12-24", 75.69]],
 "a":[
+["2026-12-01", "Truist Securities", "Buy", "Buy", "pt_change", 105.0, 104.0],
+["2026-11-20", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 95.0, 94.0],
 ["2026-10-28", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 94.0, 97.0],
 ["2026-10-23", "Barclays", "Overweight", "Overweight", "pt_change", 101.0, 102.0],
 ["2026-10-23", "Baird", "Outperform", "Outperform", "pt_change", 95.0, 96.0],

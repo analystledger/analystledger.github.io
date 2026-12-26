@@ -1,4 +1,4 @@
-{"t":"PNNT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PNNT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 6.91],
 ["2021-12-28", 6.84],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 3.04],
 ["2026-12-24", 3.07]],
 "a":[
+["2026-11-25", "Truist Securities", "Buy", "Buy", "pt_change", 4.0, 5.0],
 ["2026-05-19", "Truist Securities", "Buy", "Buy", "pt_change", 5.0, 6.0],
 ["2026-05-12", "Oppenheimer", "Perform", "Perform", "pt_change", 5.0, 6.0],
 ["2026-04-16", "Keefe, Bruyette & Woods", "Underperform", "Underperform", "pt_change", 4.5, 5.0],

@@ -1,4 +1,4 @@
-{"t":"CPAY","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CPAY","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 223.13],
 ["2021-12-28", 224.81],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 465.88],
 ["2026-12-24", 470.85]],
 "a":[
+["2026-12-08", "Piper Sandler", "", "Overweight", "initiate", 549.0, null],
 ["2026-11-09", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 550.0, 480.0],
 ["2026-11-06", "UBS", "Neutral", "Neutral", "pt_change", 465.0, 415.0],
 ["2026-11-05", "JP Morgan", "Overweight", "Overweight", "pt_change", 500.0, 470.0],
@@ -1272,6 +1273,7 @@
 ["2026-08-06", "UBS", "Neutral", "Neutral", "pt_change", 415.0, 385.0],
 ["2026-08-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 423.0, 363.0],
 ["2026-08-06", "Keefe, Bruyette & Woods", "Outperform", "Outperform", "pt_change", 470.0, 400.0],
+["2026-08-06", "Oppenheimer", "Outperform", "Outperform", "pt_change", 454.0, 388.0],
 ["2026-07-28", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 415.0, 400.0],
 ["2026-05-19", "Loop Capital", "", "Buy", "initiate", 406.0, null],
 ["2026-03-31", "Baird", "Outperform", "Outperform", "pt_change", 380.0, 440.0],

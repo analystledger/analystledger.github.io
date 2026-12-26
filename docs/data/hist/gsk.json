@@ -1,4 +1,4 @@
-{"t":"GSK","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"GSK","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 44.09],
 ["2021-12-28", 44.11],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 48.95],
 ["2026-12-24", 49.4]],
 "a":[
+["2026-12-03", "JP Morgan", "Underweight", "Neutral", "upgrade", null, null],
+["2026-12-01", "B of A Securities", "Neutral", "Underperform", "downgrade", null, null],
 ["2026-10-29", "Jefferies", "Buy", "Hold", "downgrade", 55.9, 67.4],
 ["2026-01-06", "Barclays", "Equal-Weight", "Underweight", "downgrade", null, null],
 ["2024-11-12", "Jefferies", "Buy", "Hold", "downgrade", null, null],

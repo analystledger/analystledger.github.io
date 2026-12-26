@@ -1,4 +1,4 @@
-{"t":"SKYD","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SKYD","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 30.12],
 ["2021-12-28", 30.12],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 8.48],
 ["2026-12-24", 8.77]],
 "a":[
+["2026-11-24", "UBS", "Sell", "Neutral", "upgrade", 7.0, 8.0],
+["2026-11-17", "Freedom Broker", "Hold", "Hold", "pt_change", 8.5, 10.0],
 ["2026-11-10", "Wells Fargo", "Underweight", "Underweight", "pt_change", 8.0, 7.0],
 ["2026-11-10", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 13.0, 14.0],
 ["2026-10-23", "JP Morgan", "Underweight", "Neutral", "upgrade", 9.0, null],

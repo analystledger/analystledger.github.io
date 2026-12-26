@@ -1,4 +1,4 @@
-{"t":"STM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"STM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 50.1],
 ["2021-12-28", 49.57],
@@ -1256,11 +1256,14 @@
 ["2026-12-23", 45.28],
 ["2026-12-24", 44.83]],
 "a":[
+["2026-11-20", "Roth Capital", "", "Buy", "initiate", 58.0, null],
 ["2026-10-20", "TD Cowen", "Hold", "Hold", "pt_change", 50.0, 55.0],
 ["2026-10-19", "TD Cowen", "Hold", "Hold", "pt_change", 50.0, 55.0],
 ["2026-07-27", "Goldman Sachs", "Neutral", "Neutral", "pt_change", 60.5, 67.5],
 ["2026-07-24", "Mizuho", "Outperform", "Outperform", "pt_change", 80.0, 84.0],
+["2026-07-24", "TD Cowen", "Hold", "Hold", "pt_change", 55.0, 70.0],
 ["2026-07-21", "Susquehanna", "Positive", "Positive", "pt_change", 75.0, 60.0],
+["2026-07-13", "TD Cowen", "Hold", "Hold", "pt_change", 70.0, 50.0],
 ["2026-06-03", "Mizuho", "Outperform", "Outperform", "pt_change", 84.0, 68.0],
 ["2026-06-02", "B of A Securities", "Neutral", "Neutral", "pt_change", 83.0, 73.0],
 ["2026-05-19", "Mizuho", "Outperform", "Outperform", "pt_change", 68.0, 56.0],

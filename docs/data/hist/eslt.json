@@ -1,4 +1,4 @@
-{"t":"ESLT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ESLT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 170.53],
 ["2021-12-28", 174.34],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 844.39],
 ["2026-12-24", 833.98]],
 "a":[
+["2026-11-18", "JP Morgan", "Neutral", "Neutral", "pt_change", 900.0, 885.0],
 ["2026-10-05", "Jefferies", "Hold", "Hold", "pt_change", 790.0, 880.0],
 ["2026-08-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 885.0, 950.0],
 ["2026-06-24", "Jefferies", "Hold", "Hold", "pt_change", 880.0, 950.0],

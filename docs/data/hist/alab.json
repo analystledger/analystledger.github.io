@@ -1,4 +1,4 @@
-{"t":"ALAB","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ALAB","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2024-03-20", 62.03],
 ["2024-03-21", 64.15],
@@ -696,6 +696,7 @@
 ["2026-12-23", 211.97],
 ["2026-12-24", 207.05]],
 "a":[
+["2026-12-09", "Canaccord Genuity", "", "Buy", "initiate", 300.0, null],
 ["2026-11-05", "BMO Capital", "", "Outperform", "initiate", 375.0, null],
 ["2026-11-04", "UBS", "Neutral", "Neutral", "pt_change", 290.0, 300.0],
 ["2026-11-04", "TD Cowen", "Hold", "Hold", "pt_change", 225.0, 300.0],
@@ -706,6 +707,7 @@
 ["2026-11-04", "Needham", "Buy", "Buy", "pt_change", 300.0, 425.0],
 ["2026-10-19", "TD Cowen", "Hold", "Hold", "pt_change", 300.0, 375.0],
 ["2026-08-17", "Northland Capital Markets", "Market Perform", "Outperform", "upgrade", 350.0, null],
+["2026-08-05", "UBS", "Neutral", "Neutral", "pt_change", 425.0, 400.0],
 ["2026-08-05", "TD Cowen", "Hold", "Hold", "pt_change", 375.0, 425.0],
 ["2026-08-05", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 382.0, 335.0],
 ["2026-08-05", "RBC Capital", "Outperform", "Outperform", "pt_change", 500.0, 425.0],

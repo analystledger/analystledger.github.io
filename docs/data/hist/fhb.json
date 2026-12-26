@@ -1,4 +1,4 @@
-{"t":"FHB","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FHB","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 27.01],
 ["2021-12-28", 27.26],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 21.3],
 ["2026-12-24", 21.5]],
 "a":[
+["2026-12-01", "JP Morgan", "Neutral", "Neutral", "pt_change", 26.0, 28.0],
 ["2026-10-26", "JP Morgan", "Neutral", "Neutral", "pt_change", 28.0, 29.0],
 ["2026-10-26", "Piper Sandler", "Neutral", "Neutral", "pt_change", 28.0, 27.0],
 ["2026-10-05", "TD Cowen", "Hold", "Hold", "pt_change", 28.0, 31.0],

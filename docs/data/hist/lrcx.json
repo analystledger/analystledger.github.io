@@ -1,4 +1,4 @@
-{"t":"LRCX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"LRCX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 72.34],
 ["2021-12-28", 71.61],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 181.28],
 ["2026-12-24", 179.05]],
 "a":[
+["2026-12-09", "Needham", "Buy", "Buy", "pt_change", 230.0, 290.0],
+["2026-12-03", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 248.0, 339.0],
 ["2026-11-09", "B. Riley Securities", "Buy", "Buy", "pt_change", 310.0, 338.0],
 ["2026-10-22", "UBS", "Buy", "Buy", "pt_change", 400.0, 425.0],
 ["2026-10-22", "Citigroup", "Buy", "Buy", "pt_change", 435.0, 450.0],

@@ -1,4 +1,4 @@
-{"t":"GPOR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"GPOR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 75.99],
 ["2021-12-28", 76.4],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 147.72],
 ["2026-12-24", 151.33]],
 "a":[
+["2026-12-01", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 195.0, 240.0],
+["2026-11-19", "UBS", "Buy", "Buy", "pt_change", 210.0, 217.0],
 ["2026-11-10", "UBS", "Buy", "Buy", "pt_change", 217.0, 218.0],
 ["2026-11-06", "Truist Securities", "Hold", "Hold", "pt_change", 192.0, 186.0],
 ["2026-10-15", "Scotiabank", "", "Sector Outperform", "initiate", 217.0, null],

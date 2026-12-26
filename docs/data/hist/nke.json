@@ -1,4 +1,4 @@
-{"t":"NKE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NKE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 167.58],
 ["2021-12-28", 166.42],
@@ -1256,6 +1256,12 @@
 ["2026-12-23", 33.01],
 ["2026-12-24", 33.29]],
 "a":[
+["2026-12-08", "UBS", "Neutral", "Neutral", "pt_change", 33.0, 34.0],
+["2026-11-20", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 33.0, 38.0],
+["2026-11-18", "Barclays", "Overweight", "Overweight", "pt_change", 42.0, 45.0],
+["2026-11-18", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 35.0, 28.0],
+["2026-11-16", "Cantor Fitzgerald", "Neutral", "Neutral", "reiterate", 38.0, 38.0],
+["2026-11-12", "BTIG", "Buy", "Buy", "reiterate", 50.0, 50.0],
 ["2026-11-10", "Cantor Fitzgerald", "", "Neutral", "initiate", 38.0, null],
 ["2026-11-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 39.0, 40.0],
 ["2026-11-05", "Truist Securities", "Hold", "Sell", "downgrade", 29.0, 29.0],

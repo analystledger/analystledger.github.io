@@ -1,4 +1,4 @@
-{"t":"CVLG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CVLG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 12.57],
 ["2021-12-28", 12.64],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 32.07],
 ["2026-12-24", 32.39]],
 "a":[
+["2026-12-03", "Stifel", "", "Buy", "initiate", 41.0, null],
 ["2026-10-05", "TD Cowen", "Buy", "Buy", "pt_change", 42.0, 43.0],
 ["2026-08-20", "Baird", "", "Outperform", "initiate", 50.0, null],
 ["2026-07-31", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 54.0, 60.0],

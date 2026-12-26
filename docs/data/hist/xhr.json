@@ -1,4 +1,4 @@
-{"t":"XHR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"XHR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 18.22],
 ["2021-12-28", 17.99],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 20.03],
 ["2026-12-24", 19.85]],
 "a":[
+["2026-12-04", "Wells Fargo", "Overweight", "Equal-Weight", "downgrade", 22.0, 22.0],
 ["2026-09-01", "BMO Capital", "Outperform", "Market Perform", "downgrade", 20.5, 22.0],
 ["2026-07-23", "Wells Fargo", "Overweight", "Overweight", "pt_change", 22.0, 18.0],
 ["2026-06-11", "Keybanc", "Overweight", "Overweight", "pt_change", 21.0, 16.0],

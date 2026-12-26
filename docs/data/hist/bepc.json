@@ -1,7 +1,8 @@
-{"t":"BEPC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BEPC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-12-23", 35.88]],
 "a":[
+["2026-11-17", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 39.0, 37.0],
 ["2026-10-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 32.0, 36.0],
 ["2026-10-13", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 37.0, 42.0],
 ["2026-08-03", "JP Morgan", "Neutral", "Neutral", "pt_change", 36.0, 38.0],

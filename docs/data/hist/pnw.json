@@ -1,4 +1,4 @@
-{"t":"PNW","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PNW","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 68.89],
 ["2021-12-28", 69.72],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 98.79],
 ["2026-12-24", 99.77]],
 "a":[
+["2026-12-09", "Keybanc", "Sector Weight", "Overweight", "upgrade", 113.0, null],
 ["2026-10-22", "HSBC", "", "Buy", "initiate", 119.5, null],
 ["2026-10-21", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 91.0, 89.0],
 ["2026-10-05", "Jefferies", "Buy", "Buy", "pt_change", 109.0, 129.0],

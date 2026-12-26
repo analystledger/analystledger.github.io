@@ -1,4 +1,4 @@
-{"t":"T","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"T","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 18.72],
 ["2021-12-28", 18.75],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 24.18],
 ["2026-12-24", 24.44]],
 "a":[
+["2026-12-03", "Wells Fargo", "Underweight", "Equal-Weight", "upgrade", 23.0, 20.0],
 ["2026-11-02", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 25.0, 28.0],
 ["2026-10-22", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 25.0, 28.0],
 ["2026-10-22", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 21.0, 24.0],

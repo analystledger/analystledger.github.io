@@ -1,4 +1,4 @@
-{"t":"DAVA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"DAVA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 170.13],
 ["2021-12-28", 167.03],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 1.68],
 ["2026-12-24", 1.65]],
 "a":[
+["2026-11-25", "Wedbush", "", "Underperform", "initiate", 1.57, null],
 ["2026-09-22", "TD Cowen", "Hold", "Hold", "reiterate", 3.5, 3.5],
 ["2026-09-22", "Deutsche Bank", "Hold", "Hold", "pt_change", 2.0, 3.0],
 ["2026-09-22", "William Blair", "Market Perform", "Underperform", "downgrade", null, null],

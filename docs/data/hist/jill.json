@@ -1,4 +1,4 @@
-{"t":"JILL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"JILL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 17.6],
 ["2021-12-28", 18.59],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 11.66],
 ["2026-12-24", 11.62]],
 "a":[
+["2026-12-09", "BTIG", "Buy", "Buy", "pt_change", 19.0, 25.0],
 ["2026-10-05", "TD Cowen", "Hold", "Hold", "pt_change", 25.0, 22.0],
 ["2026-09-10", "Telsey Advisory Group", "Market Perform", "Market Perform", "pt_change", 23.0, 18.0],
 ["2026-09-10", "TD Cowen", "Hold", "Hold", "pt_change", 22.0, 18.0],

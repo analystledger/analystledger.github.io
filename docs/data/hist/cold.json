@@ -1,4 +1,4 @@
-{"t":"COLD","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"COLD","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 32.5],
 ["2021-12-28", 32.81],
@@ -1256,6 +1256,10 @@
 ["2026-12-23", 15.8],
 ["2026-12-24", 15.87]],
 "a":[
+["2026-12-07", "Barclays", "Underweight", "Underweight", "pt_change", 15.0, 13.0],
+["2026-12-02", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 17.0, 15.0],
+["2026-11-23", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 17.0, 16.0],
+["2026-11-13", "Piper Sandler", "Neutral", "Overweight", "upgrade", 19.0, 15.0],
 ["2026-11-11", "UBS", "Neutral", "Neutral", "pt_change", 16.0, 14.0],
 ["2026-11-06", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 19.0, 18.0],
 ["2026-10-20", "UBS", "Neutral", "Neutral", "pt_change", 14.0, 16.0],

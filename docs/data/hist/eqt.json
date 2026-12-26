@@ -1,4 +1,4 @@
-{"t":"EQT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"EQT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 22.82],
 ["2021-12-28", 22.87],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 48.24],
 ["2026-12-24", 48.75]],
 "a":[
+["2026-11-18", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 66.0, 67.0],
 ["2026-11-02", "Truist Securities", "Buy", "Buy", "pt_change", 70.0, 65.0],
 ["2026-10-29", "UBS", "Buy", "Buy", "pt_change", 74.0, 75.0],
 ["2026-10-28", "Freedom Broker", "Buy", "Buy", "pt_change", 77.0, 81.0],

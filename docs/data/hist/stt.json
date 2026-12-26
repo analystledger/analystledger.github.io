@@ -1,4 +1,4 @@
-{"t":"STT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"STT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 93.79],
 ["2021-12-28", 93.7],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 157.51],
 ["2026-12-24", 158.82]],
 "a":[
+["2026-12-08", "Wells Fargo", "Overweight", "Overweight", "pt_change", 196.0, 215.0],
+["2026-12-04", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 203.0, 195.0],
 ["2026-10-30", "JP Morgan", "Neutral", "Neutral", "pt_change", 192.5, 187.5],
 ["2026-10-19", "BMO Capital", "Outperform", "Outperform", "pt_change", 185.0, 200.0],
 ["2026-10-16", "Citigroup", "Buy", "Buy", "pt_change", 190.0, 212.0],

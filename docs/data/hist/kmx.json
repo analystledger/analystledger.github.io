@@ -1,4 +1,4 @@
-{"t":"KMX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"KMX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 127.49],
 ["2021-12-28", 127.91],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 59.78],
 ["2026-12-24", 60.6]],
 "a":[
+["2026-11-17", "Stifel", "", "Hold", "initiate", 55.0, null],
 ["2026-11-04", "JP Morgan", "Neutral", "Neutral", "pt_change", 65.0, 70.0],
 ["2026-10-15", "B of A Securities", "Underperform", "Buy", "upgrade", 65.0, 50.0],
 ["2026-09-30", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 67.0, 61.0],

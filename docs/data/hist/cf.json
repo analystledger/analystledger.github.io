@@ -1,4 +1,4 @@
-{"t":"CF","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CF","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 73.86],
 ["2021-12-28", 74.32],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 109.59],
 ["2026-12-24", 110.72]],
 "a":[
+["2026-12-08", "Barclays", "Overweight", "Overweight", "pt_change", 140.0, 135.0],
 ["2026-11-11", "UBS", "Neutral", "Neutral", "pt_change", 133.0, 134.0],
 ["2026-11-11", "Freedom Broker", "Hold", "Hold", "pt_change", 133.0, 129.0],
 ["2026-11-09", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 125.0, 115.0],

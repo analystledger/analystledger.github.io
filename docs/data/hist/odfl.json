@@ -1,4 +1,4 @@
-{"t":"ODFL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ODFL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 177.8],
 ["2021-12-28", 178.32],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 172.02],
 ["2026-12-24", 172.2]],
 "a":[
+["2026-12-09", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 245.0, 245.0],
+["2026-12-08", "Stifel", "Buy", "Buy", "pt_change", 223.0, 224.0],
 ["2026-11-06", "Susquehanna", "Neutral", "Neutral", "pt_change", 200.0, 202.0],
 ["2026-10-31", "JP Morgan", "Neutral", "Neutral", "pt_change", 216.0, 232.0],
 ["2026-10-29", "UBS", "Neutral", "Neutral", "pt_change", 194.0, 228.0],

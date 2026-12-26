@@ -1,4 +1,4 @@
-{"t":"WAB","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WAB","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 91.02],
 ["2021-12-28", 91.21],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 289.51],
 ["2026-12-24", 290.83]],
 "a":[
+["2026-12-04", "Jefferies", "Buy", "Hold", "downgrade", 320.0, 350.0],
 ["2026-10-22", "Citigroup", "Buy", "Buy", "pt_change", 334.0, 338.0],
 ["2026-10-08", "Citigroup", "Buy", "Buy", "pt_change", 338.0, 341.0],
 ["2026-09-21", "JP Morgan", "Neutral", "Neutral", "pt_change", 320.0, 315.0],

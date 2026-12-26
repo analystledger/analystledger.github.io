@@ -1,4 +1,4 @@
-{"t":"MSCI","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MSCI","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 618.77],
 ["2021-12-28", 614.98],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 643.56],
 ["2026-12-24", 654.05]],
 "a":[
+["2026-12-08", "RBC Capital", "Outperform", "Outperform", "pt_change", 755.0, 655.0],
+["2026-12-02", "Baird", "", "Outperform", "initiate", 729.0, null],
 ["2026-11-02", "Barclays", "Overweight", "Overweight", "pt_change", 760.0, 735.0],
 ["2026-10-21", "JP Morgan", "Overweight", "Overweight", "pt_change", 710.0, 685.0],
 ["2026-10-21", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 726.0, 722.0],

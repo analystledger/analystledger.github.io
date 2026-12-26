@@ -1,4 +1,4 @@
-{"t":"DTE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"DTE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 117.85],
 ["2021-12-28", 118.73],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 136.13],
 ["2026-12-24", 137.79]],
 "a":[
+["2026-11-24", "Truist Securities", "Buy", "Buy", "pt_change", 158.0, 150.0],
+["2026-11-23", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 150.0, 139.0],
 ["2026-11-07", "Ladenburg Thalmann", "Buy", "Buy", "pt_change", 144.5, 135.5],
 ["2026-10-22", "HSBC", "", "Hold", "initiate", 135.0, null],
 ["2026-10-21", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 139.0, 141.0],

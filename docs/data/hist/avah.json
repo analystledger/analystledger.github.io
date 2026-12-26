@@ -1,4 +1,4 @@
-{"t":"AVAH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AVAH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 7.07],
 ["2021-12-28", 7.12],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 13.1],
 ["2026-12-24", 13.04]],
 "a":[
+["2026-11-23", "Truist Securities", "Hold", "Buy", "upgrade", 15.0, 15.0],
 ["2026-09-14", "JP Morgan", "Neutral", "Neutral", "pt_change", 15.0, 8.0],
 ["2026-08-28", "Barclays", "Overweight", "Overweight", "pt_change", 15.0, 9.5],
 ["2026-08-24", "Truist Securities", "Hold", "Hold", "pt_change", 15.0, 11.0],

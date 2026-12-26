@@ -1,4 +1,4 @@
-{"t":"MEI","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MEI","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 48.6],
 ["2021-12-28", 48.9],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 7.58],
 ["2026-12-24", 7.88]],
 "a":[
+["2026-12-08", "Sidoti & Co.", "Neutral", "Buy", "upgrade", 17.0, 17.0],
+["2026-11-23", "Baird", "Neutral", "Neutral", "pt_change", 13.0, 16.0],
 ["2026-06-29", "Barrington Research", "Market Perform", "Outperform", "upgrade", 25.0, null],
 ["2026-06-26", "Sidoti & Co.", "Buy", "Neutral", "downgrade", 17.0, null],
 ["2026-06-26", "Baird", "Neutral", "Neutral", "pt_change", 16.0, 8.5],

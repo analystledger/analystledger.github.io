@@ -1,4 +1,4 @@
-{"t":"KBH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"KBH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 44.17],
 ["2021-12-28", 44.69],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 39.59],
 ["2026-12-24", 39.9]],
 "a":[
+["2026-12-09", "Wells Fargo", "Underweight", "Underweight", "pt_change", 45.0, 42.0],
 ["2026-11-03", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 37.0, 39.0],
 ["2026-10-16", "Wells Fargo", "Underweight", "Underweight", "pt_change", 42.0, 50.0],
 ["2026-10-16", "StoneX", "", "Hold", "initiate", null, null],

@@ -1,4 +1,4 @@
-{"t":"SNDK","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SNDK","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-02-13", 4.5],
 ["2025-02-14", 4.58],
@@ -470,6 +470,10 @@
 ["2026-12-23", 87.32],
 ["2026-12-24", 87.46]],
 "a":[
+["2026-12-08", "JP Morgan", "Overweight", "Overweight", "pt_change", 281.0, 2250.0],
+["2026-12-02", "Rosenblatt", "Buy", "Buy", "pt_change", 300.0, 300.0],
+["2026-12-01", "Rosenblatt", "Buy", "Buy", "pt_change", 300.0, 2400.0],
+["2026-11-24", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 175.0, 200.0],
 ["2026-11-02", "Fox Advisors", "Overweight", "Equal-Weight", "downgrade", null, null],
 ["2026-10-30", "Rosenblatt", "Buy", "Buy", "pt_change", 300.0, 300.0],
 ["2026-10-30", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 162.5, 193.75],
@@ -489,6 +493,7 @@
 ["2026-08-06", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 175.0, 202.5],
 ["2026-08-06", "Citigroup", "Buy", "Buy", "pt_change", 262.5, 312.5],
 ["2026-08-06", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 350.0, 387.5],
+["2026-08-06", "Susquehanna", "Positive", "Positive", "pt_change", 343.12, 381.25],
 ["2026-07-23", "Susquehanna", "Positive", "Positive", "pt_change", 381.25, 406.25],
 ["2026-07-22", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 202.5, 156.25],
 ["2026-07-01", "B of A Securities", "Buy", "Buy", "pt_change", 312.5, 262.5],

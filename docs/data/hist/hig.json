@@ -1,4 +1,4 @@
-{"t":"HIG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HIG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 68.84],
 ["2021-12-28", 69.14],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 127.76],
 ["2026-12-24", 129.28]],
 "a":[
+["2026-11-17", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 145.0, 135.0],
 ["2026-11-12", "Mizuho", "Neutral", "Neutral", "pt_change", 145.0, 144.0],
 ["2026-11-11", "Wells Fargo", "Overweight", "Equal-Weight", "downgrade", 139.0, 158.0],
 ["2026-11-02", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 136.0, 145.0],

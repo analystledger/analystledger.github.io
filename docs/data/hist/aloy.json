@@ -1,4 +1,4 @@
-{"t":"ALOY","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ALOY","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 12.24],
 ["2021-12-28", 12.28],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 4.68],
 ["2026-12-24", 4.62]],
 "a":[
+["2026-11-23", "B. Riley Securities", "", "Buy", "initiate", 10.0, null],
 ["2026-07-22", "Needham", "Buy", "Buy", "pt_change", 16.0, 19.0],
 ["2026-07-02", "Needham", "Buy", "Buy", "reiterate", 19.0, 19.0],
 ["2026-06-01", "Needham", "", "Buy", "initiate", 19.0, null],

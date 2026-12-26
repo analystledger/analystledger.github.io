@@ -1,4 +1,4 @@
-{"t":"MSGR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MSGR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-10-21", 219.3],
 ["2026-10-22", 203.48],
@@ -47,6 +47,10 @@
 ["2026-12-23", 309.98],
 ["2026-12-24", 312.38]],
 "a":[
+["2026-12-01", "Morgan Stanley", "", "Equal-Weight", "initiate", 290.0, null],
+["2026-11-20", "JP Morgan", "", "Overweight", "initiate", 310.0, null],
+["2026-11-19", "Guggenheim", "Buy", "Buy", "pt_change", 299.0, 278.0],
+["2026-11-19", "BTIG", "Buy", "Buy", "pt_change", 313.0, 257.0],
 ["2026-11-04", "Wolfe Research", "", "Outperform", "initiate", null, null],
 ["2026-10-29", "BTIG", "", "Buy", "initiate", 257.0, null],
 ["2026-10-28", "Guggenheim", "", "Buy", "initiate", 278.0, null],

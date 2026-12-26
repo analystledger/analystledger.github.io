@@ -1,4 +1,4 @@
-{"t":"BTDR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BTDR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 10.0],
 ["2021-12-28", 9.97],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 3.09],
 ["2026-12-24", 3.45]],
 "a":[
+["2026-11-23", "B. Riley Securities", "Buy", "Buy", "pt_change", 12.0, 19.0],
+["2026-11-18", "StoneX", "Buy", "Buy", "pt_change", 15.0, 22.0],
 ["2026-11-11", "Barclays", "Overweight", "Overweight", "pt_change", 14.0, 17.0],
 ["2026-11-11", "Needham", "Buy", "Buy", "pt_change", 18.0, 20.0],
 ["2026-10-30", "B. Riley Securities", "Buy", "Buy", "pt_change", 19.0, 21.0],

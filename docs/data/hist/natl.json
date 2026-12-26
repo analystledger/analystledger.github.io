@@ -1,4 +1,4 @@
-{"t":"NATL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NATL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2023-10-11", 23.0],
 ["2023-10-12", 20.72],
@@ -806,6 +806,7 @@
 ["2026-12-23", 50.27],
 ["2026-12-24", 50.56]],
 "a":[
+["2026-11-17", "DA Davidson", "Neutral", "Neutral", "pt_change", 50.0, 50.0],
 ["2026-05-11", "DA Davidson", "Neutral", "Neutral", "pt_change", 50.0, 50.0],
 ["2026-02-27", "Wedbush", "Outperform", "Neutral", "downgrade", 50.4, 45.0],
 ["2026-02-27", "DA Davidson", "Buy", "Neutral", "downgrade", 50.0, 60.0],

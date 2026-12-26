@@ -1,4 +1,4 @@
-{"t":"CVX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CVX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 118.79],
 ["2021-12-28", 118.56],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 208.5],
 ["2026-12-24", 209.73]],
 "a":[
+["2026-12-04", "Wells Fargo", "Overweight", "Overweight", "pt_change", 266.0, 268.0],
+["2026-12-03", "Piper Sandler", "Overweight", "Overweight", "pt_change", 262.0, 243.0],
+["2026-11-13", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 248.0, 244.0],
 ["2026-11-12", "Bernstein", "Market Perform", "Market Perform", "pt_change", 233.0, 248.0],
 ["2026-11-06", "Freedom Broker", "Sell", "Hold", "upgrade", 218.0, null],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 265.0, 235.0],

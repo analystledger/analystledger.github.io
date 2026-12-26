@@ -1,4 +1,4 @@
-{"t":"NFLX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NFLX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 61.31],
 ["2021-12-28", 61.07],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 64.75],
 ["2026-12-24", 65.59]],
 "a":[
+["2026-12-08", "Stifel", "", "Hold", "initiate", 65.0, null],
 ["2026-10-22", "Wolfe Research", "Outperform", "Peer Perform", "downgrade", null, null],
 ["2026-10-22", "Argus Research", "Buy", "Buy", "pt_change", 95.0, 120.0],
 ["2026-10-22", "Pivotal Research", "Hold", "Hold", "pt_change", 65.0, 70.0],

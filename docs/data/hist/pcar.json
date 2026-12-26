@@ -1,4 +1,4 @@
-{"t":"PCAR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PCAR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 57.2],
 ["2021-12-28", 57.93],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 106.28],
 ["2026-12-24", 107.53]],
 "a":[
+["2026-12-04", "Jefferies", "Hold", "Buy", "upgrade", 135.0, 115.0],
 ["2026-11-10", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 134.0, 162.0],
 ["2026-10-31", "Freedom Broker", "Hold", "Buy", "upgrade", 120.0, 132.0],
 ["2026-10-28", "JP Morgan", "Overweight", "Overweight", "pt_change", 132.0, 142.0],

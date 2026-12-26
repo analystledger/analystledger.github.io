@@ -1,4 +1,4 @@
-{"t":"AEIS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AEIS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 90.58],
 ["2021-12-28", 90.41],
@@ -1256,11 +1256,13 @@
 ["2026-12-23", 222.03],
 ["2026-12-24", 218.76]],
 "a":[
+["2026-12-08", "Baird", "Outperform", "Neutral", "downgrade", 240.0, 275.0],
 ["2026-11-03", "Citigroup", "Buy", "Buy", "pt_change", 450.0, 460.0],
 ["2026-11-03", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 368.0, 375.0],
 ["2026-11-03", "Wells Fargo", "Overweight", "Overweight", "pt_change", 310.0, 360.0],
 ["2026-11-03", "TD Cowen", "Hold", "Hold", "pt_change", 275.0, 370.0],
 ["2026-11-03", "Baird", "Outperform", "Outperform", "pt_change", 330.0, 410.0],
+["2026-10-26", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 375.0, 439.0],
 ["2026-08-05", "Seaport Global", "Neutral", "Buy", "upgrade", 410.0, null],
 ["2026-08-04", "TD Cowen", "Hold", "Hold", "pt_change", 370.0, 350.0],
 ["2026-08-04", "Citigroup", "Buy", "Buy", "pt_change", 460.0, 435.0],

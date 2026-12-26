@@ -1,4 +1,4 @@
-{"t":"FIS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FIS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 108.44],
 ["2021-12-28", 109.29],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 24.6],
 ["2026-12-24", 25.01]],
 "a":[
+["2026-12-09", "JP Morgan", "Neutral", "Underweight", "downgrade", 30.0, 35.0],
+["2026-11-23", "Citizens", "", "Market Perform", "initiate", null, null],
 ["2026-11-12", "Truist Securities", "Hold", "Hold", "pt_change", 31.0, 37.0],
 ["2026-11-11", "Bernstein", "Market Perform", "Market Perform", "pt_change", 31.0, 48.0],
 ["2026-11-09", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 34.0, 45.0],
@@ -1279,6 +1281,7 @@
 ["2026-10-13", "Goldman Sachs", "Buy", "Buy", "pt_change", 44.0, 52.0],
 ["2026-10-09", "TD Cowen", "Buy", "Buy", "pt_change", 47.0, 53.0],
 ["2026-10-09", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 38.0, 43.0],
+["2026-10-05", "Keefe, Bruyette & Woods", "Outperform", "Outperform", "pt_change", 50.0, 56.0],
 ["2026-09-29", "Deutsche Bank", "Hold", "Hold", "pt_change", 40.0, 45.0],
 ["2026-09-25", "Baird", "Neutral", "Neutral", "pt_change", 45.0, 48.0],
 ["2026-09-11", "Piper Sandler", "", "Neutral", "initiate", 42.0, null],

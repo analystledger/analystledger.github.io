@@ -1,4 +1,4 @@
-{"t":"TCOM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TCOM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 23.57],
 ["2021-12-28", 23.29],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 42.96],
 ["2026-12-24", 43.2]],
 "a":[
+["2026-12-03", "JP Morgan", "Overweight", "Neutral", "downgrade", 45.0, 62.0],
+["2026-12-02", "Barclays", "Overweight", "Overweight", "pt_change", 50.0, 60.0],
 ["2026-09-17", "JP Morgan", "Overweight", "Overweight", "pt_change", 62.0, 72.0],
 ["2026-09-17", "Macquarie", "Neutral", "Outperform", "upgrade", 53.2, 44.3],
 ["2026-09-16", "Mizuho", "Outperform", "Outperform", "pt_change", 60.0, 65.0],

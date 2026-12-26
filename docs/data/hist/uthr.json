@@ -1,4 +1,4 @@
-{"t":"UTHR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"UTHR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 214.69],
 ["2021-12-28", 213.81],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 563.28],
 ["2026-12-24", 562.72]],
 "a":[
+["2026-12-09", "Oppenheimer", "", "Outperform", "initiate", 715.0, null],
+["2026-12-07", "JP Morgan", "Overweight", "Overweight", "pt_change", 710.0, 695.0],
 ["2026-11-05", "TD Cowen", "Buy", "Buy", "pt_change", 700.0, 675.0],
 ["2026-11-05", "RBC Capital", "Outperform", "Outperform", "pt_change", 725.0, 697.0],
 ["2026-11-05", "Wells Fargo", "Overweight", "Overweight", "pt_change", 703.0, 700.0],

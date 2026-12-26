@@ -1,4 +1,4 @@
-{"t":"PHG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PHG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 36.53],
 ["2021-12-28", 37.04],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 28.91],
 ["2026-12-24", 29.2]],
 "a":[
+["2026-12-08", "UBS", "Neutral", "Sell", "downgrade", null, null],
 ["2026-08-03", "UBS", "Buy", "Neutral", "downgrade", null, null],
 ["2025-02-20", "UBS", "Neutral", "Buy", "upgrade", null, null],
 ["2024-10-29", "Jefferies", "Underperform", "Hold", "upgrade", null, null],

@@ -1,4 +1,4 @@
-{"t":"HUBB","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HUBB","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 208.4],
 ["2021-12-28", 209.37],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 443.03],
 ["2026-12-24", 444.82]],
 "a":[
+["2026-12-07", "JP Morgan", "Neutral", "Overweight", "upgrade", 542.0, 470.0],
+["2026-12-02", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 545.0, 600.0],
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 488.0, 540.0],
 ["2026-11-11", "JP Morgan", "Neutral", "Neutral", "pt_change", 470.0, 486.0],
 ["2026-10-28", "JP Morgan", "Neutral", "Neutral", "pt_change", 486.0, 485.0],
 ["2026-10-28", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 525.0, 531.0],

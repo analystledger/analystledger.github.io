@@ -1,4 +1,4 @@
-{"t":"MSTR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MSTR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 60.83],
 ["2021-12-28", 56.8],
@@ -1269,6 +1269,7 @@
 ["2026-09-02", "Alliance Global Partners", "", "Buy", "initiate", 217.0, null],
 ["2026-08-26", "Bernstein", "Outperform", "Outperform", "pt_change", 350.0, 450.0],
 ["2026-08-25", "Canaccord Genuity", "Buy", "Buy", "pt_change", 175.0, 130.0],
+["2026-08-10", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 186.0, 186.0],
 ["2026-08-03", "B. Riley Securities", "Buy", "Buy", "pt_change", 155.0, 215.0],
 ["2026-08-03", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 186.0, 212.0],
 ["2026-08-03", "Barclays", "Overweight", "Overweight", "pt_change", 125.0, 130.0],

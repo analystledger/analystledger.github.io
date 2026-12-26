@@ -1,4 +1,4 @@
-{"t":"NNOX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NNOX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 16.58],
 ["2021-12-28", 15.99],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 0.13],
 ["2026-12-24", 0.13]],
 "a":[
+["2026-11-13", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 3.0, 5.0],
 ["2026-08-17", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 5.0, 5.0],
 ["2026-07-07", "Alliance Global Partners", "Buy", "Neutral", "downgrade", 3.0, 5.0],
 ["2026-04-20", "D. Boral Capital", "Buy", "Buy", "pt_change", 5.0, 5.0],

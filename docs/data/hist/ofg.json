@@ -1,4 +1,4 @@
-{"t":"OFG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"OFG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 26.77],
 ["2021-12-28", 26.78],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 42.98],
 ["2026-12-24", 43.31]],
 "a":[
+["2026-11-16", "UBS", "", "Sell", "initiate", 50.0, null],
 ["2026-11-09", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 53.0, 55.0],
 ["2026-08-10", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 55.0, 49.0],
 ["2026-07-22", "Keefe, Bruyette & Woods", "Market Perform", "Market Perform", "pt_change", 57.0, 52.0],

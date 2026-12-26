@@ -1,4 +1,4 @@
-{"t":"ABBV","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ABBV","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 134.41],
 ["2021-12-28", 134.39],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 290.74],
 ["2026-12-24", 292.62]],
 "a":[
+["2026-12-08", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 300.0, 260.0],
+["2026-11-16", "Barclays", "Overweight", "Overweight", "pt_change", 335.0, 325.0],
 ["2026-11-02", "UBS", "Neutral", "Neutral", "pt_change", 295.0, 275.0],
 ["2026-11-02", "Leerink Partners", "Outperform", "Outperform", "pt_change", 342.0, 309.0],
 ["2026-11-02", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 346.0, 310.0],

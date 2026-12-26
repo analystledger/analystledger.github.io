@@ -1,4 +1,4 @@
-{"t":"TDY","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TDY","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 433.29],
 ["2021-12-28", 434.76],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 669.94],
 ["2026-12-24", 667.25]],
 "a":[
+["2026-11-24", "Mizuho", "", "Outperform", "initiate", 765.0, null],
 ["2026-11-03", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 725.0, 715.0],
 ["2026-10-26", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 646.0, 640.0],
 ["2026-10-23", "Needham", "Buy", "Buy", "pt_change", 775.0, 760.0],

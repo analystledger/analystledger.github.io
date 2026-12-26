@@ -1,4 +1,4 @@
-{"t":"BEP","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BEP","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 35.44],
 ["2021-12-28", 35.49],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 35.9],
 ["2026-12-24", 34.61]],
 "a":[
+["2026-12-08", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 49.0, 39.0],
+["2026-11-17", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 39.0, 37.0],
 ["2026-10-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 32.0, 36.0],
 ["2026-10-13", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 37.0, 42.0],
 ["2026-10-01", "UBS", "Buy", "Buy", "pt_change", 34.0, 40.0],
@@ -1330,4 +1332,4 @@
 ["2021-04-26", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 48.0, 42.0],
 ["2021-03-04", "Wells Fargo", "Underweight", "Equal-Weight", "upgrade", 42.0, 44.0],
 ["2021-01-06", "Wells Fargo", "Equal-Weight", "Underweight", "downgrade", 41.0, 40.0]],
-"r":[["2026-09", 4, 5, 5, 1, 1], ["2026-10", 4, 6, 5, 1, 1], ["2026-11", 5, 6, 4, 1, 1], ["2026-12", 6, 6, 4, 1, 1]]}
+"r":[]}

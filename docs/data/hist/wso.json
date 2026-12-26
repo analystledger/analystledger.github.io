@@ -1,4 +1,4 @@
-{"t":"WSO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WSO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 305.72],
 ["2021-12-28", 305.99],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 279.04],
 ["2026-12-24", 281.39]],
 "a":[
+["2026-11-16", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 340.0, 330.0],
 ["2026-10-15", "Mizuho", "Neutral", "Neutral", "pt_change", 325.0, 350.0],
 ["2026-10-12", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 330.0, 370.0],
 ["2026-08-17", "Stephens & Co.", "Overweight", "Overweight", "reiterate", 485.0, 485.0],

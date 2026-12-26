@@ -1,4 +1,4 @@
-{"t":"EXLS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"EXLS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 28.9],
 ["2021-12-28", 28.84],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 44.88],
 ["2026-12-24", 45.45]],
 "a":[
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 50.0, null],
 ["2026-10-29", "Barrington Research", "Outperform", "Outperform", "pt_change", 48.0, 43.0],
 ["2026-10-29", "JP Morgan", "Overweight", "Overweight", "pt_change", 49.0, 48.0],
 ["2026-10-29", "TD Cowen", "Buy", "Buy", "pt_change", 49.0, 45.0],

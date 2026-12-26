@@ -1,4 +1,4 @@
-{"t":"CNX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CNX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 14.45],
 ["2021-12-28", 14.4],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 34.37],
 ["2026-12-24", 34.99]],
 "a":[
+["2026-11-18", "Morgan Stanley", "Underweight", "Equal-Weight", "upgrade", 36.0, 34.0],
+["2026-11-13", "Barclays", "Underweight", "Underweight", "pt_change", 36.0, 35.0],
 ["2026-10-30", "Truist Securities", "Hold", "Hold", "pt_change", 39.0, 34.0],
 ["2026-10-16", "Truist Securities", "Hold", "Hold", "pt_change", 34.0, 35.0],
 ["2026-10-15", "Scotiabank", "", "Sector Perform", "initiate", 34.0, null],

@@ -1,4 +1,4 @@
-{"t":"STNE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"STNE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 17.24],
 ["2021-12-28", 16.39],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 7.52],
 ["2026-12-24", 7.61]],
 "a":[
+["2026-11-30", "UBS", "Neutral", "Neutral", "pt_change", 9.0, 8.5],
+["2026-11-25", "Susquehanna", "Positive", "Positive", "pt_change", 12.0, 15.0],
 ["2026-11-05", "UBS", "Buy", "Neutral", "downgrade", 8.5, 15.0],
 ["2026-10-30", "Goldman Sachs", "Neutral", "Neutral", "pt_change", 9.5, 11.0],
 ["2026-08-28", "UBS", "Buy", "Buy", "pt_change", 13.0, 15.0],

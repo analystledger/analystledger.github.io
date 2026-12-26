@@ -1,4 +1,4 @@
-{"t":"CHRD","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CHRD","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 130.42],
 ["2021-12-28", 129.5],
@@ -1256,6 +1256,13 @@
 ["2026-12-23", 124.4],
 ["2026-12-24", 126.42]],
 "a":[
+["2026-12-08", "Wolfe Research", "Outperform", "Peer Perform", "downgrade", null, null],
+["2026-12-07", "BMO Capital", "Outperform", "Market Perform", "downgrade", 145.0, 170.0],
+["2026-12-04", "William Blair", "Outperform", "Market Perform", "downgrade", null, null],
+["2026-12-03", "RBC Capital", "Outperform", "Outperform", "pt_change", 170.0, 175.0],
+["2026-12-02", "Citigroup", "Neutral", "Neutral", "pt_change", 145.0, 150.0],
+["2026-12-02", "Truist Securities", "Buy", "Buy", "pt_change", 185.0, 197.0],
+["2026-11-18", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 183.0, 178.0],
 ["2026-11-10", "UBS", "Buy", "Buy", "pt_change", 198.0, 197.0],
 ["2026-11-06", "Truist Securities", "Buy", "Buy", "pt_change", 197.0, 195.0],
 ["2026-11-06", "Wells Fargo", "Overweight", "Overweight", "pt_change", 173.0, 174.0],

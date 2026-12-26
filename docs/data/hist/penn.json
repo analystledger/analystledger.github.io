@@ -1,4 +1,4 @@
-{"t":"PENN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PENN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 50.81],
 ["2021-12-28", 49.34],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 17.51],
 ["2026-12-24", 17.45]],
 "a":[
+["2026-11-23", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 19.0, 18.0],
 ["2026-11-09", "Citigroup", "Neutral", "Neutral", "pt_change", 19.0, 17.0],
 ["2026-11-06", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 23.0, 22.0],
 ["2026-10-20", "JP Morgan", "Overweight", "Overweight", "pt_change", 24.0, 27.0],

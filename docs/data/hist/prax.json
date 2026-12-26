@@ -1,4 +1,4 @@
-{"t":"PRAX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PRAX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 295.05],
 ["2021-12-28", 292.65],
@@ -1256,6 +1256,13 @@
 ["2026-12-23", 337.98],
 ["2026-12-24", 336.0]],
 "a":[
+["2026-12-08", "William Blair", "", "Outperform", "initiate", null, null],
+["2026-12-02", "Raymond James", "Strong Buy", "Strong Buy", "pt_change", 1000.0, 945.0],
+["2026-11-20", "JP Morgan", "Overweight", "Overweight", "pt_change", 725.0, 700.0],
+["2026-11-20", "B. Riley Securities", "", "Buy", "initiate", 713.0, null],
+["2026-11-17", "Wells Fargo", "Equal-Weight", "Overweight", "upgrade", 509.0, 343.0],
+["2026-11-16", "Guggenheim", "Buy", "Buy", "pt_change", 1050.0, 800.0],
+["2026-11-16", "Baird", "Outperform", "Outperform", "pt_change", 568.0, 514.0],
 ["2026-11-10", "RBC Capital", "Outperform", "Outperform", "pt_change", 478.0, 462.0],
 ["2026-11-10", "Wedbush", "Underperform", "Underperform", "pt_change", 189.0, 188.0],
 ["2026-11-10", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 343.0, 362.0],

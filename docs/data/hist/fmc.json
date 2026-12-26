@@ -1,4 +1,4 @@
-{"t":"FMC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FMC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 108.95],
 ["2021-12-28", 109.57],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 3.29],
 ["2026-12-24", 3.39]],
 "a":[
+["2026-11-16", "Keybanc", "Overweight", "Sector Weight", "downgrade", null, null],
 ["2026-11-03", "Citigroup", "Neutral", "Neutral", "pt_change", 7.0, 6.0],
 ["2026-11-03", "UBS", "Neutral", "Neutral", "pt_change", 6.5, 10.0],
 ["2026-11-02", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 8.0, 12.0],

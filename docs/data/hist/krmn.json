@@ -1,4 +1,4 @@
-{"t":"KRMN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"KRMN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-02-13", 30.05],
 ["2025-02-14", 32.0],
@@ -470,6 +470,7 @@
 ["2026-12-23", 38.33],
 ["2026-12-24", 37.99]],
 "a":[
+["2026-11-24", "Mizuho", "", "Outperform", "initiate", 62.0, null],
 ["2026-11-09", "Barclays", "Overweight", "Overweight", "pt_change", 80.0, 79.0],
 ["2026-11-06", "Needham", "Buy", "Buy", "pt_change", 50.0, 80.0],
 ["2026-11-06", "Piper Sandler", "Overweight", "Overweight", "reiterate", 60.0, 59.0],

@@ -1,4 +1,4 @@
-{"t":"SPGI","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SPGI","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 452.32],
 ["2021-12-28", 449.48],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 468.76],
 ["2026-12-24", 470.15]],
 "a":[
+["2026-12-08", "RBC Capital", "Outperform", "Outperform", "pt_change", 562.0, 510.0],
+["2026-12-03", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 522.0, 515.0],
+["2026-12-01", "Truist Securities", "", "Buy", "initiate", 550.0, null],
 ["2026-11-02", "Barclays", "Overweight", "Overweight", "pt_change", 572.0, 553.0],
 ["2026-10-28", "Citigroup", "Buy", "Buy", "pt_change", 520.0, 500.0],
 ["2026-10-28", "JP Morgan", "Overweight", "Overweight", "pt_change", 550.0, 520.0],

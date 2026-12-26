@@ -1,4 +1,4 @@
-{"t":"LYEL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"LYEL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 153.8],
 ["2021-12-28", 157.0],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 14.79],
 ["2026-12-24", 14.84]],
 "a":[
+["2026-12-03", "Leerink Partners", "", "Outperform", "initiate", 40.0, null],
+["2026-11-13", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 39.0, 45.0],
 ["2026-11-03", "Needham", "Buy", "Buy", "reiterate", 44.0, 44.0],
 ["2026-09-11", "Needham", "Buy", "Buy", "reiterate", 44.0, 44.0],
 ["2026-08-06", "Stifel", "", "Buy", "initiate", 36.0, null],

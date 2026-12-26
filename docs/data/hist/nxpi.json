@@ -1,4 +1,4 @@
-{"t":"NXPI","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"NXPI","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 232.78],
 ["2021-12-28", 231.02],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 269.74],
 ["2026-12-24", 267.52]],
 "a":[
+["2026-12-03", "Goldman Sachs", "Buy", "Neutral", "downgrade", 300.0, 325.0],
+["2026-11-19", "StoneX", "", "Buy", "initiate", 340.0, null],
 ["2026-10-28", "Jefferies", "Buy", "Buy", "pt_change", 350.0, 370.0],
 ["2026-10-28", "Citigroup", "Neutral", "Neutral", "pt_change", 250.0, 260.0],
 ["2026-10-28", "Truist Securities", "Buy", "Buy", "pt_change", 300.0, 310.0],
@@ -1277,6 +1279,7 @@
 ["2026-07-29", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 280.0, 290.0],
 ["2026-07-29", "Mizuho", "Underperform", "Underperform", "pt_change", 190.0, 200.0],
 ["2026-07-29", "Cantor Fitzgerald", "Overweight", "Overweight", "reiterate", 400.0, 400.0],
+["2026-07-29", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 338.0, 335.0],
 ["2026-07-29", "Needham", "Buy", "Buy", "reiterate", 300.0, 300.0],
 ["2026-07-24", "Oppenheimer", "Outperform", "Outperform", "pt_change", 325.0, 300.0],
 ["2026-07-20", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 290.0, 305.0],

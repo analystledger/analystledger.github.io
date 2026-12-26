@@ -1,4 +1,4 @@
-{"t":"CFG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CFG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 47.2],
 ["2021-12-28", 47.3],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 55.31],
 ["2026-12-24", 55.92]],
 "a":[
+["2026-11-23", "Baird", "Neutral", "Outperform", "upgrade", 75.0, 75.0],
+["2026-11-16", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 80.0, 78.0],
 ["2026-10-20", "Citigroup", "Buy", "Buy", "pt_change", 74.0, 84.0],
 ["2026-10-20", "Truist Securities", "Hold", "Hold", "pt_change", 70.0, 77.0],
 ["2026-10-20", "Stephens & Co.", "Equal-Weight", "Equal-Weight", "pt_change", 65.0, 70.0],

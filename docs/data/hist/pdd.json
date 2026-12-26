@@ -1,4 +1,4 @@
-{"t":"PDD","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PDD","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 56.96],
 ["2021-12-28", 56.04],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 89.88],
 ["2026-12-24", 90.13]],
 "a":[
+["2026-11-23", "Bernstein", "Market Perform", "Outperform", "upgrade", 110.0, 110.0],
+["2026-11-20", "Macquarie", "Neutral", "Outperform", "upgrade", 106.0, 98.0],
 ["2026-11-09", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 90.0, 129.0],
 ["2026-09-10", "JP Morgan", "Neutral", "Neutral", "pt_change", 95.0, 110.0],
 ["2026-08-25", "Benchmark", "Buy", "Buy", "pt_change", 114.0, 127.0],

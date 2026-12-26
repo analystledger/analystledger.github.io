@@ -1,4 +1,4 @@
-{"t":"AMRZ","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AMRZ","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-06-23", 51.99],
 ["2025-06-24", 53.0],
@@ -382,6 +382,9 @@
 ["2026-12-23", 45.85],
 ["2026-12-24", 45.77]],
 "a":[
+["2026-11-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 46.0, 48.0],
+["2026-11-16", "UBS", "Neutral", "Neutral", "pt_change", 46.0, 42.0],
+["2026-11-16", "Jefferies", "Hold", "Underperform", "downgrade", 35.2, 42.8],
 ["2026-11-02", "Oppenheimer", "Outperform", "Outperform", "pt_change", 52.0, 55.0],
 ["2026-10-30", "DA Davidson", "Neutral", "Neutral", "pt_change", 43.0, 40.0],
 ["2026-10-30", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 39.0, 40.0],

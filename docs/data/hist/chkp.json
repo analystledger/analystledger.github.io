@@ -1,4 +1,4 @@
-{"t":"CHKP","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CHKP","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 116.25],
 ["2021-12-28", 117.68],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 185.06],
 ["2026-12-24", 185.56]],
 "a":[
+["2026-12-08", "Wedbush", "Neutral", "Neutral", "pt_change", 185.0, 144.0],
+["2026-12-07", "Mizuho", "Neutral", "Neutral", "pt_change", 170.0, 145.0],
 ["2026-11-03", "Jefferies", "Buy", "Buy", "pt_change", 175.0, 185.0],
 ["2026-11-03", "Citigroup", "Neutral", "Neutral", "pt_change", 145.0, 130.0],
 ["2026-11-03", "JP Morgan", "Neutral", "Neutral", "pt_change", 155.0, 167.0],
@@ -1268,6 +1270,7 @@
 ["2026-11-03", "Susquehanna", "Positive", "Positive", "pt_change", 165.0, 150.0],
 ["2026-11-03", "Baird", "Outperform", "Outperform", "pt_change", 170.0, 175.0],
 ["2026-11-03", "Cantor Fitzgerald", "Neutral", "Neutral", "reiterate", 150.0, 150.0],
+["2026-10-30", "Baird", "Outperform", "Outperform", "pt_change", 175.0, 170.0],
 ["2026-10-28", "Jefferies", "Buy", "Buy", "pt_change", 185.0, 150.0],
 ["2026-10-26", "Cantor Fitzgerald", "Neutral", "Neutral", "reiterate", 150.0, 150.0],
 ["2026-10-15", "Mizuho", "Neutral", "Neutral", "pt_change", 145.0, 135.0],

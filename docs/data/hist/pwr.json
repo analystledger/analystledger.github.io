@@ -1,4 +1,4 @@
-{"t":"PWR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PWR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 114.38],
 ["2021-12-28", 114.3],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 664.85],
 ["2026-12-24", 667.85]],
 "a":[
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 676.0, null],
+["2026-11-17", "Morgan Stanley", "", "Equal-Weight", "initiate", 636.0, null],
 ["2026-11-09", "Piper Sandler", "Overweight", "Overweight", "pt_change", 701.0, 714.0],
 ["2026-11-02", "Oppenheimer", "Outperform", "Outperform", "pt_change", 800.0, 835.0],
 ["2026-10-30", "Citigroup", "Buy", "Buy", "pt_change", 882.0, 871.0],

@@ -1,4 +1,4 @@
-{"t":"TEL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TEL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 162.79],
 ["2021-12-28", 162.59],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 218.13],
 ["2026-12-24", 220.36]],
 "a":[
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 235.0, 250.0],
 ["2026-11-02", "Barclays", "Overweight", "Overweight", "pt_change", 304.0, 300.0],
 ["2026-10-29", "Citigroup", "Buy", "Buy", "pt_change", 260.0, 230.0],
 ["2026-10-29", "UBS", "Buy", "Buy", "pt_change", 263.0, 253.0],

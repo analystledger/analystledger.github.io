@@ -1,4 +1,4 @@
-{"t":"VST","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VST","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 22.19],
 ["2021-12-28", 22.05],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 147.92],
 ["2026-12-24", 148.74]],
 "a":[
+["2026-12-04", "BMO Capital", "Outperform", "Outperform", "pt_change", 190.0, 196.0],
+["2026-11-17", "Bernstein", "Outperform", "Outperform", "pt_change", 182.0, 181.0],
+["2026-11-17", "BMO Capital", "Outperform", "Outperform", "pt_change", 196.0, 188.0],
 ["2026-11-09", "Scotiabank", "Sector Outperform", "Sector Outperform", "pt_change", 169.0, 189.0],
 ["2026-11-06", "Bernstein", "Outperform", "Outperform", "reiterate", 181.0, 181.0],
 ["2026-11-04", "Keybanc", "Overweight", "Sector Weight", "downgrade", null, null],

@@ -1,4 +1,4 @@
-{"t":"LCID","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"LCID","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 386.4],
 ["2021-12-28", 369.8],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 2.86],
 ["2026-12-24", 2.86]],
 "a":[
+["2026-12-04", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 2.0, 3.0],
+["2026-11-24", "Seaport Global", "", "Sell", "initiate", 1.0, null],
 ["2026-11-11", "Citigroup", "Buy", "Buy", "pt_change", 9.0, 11.0],
 ["2026-11-10", "TD Cowen", "Hold", "Hold", "pt_change", 4.0, 7.0],
 ["2026-11-10", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 6.0, 8.0],

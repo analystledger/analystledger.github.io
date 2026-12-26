@@ -1,4 +1,4 @@
-{"t":"DHR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"DHR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 290.26],
 ["2021-12-28", 286.74],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 236.64],
 ["2026-12-24", 239.49]],
 "a":[
+["2026-12-09", "Wells Fargo", "", "Overweight", "initiate", 300.0, null],
 ["2026-10-22", "Citigroup", "Buy", "Buy", "pt_change", 270.0, 230.0],
 ["2026-10-22", "Barclays", "Overweight", "Overweight", "pt_change", 260.0, 255.0],
 ["2026-10-22", "JP Morgan", "Overweight", "Overweight", "pt_change", 270.0, 250.0],

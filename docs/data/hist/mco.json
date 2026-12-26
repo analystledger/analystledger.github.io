@@ -1,4 +1,4 @@
-{"t":"MCO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MCO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 399.47],
 ["2021-12-28", 399.42],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 481.99],
 ["2026-12-24", 485.5]],
 "a":[
+["2026-12-03", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 510.0, 480.0],
+["2026-12-01", "Truist Securities", "", "Buy", "initiate", 600.0, null],
 ["2026-10-22", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 480.0, 470.0],
 ["2026-10-22", "B of A Securities", "Buy", "Buy", "pt_change", 575.0, 580.0],
 ["2026-10-22", "BMO Capital", "Market Perform", "Market Perform", "pt_change", 511.0, 490.0],

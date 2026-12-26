@@ -1,4 +1,4 @@
-{"t":"PK","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PK","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 19.37],
 ["2021-12-28", 19.15],
@@ -1256,6 +1256,14 @@
 ["2026-12-23", 16.1],
 ["2026-12-24", 16.11]],
 "a":[
+["2026-12-09", "Citigroup", "Neutral", "Neutral", "pt_change", 18.0, 15.5],
+["2026-12-08", "JP Morgan", "Underweight", "Underweight", "pt_change", 17.0, 16.0],
+["2026-12-08", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 19.0, 14.0],
+["2026-12-04", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 18.0, 16.0],
+["2026-12-01", "Truist Securities", "Hold", "Hold", "pt_change", 18.0, 17.0],
+["2026-11-25", "UBS", "Neutral", "Neutral", "pt_change", 16.0, 14.0],
+["2026-11-20", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 15.0, 13.0],
+["2026-11-18", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 18.0, 17.0],
 ["2026-11-10", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 17.0, 15.0],
 ["2026-10-26", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 17.0, 16.0],
 ["2026-10-26", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 16.0, 15.0],

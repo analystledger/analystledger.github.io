@@ -1,4 +1,4 @@
-{"t":"AKAM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AKAM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 117.92],
 ["2021-12-28", 118.45],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 117.48],
 ["2026-12-24", 118.59]],
 "a":[
+["2026-12-04", "HSBC", "Hold", "Buy", "upgrade", 163.0, 91.0],
 ["2026-11-11", "Evercore ISI Group", "Outperform", "In-Line", "downgrade", 90.0, 150.0],
 ["2026-11-09", "Baird", "Neutral", "Neutral", "pt_change", 92.0, 140.0],
 ["2026-11-06", "UBS", "Neutral", "Neutral", "pt_change", 90.0, 100.0],

@@ -1,4 +1,4 @@
-{"t":"RPRX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RPRX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 40.13],
 ["2021-12-28", 40.33],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 67.05],
 ["2026-12-24", 67.37]],
 "a":[
+["2026-11-18", "TD Cowen", "Buy", "Buy", "pt_change", 80.0, 68.0],
 ["2026-11-05", "Citigroup", "Buy", "Buy", "pt_change", 78.0, 70.0],
 ["2026-10-07", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 67.0, 65.0],
 ["2026-09-08", "TD Cowen", "Buy", "Buy", "pt_change", 68.0, 65.0],

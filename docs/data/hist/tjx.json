@@ -1,4 +1,4 @@
-{"t":"TJX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TJX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 74.29],
 ["2021-12-28", 74.77],
@@ -1256,6 +1256,12 @@
 ["2026-12-23", 138.94],
 ["2026-12-24", 139.58]],
 "a":[
+["2026-12-07", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 130.0, 135.0],
+["2026-11-19", "Barclays", "Overweight", "Overweight", "pt_change", 186.0, 188.0],
+["2026-11-19", "Guggenheim", "Buy", "Buy", "reiterate", 152.0, 152.0],
+["2026-11-19", "BTIG", "Buy", "Buy", "reiterate", 190.0, 190.0],
+["2026-11-16", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 166.0, 178.0],
+["2026-11-13", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 135.0, 140.0],
 ["2026-11-10", "UBS", "Buy", "Buy", "pt_change", 184.0, 198.0],
 ["2026-11-10", "Cantor Fitzgerald", "", "Neutral", "initiate", 139.0, null],
 ["2026-10-27", "B of A Securities", "Buy", "Buy", "pt_change", 170.0, 175.0],

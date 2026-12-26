@@ -1,4 +1,4 @@
-{"t":"DLR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"DLR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 173.5],
 ["2021-12-28", 174.86],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 173.76],
 ["2026-12-24", 174.65]],
 "a":[
+["2026-11-30", "BMO Capital", "Outperform", "Outperform", "pt_change", 215.0, 225.0],
+["2026-11-20", "Truist Securities", "Buy", "Buy", "pt_change", 215.0, 220.0],
 ["2026-10-31", "Freedom Broker", "Buy", "Buy", "pt_change", 227.0, 233.0],
 ["2026-10-30", "Citigroup", "Buy", "Buy", "pt_change", 234.0, 226.0],
 ["2026-10-30", "Wells Fargo", "Overweight", "Overweight", "pt_change", 225.0, 220.0],

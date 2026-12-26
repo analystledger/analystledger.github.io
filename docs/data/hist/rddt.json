@@ -1,4 +1,4 @@
-{"t":"RDDT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RDDT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2024-03-21", 50.44],
 ["2024-03-22", 46.0],
@@ -695,6 +695,10 @@
 ["2026-12-23", 115.46],
 ["2026-12-24", 115.27]],
 "a":[
+["2026-12-08", "Stifel", "", "Hold", "initiate", 100.0, null],
+["2026-12-01", "Piper Sandler", "Overweight", "Overweight", "pt_change", 135.0, 145.0],
+["2026-11-30", "Citizens", "Market Perform", "Market Perform", "reiterate", null, null],
+["2026-11-27", "Needham", "Buy", "Buy", "pt_change", 110.0, 150.0],
 ["2026-11-12", "Argus Research", "Buy", "Buy", "pt_change", 150.0, 225.0],
 ["2026-11-10", "Guggenheim", "Buy", "Buy", "pt_change", 140.0, 170.0],
 ["2026-11-02", "DA Davidson", "Buy", "Buy", "pt_change", 125.0, 185.0],
@@ -722,6 +726,7 @@
 ["2026-07-31", "Piper Sandler", "Overweight", "Overweight", "reiterate", 195.0, 215.0],
 ["2026-07-31", "Truist Securities", "Buy", "Buy", "pt_change", 275.0, 265.0],
 ["2026-07-31", "Wedbush", "Outperform", "Outperform", "pt_change", 221.0, 250.0],
+["2026-07-31", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 265.0, 300.0],
 ["2026-07-29", "Keybanc", "", "Overweight", "initiate", 225.0, null],
 ["2026-07-23", "DA Davidson", "Buy", "Buy", "pt_change", 200.0, 200.0],
 ["2026-07-07", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 187.0, 176.0],

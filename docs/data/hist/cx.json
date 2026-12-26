@@ -1,4 +1,4 @@
-{"t":"CX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 6.76],
 ["2021-12-28", 6.74],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 9.16],
 ["2026-12-24", 9.15]],
 "a":[
+["2026-12-02", "RBC Capital", "Sector Perform", "Outperform", "upgrade", 14.25, 13.75],
+["2026-12-01", "HSBC", "Hold", "Buy", "upgrade", 13.3, 12.8],
 ["2026-10-27", "Scotiabank", "Sector Outperform", "Sector Outperform", "pt_change", 13.8, 14.5],
 ["2026-10-27", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 13.75, 13.25],
 ["2026-10-15", "Citigroup", "Neutral", "Buy", "upgrade", 12.0, 13.7],

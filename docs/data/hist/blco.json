@@ -1,4 +1,4 @@
-{"t":"BLCO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BLCO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2022-05-06", 20.0],
 ["2022-05-09", 18.0],
@@ -1165,6 +1165,7 @@
 ["2026-12-23", 19.7],
 ["2026-12-24", 19.65]],
 "a":[
+["2026-11-17", "Barclays", "Overweight", "Overweight", "pt_change", 27.0, 24.0],
 ["2026-11-02", "HC Wainwright & Co.", "Buy", "Neutral", "downgrade", 22.0, 21.0],
 ["2026-10-29", "JP Morgan", "Neutral", "Neutral", "pt_change", 22.0, 16.0],
 ["2026-10-29", "Citigroup", "Buy", "Buy", "pt_change", 23.0, 21.0],

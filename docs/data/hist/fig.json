@@ -1,4 +1,4 @@
-{"t":"FIG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FIG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-07-31", 115.5],
 ["2025-08-01", 122.0],
@@ -365,6 +365,7 @@
 ["2026-09-14", "Keybanc", "", "Sector Weight", "initiate", null, null],
 ["2026-08-19", "B of A Securities", "Buy", "Buy", "pt_change", 33.0, 30.0],
 ["2026-08-07", "Citigroup", "Buy", "Buy", "pt_change", 37.0, 35.0],
+["2026-08-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 28.0, 22.0],
 ["2026-07-24", "Citigroup", "Buy", "Buy", "pt_change", 35.0, 36.0],
 ["2026-06-26", "Wells Fargo", "Overweight", "Overweight", "pt_change", 36.0, 42.0],
 ["2026-06-25", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 22.0, 28.0],

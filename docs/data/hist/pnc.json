@@ -1,4 +1,4 @@
-{"t":"PNC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PNC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 201.07],
 ["2021-12-28", 201.17],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 201.47],
 ["2026-12-24", 203.0]],
 "a":[
+["2026-12-08", "Wells Fargo", "Overweight", "Overweight", "pt_change", 251.0, 285.0],
+["2026-12-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 267.0, 273.0],
+["2026-12-01", "Jefferies", "Buy", "Buy", "pt_change", 270.0, 265.0],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 278.0, 286.0],
 ["2026-11-02", "Oppenheimer", "Outperform", "Outperform", "pt_change", 274.0, 269.0],
 ["2026-10-30", "JP Morgan", "Overweight", "Overweight", "pt_change", 259.0, 258.0],

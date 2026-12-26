@@ -1,4 +1,4 @@
-{"t":"CWEN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CWEN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 35.81],
 ["2021-12-28", 35.52],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 32.31],
 ["2026-12-24", 33.44]],
 "a":[
+["2026-11-17", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 53.0, 52.0],
+["2026-11-13", "Truist Securities", "Buy", "Buy", "pt_change", 42.0, 40.0],
 ["2026-10-21", "UBS", "Buy", "Buy", "pt_change", 38.0, 45.0],
 ["2026-10-21", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 52.0, 58.0],
 ["2026-10-02", "Seaport Global", "Buy", "Buy", "pt_change", 40.0, 41.0],

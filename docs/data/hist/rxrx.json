@@ -1,4 +1,4 @@
-{"t":"RXRX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RXRX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 16.74],
 ["2021-12-28", 16.89],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 2.9],
 ["2026-12-24", 2.94]],
 "a":[
+["2026-11-23", "Citigroup", "", "Buy", "initiate", 7.0, null],
+["2026-11-18", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 5.6, 5.9],
+["2026-11-16", "JP Morgan", "Overweight", "Overweight", "pt_change", 7.0, 10.0],
 ["2026-10-19", "Needham", "Buy", "Buy", "reiterate", 8.0, 8.0],
 ["2026-05-14", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 5.5, 5.0],
 ["2026-05-07", "Needham", "Buy", "Buy", "reiterate", 8.0, 8.0],

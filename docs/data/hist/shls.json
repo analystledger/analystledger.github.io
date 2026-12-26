@@ -1,4 +1,4 @@
-{"t":"SHLS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SHLS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 25.4],
 ["2021-12-28", 24.82],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 6.77],
 ["2026-12-24", 6.81]],
 "a":[
+["2026-11-25", "Citigroup", "Neutral", "Buy", "upgrade", 11.85, 10.5],
+["2026-11-24", "Mizuho", "Neutral", "Outperform", "upgrade", 12.0, 10.0],
+["2026-11-17", "UBS", "Buy", "Neutral", "downgrade", 9.0, 12.0],
 ["2026-11-09", "RBC Capital", "Outperform", "Outperform", "pt_change", 11.0, 10.0],
 ["2026-11-05", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 12.0, 11.0],
 ["2026-10-19", "JP Morgan", "Overweight", "Overweight", "pt_change", 12.0, 13.0],
@@ -1263,6 +1266,7 @@
 ["2026-10-14", "Jefferies", "Buy", "Buy", "pt_change", 11.0, 12.0],
 ["2026-10-08", "Barclays", "Overweight", "Overweight", "pt_change", 11.0, 10.0],
 ["2026-08-05", "RBC Capital", "Outperform", "Outperform", "pt_change", 10.0, 9.0],
+["2026-08-05", "Cantor Fitzgerald", "Overweight", "Overweight", "pt_change", 11.0, 8.0],
 ["2026-07-21", "Goldman Sachs", "Buy", "Buy", "pt_change", 13.0, 11.0],
 ["2026-07-14", "Jefferies", "Buy", "Buy", "pt_change", 12.0, 10.0],
 ["2026-06-26", "Barclays", "Overweight", "Overweight", "pt_change", 10.0, 9.0],

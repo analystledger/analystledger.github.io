@@ -1,4 +1,4 @@
-{"t":"VIV","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VIV","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 8.8],
 ["2021-12-28", 8.5],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 12.76],
 ["2026-12-24", 12.79]],
 "a":[
+["2026-11-23", "Citigroup", "Neutral", "Buy", "upgrade", null, null],
+["2026-11-16", "UBS", "Sell", "Neutral", "upgrade", null, null],
 ["2026-10-29", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 14.0, 16.0],
 ["2026-07-16", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 15.5, 16.5],
 ["2026-05-27", "Scotiabank", "Sector Perform", "Sector Perform", "pt_change", 15.4, 15.7],

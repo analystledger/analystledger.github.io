@@ -1,4 +1,4 @@
-{"t":"BELFB","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BELFB","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 12.76],
 ["2021-12-28", 12.68],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 202.49],
 ["2026-12-24", 200.45]],
 "a":[
+["2026-12-02", "JP Morgan", "Overweight", "Neutral", "downgrade", 270.0, 360.0],
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 290.0, 340.0],
 ["2026-10-30", "JP Morgan", "Overweight", "Overweight", "pt_change", 360.0, 330.0],
 ["2026-10-30", "Needham", "Buy", "Buy", "reiterate", 300.0, 300.0],
 ["2026-10-13", "JP Morgan", "Overweight", "Overweight", "pt_change", 330.0, 380.0],

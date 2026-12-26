@@ -1,4 +1,4 @@
-{"t":"MMED","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MMED","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-03-06", 18.49],
 ["2026-03-09", 18.0],
@@ -205,6 +205,11 @@
 ["2026-12-23", 20.45],
 ["2026-12-24", 20.68]],
 "a":[
+["2026-11-25", "Mizuho", "Outperform", "Outperform", "pt_change", 32.0, 28.0],
+["2026-11-25", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 21.0, 20.0],
+["2026-11-25", "BTIG", "Buy", "Buy", "reiterate", 28.0, 28.0],
+["2026-11-23", "Piper Sandler", "Neutral", "Overweight", "upgrade", 28.0, 21.0],
+["2026-11-13", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 20.0, 22.0],
 ["2026-10-12", "Jefferies", "", "Hold", "initiate", 22.0, null],
 ["2026-10-08", "Mizuho", "Outperform", "Outperform", "pt_change", 28.0, 26.0],
 ["2026-10-07", "Barclays", "", "Equal-Weight", "initiate", 22.0, null],

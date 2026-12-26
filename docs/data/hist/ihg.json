@@ -1,4 +1,4 @@
-{"t":"IHG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IHG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 65.05],
 ["2021-12-28", 65.55],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 173.24],
 ["2026-12-24", 173.83]],
 "a":[
+["2026-11-16", "Bernstein", "Market Perform", "Market Perform", "pt_change", 177.0, 154.0],
 ["2026-06-26", "Jefferies", "Buy", "Buy", "pt_change", 195.0, 160.0],
 ["2026-05-15", "Bernstein", "Market Perform", "Market Perform", "pt_change", 154.0, 141.0],
 ["2025-12-12", "Jefferies", "Hold", "Buy", "upgrade", null, null],

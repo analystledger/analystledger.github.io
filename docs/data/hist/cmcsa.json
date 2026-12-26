@@ -1,4 +1,4 @@
-{"t":"CMCSA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CMCSA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 47.3],
 ["2021-12-28", 47.34],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 27.1],
 ["2026-12-24", 27.36]],
 "a":[
+["2026-12-08", "Wolfe Research", "Peer Perform", "Outperform", "upgrade", null, null],
+["2026-12-03", "Wells Fargo", "Underweight", "Underweight", "pt_change", 25.0, 23.0],
 ["2026-10-26", "Freedom Broker", "Hold", "Hold", "pt_change", 25.0, 29.0],
 ["2026-10-23", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 29.0, 30.0],
 ["2026-10-23", "TD Cowen", "Buy", "Buy", "pt_change", 36.0, 39.0],

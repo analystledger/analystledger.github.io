@@ -1,4 +1,4 @@
-{"t":"META","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"META","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 346.18],
 ["2021-12-28", 346.22],
@@ -1256,6 +1256,11 @@
 ["2026-12-23", 730.22],
 ["2026-12-24", 736.89]],
 "a":[
+["2026-12-08", "Stifel", "", "Buy", "initiate", 765.0, null],
+["2026-12-01", "Scotiabank", "Sector Perform", "Sector Outperform", "upgrade", 750.0, 650.0],
+["2026-11-30", "Citizens", "Market Outperform", "Market Outperform", "reiterate", 885.0, 885.0],
+["2026-11-24", "JP Morgan", "Overweight", "Overweight", "pt_change", 775.0, 940.0],
+["2026-11-23", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 720.0, 820.0],
 ["2026-10-22", "UBS", "Buy", "Buy", "pt_change", 892.0, 884.0],
 ["2026-10-22", "Citigroup", "Buy", "Buy", "pt_change", 905.0, 895.0],
 ["2026-10-22", "DA Davidson", "Buy", "Buy", "pt_change", 800.0, 700.0],
@@ -1281,6 +1286,7 @@
 ["2026-10-22", "Pivotal Research", "Buy", "Buy", "pt_change", 960.0, 930.0],
 ["2026-10-20", "Rosenblatt", "Buy", "Buy", "pt_change", 886.0, 886.0],
 ["2026-10-19", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 820.0, 775.0],
+["2026-10-16", "Wedbush", "Neutral", "Neutral", "pt_change", 700.0, 650.0],
 ["2026-10-15", "Citigroup", "Buy", "Buy", "pt_change", 895.0, 800.0],
 ["2026-10-15", "JP Morgan", "Overweight", "Overweight", "reiterate", 920.0, 920.0],
 ["2026-10-14", "Goldman Sachs", "Buy", "Buy", "pt_change", 860.0, 860.0],

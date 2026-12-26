@@ -1,4 +1,4 @@
-{"t":"CMI","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CMI","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 216.21],
 ["2021-12-28", 217.53],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 452.29],
 ["2026-12-24", 456.52]],
 "a":[
+["2026-11-19", "Argus Research", "Buy", "Buy", "pt_change", 609.0, 770.0],
+["2026-11-16", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 588.0, 761.0],
 ["2026-11-11", "Freedom Broker", "Buy", "Buy", "pt_change", 720.0, 800.0],
 ["2026-11-10", "UBS", "Buy", "Buy", "pt_change", 675.0, 741.0],
 ["2026-11-10", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 617.0, 782.0],

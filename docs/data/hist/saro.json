@@ -1,4 +1,4 @@
-{"t":"SARO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SARO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2024-10-02", 32.75],
 ["2024-10-03", 32.97],
@@ -561,6 +561,7 @@
 ["2026-12-23", 29.01],
 ["2026-12-24", 29.0]],
 "a":[
+["2026-11-24", "Mizuho", "", "Outperform", "initiate", 34.0, null],
 ["2026-11-09", "BTIG", "Buy", "Buy", "reiterate", 35.0, 35.0],
 ["2026-11-06", "UBS", "Buy", "Buy", "pt_change", 34.0, 32.0],
 ["2026-10-28", "RBC Capital", "Outperform", "Outperform", "pt_change", 32.0, 34.0],

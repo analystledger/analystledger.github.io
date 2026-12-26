@@ -1,4 +1,4 @@
-{"t":"ETN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ETN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 170.67],
 ["2021-12-28", 171.2],
@@ -1256,6 +1256,10 @@
 ["2026-12-23", 335.89],
 ["2026-12-24", 335.28]],
 "a":[
+["2026-12-08", "Wolfe Research", "Outperform", "Peer Perform", "downgrade", null, null],
+["2026-12-07", "JP Morgan", "Neutral", "Neutral", "pt_change", 382.0, 395.0],
+["2026-12-04", "BMO Capital", "Outperform", "Outperform", "pt_change", 460.0, 486.0],
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 375.0, 485.0],
 ["2026-11-10", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 445.0, 515.0],
 ["2026-11-04", "RBC Capital", "Outperform", "Outperform", "pt_change", 539.0, 526.0],
 ["2026-11-04", "Wells Fargo", "Overweight", "Overweight", "pt_change", 485.0, 503.0],

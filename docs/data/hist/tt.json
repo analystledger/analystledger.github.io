@@ -1,4 +1,4 @@
-{"t":"TT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 200.06],
 ["2021-12-28", 201.47],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 397.47],
 ["2026-12-24", 397.33]],
 "a":[
+["2026-12-07", "JP Morgan", "Overweight", "Overweight", "pt_change", 475.0, 480.0],
+["2026-12-02", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 520.0, 565.0],
 ["2026-11-11", "JP Morgan", "Overweight", "Overweight", "pt_change", 480.0, 550.0],
 ["2026-11-02", "Citigroup", "Buy", "Buy", "pt_change", 549.0, 566.0],
 ["2026-10-30", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 486.0, 502.0],

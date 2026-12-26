@@ -1,4 +1,4 @@
-{"t":"CTVA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CTVA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 7.05],
 ["2021-12-28", 7.11],
@@ -1256,6 +1256,11 @@
 ["2026-12-23", 7.67],
 ["2026-12-24", 7.73]],
 "a":[
+["2026-11-16", "Keybanc", "Overweight", "Overweight", "pt_change", 14.0, 17.0],
+["2026-11-13", "Citigroup", "Neutral", "Neutral", "pt_change", 10.3, 13.65],
+["2026-11-13", "JP Morgan", "Overweight", "Overweight", "pt_change", 16.0, 19.0],
+["2026-11-13", "UBS", "Neutral", "Neutral", "pt_change", 10.0, 15.0],
+["2026-11-13", "RBC Capital", "Outperform", "Outperform", "pt_change", 11.0, 17.0],
 ["2026-10-12", "UBS", "Neutral", "Neutral", "pt_change", 15.0, 90.0],
 ["2026-10-07", "Keybanc", "Sector Weight", "Overweight", "upgrade", 17.0, null],
 ["2026-10-06", "JP Morgan", "Neutral", "Overweight", "upgrade", 19.0, 83.0],

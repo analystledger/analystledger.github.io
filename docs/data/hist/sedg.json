@@ -1,4 +1,4 @@
-{"t":"SEDG","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SEDG","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 285.6],
 ["2021-12-28", 278.82],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 20.2],
 ["2026-12-24", 20.58]],
 "a":[
+["2026-12-03", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 23.0, 36.0],
+["2026-11-16", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 26.0, 36.0],
 ["2026-11-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 25.0, 30.0],
 ["2026-11-05", "JP Morgan", "Neutral", "Neutral", "pt_change", 31.0, 38.0],
 ["2026-11-05", "Citigroup", "Sell", "Sell", "pt_change", 24.0, 30.0],

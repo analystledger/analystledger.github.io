@@ -1,4 +1,4 @@
-{"t":"FRT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FRT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 134.61],
 ["2021-12-28", 135.14],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 109.49],
 ["2026-12-24", 110.4]],
 "a":[
+["2026-12-04", "Wells Fargo", "Overweight", "Overweight", "pt_change", 127.0, 119.0],
+["2026-12-02", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 121.0, 118.0],
+["2026-11-25", "Stifel", "Hold", "Hold", "pt_change", 118.0, 120.0],
 ["2026-11-11", "UBS", "Neutral", "Neutral", "pt_change", 121.0, 115.0],
 ["2026-11-09", "Citigroup", "Neutral", "Neutral", "pt_change", 121.0, 130.0],
 ["2026-11-02", "Piper Sandler", "Overweight", "Overweight", "pt_change", 135.0, 131.0],

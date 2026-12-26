@@ -1,4 +1,4 @@
-{"t":"PRK","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PRK","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 139.99],
 ["2021-12-28", 138.94],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 156.37],
 ["2026-12-24", 157.08]],
 "a":[
+["2026-12-02", "Stephens & Co.", "", "Overweight", "initiate", 195.0, null],
 ["2026-10-28", "Piper Sandler", "Neutral", "Neutral", "pt_change", 201.0, 217.0],
 ["2026-09-25", "Hovde Group", "", "Market Perform", "initiate", 190.0, null],
 ["2026-07-30", "Keefe, Bruyette & Woods", "Market Perform", "Market Perform", "pt_change", 205.0, 180.0],

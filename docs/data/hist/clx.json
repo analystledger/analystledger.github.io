@@ -1,4 +1,4 @@
-{"t":"CLX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CLX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 170.89],
 ["2021-12-28", 171.93],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 103.7],
 ["2026-12-24", 105.84]],
 "a":[
+["2026-12-09", "Barclays", "Underweight", "Equal-Weight", "upgrade", 112.0, 86.0],
 ["2026-11-04", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 94.0, 87.0],
 ["2026-11-03", "JP Morgan", "Underweight", "Underweight", "pt_change", 86.0, 83.0],
 ["2026-11-03", "UBS", "Neutral", "Neutral", "pt_change", 96.0, 91.0],
@@ -1267,6 +1268,7 @@
 ["2026-10-14", "Citigroup", "Neutral", "Neutral", "pt_change", 90.0, 97.0],
 ["2026-10-13", "TD Cowen", "Hold", "Hold", "pt_change", 80.0, 85.0],
 ["2026-10-05", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 85.0, 90.0],
+["2026-10-01", "TD Cowen", "Hold", "Hold", "pt_change", 85.0, 90.0],
 ["2026-09-11", "Citigroup", "Neutral", "Neutral", "pt_change", 97.0, 100.0],
 ["2026-09-11", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 90.0, 102.0],
 ["2026-08-04", "UBS", "Neutral", "Neutral", "pt_change", 105.0, 100.0],

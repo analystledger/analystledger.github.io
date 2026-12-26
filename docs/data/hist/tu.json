@@ -1,4 +1,4 @@
-{"t":"TU","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TU","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 23.47],
 ["2021-12-28", 23.36],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 9.97],
 ["2026-12-24", 10.07]],
 "a":[
+["2026-11-20", "Barclays", "Equal-Weight", "Overweight", "upgrade", 13.0, 10.0],
 ["2026-10-13", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 10.0, 11.0],
 ["2026-08-04", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 11.0, 12.0],
 ["2026-07-16", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 12.0, 14.0],

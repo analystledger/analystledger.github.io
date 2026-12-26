@@ -1,4 +1,4 @@
-{"t":"BXP","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BXP","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 115.9],
 ["2021-12-28", 115.31],
@@ -1256,8 +1256,12 @@
 ["2026-12-23", 63.24],
 ["2026-12-24", 63.85]],
 "a":[
+["2026-12-04", "JP Morgan", "Overweight", "Overweight", "pt_change", 80.0, 81.0],
+["2026-12-02", "Wells Fargo", "Overweight", "Overweight", "pt_change", 70.0, 82.0],
+["2026-11-13", "UBS", "Neutral", "Neutral", "pt_change", 66.0, 70.0],
 ["2026-10-29", "Piper Sandler", "Neutral", "Neutral", "pt_change", 65.0, 64.0],
 ["2026-10-28", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 66.0, 65.0],
+["2026-10-19", "Piper Sandler", "Overweight", "Neutral", "downgrade", 64.0, 72.0],
 ["2026-10-12", "Piper Sandler", "Overweight", "Overweight", "pt_change", 72.0, 88.0],
 ["2026-09-21", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 67.0, 71.0],
 ["2026-09-17", "Scotiabank", "Sector Outperform", "Sector Outperform", "pt_change", 73.0, 76.0],

@@ -1,4 +1,4 @@
-{"t":"FHN","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FHN","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 16.21],
 ["2021-12-28", 16.37],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 20.31],
 ["2026-12-24", 20.53]],
 "a":[
+["2026-12-01", "JP Morgan", "Neutral", "Neutral", "pt_change", 25.0, 26.0],
 ["2026-11-09", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 26.0, 25.0],
 ["2026-10-19", "Truist Securities", "Hold", "Hold", "pt_change", 26.0, 25.0],
 ["2026-10-16", "Raymond James", "Outperform", "Outperform", "pt_change", 27.0, 28.0],

@@ -1,4 +1,4 @@
-{"t":"RIO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"RIO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 66.41],
 ["2021-12-28", 65.92],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 78.27],
 ["2026-12-24", 78.29]],
 "a":[
+["2026-12-03", "JP Morgan", "Neutral", "Overweight", "upgrade", null, null],
+["2026-11-30", "UBS", "Neutral", "Buy", "upgrade", null, null],
 ["2026-09-09", "Bernstein", "Outperform", "Outperform", "pt_change", 89.5, 88.5],
 ["2026-08-24", "Morgan Stanley", "Overweight", "Underweight", "initiate", 90.0, null],
 ["2026-04-27", "Bernstein", "Outperform", "Outperform", "pt_change", 83.5, 82.0],

@@ -1,4 +1,4 @@
-{"t":"BA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 203.17],
 ["2021-12-28", 206.13],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 161.19],
 ["2026-12-24", 162.22]],
 "a":[
+["2026-12-08", "TD Cowen", "Buy", "Buy", "reiterate", 210.0, 210.0],
+["2026-11-24", "Mizuho", "", "Outperform", "initiate", 225.0, null],
 ["2026-10-29", "Bernstein", "Outperform", "Outperform", "pt_change", 223.0, 278.0],
 ["2026-10-28", "Jefferies", "Buy", "Buy", "pt_change", 230.0, 265.0],
 ["2026-10-28", "UBS", "Buy", "Buy", "pt_change", 240.0, 275.0],

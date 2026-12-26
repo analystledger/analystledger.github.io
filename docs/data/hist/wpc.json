@@ -1,4 +1,4 @@
-{"t":"WPC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WPC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 80.29],
 ["2021-12-28", 80.79],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 65.61],
 ["2026-12-24", 66.32]],
 "a":[
+["2026-12-08", "Citigroup", "Neutral", "Neutral", "pt_change", 69.0, 67.0],
+["2026-11-16", "Wells Fargo", "Overweight", "Overweight", "pt_change", 74.0, 73.0],
 ["2026-10-29", "Citigroup", "Neutral", "Neutral", "pt_change", 67.0, 75.0],
 ["2026-10-20", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 76.0, 80.0],
 ["2026-10-19", "Wells Fargo", "Overweight", "Overweight", "pt_change", 73.0, 80.0],

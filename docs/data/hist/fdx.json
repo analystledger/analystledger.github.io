@@ -1,4 +1,4 @@
-{"t":"FDX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FDX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 206.49],
 ["2021-12-28", 206.64],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 309.44],
 ["2026-12-24", 311.5]],
 "a":[
+["2026-12-08", "Stifel", "Buy", "Buy", "pt_change", 355.0, 330.0],
 ["2026-11-02", "Citigroup", "Buy", "Buy", "pt_change", 374.0, 373.0],
 ["2026-10-29", "JP Morgan", "Overweight", "Overweight", "pt_change", 400.0, 399.0],
 ["2026-10-27", "B of A Securities", "Buy", "Buy", "pt_change", 359.0, 378.0],

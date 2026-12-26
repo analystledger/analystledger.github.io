@@ -1,4 +1,4 @@
-{"t":"IDA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IDA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 110.24],
 ["2021-12-28", 111.45],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 137.22],
 ["2026-12-24", 138.44]],
 "a":[
+["2026-11-17", "Jefferies", "Buy", "Hold", "downgrade", 163.0, 155.0],
 ["2026-11-03", "Barclays", "Overweight", "Overweight", "pt_change", 163.0, 149.0],
 ["2026-10-21", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 144.0, 143.0],
 ["2026-10-09", "Barclays", "Overweight", "Overweight", "pt_change", 149.0, 162.0],

@@ -1,4 +1,4 @@
-{"t":"HON","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"HON","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 204.05],
 ["2021-12-28", 204.66],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 231.82],
 ["2026-12-24", 234.48]],
 "a":[
+["2026-12-07", "JP Morgan", "Overweight", "Overweight", "pt_change", 260.0, 241.0],
+["2026-12-04", "BMO Capital", "Outperform", "Outperform", "pt_change", 278.0, 261.0],
+["2026-12-03", "Deutsche Bank", "Buy", "Hold", "downgrade", 254.0, 254.0],
 ["2026-10-23", "Citigroup", "Buy", "Buy", "pt_change", 271.0, 270.0],
 ["2026-10-23", "JP Morgan", "Overweight", "Overweight", "pt_change", 241.0, 240.0],
 ["2026-10-23", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 270.0, 265.0],

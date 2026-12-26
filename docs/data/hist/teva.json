@@ -1,4 +1,4 @@
-{"t":"TEVA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TEVA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 8.47],
 ["2021-12-28", 8.6],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 40.55],
 ["2026-12-24", 40.83]],
 "a":[
+["2026-11-19", "Barclays", "Overweight", "Overweight", "pt_change", 50.0, 47.0],
+["2026-11-17", "Argus Research", "Buy", "Buy", "pt_change", 50.0, 42.0],
+["2026-11-17", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 54.0, 54.0],
 ["2026-11-12", "Piper Sandler", "Overweight", "Overweight", "pt_change", 56.0, 44.0],
 ["2026-11-05", "Leerink Partners", "Outperform", "Outperform", "pt_change", 52.0, 45.0],
 ["2026-11-04", "TD Cowen", "Buy", "Buy", "pt_change", 57.0, 55.0],

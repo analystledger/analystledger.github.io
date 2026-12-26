@@ -1,4 +1,4 @@
-{"t":"PHAR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PHAR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 8.91],
 ["2021-12-28", 8.79],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 11.09],
 ["2026-12-24", 11.04]],
 "a":[
+["2026-12-02", "Canaccord Genuity", "Buy", "Buy", "pt_change", 35.0, 31.0],
 ["2026-10-29", "Canaccord Genuity", "Buy", "Buy", "pt_change", 41.0, 38.0],
 ["2026-09-22", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 37.0, 37.0],
 ["2026-09-14", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 37.0, 37.0],

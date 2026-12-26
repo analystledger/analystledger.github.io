@@ -1,4 +1,4 @@
-{"t":"IRT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IRT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 23.73],
 ["2021-12-28", 23.75],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 15.78],
 ["2026-12-24", 16.04]],
 "a":[
+["2026-12-08", "Barclays", "Overweight", "Overweight", "pt_change", 18.0, 19.0],
+["2026-11-24", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 18.0, 22.0],
 ["2026-11-10", "UBS", "Buy", "Buy", "pt_change", 18.0, 17.0],
 ["2026-10-19", "Wells Fargo", "Overweight", "Overweight", "pt_change", 18.0, 19.0],
 ["2026-10-14", "UBS", "Buy", "Buy", "pt_change", 17.0, 18.0],

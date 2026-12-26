@@ -1,4 +1,4 @@
-{"t":"ASR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ASR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 203.4],
 ["2021-12-28", 203.22],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 251.37],
 ["2026-12-24", 252.39]],
 "a":[
+["2026-11-24", "Barclays", "", "Underweight", "initiate", null, null],
+["2026-11-20", "Goldman Sachs", "Buy", "Buy", "pt_change", 360.0, 323.0],
 ["2026-07-22", "JP Morgan", "Neutral", "Underweight", "downgrade", null, null],
 ["2026-06-18", "UBS", "Neutral", "Buy", "upgrade", null, null],
 ["2026-01-06", "Banco Bradesco BBI S.A", "Neutral", "Outperform", "upgrade", 365.0, null],

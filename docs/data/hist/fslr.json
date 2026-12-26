@@ -1,4 +1,4 @@
-{"t":"FSLR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"FSLR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 87.86],
 ["2021-12-28", 87.35],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 150.71],
 ["2026-12-24", 149.78]],
 "a":[
+["2026-12-03", "Mizuho", "Outperform", "Outperform", "pt_change", 267.0, 328.0],
+["2026-12-01", "Jefferies", "Hold", "Hold", "pt_change", 168.0, 199.0],
 ["2026-11-10", "UBS", "Buy", "Buy", "pt_change", 295.0, 330.0],
 ["2026-11-09", "Piper Sandler", "Overweight", "Overweight", "pt_change", 222.0, 251.0],
 ["2026-11-05", "William Blair", "Market Perform", "Outperform", "upgrade", null, null],
@@ -1267,7 +1269,7 @@
 ["2026-10-30", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 307.0, 326.0],
 ["2026-10-30", "RBC Capital", "Outperform", "Outperform", "pt_change", 232.0, 236.0],
 ["2026-10-30", "Wells Fargo", "Overweight", "Overweight", "pt_change", 260.0, 313.0],
-["2026-10-30", "GLJ Research", "Buy", "Hold", "downgrade", 161.0, null],
+["2026-10-30", "GLJ Research", "Buy", "Hold", "downgrade", 161.0, 250.0],
 ["2026-10-30", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 189.0, 218.0],
 ["2026-10-30", "Needham", "Buy", "Buy", "pt_change", 236.0, 303.0],
 ["2026-10-30", "Bernstein", "Underperform", "Underperform", "pt_change", 169.0, 197.0],

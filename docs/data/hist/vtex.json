@@ -1,4 +1,4 @@
-{"t":"VTEX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VTEX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 11.26],
 ["2021-12-28", 10.77],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 3.03],
 ["2026-12-24", 3.14]],
 "a":[
+["2026-12-03", "Citigroup", "Buy", "Neutral", "downgrade", 3.6, 5.0],
+["2026-12-01", "UBS", "Neutral", "Neutral", "pt_change", 3.9, 4.1],
 ["2026-08-25", "Itau BBA", "Outperform", "Market Perform", "downgrade", 4.5, null],
 ["2026-05-08", "UBS", "Neutral", "Neutral", "pt_change", 4.1, 4.0],
 ["2026-03-11", "Banco Bradesco BBI S.A", "Neutral", "Outperform", "upgrade", 5.0, null],

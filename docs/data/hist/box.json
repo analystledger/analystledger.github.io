@@ -1,4 +1,4 @@
-{"t":"BOX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BOX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 27.71],
 ["2021-12-28", 27.39],
@@ -1256,6 +1256,13 @@
 ["2026-12-23", 45.98],
 ["2026-12-24", 46.01]],
 "a":[
+["2026-12-02", "Citigroup", "Buy", "Buy", "pt_change", 57.0, 55.0],
+["2026-12-02", "Raymond James", "Outperform", "Outperform", "pt_change", 55.0, 40.0],
+["2026-12-02", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 49.0, 36.0],
+["2026-12-02", "B of A Securities", "Buy", "Buy", "pt_change", 60.0, 55.0],
+["2026-11-24", "B of A Securities", "Buy", "Buy", "pt_change", 55.0, 50.0],
+["2026-11-19", "UBS", "Neutral", "Buy", "upgrade", 55.0, 37.0],
+["2026-11-16", "Citigroup", "Buy", "Buy", "pt_change", 55.0, 40.0],
 ["2026-11-09", "DA Davidson", "Buy", "Buy", "pt_change", 60.0, 50.0],
 ["2026-08-26", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 36.0, 33.0],
 ["2026-08-26", "Citigroup", "Buy", "Buy", "pt_change", 40.0, 37.0],

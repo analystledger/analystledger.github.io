@@ -1,4 +1,4 @@
-{"t":"IR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 61.21],
 ["2021-12-28", 61.37],
@@ -1256,11 +1256,16 @@
 ["2026-12-23", 85.22],
 ["2026-12-24", 85.41]],
 "a":[
+["2026-12-08", "Stifel", "Buy", "Buy", "pt_change", 98.0, 95.0],
+["2026-12-08", "Wolfe Research", "Peer Perform", "Outperform", "upgrade", null, null],
+["2026-12-07", "JP Morgan", "", "Overweight", "initiate", 98.0, null],
 ["2026-11-10", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 95.0, 93.0],
 ["2026-11-02", "Stifel", "Buy", "Buy", "reiterate", 95.0, 93.0],
 ["2026-11-02", "Baird", "Outperform", "Outperform", "pt_change", 107.0, 109.0],
+["2026-10-19", "Stifel", "Buy", "Buy", "pt_change", 93.0, 101.0],
 ["2026-08-11", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 93.0, 84.0],
 ["2026-08-03", "Baird", "Outperform", "Outperform", "pt_change", 109.0, 103.0],
+["2026-08-03", "Stifel", "Hold", "Buy", "upgrade", 101.0, 84.0],
 ["2026-07-20", "Stifel", "Hold", "Hold", "pt_change", 84.0, 85.0],
 ["2026-06-03", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 80.0, 92.0],
 ["2026-04-30", "Citigroup", "Buy", "Buy", "pt_change", 109.0, 113.0],

@@ -1,4 +1,4 @@
-{"t":"YPF","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"YPF","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 4.07],
 ["2021-12-28", 4.07],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 37.59],
 ["2026-12-24", 37.77]],
 "a":[
+["2026-12-01", "UBS", "Neutral", "Buy", "upgrade", 62.0, null],
 ["2026-10-29", "JP Morgan", "Overweight", "Overweight", "pt_change", 60.5, 66.0],
 ["2026-09-01", "JP Morgan", "Overweight", "Overweight", "pt_change", 66.0, 61.5],
 ["2026-08-27", "UBS", "Neutral", "Neutral", "pt_change", 55.0, 48.0],

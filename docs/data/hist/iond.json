@@ -1,4 +1,4 @@
-{"t":"IOND","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"IOND","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-07-28", 62.9],
 ["2026-07-29", 68.0],
@@ -107,6 +107,7 @@
 ["2026-12-23", 56.12],
 ["2026-12-24", 58.79]],
 "a":[
+["2026-11-24", "JP Morgan", "", "Neutral", "initiate", 70.0, null],
 ["2026-10-22", "Canaccord Genuity", "", "Buy", "initiate", 119.0, null],
 ["2026-08-24", "Jefferies", "", "Buy", "initiate", 85.0, null],
 ["2026-08-24", "BTIG", "", "Buy", "initiate", 85.0, null]],

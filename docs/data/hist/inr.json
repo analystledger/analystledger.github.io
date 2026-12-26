@@ -1,4 +1,4 @@
-{"t":"INR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"INR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-01-31", 21.07],
 ["2025-02-03", 21.89],
@@ -479,6 +479,7 @@
 ["2026-12-23", 11.01],
 ["2026-12-24", 11.3]],
 "a":[
+["2026-12-07", "Truist Securities", "", "Buy", "initiate", 18.0, null],
 ["2026-10-15", "Scotiabank", "", "Sector Outperform", "initiate", 17.0, null],
 ["2026-10-14", "RBC Capital", "Outperform", "Outperform", "pt_change", 21.0, 22.0],
 ["2026-07-08", "Stephens & Co.", "Overweight", "Overweight", "pt_change", 23.0, 24.0],
@@ -488,6 +489,7 @@
 ["2026-04-02", "Keybanc", "Overweight", "Overweight", "pt_change", 24.0, 22.0],
 ["2026-03-31", "Citigroup", "Buy", "Buy", "pt_change", 25.0, 24.0],
 ["2026-03-20", "Citigroup", "Buy", "Buy", "pt_change", 24.0, 18.0],
+["2025-12-09", "Roth Capital", "Buy", "Buy", "pt_change", 18.0, 17.0],
 ["2025-09-15", "Raymond James", "Strong Buy", "Strong Buy", "reiterate", 23.0, 29.0],
 ["2025-09-03", "Keybanc", "Overweight", "Overweight", "pt_change", 22.0, 24.0],
 ["2025-08-21", "Citigroup", "Buy", "Buy", "pt_change", 21.0, 25.0],

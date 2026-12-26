@@ -1,4 +1,4 @@
-{"t":"CDNL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CDNL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-12-10", 23.5],
 ["2025-12-11", 25.31],
@@ -263,6 +263,7 @@
 ["2026-12-23", 6.34],
 ["2026-12-24", 6.33]],
 "a":[
+["2026-11-13", "Truist Securities", "Buy", "Buy", "pt_change", 10.0, 30.0],
 ["2026-10-20", "Truist Securities", "Buy", "Buy", "pt_change", 30.0, 40.0],
 ["2026-09-25", "Truist Securities", "", "Buy", "initiate", 40.0, null],
 ["2026-08-12", "Stifel", "Buy", "Buy", "pt_change", 52.0, 63.0],

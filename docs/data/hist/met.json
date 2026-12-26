@@ -1,4 +1,4 @@
-{"t":"MET","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MET","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 62.49],
 ["2021-12-28", 62.61],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 91.29],
 ["2026-12-24", 92.18]],
 "a":[
+["2026-11-23", "Goldman Sachs", "", "Buy", "initiate", 112.0, null],
+["2026-11-23", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 120.0, 111.0],
 ["2026-11-12", "Wells Fargo", "Overweight", "Overweight", "pt_change", 113.0, 110.0],
 ["2026-11-12", "Mizuho", "Outperform", "Outperform", "pt_change", 117.0, 112.0],
 ["2026-11-09", "Piper Sandler", "Overweight", "Overweight", "pt_change", 115.0, 110.0],

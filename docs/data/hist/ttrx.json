@@ -1,4 +1,4 @@
-{"t":"TTRX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TTRX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-10-08", 7.0],
 ["2025-10-09", 9.2],
@@ -307,6 +307,7 @@
 ["2026-12-23", 5.34],
 ["2026-12-24", 5.44]],
 "a":[
+["2026-12-07", "BTIG", "", "Buy", "initiate", 27.0, null],
 ["2026-10-23", "WBB Securities", "Sell", "Hold", "upgrade", 10.0, 10.0],
 ["2026-09-24", "LUCID CAPITAL MARKETS", "", "Buy", "initiate", 24.0, null],
 ["2026-09-14", "WBB Securities", "Hold", "Sell", "downgrade", 10.0, null],

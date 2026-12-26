@@ -1,4 +1,4 @@
-{"t":"TIGO","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TIGO","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 28.28],
 ["2021-12-28", 28.64],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 88.48],
 ["2026-12-24", 88.57]],
 "a":[
+["2026-11-24", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 100.0, 94.0],
+["2026-11-18", "JP Morgan", "Neutral", "Overweight", "upgrade", 105.0, 105.0],
 ["2026-11-10", "UBS", "Neutral", "Buy", "upgrade", 109.0, 100.0],
 ["2026-08-18", "JP Morgan", "Overweight", "Neutral", "downgrade", 105.0, 100.0],
 ["2026-08-08", "Scotiabank", "Sector Underperform", "Sector Underperform", "pt_change", 60.1, 52.4],

@@ -1,4 +1,4 @@
-{"t":"SRPT","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SRPT","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 91.63],
 ["2021-12-28", 90.11],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 13.82],
 ["2026-12-24", 13.99]],
 "a":[
+["2026-11-19", "JP Morgan", "Neutral", "Neutral", "pt_change", 22.0, 20.0],
 ["2026-11-06", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 18.0, 17.0],
 ["2026-10-08", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 17.0, 19.0],
 ["2026-10-05", "HC Wainwright & Co.", "Sell", "Sell", "reiterate", 5.0, 5.0],

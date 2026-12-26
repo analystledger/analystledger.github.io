@@ -1,4 +1,4 @@
-{"t":"PODD","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PODD","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 272.76],
 ["2021-12-28", 266.17],
@@ -1256,6 +1256,10 @@
 ["2026-12-23", 141.85],
 ["2026-12-24", 143.9]],
 "a":[
+["2026-12-09", "Citigroup", "Neutral", "Neutral", "pt_change", 150.0, 170.0],
+["2026-11-23", "Piper Sandler", "Overweight", "Neutral", "downgrade", 135.0, 170.0],
+["2026-11-20", "Baird", "Outperform", "Neutral", "downgrade", 158.0, 200.0],
+["2026-11-18", "Stifel", "Buy", "Hold", "downgrade", 165.0, 180.0],
 ["2026-11-09", "Truist Securities", "Hold", "Hold", "reiterate", 160.0, 153.0],
 ["2026-11-06", "Barclays", "Equal-Weight", "Equal-Weight", "pt_change", 165.0, 150.0],
 ["2026-11-06", "UBS", "Neutral", "Neutral", "pt_change", 171.0, 150.0],

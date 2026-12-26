@@ -1,4 +1,4 @@
-{"t":"JBS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"JBS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2025-06-13", 13.87],
 ["2025-06-16", 14.5],
@@ -387,6 +387,7 @@
 ["2026-12-23", 13.81],
 ["2026-12-24", 13.84]],
 "a":[
+["2026-11-19", "UBS", "Buy", "Buy", "pt_change", 16.5, 17.0],
 ["2026-10-22", "JP Morgan", "Overweight", "Overweight", "pt_change", 17.5, 18.0],
 ["2026-10-09", "JP Morgan", "Overweight", "Overweight", "pt_change", 18.0, 17.5],
 ["2026-08-24", "UBS", "Buy", "Buy", "pt_change", 17.5, 17.0],

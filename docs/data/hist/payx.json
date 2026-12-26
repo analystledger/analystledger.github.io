@@ -1,4 +1,4 @@
-{"t":"PAYX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PAYX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 135.64],
 ["2021-12-28", 135.85],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 110.8],
 ["2026-12-24", 112.92]],
 "a":[
+["2026-12-07", "TD Cowen", "Hold", "Hold", "pt_change", 117.0, 105.0],
+["2026-12-01", "Stifel", "Hold", "Hold", "pt_change", 117.0, 112.0],
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 134.0, null],
 ["2026-09-28", "Baird", "Neutral", "Neutral", "pt_change", 110.0, 125.0],
 ["2026-09-28", "Cantor Fitzgerald", "Underweight", "Underweight", "pt_change", 96.0, 112.0],
 ["2026-09-24", "UBS", "Neutral", "Neutral", "pt_change", 115.0, 125.0],
@@ -1414,6 +1417,5 @@
 ["2021-04-07", "Argus Research", "", "Buy", "pt_change", 105.0, 103.0],
 ["2021-04-07", "Baird", "", "Outperform", "pt_change", 94.0, 82.0],
 ["2021-04-07", "Morgan Stanley", "", "Equal-Weight", "pt_change", 90.0, 91.0],
-["2021-04-07", "Wolfe Research", "Peer Perform", "Underperform", "downgrade", 94.0, null],
-["2020-12-24", "Morgan Stanley", "", "Equal-Weight", "pt_change", 91.0, 76.0]],
+["2021-04-07", "Wolfe Research", "Peer Perform", "Underperform", "downgrade", 94.0, null]],
 "r":[["2026-09", 0, 2, 15, 2, 0], ["2026-10", 0, 2, 15, 2, 0], ["2026-11", 0, 3, 16, 2, 0], ["2026-12", 0, 3, 16, 2, 0]]}

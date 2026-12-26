@@ -1,4 +1,4 @@
-{"t":"BWA","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BWA","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 39.03],
 ["2021-12-28", 39.53],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 49.94],
 ["2026-12-24", 50.01]],
 "a":[
+["2026-11-24", "Seaport Global", "", "Buy", "initiate", 60.0, null],
+["2026-11-23", "Baird", "Outperform", "Outperform", "pt_change", 60.0, 74.0],
 ["2026-11-02", "Barclays", "Overweight", "Overweight", "pt_change", 80.0, 85.0],
 ["2026-11-02", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 72.0, 75.0],
 ["2026-10-30", "TD Cowen", "Hold", "Hold", "pt_change", 67.0, 68.0],

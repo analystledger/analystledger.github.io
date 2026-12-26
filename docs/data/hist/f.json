@@ -1,4 +1,4 @@
-{"t":"F","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"F","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 20.8],
 ["2021-12-28", 20.76],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 12.59],
 ["2026-12-24", 12.75]],
 "a":[
+["2026-12-04", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 15.0, 13.0],
+["2026-11-24", "Seaport Global", "", "Buy", "initiate", 14.0, null],
 ["2026-10-29", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 14.0, 15.0],
 ["2026-10-29", "BNP Paribas", "Neutral", "Neutral", "pt_change", 13.0, 13.5],
 ["2026-10-29", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 13.0, 14.0],

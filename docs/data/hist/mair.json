@@ -1,4 +1,4 @@
-{"t":"MAIR","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"MAIR","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-04-16", 31.75],
 ["2026-04-17", 32.45],
@@ -177,6 +177,7 @@
 ["2026-12-23", 27.23],
 ["2026-12-24", 27.41]],
 "a":[
+["2026-12-04", "Jefferies", "Hold", "Buy", "upgrade", 31.0, 24.0],
 ["2026-11-09", "Stifel", "Buy", "Buy", "pt_change", 36.0, 35.0],
 ["2026-11-06", "Citigroup", "Buy", "Buy", "pt_change", 36.0, 40.0],
 ["2026-11-06", "RBC Capital", "Outperform", "Outperform", "pt_change", 29.0, 35.0],

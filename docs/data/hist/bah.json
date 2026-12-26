@@ -1,4 +1,4 @@
-{"t":"BAH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BAH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 84.0],
 ["2021-12-28", 84.68],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 106.32],
 ["2026-12-24", 107.17]],
 "a":[
+["2026-12-08", "Morgan Stanley", "", "Overweight", "initiate", 102.0, null],
+["2026-12-08", "TD Cowen", "Buy", "Buy", "pt_change", 120.0, 95.0],
 ["2026-11-10", "Citigroup", "Neutral", "Neutral", "pt_change", 94.0, 88.0],
 ["2026-10-26", "Citigroup", "Neutral", "Neutral", "pt_change", 88.0, 77.0],
 ["2026-10-26", "BNP Paribas", "Neutral", "Neutral", "pt_change", 85.0, 70.0],

@@ -1,4 +1,4 @@
-{"t":"SYK","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SYK","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 270.42],
 ["2021-12-28", 270.79],
@@ -1256,6 +1256,10 @@
 ["2026-12-23", 295.44],
 ["2026-12-24", 298.98]],
 "a":[
+["2026-12-09", "Citigroup", "Buy", "Buy", "pt_change", 361.0, 315.0],
+["2026-12-03", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 375.0, 390.0],
+["2026-12-01", "Wolfe Research", "Peer Perform", "Underperform", "downgrade", null, null],
+["2026-11-18", "BTIG", "Buy", "Buy", "pt_change", 345.0, 304.0],
 ["2026-11-09", "Piper Sandler", "Overweight", "Overweight", "pt_change", 350.0, 325.0],
 ["2026-11-02", "Truist Securities", "Hold", "Hold", "reiterate", 305.0, 310.0],
 ["2026-11-02", "Stifel", "Buy", "Buy", "pt_change", 325.0, 330.0],

@@ -1,4 +1,4 @@
-{"t":"PRU","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"PRU","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 108.83],
 ["2021-12-28", 109.06],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 110.05],
 ["2026-12-24", 111.3]],
 "a":[
+["2026-11-23", "Goldman Sachs", "", "Sell", "initiate", 113.0, null],
+["2026-11-23", "Morgan Stanley", "Underweight", "Underweight", "pt_change", 108.0, 100.0],
+["2026-11-17", "Mizuho", "Neutral", "Neutral", "pt_change", 124.0, 120.0],
 ["2026-11-12", "Wells Fargo", "Underweight", "Underweight", "pt_change", 113.0, 103.0],
 ["2026-11-12", "Mizuho", "Neutral", "Neutral", "pt_change", 120.0, 116.0],
 ["2026-11-11", "UBS", "Neutral", "Neutral", "pt_change", 125.0, 92.0],

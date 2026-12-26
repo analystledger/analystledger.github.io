@@ -1,4 +1,4 @@
-{"t":"CRIS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CRIS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 24000.0],
 ["2021-12-28", 23424.0],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 0.59],
 ["2026-12-24", 0.76]],
 "a":[
+["2026-11-13", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 72.0, 516.0],
 ["2026-08-17", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 516.0, 516.0],
 ["2026-07-24", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 516.0, 204.0],
 ["2026-03-20", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 4080.0, 4080.0],

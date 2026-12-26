@@ -1,4 +1,4 @@
-{"t":"AVAV","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"AVAV","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 63.12],
 ["2021-12-28", 62.8],
@@ -1256,6 +1256,14 @@
 ["2026-12-23", 137.47],
 ["2026-12-24", 135.39]],
 "a":[
+["2026-12-09", "RBC Capital", "Sector Perform", "Sector Perform", "reiterate", 150.0, 150.0],
+["2026-12-09", "Piper Sandler", "Overweight", "Overweight", "reiterate", 223.0, 235.0],
+["2026-12-09", "Citizens", "Market Outperform", "Market Outperform", "reiterate", 170.0, 170.0],
+["2026-12-09", "Stifel", "Buy", "Buy", "pt_change", 182.0, 220.0],
+["2026-12-09", "BTIG", "Buy", "Buy", "reiterate", 205.0, 205.0],
+["2026-12-09", "Needham", "Buy", "Buy", "reiterate", 225.0, 225.0],
+["2026-12-07", "RBC Capital", "Sector Perform", "Sector Perform", "pt_change", 150.0, 180.0],
+["2026-11-24", "Mizuho", "", "Outperform", "initiate", 180.0, null],
 ["2026-11-02", "Keybanc", "Overweight", "Overweight", "pt_change", 200.0, 220.0],
 ["2026-10-22", "Oppenheimer", "", "Outperform", "initiate", 205.0, null],
 ["2026-10-19", "Citizens", "Market Outperform", "Market Outperform", "pt_change", 170.0, 230.0],

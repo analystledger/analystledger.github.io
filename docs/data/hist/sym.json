@@ -1,4 +1,4 @@
-{"t":"SYM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SYM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 9.99],
 ["2021-12-28", 9.96],
@@ -1256,6 +1256,12 @@
 ["2026-12-23", 33.62],
 ["2026-12-24", 34.07]],
 "a":[
+["2026-12-09", "UBS", "Sell", "Neutral", "upgrade", 45.0, null],
+["2026-11-25", "Keybanc", "Overweight", "Overweight", "pt_change", 58.0, 70.0],
+["2026-11-24", "Craig-Hallum", "Buy", "Buy", "pt_change", 50.0, 65.0],
+["2026-11-24", "Oppenheimer", "Outperform", "Outperform", "pt_change", 87.0, 85.0],
+["2026-11-24", "Goldman Sachs", "Sell", "Sell", "pt_change", 33.0, 42.0],
+["2026-11-24", "Needham", "Buy", "Buy", "pt_change", 65.0, 60.0],
 ["2026-11-11", "Jefferies", "", "Hold", "initiate", 35.0, null],
 ["2026-10-22", "TD Cowen", "Buy", "Buy", "pt_change", 70.0, 75.0],
 ["2026-09-15", "Needham", "Buy", "Buy", "pt_change", 60.0, 75.0],

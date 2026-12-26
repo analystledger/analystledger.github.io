@@ -1,4 +1,4 @@
-{"t":"ALL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ALL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 116.08],
 ["2021-12-28", 117.09],
@@ -1256,6 +1256,12 @@
 ["2026-12-23", 260.9],
 ["2026-12-24", 264.27]],
 "a":[
+["2026-12-07", "Cantor Fitzgerald", "Neutral", "Overweight", "upgrade", 286.0, 242.0],
+["2026-12-03", "Barclays", "Underweight", "Underweight", "pt_change", 221.0, 228.0],
+["2026-12-01", "Argus Research", "Hold", "Hold", "reiterate", null, null],
+["2026-11-20", "Mizuho", "Outperform", "Outperform", "pt_change", 311.0, 295.0],
+["2026-11-17", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 275.0, 260.0],
+["2026-11-16", "JP Morgan", "Overweight", "Overweight", "pt_change", 291.0, 292.0],
 ["2026-11-10", "UBS", "Neutral", "Neutral", "pt_change", 283.0, 275.0],
 ["2026-11-10", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 260.0, 240.0],
 ["2026-11-10", "Keefe, Bruyette & Woods", "Underperform", "Underperform", "pt_change", 241.0, 232.0],

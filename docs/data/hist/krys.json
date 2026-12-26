@@ -1,4 +1,4 @@
-{"t":"KRYS","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"KRYS","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 70.06],
 ["2021-12-28", 69.78],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 352.86],
 ["2026-12-24", 353.01]],
 "a":[
+["2026-12-08", "Evercore ISI Group", "Outperform", "Outperform", "pt_change", 389.0, 380.0],
+["2026-12-08", "JP Morgan", "", "Overweight", "initiate", 385.0, null],
+["2026-11-25", "RBC Capital", "Outperform", "Outperform", "pt_change", 385.0, 375.0],
 ["2026-11-03", "Citigroup", "Buy", "Buy", "pt_change", 412.0, 416.0],
 ["2026-11-03", "TD Cowen", "Buy", "Buy", "pt_change", 380.0, 403.0],
 ["2026-11-03", "RBC Capital", "Outperform", "Outperform", "pt_change", 375.0, 400.0],

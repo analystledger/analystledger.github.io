@@ -1,4 +1,4 @@
-{"t":"BAC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"BAC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 44.64],
 ["2021-12-28", 44.7],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 46.89],
 ["2026-12-24", 47.45]],
 "a":[
+["2026-12-08", "Wells Fargo", "Overweight", "Overweight", "pt_change", 58.0, 64.0],
+["2026-12-04", "Morgan Stanley", "Overweight", "Equal-Weight", "downgrade", 58.0, 61.0],
+["2026-11-30", "Rothschild & Co", "", "Neutral", "initiate", 54.0, null],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 62.0, 67.0],
 ["2026-10-30", "JP Morgan", "Overweight", "Overweight", "pt_change", 59.5, 62.0],
 ["2026-10-15", "Citigroup", "Buy", "Buy", "pt_change", 60.0, 66.0],

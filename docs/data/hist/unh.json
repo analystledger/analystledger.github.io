@@ -1,4 +1,4 @@
-{"t":"UNH","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"UNH","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 499.5],
 ["2021-12-28", 502.94],
@@ -1256,6 +1256,8 @@
 ["2026-12-23", 346.31],
 ["2026-12-24", 350.35]],
 "a":[
+["2026-12-03", "Raymond James", "Outperform", "Strong Buy", "upgrade", 450.0, 450.0],
+["2026-11-20", "TD Cowen", "Hold", "Buy", "upgrade", 455.0, 402.0],
 ["2026-10-27", "Wells Fargo", "Overweight", "Overweight", "pt_change", 487.0, 526.0],
 ["2026-10-27", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 531.0, 529.0],
 ["2026-10-22", "Mizuho", "Outperform", "Outperform", "pt_change", 500.0, 493.0],
@@ -1269,6 +1271,7 @@
 ["2026-10-09", "TD Cowen", "Hold", "Hold", "pt_change", 402.0, 430.0],
 ["2026-07-21", "JP Morgan", "Overweight", "Overweight", "pt_change", 516.0, 466.0],
 ["2026-07-21", "Mizuho", "Outperform", "Outperform", "pt_change", 493.0, 470.0],
+["2026-07-21", "Bernstein", "Outperform", "Outperform", "pt_change", 512.0, 492.0],
 ["2026-07-20", "Barclays", "Overweight", "Overweight", "pt_change", 441.0, 429.0],
 ["2026-07-17", "Morgan Stanley", "Overweight", "Overweight", "pt_change", 529.0, 468.0],
 ["2026-07-17", "Keybanc", "Overweight", "Overweight", "pt_change", 500.0, 475.0],
@@ -1277,6 +1280,7 @@
 ["2026-07-17", "RBC Capital", "Outperform", "Outperform", "pt_change", 478.0, 463.0],
 ["2026-07-17", "UBS", "Buy", "Buy", "pt_change", 490.0, 460.0],
 ["2026-07-16", "Baird", "Underperform", "Neutral", "upgrade", 453.0, 287.0],
+["2026-07-16", "Bernstein", "Outperform", "Outperform", "pt_change", 488.0, 482.0],
 ["2026-07-14", "TD Cowen", "Hold", "Hold", "pt_change", 430.0, 337.0],
 ["2026-07-14", "Truist Securities", "Buy", "Buy", "pt_change", 480.0, 440.0],
 ["2026-07-14", "Keybanc", "Overweight", "Overweight", "pt_change", 475.0, 400.0],

@@ -1,4 +1,4 @@
-{"t":"GME","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"GME","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 37.08],
 ["2021-12-28", 36.62],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 21.4],
 ["2026-12-24", 22.22]],
 "a":[
+["2026-11-24", "Needham", "", "Buy", "initiate", 33.0, null],
 ["2026-11-02", "StoneX", "", "Buy", "initiate", 33.0, null],
 ["2025-06-11", "Wedbush", "Underperform", "Underperform", "reiterate", 13.5, 13.5],
 ["2025-03-31", "Wedbush", "Underperform", "Underperform", "pt_change", 13.5, 10.0],

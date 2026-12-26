@@ -1,4 +1,4 @@
-{"t":"WEX","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"WEX","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 136.79],
 ["2021-12-28", 137.11],
@@ -1260,6 +1260,7 @@
 ["2026-10-30", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 189.0, 178.0],
 ["2026-10-27", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 178.0, 172.0],
 ["2026-09-11", "Piper Sandler", "", "Neutral", "initiate", 209.0, null],
+["2026-07-27", "Cantor Fitzgerald", "Neutral", "Neutral", "pt_change", 178.0, 152.0],
 ["2026-07-24", "Mizuho", "Outperform", "Outperform", "pt_change", 200.0, 170.0],
 ["2026-07-24", "Keefe, Bruyette & Woods", "Outperform", "Outperform", "pt_change", 210.0, 200.0],
 ["2026-07-21", "Morgan Stanley", "Equal-Weight", "Equal-Weight", "pt_change", 172.0, 161.0],

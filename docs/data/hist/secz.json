@@ -1,4 +1,4 @@
-{"t":"SECZ","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SECZ","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2026-07-02", 12.3],
 ["2026-07-06", 10.88],
@@ -124,6 +124,8 @@
 ["2026-12-23", 5.87],
 ["2026-12-24", 5.98]],
 "a":[
+["2026-12-08", "Rothschild & Co", "", "Buy", "initiate", 9.4, null],
+["2026-11-18", "B. Riley Securities", "", "Buy", "initiate", 14.0, null],
 ["2026-11-10", "Citigroup", "Neutral", "Buy", "upgrade", 14.0, 14.0],
 ["2026-11-10", "Needham", "Buy", "Buy", "pt_change", 13.0, 11.0],
 ["2026-11-10", "Rosenblatt", "Buy", "Buy", "pt_change", 12.0, 13.0],

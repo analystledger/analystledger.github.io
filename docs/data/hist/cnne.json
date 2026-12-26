@@ -1,4 +1,4 @@
-{"t":"CNNE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"CNNE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 36.09],
 ["2021-12-28", 36.09],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 16.06],
 ["2026-12-24", 16.38]],
 "a":[
+["2026-11-16", "RBC Capital", "Outperform", "Sector Perform", "downgrade", 18.0, 17.0],
 ["2026-10-09", "RBC Capital", "Outperform", "Outperform", "pt_change", 17.0, 16.0],
 ["2026-08-11", "RBC Capital", "Outperform", "Outperform", "reiterate", 16.0, 16.0],
 ["2026-02-24", "RBC Capital", "Outperform", "Outperform", "pt_change", 16.0, 19.0],

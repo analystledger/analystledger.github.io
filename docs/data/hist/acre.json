@@ -1,4 +1,4 @@
-{"t":"ACRE","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ACRE","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 14.98],
 ["2021-12-28", 14.9],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 3.8],
 ["2026-12-24", 3.84]],
 "a":[
+["2026-11-24", "UBS", "Neutral", "Buy", "upgrade", 4.5, 5.5],
 ["2026-11-09", "Wells Fargo", "Underweight", "Underweight", "pt_change", 3.5, 5.0],
 ["2026-10-09", "Keefe, Bruyette & Woods", "Outperform", "Outperform", "pt_change", 4.5, 5.5],
 ["2026-07-17", "JP Morgan", "Neutral", "Neutral", "pt_change", 5.0, 5.5],

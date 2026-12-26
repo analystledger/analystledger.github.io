@@ -1,4 +1,4 @@
-{"t":"SEZL","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"SEZL","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2023-09-13", 13.51],
 ["2023-09-14", 2.63],
@@ -826,6 +826,9 @@
 ["2026-12-23", 142.97],
 ["2026-12-24", 146.73]],
 "a":[
+["2026-12-04", "Needham", "Buy", "Buy", "reiterate", 220.0, 220.0],
+["2026-12-03", "Jefferies", "", "Buy", "initiate", 175.0, null],
+["2026-11-25", "Wedbush", "", "Outperform", "initiate", 173.0, null],
 ["2026-11-05", "TD Cowen", "Buy", "Buy", "pt_change", 200.0, 160.0],
 ["2026-11-05", "Needham", "Buy", "Buy", "pt_change", 220.0, 172.0],
 ["2026-10-06", "TD Cowen", "Buy", "Buy", "pt_change", 160.0, 165.0],

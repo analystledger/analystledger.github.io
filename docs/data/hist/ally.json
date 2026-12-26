@@ -1,4 +1,4 @@
-{"t":"ALLY","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"ALLY","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 47.63],
 ["2021-12-28", 47.9],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 37.81],
 ["2026-12-24", 38.25]],
 "a":[
+["2026-12-08", "JP Morgan", "Overweight", "Overweight", "pt_change", 40.0, 44.0],
+["2026-12-08", "Piper Sandler", "", "Overweight", "initiate", 44.0, null],
+["2026-12-07", "Citizens", "", "Market Outperform", "initiate", 47.0, null],
 ["2026-11-02", "UBS", "Buy", "Buy", "pt_change", 48.0, 50.0],
 ["2026-10-26", "Truist Securities", "Buy", "Buy", "pt_change", 48.0, 50.0],
 ["2026-10-21", "JP Morgan", "Overweight", "Overweight", "pt_change", 44.0, 43.0],

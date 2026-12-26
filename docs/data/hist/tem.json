@@ -1,4 +1,4 @@
-{"t":"TEM","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"TEM","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2024-06-14", 40.25],
 ["2024-06-17", 36.48],
@@ -636,6 +636,10 @@
 ["2026-12-23", 67.18],
 ["2026-12-24", 66.57]],
 "a":[
+["2026-12-09", "Wells Fargo", "", "Equal-Weight", "initiate", 64.0, null],
+["2026-12-01", "Stifel", "Hold", "Buy", "upgrade", 80.0, 80.0],
+["2026-11-19", "Freedom Capital Markets", "Hold", "Hold", "pt_change", 89.0, 89.0],
+["2026-11-19", "HC Wainwright & Co.", "Buy", "Buy", "reiterate", 85.0, 85.0],
 ["2026-11-03", "Freedom Capital Markets", "Hold", "Hold", "pt_change", 89.0, 73.0],
 ["2026-11-03", "HC Wainwright & Co.", "Buy", "Buy", "pt_change", 85.0, 68.0],
 ["2026-11-03", "Baird", "Outperform", "Outperform", "pt_change", 92.0, 85.0],

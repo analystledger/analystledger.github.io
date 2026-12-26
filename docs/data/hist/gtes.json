@@ -1,4 +1,4 @@
-{"t":"GTES","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"GTES","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 15.79],
 ["2021-12-28", 15.75],
@@ -1256,6 +1256,7 @@
 ["2026-12-23", 23.15],
 ["2026-12-24", 23.32]],
 "a":[
+["2026-12-02", "JP Morgan", "Overweight", "Neutral", "downgrade", 27.0, 34.0],
 ["2026-11-10", "Evercore ISI Group", "In-Line", "In-Line", "pt_change", 30.0, 32.0],
 ["2026-11-02", "DA Davidson", "Neutral", "Neutral", "pt_change", 27.0, 29.0],
 ["2026-11-02", "Wells Fargo", "Equal-Weight", "Equal-Weight", "pt_change", 28.0, 30.0],

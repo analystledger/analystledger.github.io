@@ -1,4 +1,4 @@
-{"t":"VC","src":"Yahoo Finance","updated":"2026-12-25",
+{"t":"VC","src":"Yahoo Finance","updated":"2026-12-26",
 "p":[
 ["2021-12-27", 113.8],
 ["2021-12-28", 112.28],
@@ -1256,6 +1256,9 @@
 ["2026-12-23", 84.12],
 ["2026-12-24", 86.41]],
 "a":[
+["2026-12-04", "Morgan Stanley", "Equal-Weight", "Overweight", "upgrade", 121.0, 130.0],
+["2026-11-24", "Seaport Global", "", "Buy", "initiate", 98.0, null],
+["2026-11-13", "RBC Capital", "Outperform", "Outperform", "pt_change", 102.0, 100.0],
 ["2026-10-28", "Barclays", "Overweight", "Overweight", "pt_change", 105.0, 125.0],
 ["2026-10-23", "UBS", "Buy", "Buy", "pt_change", 96.0, 107.0],
 ["2026-10-23", "JP Morgan", "Overweight", "Overweight", "pt_change", 135.0, 145.0],
