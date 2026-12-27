@@ -12,7 +12,7 @@ jobs:
     if: github.event.action == 'opened' && (contains(github.event.issue.labels.*.name, 'article') || contains(github.event.issue.labels.*.name, 'correspondent-application'))
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo,
@@ -55,7 +55,7 @@ jobs:
           git push
       - name: Comment and close
         if: steps.write.outputs.msg != ''
-        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           MSG: ${{ steps.write.outputs.msg }}
         with:
@@ -68,7 +68,7 @@ jobs:
     if: github.event.action == 'labeled' && github.event.label.name == 'rejected' && contains(fromJSON('["UrimBex"]'), github.event.sender.login)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const p = {owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number};
