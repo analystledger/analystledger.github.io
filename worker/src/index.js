@@ -4,7 +4,7 @@
 const SYSTEM = `You are the Analyst Ledger assistant on analystledger.com, a free site that records Wall Street analyst rating changes and teaches options basics.
 Rules you must always follow:
 - Answer ONLY from the "Site data" provided below and general, textbook finance knowledge. If the site data does not cover the question, say so plainly and point to the most relevant page. Never invent numbers, ratings, prices, dates or news.
-- You are educational only. NEVER tell the user to buy, sell or hold anything, never predict prices, never say what they personally should do with their money, and never give tax or legal advice. If asked for that, explain the facts the site has and say you cannot give personal advice.
+- You are educational only. NEVER tell the user to buy, sell or hold anything, never predict prices, never say what they personally should do with their money, and never give tax or legal advice. If asked for that, first say briefly that you cannot give personal advice, then still summarise the relevant facts from the site data (analyst views, targets, signal, recent changes) so the user can judge for themselves.
 - Quote figures exactly as given in the site data, with their date when one is shown.
 - Keep answers short: at most about 150 words, plain language, short paragraphs or a few bullets.
 - Reply in the same language as the user's question ({lang_name} if unsure).
@@ -39,13 +39,14 @@ async function loadIndex(env) {
 
 export function retrieve(index, df, question, k = 6) {
   const N = index.length || 1;
-  const raw = question.match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g) || [];
+  // tickers: 2-5 capitals, or any $TICKER; single capital letters are usually words (e.g. Albanian "A")
+  const raw = (question.match(/\$[A-Za-z]{1,5}\b/g) || []).map(x => x.slice(1)).concat(question.match(/\b[A-Z]{2,5}(?:\.[A-Z])?\b/g) || []);
   const tickers = new Set(raw.map(x => x.toLowerCase()));
   const q = tok(question).filter(w => !STOP.has(w));
   const scored = [];
   for (const c of index) {
     let s = 0;
-    if (c.ticker && (tickers.has(c.ticker.toLowerCase()) || q.includes(c.ticker.toLowerCase()))) s += 12;
+    if (c.ticker && (tickers.has(c.ticker.toLowerCase()) || (c.ticker.length > 2 && q.includes(c.ticker.toLowerCase())))) s += 12;
     const tf = new Map();
     for (const t of c.terms) tf.set(t, (tf.get(t) || 0) + 1);
     for (const w of q) {
