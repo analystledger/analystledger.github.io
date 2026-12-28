@@ -1405,5 +1405,44 @@
   "long": "Sector move: Bitcoin rose 5.1% since 00:00 UTC as of 00:52 UTC.\n\n• $MSTR +7.3%\n• $COIN +3.6%\n• $MARA +2.7%\n\nThis is an automatic price alert: it shows what moved, not why. Our news page adds the cause when a reliable source reports one: https://analystledger.com/news.html\n\n#crypto #stocks",
   "source": "rules",
   "posted_utc": "2026-12-25 01:02"
+ },
+ {
+  "id": "news-macro-us-strikes-cuba-futures-slip-2026-12-28",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "US strikes Cuba; futures slip, defense gains",
+  "card_lines": [
+   "S&P 500 futures -0.6%, Nasdaq 100 up to -1%",
+   "$LMT $RTX $NOC up about 1% premarket",
+   "$RCL $CCL $NCLH each down more than 2%"
+  ],
+  "short": "US strikes on Havana drone and missile sites pushed S&P 500 futures down 0.6%. $LMT and $RTX rose ~1%; $DAL and $AAL fell 1.5%, cruise lines 2%+. https://analystledger.com/news.html #stocks #geopolitics",
+  "long": "US strikes on Cuba's drone and missile program added a fresh geopolitical risk to a market already digesting new chip export curbs.\n\n• Trump said a military facility and naval shipyard in Havana were destroyed; Cuba gave no immediate confirmation\n• S&P 500 futures fell ~0.6%; $LMT, $RTX and $NOC rose about 1% premarket\n• $DAL and $AAL lost 1.5%; $RCL, $CCL and $NCLH each fell more than 2%\n\nSources: https://analystledger.com/news.html\n\n#stocks #geopolitics #AnalystLedger"
+ },
+ {
+  "id": "news-semis-chip-bill-law-without-signature-2026-12-28",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "Chip export bill to become law unsigned",
+  "card_lines": [
+   "$MU -3.3%, $INTC -2.7% premarket",
+   "$NVDA and $AMD each -2.6%, $AVGO -1%",
+   "Bill bars licenses for Blackwell sales to China"
+  ],
+  "short": "Trump will let the AI chip export bill become law without signing it, reversing his Christmas Eve pledge. $MU fell 3.3% and $NVDA 2.6% premarket. https://analystledger.com/news.html #semiconductors #China",
+  "long": "President Trump reversed course and said the Export Controls Modernization Act will become law without his signature, putting China-exposed chipmakers back in focus.\n\n• The law bars Commerce licenses for 'restricted' chips such as Nvidia's Blackwell to Chinese firms\n• $MU fell 3.3%, $INTC 2.7%, $NVDA and $AMD 2.6% each in premarket trading\n• Beijing has threatened countermeasures; Korea's Kospi fell 2.1%\n\nSources: https://analystledger.com/news.html\n\n#semiconductors #China #AnalystLedger"
+ },
+ {
+  "id": "news-orcl-openai-q4-miss-report-hits-suppliers-2026-12-28",
+  "status": "pending",
+  "kicker": "Market news",
+  "title": "OpenAI Q4 miss report hits AI suppliers",
+  "card_lines": [
+   "$CRWV -5.6%, $NBIS -5.1% premarket",
+   "$ORCL -3.6%; holds $300B OpenAI contract",
+   "OpenAI cash burn $13.5B last quarter (FT)"
+  ],
+  "short": "OpenAI reportedly missed internal Q4 targets and burned $13.5B in the quarter, per the FT. $CRWV fell 5.6%, $NBIS 5.1% and $ORCL 3.6% premarket. https://analystledger.com/news.html #AI #stocks",
+  "long": "A Financial Times report that OpenAI fell short of its own fourth-quarter goals put pressure on the companies counting on its compute spending.\n\n• Revenue growth reportedly slowed after a $50B annualized run rate over the summer; quarterly cash burn was $13.5B\n• $CRWV fell 5.6% and $NBIS 5.1% premarket\n• $ORCL, which has a $300B multiyear OpenAI contract, slipped 3.6%\n\nSources: https://analystledger.com/news.html\n\n#AI #stocks #AnalystLedger"
  }
 ]

@@ -1,5 +1,103 @@
 [
  {
+  "id": "orcl-openai-q4-miss-report-hits-suppliers-2026-12-28",
+  "date": "2026-12-28 09:00 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "OpenAI reportedly misses internal Q4 targets, dragging CoreWeave, Nebius and Oracle lower",
+  "summary": "The Financial Times reported that OpenAI's fourth-quarter results fell short of internal goals as revenue growth slowed after it reached a $50 billion annualized run rate over the summer, with cash burn of $13.5 billion in the latest quarter and about $600 billion of compute spending planned through 2030. CoreWeave fell 5.6%, Nebius 5.1% and Oracle 3.6% in Monday premarket trading; Oracle holds a $300 billion multiyear contract with OpenAI.",
+  "why": "The report tests the AI-infrastructure trade built on OpenAI's spending commitments, with read-through to cloud providers, data-center developers and chip suppliers that count it as a major customer. Open questions include whether investor pressure leads OpenAI to scale back compute orders, how it affects a reported first-half 2027 IPO plan, and the figures are unconfirmed by the company.",
+  "tickers": [
+   "ORCL",
+   "CRWV",
+   "NBIS"
+  ],
+  "sources": [
+   {
+    "name": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91"
+   },
+   {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
+   }
+  ]
+ },
+ {
+  "id": "smci-seeks-75-pct-more-authorized-shares-2026-12-28",
+  "date": "2026-12-28 08:18 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Super Micro slides 7% overnight after seeking 75% more authorized shares",
+  "summary": "Super Micro Computer asked shareholders to lift its authorized common stock to 1.75 billion from 1 billion shares, a board-approved amendment to go before its February annual meeting; it had 661.5 million shares outstanding as of December 7, leaving about 338.5 million authorized but unissued. The company cited a need for financial flexibility to fund expansion and repay debt, and said much of the unissued capacity must be reserved for outstanding convertible securities; the stock fell about 7% in overnight trading.",
+  "why": "The request revives dilution worries for AI-server makers funding rapid growth with convertible debt, a theme relevant to peers such as Dell and Hewlett Packard Enterprise. Approval would not itself issue shares, so the open question is whether and when Super Micro taps the new capacity, given an earlier CFO comment that no capital raise was planned for at least a year.",
+  "tickers": [
+   "SMCI"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-smci-down-7-overnight-081852979.html"
+   }
+  ]
+ },
+ {
+  "id": "macro-us-strikes-cuba-futures-slip-2026-12-28",
+  "date": "2026-12-28 02:30 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "US strikes Cuba's drone and missile sites, knocking futures lower as defense stocks gain",
+  "summary": "President Trump said US forces hit a military facility and a naval shipyard in the Port of Havana to eliminate Cuba's drone and missile program, warning of a far heavier attack if Havana retaliates; Cuba gave no immediate official confirmation. S&P 500 futures fell about 0.6% and Nasdaq 100 futures as much as 1% in premarket trading, while Lockheed Martin, RTX and Northrop Grumman rose about 1%, Delta and American Airlines lost 1.5% and Royal Caribbean, Carnival and Norwegian Cruise Line each fell more than 2%.",
+  "why": "The strikes add a new geopolitical risk premium on top of the looming chip export law, touching defense contractors, Caribbean-exposed airlines and cruise operators, and oil, where Brent held near $88 a barrel. The key unknowns are whether Cuba responds militarily and whether the operation widens, while Trump said no ground troops were involved and that US officials had been in contact with Cuban leaders beforehand.",
+  "tickers": [
+   "LMT",
+   "RTX",
+   "NOC",
+   "RCL",
+   "CCL"
+  ],
+  "sources": [
+   {
+    "name": "AP via ABC News",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-rtx-rise-us-120551039.html"
+   }
+  ]
+ },
+ {
+  "id": "semis-chip-bill-law-without-signature-2026-12-28",
+  "date": "2026-12-28 01:35 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Trump lets AI chip export bill become law unsigned, sending Nvidia and Micron lower",
+  "summary": "Reversing his Christmas Eve pledge to sign it, President Trump said he will let the Export Controls Modernization Act become law without his signature, calling it unnecessary and harmful to US-China ties and American farmers; the bill bars Commerce from licensing 'restricted' chips such as Nvidia's Blackwell to Chinese firms and requires 15 days' notice to Congress for 'covered' chips such as the H200. Chip stocks fell in premarket trading Monday, led by Micron down 3.3%, Intel 2.7%, Nvidia and AMD 2.6% each and Broadcom 1%, while South Korea's Kospi dropped 2.1%.",
+  "why": "The law also curbs Chinese access to advanced chips through cloud providers and requires tracking of AI data-center chips shipped abroad, extending the read-through from Nvidia to hyperscalers and memory makers; Mizuho's Jordan Klein expects Nvidia, Intel and Micron to lag in at least the first quarter of 2027. The main open question is how Beijing, which has threatened countermeasures, retaliates just after the two sides extended their tariff truce.",
+  "tickers": [
+   "NVDA",
+   "MU",
+   "INTC",
+   "AMD",
+   "AVGO"
+  ],
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+   },
+   {
+    "name": "Investing.com via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html"
+   }
+  ]
+ },
+ {
   "id": "sftby-sb-energy-ipo-paused-ohio-2026-12-25",
   "date": "2026-12-25 06:00 UTC",
   "impact": "medium",
