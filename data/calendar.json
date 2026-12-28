@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "earnings_updated": "2026-12-26",
+ "updated": "2026-12-28",
+ "earnings_updated": "2026-12-28",
  "earnings": [
   {
    "date": "2026-12-29",
@@ -3162,6 +3162,20 @@
   {
    "date": "2027-02-18",
    "ticker": "YETI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-19",
+   "ticker": "HBM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-19",
+   "ticker": "MNOV",
    "hour": "",
    "quarter": null,
    "year": null

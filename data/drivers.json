@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "cycle": {
   "direction": "hike",
   "text": "The Fed raised rates to 4.00-4.25% on 9 Dec 2026 and signals two more hikes in 2027.",
@@ -191,7 +191,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "8 positive and 17 negative of 38 NVDA stories in the last 45 days."
+     "text": "8 positive and 18 negative of 39 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -231,6 +231,13 @@
    "next_earnings": null,
    "news": [
     {
+     "date": "2026-12-28",
+     "cat": "Regulation & legal",
+     "headline": "Trump lets AI chip export bill become law unsigned, sending Nvidia and Micron lower",
+     "tone": -1,
+     "id": "semis-chip-bill-law-without-signature-2026-12-28"
+    },
+    {
      "date": "2026-12-25",
      "cat": "Other",
      "headline": "SoftBank pauses SB Energy's $5–7 billion IPO behind $500 billion Ohio AI campus",
@@ -257,13 +264,6 @@
      "headline": "SpaceX reportedly plans about $250 billion of Nvidia chip purchases in 2027",
      "tone": 0,
      "id": "nvda-spcx-250b-chip-purchases-2027-report-2026-12-23"
-    },
-    {
-     "date": "2026-12-23",
-     "cat": "Regulation & legal",
-     "headline": "Trump warns chip export bill risks a large-scale trade war, hinting at a veto",
-     "tone": -1,
-     "id": "semis-trump-signals-veto-chip-export-bill-2026-12-23"
     }
    ],
    "fundamentals": {
@@ -456,7 +456,7 @@
      "name": "Company news",
      "dir": "pos",
      "str": "Medium",
-     "text": "2 positive and 0 negative of 4 INTC stories in the last 45 days."
+     "text": "2 positive and 1 negative of 5 INTC stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -495,6 +495,13 @@
    "pos": 2,
    "next_earnings": "2027-01-28",
    "news": [
+    {
+     "date": "2026-12-28",
+     "cat": "Regulation & legal",
+     "headline": "Trump lets AI chip export bill become law unsigned, sending Nvidia and Micron lower",
+     "tone": -1,
+     "id": "semis-chip-bill-law-without-signature-2026-12-28"
+    },
     {
      "date": "2026-12-22",
      "cat": "Products & contracts",
@@ -712,9 +719,9 @@
     },
     {
      "name": "Company news",
-     "dir": "pos",
-     "str": "Medium",
-     "text": "2 positive and 1 negative of 5 NBIS stories in the last 45 days."
+     "dir": "neu",
+     "str": "Low",
+     "text": "2 positive and 2 negative of 6 NBIS stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -750,9 +757,16 @@
     }
    ],
    "neg": 11,
-   "pos": 4,
+   "pos": 2,
    "next_earnings": "2027-02-11",
    "news": [
+    {
+     "date": "2026-12-28",
+     "cat": "Other",
+     "headline": "OpenAI reportedly misses internal Q4 targets, dragging CoreWeave, Nebius and Oracle lower",
+     "tone": -1,
+     "id": "orcl-openai-q4-miss-report-hits-suppliers-2026-12-28"
+    },
     {
      "date": "2026-12-17",
      "cat": "Sector alert",
@@ -780,13 +794,6 @@
      "headline": "CoreWeave raises $3 billion from Jane Street at a 25% premium, with $95 warrants attached",
      "tone": 1,
      "id": "crwv-jane-street-3b-stock-warrants-2026-12-07"
-    },
-    {
-     "date": "2026-11-23",
-     "cat": "Leadership",
-     "headline": "Nvidia reinstates Jensen Huang as CEO; shares jump about 30%",
-     "tone": 1,
-     "id": "nvda-huang-reinstated-2026-11-23"
     }
    ],
    "fundamentals": {
@@ -1221,9 +1228,9 @@
     },
     {
      "name": "Company news",
-     "dir": "neu",
-     "str": "Low",
-     "text": "3 positive and 3 negative of 8 CRWV stories in the last 45 days."
+     "dir": "neg",
+     "str": "Medium",
+     "text": "3 positive and 4 negative of 9 CRWV stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1258,10 +1265,17 @@
      "text": "S&P 500 down 4.0% over about 3 months."
     }
    ],
-   "neg": 8,
+   "neg": 10,
    "pos": 4,
    "next_earnings": null,
    "news": [
+    {
+     "date": "2026-12-28",
+     "cat": "Other",
+     "headline": "OpenAI reportedly misses internal Q4 targets, dragging CoreWeave, Nebius and Oracle lower",
+     "tone": -1,
+     "id": "orcl-openai-q4-miss-report-hits-suppliers-2026-12-28"
+    },
     {
      "date": "2026-12-17",
      "cat": "Sector alert",
@@ -1289,13 +1303,6 @@
      "headline": "Nscale halts $45 billion Anthropic data center build pending financing, hitting AI stocks",
      "tone": -1,
      "id": "nscale-anthropic-data-center-pause-2026-12-10"
-    },
-    {
-     "date": "2026-12-07",
-     "cat": "Products & contracts",
-     "headline": "CoreWeave raises $3 billion from Jane Street at a 25% premium, with $95 warrants attached",
-     "tone": 1,
-     "id": "crwv-jane-street-3b-stock-warrants-2026-12-07"
     }
    ],
    "fundamentals": {
