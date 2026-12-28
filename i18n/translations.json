@@ -3849,6 +3849,156 @@
    "de": "Der Assistent „KI fragen“ sendet Ihre eingegebene Frage und die letzten Nachrichten dieses Gesprächs an unseren Assistenzdienst auf Cloudflare Workers, wo ein KI-Modell auf den Servern von Cloudflare die Antwort schreibt. Wir speichern weder Fragen noch Antworten und nutzen sie nicht zum Trainieren von Modellen. Ihre IP-Adresse wird nur für einen kurzfristigen Zähler verwendet, der begrenzt, wie viele Fragen pro Minute gesendet werden können. Bitte geben Sie keine persönlichen oder Kontodaten in den Assistenten ein.",
    "sq": "Asistenti „Pyet AI” dërgon pyetjen që shkruani dhe mesazhet e fundit të asaj bisede te shërbimi ynë i asistentit në Cloudflare Workers, ku një model AI në serverët e Cloudflare shkruan përgjigjen. Ne nuk ruajmë pyetjet ose përgjigjet dhe nuk i përdorim për të trajnuar modele. Adresa juaj IP përdoret vetëm për një numërues afatshkurtër që kufizon sa pyetje mund të dërgohen në minutë. Ju lutemi mos shkruani të dhëna personale ose të llogarisë në asistent.",
    "sr": "Asistent „Pitaj AI“ šalje pitanje koje upišete i poslednjih nekoliko poruka tog razgovora našem servisu asistenta na Cloudflare Workers, gde AI model na Cloudflare serverima piše odgovor. Ne čuvamo pitanja ni odgovore i ne koristimo ih za treniranje modela. Vaša IP adresa se koristi samo za kratkoročni brojač koji ograničava koliko pitanja može da se pošalje u minuti. Molimo ne unosite lične podatke ili podatke o nalogu u asistenta."
+  },
+  "New: Ask AI": {
+   "de": "Neu: KI fragen",
+   "sq": "E re: Pyet AI",
+   "sr": "Novo: Pitaj AI"
+  },
+  "our own AI assistant answers questions about analyst ratings, price targets, the Ledger signal and these strategies, from this site's data, in four languages.": {
+   "de": "unser eigener KI-Assistent beantwortet Fragen zu Analystenbewertungen, Kurszielen, dem Ledger-Signal und diesen Strategien – aus den Daten dieser Website, in vier Sprachen.",
+   "sq": "asistenti ynë AI u përgjigjet pyetjeve për vlerësimet e analistëve, çmimet e synuara, sinjalin Ledger dhe këto strategji, nga të dhënat e kësaj faqeje, në katër gjuhë.",
+   "sr": "naš AI asistent odgovara na pitanja o ocenama analitičara, ciljnim cenama, Ledger signalu i ovim strategijama, iz podataka ovog sajta, na četiri jezika."
+  },
+  "Ask a question →": {
+   "de": "Frage stellen →",
+   "sq": "Bëni një pyetje →",
+   "sr": "Postavite pitanje →"
+  },
+  "Our strategy: the Analyst Ledger wheel": {
+   "de": "Unsere Strategie: das Analyst-Ledger-Wheel",
+   "sq": "Strategjia jonë: wheel-i i Analyst Ledger",
+   "sr": "Naša strategija: Analyst Ledger wheel"
+  },
+  "The rules we follow ourselves in a practice (paper) account at Interactive Brokers. Every week: sell cash-secured puts on a fixed list of large stocks and index funds; if shares are assigned, sell covered calls at or above their cost.": {
+   "de": "Die Regeln, denen wir selbst in einem Übungskonto (Papierhandel) bei Interactive Brokers folgen. Jede Woche: gedeckte Puts auf eine feste Liste großer Aktien und Indexfonds verkaufen; werden Aktien zugeteilt, Covered Calls zum Einstandspreis oder darüber verkaufen.",
+   "sq": "Rregullat që ndjekim vetë në një llogari praktike (letër) në Interactive Brokers. Çdo javë: shesim put të mbuluara me para mbi një listë fikse aksionesh të mëdha dhe fondesh indeksi; nëse na caktohen aksionet, shesim call të mbuluara në ose mbi koston e tyre.",
+   "sr": "Pravila koja i sami sledimo na probnom (papirnom) računu kod Interactive Brokers. Svake nedelje: prodajemo put opcije pokrivene gotovinom na fiksnoj listi velikih akcija i indeksnih fondova; ako nam akcije budu dodeljene, prodajemo pokrivene call opcije na nivou ili iznad njihove cene."
+  },
+  "<b>Rule A — trend:</b> sell a put only if the last close is above the 50-day average.": {
+   "de": "<b>Regel A – Trend:</b> Put nur verkaufen, wenn der letzte Schlusskurs über dem 50-Tage-Durchschnitt liegt.",
+   "sq": "<b>Rregulli A — trendi:</b> shesim put vetëm nëse mbyllja e fundit është mbi mesataren 50-ditore.",
+   "sr": "<b>Pravilo A — trend:</b> put prodajemo samo ako je poslednja zatvarajuća cena iznad 50-dnevnog proseka."
+  },
+  "<b>Rule C — fundamentals:</b> revenue growing year on year, and no Sell rating or downgrade from a top-10 firm in the last 30 days (index funds exempt).": {
+   "de": "<b>Regel C – Fundamentaldaten:</b> Umsatz wächst gegenüber dem Vorjahr, und keine Verkaufsempfehlung oder Herabstufung durch eine Top-10-Firma in den letzten 30 Tagen (Indexfonds ausgenommen).",
+   "sq": "<b>Rregulli C — të dhënat themelore:</b> të ardhurat rriten krahasuar me një vit më parë dhe asnjë vlerësim Shit apo ulje nga një prej 10 firmave kryesore në 30 ditët e fundit (fondet e indeksit përjashtohen).",
+   "sr": "<b>Pravilo C — osnovni pokazatelji:</b> prihod raste u odnosu na prethodnu godinu i nema ocene Prodaj ni sniženja od firme iz top 10 u poslednjih 30 dana (indeksni fondovi izuzeti)."
+  },
+  "<b>Rule L — liquidity:</b> a real bid, open interest of 100 or more, and a spread no wider than 20% of the mid price; otherwise take the next strike nearer the price, or skip.": {
+   "de": "<b>Regel L – Liquidität:</b> ein echtes Geldgebot, Open Interest von mindestens 100 und ein Spread von höchstens 20 % des Mittelkurses; sonst den nächsten Strike näher am Kurs nehmen oder aussetzen.",
+   "sq": "<b>Rregulli L — likuiditeti:</b> një ofertë blerjeje reale, open interest 100 ose më shumë dhe diferencë jo më e madhe se 20% e çmimit të mesëm; përndryshe marrim strike-un tjetër më afër çmimit, ose e anashkalojmë.",
+   "sr": "<b>Pravilo L — likvidnost:</b> stvarna ponuda za kupovinu, open interest od najmanje 100 i raspon ne veći od 20% srednje cene; u suprotnom uzimamo sledeći strajk bliži ceni ili preskačemo."
+  },
+  "<b>Rule B2 — falling shares:</b> if assigned shares close a Friday more than 15% below the assignment price, check the latest quarter: revenue up or flat → keep them and keep selling calls; revenue down → sell. Always sell 35% or more below.": {
+   "de": "<b>Regel B2 – fallende Aktien:</b> Schließen zugeteilte Aktien an einem Freitag mehr als 15 % unter dem Zuteilungspreis, das letzte Quartal prüfen: Umsatz gestiegen oder gleich → behalten und weiter Calls verkaufen; Umsatz gesunken → verkaufen. Bei 35 % oder mehr darunter immer verkaufen.",
+   "sq": "<b>Rregulli B2 — aksionet në rënie:</b> nëse aksionet e caktuara mbyllen një të premte më shumë se 15% nën çmimin e caktimit, shohim tremujorin e fundit: të ardhurat rritur ose njësoj → i mbajmë dhe vazhdojmë të shesim call; të ardhurat ulur → i shesim. Gjithmonë i shesim kur janë 35% ose më shumë më poshtë.",
+   "sr": "<b>Pravilo B2 — akcije u padu:</b> ako dodeljene akcije u petak zatvore više od 15% ispod cene dodele, proveravamo poslednji kvartal: prihod porastao ili isti → zadržavamo ih i nastavljamo da prodajemo call opcije; prihod pao → prodajemo. Uvek prodajemo na 35% ili više ispod."
+  },
+  "<b>Always:</b> take profit at 50%; no trades through earnings, Fed meetings, IPOs or mergers; risk 1–2% per trade; covered or cash-secured only.": {
+   "de": "<b>Immer:</b> Gewinn bei 50 % mitnehmen; keine Positionen über Quartalszahlen, Fed-Sitzungen, Börsengänge oder Fusionen; 1–2 % Risiko pro Trade; nur gedeckt.",
+   "sq": "<b>Gjithmonë:</b> marrim fitimin në 50%; asnjë pozicion gjatë raporteve të fitimeve, mbledhjeve të Fed-it, IPO-ve ose bashkimeve; rrezik 1–2% për tregti; vetëm të mbuluara.",
+   "sr": "<b>Uvek:</b> uzimamo profit na 50%; bez pozicija tokom izveštaja o zaradi, sastanaka Fed-a, IPO-a ili spajanja; rizik 1–2% po trgovini; samo pokriveno."
+  },
+  "Tested {p}": {
+   "de": "Getestet {p}",
+   "sq": "Testuar {p}",
+   "sr": "Testirano {p}"
+  },
+  "{s}. Profit in US dollars; option prices modelled from volatility, not real fills.": {
+   "de": "{s}. Gewinn in US-Dollar; Optionspreise aus der Volatilität modelliert, keine echten Ausführungen.",
+   "sq": "{s}. Fitimi në dollarë amerikanë; çmimet e opsioneve të modeluara nga volatiliteti, jo ekzekutime reale.",
+   "sr": "{s}. Dobit u američkim dolarima; cene opcija modelovane iz volatilnosti, ne stvarna izvršenja."
+  },
+  "Year": {
+   "de": "Jahr",
+   "sq": "Viti",
+   "sr": "Godina"
+  },
+  "All rules": {
+   "de": "Alle Regeln",
+   "sq": "Të gjitha rregullat",
+   "sr": "Sva pravila"
+  },
+  "Without Rule A": {
+   "de": "Ohne Regel A",
+   "sq": "Pa rregullin A",
+   "sr": "Bez pravila A"
+  },
+  "Buy and hold 100 shares": {
+   "de": "100 Aktien kaufen und halten",
+   "sq": "Blej dhe mbaj 100 aksione",
+   "sr": "Kupi i drži 100 akcija"
+  },
+  "Total": {
+   "de": "Gesamt",
+   "sq": "Gjithsej",
+   "sr": "Ukupno"
+  },
+  "What it shows: the rules lost less in the falling year (2022) but earned less than simply holding in the rising years. The old 15% stop-loss rule made only {o} over the same period, so we replaced it with Rule B2.": {
+   "de": "Was es zeigt: Im fallenden Jahr (2022) verloren die Regeln weniger, in den steigenden Jahren verdienten sie aber weniger als einfaches Halten. Die alte 15-%-Stop-Loss-Regel brachte im selben Zeitraum nur {o}, deshalb haben wir sie durch Regel B2 ersetzt.",
+   "sq": "Çfarë tregon: rregullat humbën më pak në vitin me rënie (2022), por fituan më pak se mbajtja e thjeshtë në vitet me rritje. Rregulli i vjetër stop-loss 15% solli vetëm {o} në të njëjtën periudhë, prandaj e zëvendësuam me rregullin B2.",
+   "sr": "Šta pokazuje: pravila su izgubila manje u godini pada (2022), ali su zaradila manje od običnog držanja u godinama rasta. Staro pravilo stop-loss od 15% donelo je samo {o} u istom periodu, pa smo ga zamenili pravilom B2."
+  },
+  "Live practice so far": {
+   "de": "Bisherige Live-Übung",
+   "sq": "Praktika e drejtpërdrejtë deri tani",
+   "sr": "Dosadašnja praksa uživo"
+  },
+  "after week {w}, {d}": {
+   "de": "nach Woche {w}, {d}",
+   "sq": "pas javës {w}, {d}",
+   "sr": "posle nedelje {w}, {d}"
+  },
+  "options {a}, shares {b} (not yet sold), together {c}.": {
+   "de": "Optionen {a}, Aktien {b} (noch nicht verkauft), zusammen {c}.",
+   "sq": "opsionet {a}, aksionet {b} (ende të pashitura), gjithsej {c}.",
+   "sr": "opcije {a}, akcije {b} (još neprodate), ukupno {c}."
+  },
+  "Questions about these rules? Ask our assistant:": {
+   "de": "Fragen zu diesen Regeln? Fragen Sie unseren Assistenten:",
+   "sq": "Pyetje për këto rregulla? Pyetni asistentin tonë:",
+   "sr": "Pitanja o ovim pravilima? Pitajte našeg asistenta:"
+  },
+  "Past results do not predict future ones. This is information, not financial advice.": {
+   "de": "Vergangene Ergebnisse sagen künftige nicht voraus. Dies ist eine Information, keine Finanzberatung.",
+   "sq": "Rezultatet e kaluara nuk parashikojnë ato të ardhshme. Ky është informacion, jo këshillë financiare.",
+   "sr": "Prošli rezultati ne predviđaju buduće. Ovo je informacija, ne finansijski savet."
+  },
+  "our own assistant explains ratings, targets and strategies from this site's data; it never places trades": {
+   "de": "unser eigener Assistent erklärt Bewertungen, Kursziele und Strategien aus den Daten dieser Website; er handelt nie",
+   "sq": "asistenti ynë shpjegon vlerësimet, çmimet e synuara dhe strategjitë nga të dhënat e kësaj faqeje; nuk bën kurrë tregti",
+   "sr": "naš asistent objašnjava ocene, ciljne cene i strategije iz podataka ovog sajta; nikada ne trguje"
+  },
+  "Analyst Ledger wheel (our own rules)": {
+   "de": "Analyst-Ledger-Wheel (unsere eigenen Regeln)",
+   "sq": "Wheel-i i Analyst Ledger (rregullat tona)",
+   "sr": "Analyst Ledger wheel (naša pravila)"
+  },
+  "Analyst Ledger's own practice (paper) account at Interactive Brokers, since December 2026": {
+   "de": "Übungskonto (Papierhandel) von Analyst Ledger bei Interactive Brokers, seit Dezember 2026",
+   "sq": "Llogaria praktike (letër) e Analyst Ledger në Interactive Brokers, që nga dhjetori 2026",
+   "sr": "Probni (papirni) račun Analyst Ledgera kod Interactive Brokers, od decembra 2026"
+  },
+  "About 17 large stocks and index funds (QQQ, SPYM)": {
+   "de": "Rund 17 große Aktien und Indexfonds (QQQ, SPYM)",
+   "sq": "Rreth 17 aksione të mëdha dhe fonde indeksi (QQQ, SPYM)",
+   "sr": "Oko 17 velikih akcija i indeksnih fondova (QQQ, SPYM)"
+  },
+  "Weekly income with written rules that limit the damage of falling stocks.": {
+   "de": "Wöchentliches Einkommen mit schriftlichen Regeln, die den Schaden fallender Aktien begrenzen.",
+   "sq": "Të ardhura javore me rregulla të shkruara që kufizojnë dëmin nga aksionet në rënie.",
+   "sr": "Nedeljni prihod uz pisana pravila koja ograničavaju štetu od akcija u padu."
+  },
+  "Assigned shares can keep falling; in a strong rally it earns less than simply holding.": {
+   "de": "Zugeteilte Aktien können weiter fallen; in einer starken Rally verdient sie weniger als einfaches Halten.",
+   "sq": "Aksionet e caktuara mund të vazhdojnë të bien; në një rritje të fortë fiton më pak se mbajtja e thjeshtë.",
+   "sr": "Dodeljene akcije mogu nastaviti da padaju; u snažnom rastu zarađuje manje od običnog držanja."
+  },
+  "Sell weekly cash-secured puts on a fixed list of quality stocks and index funds; if assigned, sell weekly covered calls at or above the cost. Filters: price above its 50-day average (Rule A); revenue growing year on year and no Sell or downgrade from a top-10 firm in 30 days (Rule C); a real bid, open interest of 100 or more and a tight spread (Rule L). Take profit at 50%; skip earnings, Fed, IPO and merger weeks; risk 1–2% per trade. If assigned shares close a Friday more than 15% below the assignment price: keep them if the latest quarter's revenue is up or flat, sell if it is down; always sell 35% or more below (Rule B2).": {
+   "de": "Wöchentlich gedeckte Puts auf eine feste Liste von Qualitätsaktien und Indexfonds verkaufen; bei Zuteilung wöchentlich Covered Calls zum Einstandspreis oder darüber. Filter: Kurs über dem 50-Tage-Durchschnitt (Regel A); Umsatz wächst gegenüber dem Vorjahr und keine Verkaufsempfehlung oder Herabstufung einer Top-10-Firma in 30 Tagen (Regel C); echtes Geldgebot, Open Interest ab 100 und enger Spread (Regel L). Gewinn bei 50 % mitnehmen; Wochen mit Quartalszahlen, Fed, Börsengängen und Fusionen auslassen; 1–2 % Risiko pro Trade. Schließen zugeteilte Aktien an einem Freitag mehr als 15 % unter dem Zuteilungspreis: behalten, wenn der Umsatz im letzten Quartal gestiegen oder gleich ist, verkaufen, wenn er gesunken ist; bei 35 % oder mehr darunter immer verkaufen (Regel B2).",
+   "sq": "Shesim çdo javë put të mbuluara me para mbi një listë fikse aksionesh cilësore dhe fondesh indeksi; nëse na caktohen, shesim çdo javë call të mbuluara në ose mbi koston. Filtrat: çmimi mbi mesataren 50-ditore (rregulli A); të ardhurat rriten krahasuar me një vit më parë dhe asnjë Shit apo ulje nga një prej 10 firmave kryesore në 30 ditë (rregulli C); ofertë reale blerjeje, open interest 100 ose më shumë dhe diferencë e ngushtë (rregulli L). Fitimin e marrim në 50%; anashkalojmë javët me raporte fitimesh, Fed, IPO dhe bashkime; rrezik 1–2% për tregti. Nëse aksionet e caktuara mbyllen një të premte më shumë se 15% nën çmimin e caktimit: i mbajmë nëse të ardhurat e tremujorit të fundit janë rritur ose njësoj, i shesim nëse kanë rënë; gjithmonë i shesim 35% ose më shumë më poshtë (rregulli B2).",
+   "sr": "Svake nedelje prodajemo put opcije pokrivene gotovinom na fiksnoj listi kvalitetnih akcija i indeksnih fondova; ako nam budu dodeljene, svake nedelje prodajemo pokrivene call opcije na nivou ili iznad cene koštanja. Filteri: cena iznad 50-dnevnog proseka (pravilo A); prihod raste u odnosu na prethodnu godinu i nema ocene Prodaj ni sniženja od firme iz top 10 u 30 dana (pravilo C); stvarna ponuda, open interest od najmanje 100 i uzak raspon (pravilo L). Profit uzimamo na 50%; preskačemo nedelje sa izveštajima o zaradi, Fed-om, IPO-ima i spajanjima; rizik 1–2% po trgovini. Ako dodeljene akcije u petak zatvore više od 15% ispod cene dodele: zadržavamo ih ako je prihod u poslednjem kvartalu porastao ili isti, prodajemo ako je pao; uvek prodajemo na 35% ili više ispod (pravilo B2)."
   }
  },
  "js": {
@@ -4861,6 +5011,11 @@
    "de": "letztes Quartal",
    "sq": "tremujori i fundit",
    "sr": "poslednji kvartal"
+  },
+  "For questions about a specific stock, analyst or price target, use Ask AI (menu above).": {
+   "de": "Für Fragen zu einer bestimmten Aktie, einem Analysten oder Kursziel nutzen Sie „KI fragen“ (Menü oben).",
+   "sq": "Për pyetje për një aksion, analist ose çmim të synuar të caktuar, përdorni „Pyet AI“ (menuja lart).",
+   "sr": "Za pitanja o određenoj akciji, analitičaru ili ciljnoj ceni koristite „Pitaj AI“ (meni gore)."
   }
  }
 }

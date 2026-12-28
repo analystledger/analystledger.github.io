@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-28",
+ "backtest": {
+  "period": "2022\u20132026 (from 25 Mar 2022)",
+  "stocks": "16\u201317 stocks and index funds, one contract each",
+  "years": [
+   {
+    "y": "2022",
+    "none": -9784,
+    "rule_a": -9288,
+    "hold": -16398
+   },
+   {
+    "y": "2023",
+    "none": 29238,
+    "rule_a": 20714,
+    "hold": 56935
+   },
+   {
+    "y": "2024",
+    "none": 26845,
+    "rule_a": 23723,
+    "hold": 73346
+   },
+   {
+    "y": "2025",
+    "none": 68860,
+    "rule_a": 59537,
+    "hold": 88432
+   },
+   {
+    "y": "2026",
+    "none": 48824,
+    "rule_a": 43085,
+    "hold": 58313
+   }
+  ],
+  "total": {
+   "none": 163983,
+   "rule_a": 137771,
+   "hold": 260628,
+   "old_stop": 42791
+  }
+ },
+ "live": {
+  "after_week": 4,
+  "date": "24 Dec 2026",
+  "options": 1365,
+  "shares": -784,
+  "combined": 581
+ }
+}

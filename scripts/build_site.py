@@ -270,7 +270,7 @@ def main():
     render("glossary.html", "glossary.html", 0, G=load_json(os.path.join(DATA, "glossary.json"), {"cats": {}, "terms": []}), **common)
     render("journal.html", "journal.html", 0, **common)
     render("strategies.html", "strategies.html", 0, strategies=load_json(os.path.join(DATA, "strategies.json"), []),
-           sb=load_json(os.path.join(DATA, "strategy_backtest.json"), {}), **common)
+           sb=load_json(os.path.join(DATA, "strategy_backtest.json"), {}), ours=load_json(os.path.join(DATA, "our_strategy.json"), {}), **common)
     render("backtest.html", "backtest.html", 0, bt=load_json(os.path.join(DATA, "sigma_backtest.json"), {}), **common)
     render("about.html", "about.html", 0, **common)
     render("terms.html", "terms.html", 0, **common)
@@ -359,7 +359,14 @@ def write_ask_index(s_list, news, events, gloss, strategies, bank_views, top_fir
     for st in strategies:
         chunks.append({"id": "st-" + st["id"], "title": "Strategy: " + st["name"], "url": "https://analystledger.com/strategies.html#s-" + st["id"],
                        "text": f"{st['name']} (risk {st.get('risk')}). Used by {st.get('platforms')}. Rules: {st.get('rules')} Good for: {st.get('good')} Main risk: {st.get('risk_text')}",
-                       "kw": " ".join(st.get("keywords") or []), "boost": 1.0})
+                       "kw": st.get("keywords") if isinstance(st.get("keywords"), str) else " ".join(st.get("keywords") or []), "boost": 1.3 if st["id"] == "al_wheel" else 1.0})
+    ours = load_json(os.path.join(DATA, "our_strategy.json"), {})
+    if ours.get("backtest"):
+        bt, lv = ours["backtest"], ours.get("live") or {}
+        yrs = "; ".join(f"{y['y']}: ${y['rule_a']:+,} with all rules, ${y['hold']:+,} buy and hold" for y in bt["years"])
+        chunks.append({"id": "st-al_wheel-results", "title": "Analyst Ledger wheel: test results", "url": "https://analystledger.com/strategies.html#ours",
+                       "text": f"Analyst Ledger's own strategy (the Analyst Ledger wheel) tested {bt['period']} on {bt['stocks']}: total ${bt['total']['rule_a']:,} with all rules, ${bt['total']['none']:,} without the 50-day filter, ${bt['total']['hold']:,} for buying and holding 100 shares of each. By year: {yrs}. The earlier 15% stop-loss rule made only ${bt['total']['old_stop']:,}, so it was replaced by Rule B2. Live paper trading after week {lv.get('after_week')} ({lv.get('date')}): options ${lv.get('options'):+,}, shares ${lv.get('shares'):+,} unrealised, combined ${lv.get('combined'):+,}. Modelled option prices, not real fills; past results do not predict future ones.",
+                       "kw": "analyst ledger our own strategy wheel results backtest", "boost": 1.2})
     for tg in (bank_views.get("targets") or []):
         chunks.append({"id": "bt-" + tg.get("bank", ""), "title": f"Wall Street view: {tg.get('bank')}", "url": "https://analystledger.com/wall-street.html",
                        "text": f"{tg.get('bank')} ({tg.get('strategist', '')}) S&P 500 target {tg.get('target')} for {tg.get('horizon')}, set {tg.get('date')}. {tg.get('note', '')}", "boost": 0.9})

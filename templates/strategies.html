@@ -38,6 +38,9 @@
 .lvl{display:inline-block;border-radius:10px;padding:0 8px;font-size:12px;font-weight:700}
 .lvl.low{background:#e3f6ec;color:#0a6b3a}.lvl.medium{background:#fff3d6;color:#7a5a00}.lvl.high{background:#fde5e5;color:#a32020}
 .warnbox{background:#fff7e0;border:1px solid #f1d58a;border-radius:12px;padding:12px 16px}
+.askbox{background:#eaf2ff;border:1px solid #b9d0f5;border-radius:12px;padding:10px 14px;color:#0b1b3a}
+.ours{background:#f3f8f1;border:2px solid #9ccc8c;border-radius:14px;padding:16px 18px;margin-top:28px}
+.ours table td,.ours table th{text-align:right}.ours table td:first-child,.ours table th:first-child{text-align:left}
 .nobox{background:#fde9e9;border:1px solid #f2b8b8;border-radius:12px;padding:12px 16px}
 </style>
 
@@ -46,6 +49,7 @@
 <section class="hero small">
   <h1>{{ _("Strategy assistant") }}</h1>
   <p>{{ _("The strategies that trading bots and AI agents run at Pionex, 3Commas, Composer, eToro, Robinhood and Interactive Brokers — explained in plain English, backtested over {p}, and turned into safe written instructions you can give your own AI agent. Educational only: this assistant never places trades and does not know your full situation.", p=(sb.period[:4] ~ "–" ~ sb.period[-10:-6]) if sb.period else _("ten years")) }}</p>
+  <p class="askbox"><b>{{ _("New: Ask AI") }}</b> — {{ _("our own AI assistant answers questions about analyst ratings, price targets, the Ledger signal and these strategies, from this site's data, in four languages.") }} <a href="ask.html">{{ _("Ask a question →") }}</a></p>
 </section>
 
 <div class="sa-grid">
@@ -79,6 +83,29 @@
 {% if sb.results and sb.results.buy_hold %}{% set bh = sb.results.buy_hold %}{% set ns = namespace(beat=0, safer=0) %}{% for k, r in sb.results.items() if k != 'buy_hold' and r.get('cagr_pct') is not none %}{% if r.cagr_pct > bh.cagr_pct %}{% set ns.beat = ns.beat + 1 %}{% endif %}{% if r.max_drawdown_pct > bh.max_drawdown_pct * 0.67 %}{% set ns.safer = ns.safer + 1 %}{% endif %}{% endfor %}
 <p class="warnbox"><b>{{ _("Reading the table:") }}</b> {% if ns.beat == 0 %}{{ _("no strategy beat simply holding the S&P 500 on return over this period") }}{% elif ns.beat == 1 %}{{ _("1 strategy beat simply holding the S&P 500 on return over this period") }}{% else %}{{ _("{n} strategies beat simply holding the S&P 500 on return over this period", n=ns.beat) }}{% endif %}; {{ _("{n} cut the worst fall by a third or more. Bots and AI agents automate rules — they do not remove risk.", n=ns.safer) }}</p>{% endif %}
 
+{% if ours and ours.backtest %}{% set bt = ours.backtest %}{% set lv = ours.live or {} %}
+<section class="ours" id="ours">
+<h2 style="margin-top:0">{{ _("Our strategy: the Analyst Ledger wheel") }}</h2>
+<p>{{ _("The rules we follow ourselves in a practice (paper) account at Interactive Brokers. Every week: sell cash-secured puts on a fixed list of large stocks and index funds; if shares are assigned, sell covered calls at or above their cost.") }}</p>
+<ol>
+<li>{{ _("<b>Rule A — trend:</b> sell a put only if the last close is above the 50-day average.")|safe }}</li>
+<li>{{ _("<b>Rule C — fundamentals:</b> revenue growing year on year, and no Sell rating or downgrade from a top-10 firm in the last 30 days (index funds exempt).")|safe }}</li>
+<li>{{ _("<b>Rule L — liquidity:</b> a real bid, open interest of 100 or more, and a spread no wider than 20% of the mid price; otherwise take the next strike nearer the price, or skip.")|safe }}</li>
+<li>{{ _("<b>Rule B2 — falling shares:</b> if assigned shares close a Friday more than 15% below the assignment price, check the latest quarter: revenue up or flat → keep them and keep selling calls; revenue down → sell. Always sell 35% or more below.")|safe }}</li>
+<li>{{ _("<b>Always:</b> take profit at 50%; no trades through earnings, Fed meetings, IPOs or mergers; risk 1–2% per trade; covered or cash-secured only.")|safe }}</li>
+</ol>
+<h3>{{ _("Tested {p}", p=bt.period) }}</h3>
+<p style="font-size:14px;color:var(--muted)">{{ _("{s}. Profit in US dollars; option prices modelled from volatility, not real fills.", s=bt.stocks) }}</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>{{ _("Year") }}</th><th>{{ _("All rules") }}</th><th>{{ _("Without Rule A") }}</th><th>{{ _("Buy and hold 100 shares") }}</th></tr></thead>
+<tbody>{% for y in bt.years %}<tr><td>{{ y.y }}</td>{% for k in ['rule_a','none','hold'] %}<td class="{{ 'neg' if y[k] < 0 else 'pos' }}">{{ "{:+,}".format(y[k]) }}</td>{% endfor %}</tr>{% endfor %}
+<tr class="bench"><td><b>{{ _("Total") }}</b></td>{% for k in ['rule_a','none','hold'] %}<td><b>{{ "{:+,}".format(bt.total[k]) }}</b></td>{% endfor %}</tr></tbody></table></div>
+<p>{{ _("What it shows: the rules lost less in the falling year (2022) but earned less than simply holding in the rising years. The old 15% stop-loss rule made only {o} over the same period, so we replaced it with Rule B2.", o="{:+,}".format(bt.total.old_stop)) }}</p>
+{% if lv %}<p><b>{{ _("Live practice so far") }}</b> ({{ _("after week {w}, {d}", w=lv.after_week, d=lv.date) }}): {{ _("options {a}, shares {b} (not yet sold), together {c}.", a="{:+,}".format(lv.options), b="{:+,}".format(lv.shares), c="{:+,}".format(lv.combined)) }}</p>{% endif %}
+<p style="font-size:14px;color:var(--muted)">{{ _("Questions about these rules? Ask our assistant:") }} <a href="ask.html">{{ _("Ask AI") }}</a>. {{ _("Past results do not predict future ones. This is information, not financial advice.") }}</p>
+</section>
+{% endif %}
+
 <h2 style="margin-top:28px">{{ _("The strategies") }}</h2>
 <div class="cards">
 {% for s in strategies %}{% set r = sb.results[s.id] if sb.results and s.id in sb.results else none %}
@@ -105,6 +132,7 @@
 
 <h2 style="margin-top:28px">{{ _("Where you can run a strategy with an AI agent") }}</h2>
 <ul>
+<li><b>Analyst Ledger — Ask AI</b> — {{ _("our own assistant explains ratings, targets and strategies from this site's data; it never places trades") }} (<a href="ask.html">{{ _("Ask AI") }}</a>).</li>
 <li><b>Interactive Brokers</b> — {{ _('Autonomous Trading lets a connected AI trade inside a separate, funded "AI Partition"') }} (<a href="https://www.nasdaq.com/press-release/interactive-brokers-introduces-autonomous-trading-2026-10-21" rel="noopener">{{ _("press release, 21 Oct 2026") }}</a>). {{ _("See also") }} <a href="start.html">{{ _("opening an account") }}</a>.</li>
 <li><b>Robinhood</b> — {{ _("Agentic Trading through a dedicated account that only holds what you deposit") }} (<a href="https://www.investmentnews.com/fintech/robinhood-just-made-a-bold-move-into-ai-powered-trading-for-the-retail-market/266771" rel="noopener">InvestmentNews</a>).</li>
 <li><b>eToro</b> — {{ _("Agent Portfolios: a funded sub-portfolio connected to your agent with a scoped API key") }} (<a href="https://www.etoro.com/news-and-analysis/etoro-updates/agent-portfolios-let-your-ai-agent-trade-for-you/" rel="noopener">eToro</a>).</li>
@@ -174,7 +202,7 @@ function answerFree(t){var q=t.toLowerCase();
  if(best&&bs>0){bot(best.name+' — '+best.rules+fmt(R[best.id])+'\n'+T('Used by: ')+best.platforms+'.\n'+T('Main risk: ')+best.risk_text);setChips([[T('Write instructions for this'),function(){if(st.a.cap){build(best)}else{st.pending=best;bot(T('First a few questions so the limits fit you.'));ask()}}],[T('Start the questions'),restart]]);return}
  bot(T('I don\'t know that one yet. Try: grid bot, DCA, momentum, trend filter, RSI, VIX switch, covered call, cash-secured put — or press "Start again".'));}
 function restart(){st={step:0,a:{}};log.innerHTML='';out.value='';
- bot(T('Hi! I explain the strategies trading bots and AI agents use, show how they did in ten years of tests, and write safe instructions for your own AI agent. I never place trades or give personal advice. Five quick questions:'));ask()}
+ bot(T('Hi! I explain the strategies trading bots and AI agents use, show how they did in ten years of tests, and write safe instructions for your own AI agent. I never place trades or give personal advice. Five quick questions:'));bot(T('For questions about a specific stock, analyst or price target, use Ask AI (menu above).'));ask()}
 document.getElementById('ask').onsubmit=function(e){e.preventDefault();var t=inp.value.trim();if(!t)return;me(t);inp.value='';answerFree(t)};
 document.getElementById('copy').onclick=function(){if(!out.value)return;out.select();try{navigator.clipboard.writeText(out.value)}catch(e){document.execCommand('copy')}this.textContent=T('Copied');var b=this;setTimeout(function(){b.textContent=T('Copy')},1500)};
 document.getElementById('restart').onclick=restart;
