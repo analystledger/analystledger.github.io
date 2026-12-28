@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "id": "news-macro-us-strikes-cuba-futures-slip-2026-12-28",
+  "title": "US strikes Cuba; futures slip, defense gains",
+  "line": "US strikes on Havana drone and missile sites pushed S&P 500 futures down 0.6%. $LMT and $RTX rose ~1%; $DAL and $AAL fell 1.5%, cruise lines 2%+.",
+  "image": "social/news-macro-us-strikes-cuba-futures-slip-2026-12-28.png",
+  "added": "2026-12-28T12:58:26.968795+00:00"
+ },
+ {
+  "id": "news-semis-chip-bill-law-without-signature-2026-12-28",
+  "title": "Chip export bill to become law unsigned",
+  "line": "Trump will let the AI chip export bill become law without signing it, reversing his Christmas Eve pledge. $MU fell 3.3% and $NVDA 2.6% premarket.",
+  "image": "social/news-semis-chip-bill-law-without-signature-2026-12-28.png",
+  "added": "2026-12-28T12:59:29.886213+00:00"
+ },
+ {
+  "id": "news-orcl-openai-q4-miss-report-hits-suppliers-2026-12-28",
+  "title": "OpenAI Q4 miss report hits AI suppliers",
+  "line": "OpenAI reportedly missed internal Q4 targets and burned $13.5B in the quarter, per the FT. $CRWV fell 5.6%, $NBIS 5.1% and $ORCL 3.6% premarket.",
+  "image": "social/news-orcl-openai-q4-miss-report-hits-suppliers-2026-12-28.png",
+  "added": "2026-12-28T12:59:45.746746+00:00"
+ }
+]
