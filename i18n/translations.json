@@ -3935,11 +3935,6 @@
    "sq": "Gjithsej",
    "sr": "Ukupno"
   },
-  "What it shows: the rules lost less in the falling year (2022) but earned less than simply holding in the rising years. The old 15% stop-loss rule made only {o} over the same period, so we replaced it with Rule B2.": {
-   "de": "Was es zeigt: Im fallenden Jahr (2022) verloren die Regeln weniger, in den steigenden Jahren verdienten sie aber weniger als einfaches Halten. Die alte 15-%-Stop-Loss-Regel brachte im selben Zeitraum nur {o}, deshalb haben wir sie durch Regel B2 ersetzt.",
-   "sq": "Çfarë tregon: rregullat humbën më pak në vitin me rënie (2022), por fituan më pak se mbajtja e thjeshtë në vitet me rritje. Rregulli i vjetër stop-loss 15% solli vetëm {o} në të njëjtën periudhë, prandaj e zëvendësuam me rregullin B2.",
-   "sr": "Šta pokazuje: pravila su izgubila manje u godini pada (2022), ali su zaradila manje od običnog držanja u godinama rasta. Staro pravilo stop-loss od 15% donelo je samo {o} u istom periodu, pa smo ga zamenili pravilom B2."
-  },
   "Live practice so far": {
    "de": "Bisherige Live-Übung",
    "sq": "Praktika e drejtpërdrejtë deri tani",
@@ -4009,6 +4004,11 @@
    "de": "16–17 Aktien und Indexfonds, je ein Kontrakt",
    "sq": "16–17 aksione dhe fonde indeksi, nga një kontratë secili",
    "sr": "16–17 akcija i indeksnih fondova, po jedan ugovor"
+  },
+  "What it shows: the rules lost less in the falling year (2022) but earned less than simply holding in the rising years.": {
+   "de": "Was es zeigt: Im fallenden Jahr (2022) verloren die Regeln weniger, in den steigenden Jahren verdienten sie aber weniger als einfaches Halten.",
+   "sq": "Çfarë tregon: rregullat humbën më pak në vitin me rënie (2022), por fituan më pak se mbajtja e thjeshtë në vitet me rritje.",
+   "sr": "Šta pokazuje: pravila su izgubila manje u godini pada (2022), ali su zaradila manje od običnog držanja u godinama rasta."
   }
  },
  "js": {

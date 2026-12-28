@@ -100,7 +100,7 @@
 <thead><tr><th>{{ _("Year") }}</th><th>{{ _("All rules") }}</th><th>{{ _("Without Rule A") }}</th><th>{{ _("Buy and hold 100 shares") }}</th></tr></thead>
 <tbody>{% for y in bt.years %}<tr><td>{{ y.y }}</td>{% for k in ['rule_a','none','hold'] %}<td class="{{ 'neg' if y[k] < 0 else 'pos' }}">{{ "{:+,}".format(y[k]) }}</td>{% endfor %}</tr>{% endfor %}
 <tr class="bench"><td><b>{{ _("Total") }}</b></td>{% for k in ['rule_a','none','hold'] %}<td><b>{{ "{:+,}".format(bt.total[k]) }}</b></td>{% endfor %}</tr></tbody></table></div>
-<p>{{ _("What it shows: the rules lost less in the falling year (2022) but earned less than simply holding in the rising years. The old 15% stop-loss rule made only {o} over the same period, so we replaced it with Rule B2.", o="{:+,}".format(bt.total.old_stop)) }}</p>
+<p>{{ _("What it shows: the rules lost less in the falling year (2022) but earned less than simply holding in the rising years.") }}</p>
 {% if lv %}<p><b>{{ _("Live practice so far") }}</b> ({{ _("after week {w}, {d}", w=lv.after_week, d=lv.date) }}): {{ _("options {a}, shares {b} (not yet sold), together {c}.", a="{:+,}".format(lv.options), b="{:+,}".format(lv.shares), c="{:+,}".format(lv.combined)) }}</p>{% endif %}
 <p style="font-size:14px;color:var(--muted)">{{ _("Questions about these rules? Ask our assistant:") }} <a href="ask.html">{{ _("Ask AI") }}</a>. {{ _("Past results do not predict future ones. This is information, not financial advice.") }}</p>
 </section>
