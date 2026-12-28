@@ -4528,5 +4528,83 @@
   "date": "2026-12-24",
   "checked": "2026-12-28",
   "source": "Yahoo/Stooq"
+ },
+ "ATOS": {
+  "price": 1.67,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "CHA": {
+  "price": 14.3,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "DAVE": {
+  "price": 222.27,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "DNTH": {
+  "price": 99.32,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "HIPO": {
+  "price": 32.84,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "KAPA": {
+  "price": 1.84,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "LRMR": {
+  "price": 2.85,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "RUN": {
+  "price": 8.32,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "SLDE": {
+  "price": 26.32,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "TCRT": {
+  "price": 2.78,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "TLS": {
+  "price": 12.1,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "UTI": {
+  "price": 27.0,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
+ },
+ "XIFR": {
+  "price": 10.74,
+  "date": "2026-12-28",
+  "checked": "2026-12-28",
+  "source": "Yahoo/Stooq"
  }
 }

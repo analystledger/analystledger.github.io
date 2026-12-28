@@ -1299,6 +1299,13 @@
   },
   {
    "date": "2027-02-03",
+   "ticker": "UTI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-03",
    "ticker": "VVV",
    "hour": "",
    "quarter": null,
@@ -2084,6 +2091,13 @@
   {
    "date": "2027-02-09",
    "ticker": "WPC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
+   "ticker": "XIFR",
    "hour": "",
    "quarter": null,
    "year": null
