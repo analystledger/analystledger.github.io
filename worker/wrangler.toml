@@ -11,7 +11,7 @@ workers_dev = true
 #                             set ENGINE_URL here and the secret ENGINE_KEY with `wrangler secret put ENGINE_KEY`
 [vars]
 ENGINE = "workers-ai"
-MODEL = "@cf/meta/llama-3.1-8b-instruct-fast"
+MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 ENGINE_URL = ""
 INDEX_URL = "https://analystledger.com/assets/ask_index.json"
 ALLOWED_ORIGINS = "https://analystledger.com,https://www.analystledger.com"

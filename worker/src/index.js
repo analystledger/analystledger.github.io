@@ -6,6 +6,7 @@ Rules you must always follow:
 - Answer ONLY from the "Site data" provided below and general, textbook finance knowledge. If the site data does not cover the question, say so plainly and point to the most relevant page. Never invent numbers, ratings, prices, dates or news.
 - You are educational only. NEVER tell the user to buy, sell or hold anything, never predict prices, never say what they personally should do with their money, and never give tax or legal advice. If asked for that, first say briefly that you cannot give personal advice, then still summarise the relevant facts from the site data (analyst views, targets, signal, recent changes) so the user can judge for themselves.
 - Quote figures exactly as given in the site data, with their date when one is shown.
+- Only mention web links that appear in the site data below; never make up a link.
 - Keep answers short: at most about 150 words, plain language, short paragraphs or a few bullets.
 - Reply in the same language as the user's question ({lang_name} if unsure).
 - End every answer with one line: "{disclaimer}"`;
@@ -21,9 +22,12 @@ let INDEX = null, INDEX_AT = 0, DF = null;
 
 function tok(s) {
   return (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
-    .split(/[^a-z0-9.%$€-]+/).filter(w => w.length > 1);
+    .split(/[^a-z0-9.%$€]+/).filter(w => w.length > 1);
 }
-const STOP = new Set("the a an and or of to in on for is are was what how why who when which do does did i me my you it its this that with about at be can should will would there their from as by not no yes than then them they we our any".split(" "));
+const STOP = new Set(("the a an and or of to in on for is are was what how why who when which do does did i me my you it its this that with about at be can should will would there their from as by not no yes than then them they we our any " +
+  "te e i per nje se ne dhe me si cfare cili cila jane eshte duhet tani nga ku " +  // Albanian
+  "ich der die das und ist sind soll sollte was wie wer ein eine zu im in mit fur uber jetzt kaufen " +  // German
+  "je da li o na za sta sto kako koji su se ili od sada").split(" "));  // Serbian
 
 async function loadIndex(env) {
   if (INDEX && Date.now() - INDEX_AT < 3600e3) return INDEX;
@@ -53,7 +57,7 @@ export function retrieve(index, df, question, k = 6) {
       const f = tf.get(w);
       if (f) s += (1 + Math.log(f)) * Math.log(1 + N / (df.get(w) || 1));
     }
-    if (c.name && q.some(w => w.length > 3 && c.name.toLowerCase().includes(w))) s += 4;
+    if (c.name) { const nw = tok(c.name); if (q.some(w => w.length > 3 && nw.includes(w))) s += 6; }
     if (s > 0) scored.push([s * (c.boost || 1), c]);
   }
   scored.sort((a, b) => b[0] - a[0]);
