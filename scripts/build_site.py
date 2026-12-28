@@ -270,7 +270,7 @@ def main():
     render("glossary.html", "glossary.html", 0, G=load_json(os.path.join(DATA, "glossary.json"), {"cats": {}, "terms": []}), **common)
     render("journal.html", "journal.html", 0, **common)
     render("strategies.html", "strategies.html", 0, strategies=load_json(os.path.join(DATA, "strategies.json"), []),
-           sb=load_json(os.path.join(DATA, "strategy_backtest.json"), {}), ours=load_json(os.path.join(DATA, "our_strategy.json"), {}), **common)
+           sb=load_json(os.path.join(DATA, "strategy_backtest.json"), {}), ours=load_json(os.path.join(DATA, "our_strategy.json"), {}), stock_pages=tracked_slugs, **common)
     render("backtest.html", "backtest.html", 0, bt=load_json(os.path.join(DATA, "sigma_backtest.json"), {}), **common)
     render("about.html", "about.html", 0, **common)
     render("terms.html", "terms.html", 0, **common)

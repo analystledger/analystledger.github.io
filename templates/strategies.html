@@ -41,6 +41,7 @@
 .askbox{background:#eaf2ff;border:1px solid #b9d0f5;border-radius:12px;padding:10px 14px;color:#0b1b3a}
 .ours{background:#f3f8f1;border:2px solid #9ccc8c;border-radius:14px;padding:16px 18px;margin-top:28px}
 .ours table td,.ours table th{text-align:right}.ours table td:first-child,.ours table th:first-child{text-align:left}
+.newtag{background:#2e7d32;color:#fff;border-radius:6px;padding:0 5px;font-size:11px;vertical-align:1px}
 .nobox{background:#fde9e9;border:1px solid #f2b8b8;border-radius:12px;padding:12px 16px}
 </style>
 
@@ -94,6 +95,12 @@
 <li>{{ _("<b>Rule B2 — falling shares:</b> if assigned shares close a Friday more than 15% below the assignment price, check the latest quarter: revenue up or flat → keep them and keep selling calls; revenue down → sell. Always sell 35% or more below.")|safe }}</li>
 <li>{{ _("<b>Always:</b> take profit at 50%; no trades through earnings, Fed meetings, IPOs or mergers; risk 1–2% per trade; covered or cash-secured only.")|safe }}</li>
 </ol>
+{% if ours.list %}<h3>{{ _("Stocks we use (updated {d})", d=ours.list.updated) }}</h3>
+<div class="tblwrap"><table class="tbl"><thead><tr><th>{{ _("Group") }}</th><th>{{ _("Stocks and funds") }}</th><th>{{ _("Options") }}</th></tr></thead><tbody>
+{% for g in ours.list.groups %}<tr><td><b>{{ _(g.name) }}</b></td><td>{% for t in g.tickers %}{% if stock_pages and t|lower in stock_pages %}<a href="stocks/{{ t|lower }}.html">{{ t }}</a>{% else %}{{ t }}{% endif %}{% if g.new and t in g.new %} <span class="newtag">{{ _("new") }}</span>{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</td><td>{{ _(g.options) }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p style="font-size:14px;color:var(--muted)">{{ _("Removed on 28 Dec 2026 (weak or unsteady revenue, or no weekly options): {r}. Stocks with monthly options only use the same rules with puts of about four weeks.", r=ours.list.removed|join(", ")) }}</p>
+{% endif %}
 <h3>{{ _("Tested {p}", p=_(bt.period)) }}</h3>
 <p style="font-size:14px;color:var(--muted)">{{ _("{s}. Profit in US dollars; option prices modelled from volatility, not real fills.", s=_(bt.stocks)) }}</p>
 <div class="tblwrap"><table class="tbl">

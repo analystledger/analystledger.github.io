@@ -4009,6 +4009,81 @@
    "de": "Was es zeigt: Im fallenden Jahr (2022) verloren die Regeln weniger, in den steigenden Jahren verdienten sie aber weniger als einfaches Halten.",
    "sq": "Çfarë tregon: rregullat humbën më pak në vitin me rënie (2022), por fituan më pak se mbajtja e thjeshtë në vitet me rritje.",
    "sr": "Šta pokazuje: pravila su izgubila manje u godini pada (2022), ali su zaradila manje od običnog držanja u godinama rasta."
+  },
+  "Stocks we use (updated {d})": {
+   "de": "Unsere Aktien (Stand {d})",
+   "sq": "Aksionet që përdorim (përditësuar më {d})",
+   "sr": "Akcije koje koristimo (ažurirano {d})"
+  },
+  "Group": {
+   "de": "Gruppe",
+   "sq": "Grupi",
+   "sr": "Grupa"
+  },
+  "Stocks and funds": {
+   "de": "Aktien und Fonds",
+   "sq": "Aksione dhe fonde",
+   "sr": "Akcije i fondovi"
+  },
+  "Options": {
+   "de": "Optionen",
+   "sq": "Opsionet",
+   "sr": "Opcije"
+  },
+  "new": {
+   "de": "neu",
+   "sq": "e re",
+   "sr": "novo"
+  },
+  "High-premium": {
+   "de": "Hohe Prämie",
+   "sq": "Prim i lartë",
+   "sr": "Visoka premija"
+  },
+  "Steady": {
+   "de": "Stabil",
+   "sq": "Të qëndrueshme",
+   "sr": "Stabilne"
+  },
+  "Defensive": {
+   "de": "Defensiv",
+   "sq": "Mbrojtëse",
+   "sr": "Defanzivne"
+  },
+  "Index funds": {
+   "de": "Indexfonds",
+   "sq": "Fonde indeksi",
+   "sr": "Indeksni fondovi"
+  },
+  "Monthly options": {
+   "de": "Monatsoptionen",
+   "sq": "Opsione mujore",
+   "sr": "Mesečne opcije"
+  },
+  "Growth watch list (not traded)": {
+   "de": "Wachstums-Beobachtungsliste (nicht gehandelt)",
+   "sq": "Lista e vëzhgimit për rritje (pa tregtuar)",
+   "sr": "Lista praćenja rasta (bez trgovanja)"
+  },
+  "weekly": {
+   "de": "wöchentlich",
+   "sq": "javore",
+   "sr": "nedeljne"
+  },
+  "monthly": {
+   "de": "monatlich",
+   "sq": "mujore",
+   "sr": "mesečne"
+  },
+  "weekly (QQQM monthly)": {
+   "de": "wöchentlich (QQQM monatlich)",
+   "sq": "javore (QQQM mujore)",
+   "sr": "nedeljne (QQQM mesečne)"
+  },
+  "Removed on 28 Dec 2026 (weak or unsteady revenue, or no weekly options): {r}. Stocks with monthly options only use the same rules with puts of about four weeks.": {
+   "de": "Am 28. Dez. 2026 entfernt (schwacher oder unbeständiger Umsatz oder keine Wochenoptionen): {r}. Aktien mit nur monatlichen Optionen folgen denselben Regeln mit Puts von etwa vier Wochen.",
+   "sq": "Të hequra më 28 dhjetor 2026 (të ardhura të dobëta ose të paqëndrueshme, ose pa opsione javore): {r}. Aksionet me vetëm opsione mujore ndjekin të njëjtat rregulla me put rreth katër javë.",
+   "sr": "Uklonjeno 28. decembra 2026 (slab ili nestabilan prihod, ili bez nedeljnih opcija): {r}. Akcije sa samo mesečnim opcijama prate ista pravila sa put opcijama od oko četiri nedelje."
   }
  },
  "js": {

@@ -11,7 +11,7 @@
   "options": true,
   "platforms": "Analyst Ledger's own practice (paper) account at Interactive Brokers, since December 2026",
   "rules": "Sell weekly cash-secured puts on a fixed list of quality stocks and index funds; if assigned, sell weekly covered calls at or above the cost. Filters: price above its 50-day average (Rule A); revenue growing year on year and no Sell or downgrade from a top-10 firm in 30 days (Rule C); a real bid, open interest of 100 or more and a tight spread (Rule L). Take profit at 50%; skip earnings, Fed, IPO and merger weeks; risk 1–2% per trade. If assigned shares close a Friday more than 15% below the assignment price: keep them if the latest quarter's revenue is up or flat, sell if it is down; always sell 35% or more below (Rule B2).",
-  "universe": "About 17 large stocks and index funds (QQQ, SPYM)",
+  "universe": "25 large stocks and index funds (QQQ, SPYM, QQQM); 4 of them with monthly options only",
   "good": "Weekly income with written rules that limit the damage of falling stocks.",
   "risk_text": "Assigned shares can keep falling; in a strong rally it earns less than simply holding.",
   "keywords": "analyst ledger our own strategy wheel rules rule a b2 c l practice paper"

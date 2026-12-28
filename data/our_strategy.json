@@ -47,5 +47,100 @@
   "options": 1365,
   "shares": -784,
   "combined": 581
+ },
+ "list": {
+  "updated": "28 Dec 2026",
+  "groups": [
+   {
+    "name": "High-premium",
+    "tickers": [
+     "NBIS",
+     "COHR",
+     "NVDA"
+    ],
+    "options": "weekly"
+   },
+   {
+    "name": "Steady",
+    "tickers": [
+     "LLY",
+     "JPM",
+     "AMZN",
+     "BMY",
+     "GILD",
+     "RTX",
+     "CSCO",
+     "NFLX",
+     "CRM",
+     "USB"
+    ],
+    "options": "weekly",
+    "new": [
+     "CSCO",
+     "NFLX",
+     "CRM",
+     "USB"
+    ]
+   },
+   {
+    "name": "Defensive",
+    "tickers": [
+     "PG",
+     "KO",
+     "WMB"
+    ],
+    "options": "weekly",
+    "new": [
+     "WMB"
+    ]
+   },
+   {
+    "name": "Index funds",
+    "tickers": [
+     "QQQ",
+     "SPYM",
+     "QQQM"
+    ],
+    "options": "weekly (QQQM monthly)"
+   },
+   {
+    "name": "Monthly options",
+    "tickers": [
+     "MET",
+     "FAST",
+     "ORLY",
+     "CTSH"
+    ],
+    "options": "monthly",
+    "new": [
+     "MET",
+     "FAST",
+     "ORLY",
+     "CTSH"
+    ]
+   },
+   {
+    "name": "Growth watch list (not traded)",
+    "tickers": [
+     "ORCL",
+     "FTNT",
+     "APH",
+     "TXN"
+    ],
+    "options": "weekly",
+    "new": [
+     "ORCL",
+     "FTNT",
+     "APH",
+     "TXN"
+    ]
+   }
+  ],
+  "removed": [
+   "INTC",
+   "STM",
+   "CB",
+   "PFE"
+  ]
  }
 }
