@@ -6,9 +6,9 @@
   "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
  },
  "sector_move": {
-  "tech": -13.9,
+  "tech": -14.0,
   "comm": 5.2,
-  "disc": 8.8,
+  "disc": 8.7,
   "fin": 3.3,
   "health": 5.9,
   "staples": 8.5,
@@ -211,7 +211,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 13.9% over about 3 months."
+     "text": "Technology sector down 14.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -476,7 +476,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 13.9% over about 3 months."
+     "text": "Technology sector down 14.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -741,7 +741,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 13.9% over about 3 months."
+     "text": "Technology sector down 14.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1006,7 +1006,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 13.9% over about 3 months."
+     "text": "Technology sector down 14.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1250,7 +1250,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 13.9% over about 3 months."
+     "text": "Technology sector down 14.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1344,10 +1344,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 290.11,
+   "price": 290.16,
    "asof": "2026-12-28",
    "ma50": 291.44,
-   "diff": -0.5,
+   "diff": -0.4,
    "spark": [
     340.92,
     344.08,
@@ -1411,7 +1411,7 @@
     289.92,
     289.42,
     292.91,
-    290.11
+    290.16
    ],
    "ma_spark": [
     343.99,
@@ -1766,7 +1766,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer discretionary sector up 8.8% over about 3 months."
+     "text": "Consumer discretionary sector up 8.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2104,10 +2104,10 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 56.85,
+   "price": 56.92,
    "asof": "2026-12-28",
-   "ma50": 60.47,
-   "diff": -6.0,
+   "ma50": 60.48,
+   "diff": -5.9,
    "spark": [
     62.86,
     62.4,
@@ -2171,7 +2171,7 @@
     56.06,
     56.1,
     56.53,
-    56.85
+    56.92
    ],
    "ma_spark": [
     64.47,
@@ -2236,7 +2236,7 @@
     60.62,
     60.6,
     60.55,
-    60.47
+    60.48
    ],
    "left": [
     {
@@ -2281,7 +2281,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "BMY is 6% below its 50-day average ($60.47)."
+     "text": "BMY is 6% below its 50-day average ($60.48)."
     },
     {
      "name": "Market mood",
