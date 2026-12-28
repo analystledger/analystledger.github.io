@@ -21,9 +21,9 @@ from analyst_scores import norm_firm  # noqa: E402
 from common import DATA, DOCS, load_json, save_json, stance  # noqa: E402
 from ledger_signal import buffett, peg  # noqa: E402
 
-TICKERS = ["INTC", "NBIS", "COHR", "NVDA", "STM", "LLY", "JPM", "AMZN", "BMY", "GILD",
-           "RTX", "PG", "KO", "CB", "QQQ", "TSM", "MRK", "CLS", "PLTR", "ALAB", "PFE", "VST",
-           "CTSH", "CRM", "USB"]
+TICKERS = ["NBIS", "COHR", "NVDA", "LLY", "JPM", "AMZN", "BMY", "GILD", "RTX", "CSCO", "NFLX",
+           "CRM", "USB", "PG", "KO", "WMB", "QQQ", "TSM", "MRK", "CLS", "PLTR", "ALAB", "VST",
+           "CTSH", "ORCL", "FTNT", "APH", "TXN"]
 EXEMPT = {"QQQ"}
 TOP_N, DAYS = 10, 30
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
