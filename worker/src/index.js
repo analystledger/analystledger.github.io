@@ -31,8 +31,8 @@ const STOP = new Set(("the a an and or of to in on for is are was what how why w
   "je da li o na za sta sto kako koji su se ili od sada").split(" "));  // Serbian
 
 async function loadIndex(env) {
-  if (INDEX && Date.now() - INDEX_AT < 3600e3) return INDEX;
-  const r = await fetch(env.INDEX_URL, { cf: { cacheTtl: 3600 } });
+  if (INDEX && Date.now() - INDEX_AT < 600e3) return INDEX;
+  const r = await fetch(env.INDEX_URL + "?v=" + Math.floor(Date.now() / 600e3), { cf: { cacheTtl: 600 } });
   if (!r.ok) { if (INDEX) return INDEX; throw new Error("index " + r.status); }
   const j = await r.json();
   INDEX = j.chunks.map(c => ({ ...c, terms: tok(c.title + " " + c.text + " " + (c.kw || "")) }));
