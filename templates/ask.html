@@ -25,15 +25,15 @@
   <p>{{ _("Ask about a stock's analyst ratings and price targets, a research firm, a market story or an options term. Answers come only from this site's published data and link to the page they used.") }}</p>
 </section>
 <div class="ask" aria-label="{{ _('Ask Analyst Ledger') }}">
-  <div class="ask-log" id="log" aria-live="polite"></div>
-  <div class="chips" id="chips"></div>
-  <form id="f" autocomplete="off"><input id="q" maxlength="500" placeholder="{{ _("e.g. What do analysts say about NVDA?") }}" aria-label="{{ _('Your question') }}"><button id="send">{{ _("Ask") }}</button></form>
+  <div class="ask-log" id="ask-log" aria-live="polite"></div>
+  <div class="chips" id="ask-chips"></div>
+  <form id="ask-form" autocomplete="off"><input id="ask-q" maxlength="500" placeholder="{{ _("e.g. What do analysts say about NVDA?") }}" aria-label="{{ _('Your question') }}"><button id="ask-send">{{ _("Ask") }}</button></form>
 </div>
 <p class="note">{{ _("Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered and are not stored. See the privacy page.") }}</p>
 <script>
 (function(){
 var API={{ (CFG.get('ask_api') or '')|tojson }}, LANG={{ lang|tojson }}, hist=[];
-var log=document.getElementById('log'), f=document.getElementById('f'), q=document.getElementById('q'), send=document.getElementById('send'), chips=document.getElementById('chips');
+var log=document.getElementById('ask-log'), f=document.getElementById('ask-form'), q=document.getElementById('ask-q'), send=document.getElementById('ask-send'), chips=document.getElementById('ask-chips');
 function add(cls,text){var m=document.createElement('div');m.className='msg '+cls;m.textContent=text;log.appendChild(m);log.scrollTop=log.scrollHeight;return m}
 function srcs(m,list){if(!list||!list.length)return;var s=document.createElement('span');s.className='src';s.appendChild(document.createTextNode({{ _("Sources:")|tojson }}+' '));
   list.forEach(function(x){var a=document.createElement('a');var u=x.url;if(LANG!=='en'&&u.indexOf('https://analystledger.com/')===0)u=u.replace('https://analystledger.com/','https://analystledger.com/'+LANG+'/');a.href=u;a.textContent=x.title;s.appendChild(a)});m.appendChild(s)}
