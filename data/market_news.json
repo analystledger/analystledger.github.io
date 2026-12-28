@@ -1,5 +1,82 @@
 [
  {
+  "id": "mu-pentagon-drops-cxmt-from-1260h-list-2026-12-28",
+  "date": "2026-12-28 14:41 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Pentagon pulls China's CXMT off military-company list, knocking US memory stocks 3-4%",
+  "summary": "The Defense Department filed a Federal Register notice on Monday removing ChangXin Memory Technologies, the world's fourth-largest DRAM maker with about 7.7% of the 2025 market, from its Section 1260H list of Chinese military companies, citing an August D.C. Circuit ruling in a case brought by lidar maker Hesai. Micron, SanDisk and SK hynix's US-listed shares each fell more than 4% in premarket trading, with Seagate and Western Digital down about 3%, and Micron was still about 3% lower by late morning.",
+  "why": "The delisting eases a reputational and procurement overhang on a fast-growing Chinese rival just as Washington tightens AI-chip exports, a read-through for Micron, SanDisk, Western Digital, Seagate and Korean DRAM makers. The Pentagon said the removal is without prejudice to relisting on other grounds, so it is unclear whether CXMT's access to US customers and capital actually changes.",
+  "tickers": [
+   "MU",
+   "SNDK",
+   "WDC",
+   "STX"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-slide-pentagon-removes-144108446.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://ca.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5029614"
+   }
+  ]
+ },
+ {
+  "id": "mstr-pauses-bitcoin-buys-repurchases-strc-2026-12-28",
+  "date": "2026-12-28 14:30 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Strategy halts bitcoin buying, sells $300 million of stock to retire preferred shares",
+  "summary": "Strategy said in an 8-K that it bought no bitcoin in the week to December 27, ending an eight-week buying streak, and instead sold about 4.87 million common shares for $300 million, using $242.6 million to repurchase 2.48 million STRC preferred shares and keeping the rest as cash. It holds 855,000 bitcoin at an average cost of $75,340, against a price near $48,300 on Monday, plus a $3.64 billion USD reserve; the stock fell more than 4.5% in early trading.",
+  "why": "The pivot from accumulating bitcoin to shrinking preferred stock signals that demand for crypto-linked financing has dried up, a read-through for other bitcoin-treasury companies and for Coinbase and miners such as MARA. The open question is how long Strategy can keep funding preferred dividends and buybacks through common-stock sales while its holdings sit roughly $23 billion below cost.",
+  "tickers": [
+   "MSTR",
+   "COIN",
+   "MARA"
+  ],
+  "sources": [
+   {
+    "name": "SEC filing (8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html"
+   }
+  ]
+ },
+ {
+  "id": "coin-christmas-exploit-shares-slip-2026-12-28",
+  "date": "2026-12-28 10:06 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Coinbase slides 4% in first session after Christmas Day exploit drained corporate funds",
+  "summary": "Coinbase confirmed that attackers exploited a bug in how it processes deposits on December 25 to withdraw corporate funds, which blockchain researchers put at roughly $80 million to $86 million across about 40 wallets, or about 1% of its $8.6 billion in cash at September 30. The company said customer funds and systems were not touched and the flaw has been patched, but its shares fell 4.3% before Monday's open in the first trading session since the incident, alongside a roughly 3% drop in bitcoin.",
+  "why": "The breach adds an operational-security question to a crypto sector already under pressure, with read-through for exchanges and brokers such as Robinhood and for stablecoin issuer Circle, whose USDC made up most of the stolen funds. Coinbase has not confirmed the size of the loss, and it remains unclear how much will be recovered or whether regulators will scrutinize the incident.",
+  "tickers": [
+   "COIN",
+   "HOOD",
+   "CRCL"
+  ],
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://ca.investing.com/news/stock-market-news/why-is-coinbase-stock-sliding-today-93CH-5029273"
+   }
+  ]
+ },
+ {
   "id": "orcl-openai-q4-miss-report-hits-suppliers-2026-12-28",
   "date": "2026-12-28 09:00 UTC",
   "impact": "high",
