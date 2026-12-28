@@ -3999,6 +3999,16 @@
    "de": "Wöchentlich gedeckte Puts auf eine feste Liste von Qualitätsaktien und Indexfonds verkaufen; bei Zuteilung wöchentlich Covered Calls zum Einstandspreis oder darüber. Filter: Kurs über dem 50-Tage-Durchschnitt (Regel A); Umsatz wächst gegenüber dem Vorjahr und keine Verkaufsempfehlung oder Herabstufung einer Top-10-Firma in 30 Tagen (Regel C); echtes Geldgebot, Open Interest ab 100 und enger Spread (Regel L). Gewinn bei 50 % mitnehmen; Wochen mit Quartalszahlen, Fed, Börsengängen und Fusionen auslassen; 1–2 % Risiko pro Trade. Schließen zugeteilte Aktien an einem Freitag mehr als 15 % unter dem Zuteilungspreis: behalten, wenn der Umsatz im letzten Quartal gestiegen oder gleich ist, verkaufen, wenn er gesunken ist; bei 35 % oder mehr darunter immer verkaufen (Regel B2).",
    "sq": "Shesim çdo javë put të mbuluara me para mbi një listë fikse aksionesh cilësore dhe fondesh indeksi; nëse na caktohen, shesim çdo javë call të mbuluara në ose mbi koston. Filtrat: çmimi mbi mesataren 50-ditore (rregulli A); të ardhurat rriten krahasuar me një vit më parë dhe asnjë Shit apo ulje nga një prej 10 firmave kryesore në 30 ditë (rregulli C); ofertë reale blerjeje, open interest 100 ose më shumë dhe diferencë e ngushtë (rregulli L). Fitimin e marrim në 50%; anashkalojmë javët me raporte fitimesh, Fed, IPO dhe bashkime; rrezik 1–2% për tregti. Nëse aksionet e caktuara mbyllen një të premte më shumë se 15% nën çmimin e caktimit: i mbajmë nëse të ardhurat e tremujorit të fundit janë rritur ose njësoj, i shesim nëse kanë rënë; gjithmonë i shesim 35% ose më shumë më poshtë (rregulli B2).",
    "sr": "Svake nedelje prodajemo put opcije pokrivene gotovinom na fiksnoj listi kvalitetnih akcija i indeksnih fondova; ako nam budu dodeljene, svake nedelje prodajemo pokrivene call opcije na nivou ili iznad cene koštanja. Filteri: cena iznad 50-dnevnog proseka (pravilo A); prihod raste u odnosu na prethodnu godinu i nema ocene Prodaj ni sniženja od firme iz top 10 u 30 dana (pravilo C); stvarna ponuda, open interest od najmanje 100 i uzak raspon (pravilo L). Profit uzimamo na 50%; preskačemo nedelje sa izveštajima o zaradi, Fed-om, IPO-ima i spajanjima; rizik 1–2% po trgovini. Ako dodeljene akcije u petak zatvore više od 15% ispod cene dodele: zadržavamo ih ako je prihod u poslednjem kvartalu porastao ili isti, prodajemo ako je pao; uvek prodajemo na 35% ili više ispod (pravilo B2)."
+  },
+  "2022–2026 (from 25 Mar 2022)": {
+   "de": "2022–2026 (ab 25. März 2022)",
+   "sq": "2022–2026 (nga 25 marsi 2022)",
+   "sr": "2022–2026 (od 25. marta 2022)"
+  },
+  "16–17 stocks and index funds, one contract each": {
+   "de": "16–17 Aktien und Indexfonds, je ein Kontrakt",
+   "sq": "16–17 aksione dhe fonde indeksi, nga një kontratë secili",
+   "sr": "16–17 akcija i indeksnih fondova, po jedan ugovor"
   }
  },
  "js": {

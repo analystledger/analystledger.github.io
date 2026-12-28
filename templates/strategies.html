@@ -94,8 +94,8 @@
 <li>{{ _("<b>Rule B2 — falling shares:</b> if assigned shares close a Friday more than 15% below the assignment price, check the latest quarter: revenue up or flat → keep them and keep selling calls; revenue down → sell. Always sell 35% or more below.")|safe }}</li>
 <li>{{ _("<b>Always:</b> take profit at 50%; no trades through earnings, Fed meetings, IPOs or mergers; risk 1–2% per trade; covered or cash-secured only.")|safe }}</li>
 </ol>
-<h3>{{ _("Tested {p}", p=bt.period) }}</h3>
-<p style="font-size:14px;color:var(--muted)">{{ _("{s}. Profit in US dollars; option prices modelled from volatility, not real fills.", s=bt.stocks) }}</p>
+<h3>{{ _("Tested {p}", p=_(bt.period)) }}</h3>
+<p style="font-size:14px;color:var(--muted)">{{ _("{s}. Profit in US dollars; option prices modelled from volatility, not real fills.", s=_(bt.stocks)) }}</p>
 <div class="tblwrap"><table class="tbl">
 <thead><tr><th>{{ _("Year") }}</th><th>{{ _("All rules") }}</th><th>{{ _("Without Rule A") }}</th><th>{{ _("Buy and hold 100 shares") }}</th></tr></thead>
 <tbody>{% for y in bt.years %}<tr><td>{{ y.y }}</td>{% for k in ['rule_a','none','hold'] %}<td class="{{ 'neg' if y[k] < 0 else 'pos' }}">{{ "{:+,}".format(y[k]) }}</td>{% endfor %}</tr>{% endfor %}
