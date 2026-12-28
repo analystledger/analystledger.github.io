@@ -4,7 +4,7 @@ Answers visitors' questions on https://analystledger.com/ask.html using only the
 (`docs/assets/ask_index.json`, rebuilt with the site every day).
 
 * Deploy: automatic on every change under `worker/` (`.github/workflows/ask-worker.yml`), using the repository
-  secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+  secret `CLOUDFLARE_API_TOKEN` (account id is in wrangler.toml).
 * Health check: `GET https://<worker-url>/health`
 * Limits: 6 questions per minute per visitor; on the Workers Free plan, Cloudflare's 10,000 Neurons a day is a
   hard daily cap (the assistant then says "come back tomorrow").

@@ -2,6 +2,7 @@
 name = "analystledger-ask"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
+account_id = "86cbe26720968b9bd49a7fef66625db4"
 workers_dev = true
 
 # The AI engine. Swap without code changes:
