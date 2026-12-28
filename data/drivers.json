@@ -7,8 +7,8 @@
  },
  "sector_move": {
   "tech": -14.2,
-  "comm": 5.3,
-  "disc": 8.7,
+  "comm": 5.2,
+  "disc": 8.8,
   "fin": 3.4,
   "health": 6.0,
   "staples": 8.7,
@@ -1344,7 +1344,7 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 290.7,
+   "price": 290.54,
    "asof": "2026-12-28",
    "ma50": 291.45,
    "diff": -0.3,
@@ -1411,7 +1411,7 @@
     289.92,
     289.42,
     292.91,
-    290.7
+    290.54
    ],
    "ma_spark": [
     343.99,
@@ -1515,7 +1515,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Communication sector up 5.3% over about 3 months."
+     "text": "Communication sector up 5.2% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1766,7 +1766,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer discretionary sector up 8.7% over about 3 months."
+     "text": "Consumer discretionary sector up 8.8% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2104,10 +2104,10 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 56.77,
+   "price": 56.88,
    "asof": "2026-12-28",
-   "ma50": 60.47,
-   "diff": -6.1,
+   "ma50": 60.48,
+   "diff": -6.0,
    "spark": [
     62.86,
     62.4,
@@ -2171,7 +2171,7 @@
     56.06,
     56.1,
     56.53,
-    56.77
+    56.88
    ],
    "ma_spark": [
     64.47,
@@ -2236,7 +2236,7 @@
     60.62,
     60.6,
     60.55,
-    60.47
+    60.48
    ],
    "left": [
     {
@@ -2281,7 +2281,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "BMY is 6% below its 50-day average ($60.47)."
+     "text": "BMY is 6% below its 50-day average ($60.48)."
     },
     {
      "name": "Market mood",
