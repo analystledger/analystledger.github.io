@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Ask Analyst Ledger") }}: {{ _("AI assistant for analyst ratings and options basics") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("Ask questions about analyst ratings, price targets, stocks and options in plain language. The assistant answers only from Analyst Ledger's published data. Educational only, not investment advice.") }}{% endblock %}
+{% block body %}
+<style>
+.ask{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;height:min(640px,72vh);max-width:860px}
+.ask-log{flex:1;overflow:auto;padding:14px 14px 4px}
+.msg{max-width:88%;margin:0 0 10px;padding:9px 12px;border-radius:12px;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}
+.msg.bot{background:var(--bg);border:1px solid var(--line);border-top-left-radius:4px}
+.msg.me{background:var(--brand);color:#fff;margin-left:auto;border-top-right-radius:4px}
+.msg .src{display:block;margin-top:6px;font-size:13px}
+.msg .src a{margin-right:10px}
+.msg.wait{color:var(--muted);font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+.chips button{border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:16px;padding:5px 11px;font-size:13.5px;cursor:pointer}
+.chips button:hover{background:var(--brand);color:#fff}
+.ask form{display:flex;gap:8px;border-top:1px solid var(--line);padding:10px}
+.ask input{flex:1;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:16px;min-width:0}
+.ask form button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:0 16px;font-weight:600;cursor:pointer}
+.ask form button:disabled{opacity:.5;cursor:default}
+.note{font-size:13.5px;color:var(--muted);max-width:860px}
+</style>
+<section class="hero small">
+  <h1>{{ _("Ask Analyst Ledger") }}</h1>
+  <p>{{ _("Ask about a stock's analyst ratings and price targets, a research firm, a market story or an options term. Answers come only from this site's published data and link to the page they used.") }}</p>
+</section>
+<div class="ask" aria-label="{{ _('Ask Analyst Ledger') }}">
+  <div class="ask-log" id="log" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form id="f" autocomplete="off"><input id="q" maxlength="500" placeholder="{{ _("e.g. What do analysts say about NVDA?") }}" aria-label="{{ _('Your question') }}"><button id="send">{{ _("Ask") }}</button></form>
+</div>
+<p class="note">{{ _("Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered and are not stored. See the privacy page.") }}</p>
+<script>
+(function(){
+var API={{ (CFG.get('ask_api') or '')|tojson }}, LANG={{ lang|tojson }}, hist=[];
+var log=document.getElementById('log'), f=document.getElementById('f'), q=document.getElementById('q'), send=document.getElementById('send'), chips=document.getElementById('chips');
+function add(cls,text){var m=document.createElement('div');m.className='msg '+cls;m.textContent=text;log.appendChild(m);log.scrollTop=log.scrollHeight;return m}
+function srcs(m,list){if(!list||!list.length)return;var s=document.createElement('span');s.className='src';s.appendChild(document.createTextNode({{ _("Sources:")|tojson }}+' '));
+  list.forEach(function(x){var a=document.createElement('a');var u=x.url;if(LANG!=='en'&&u.indexOf('https://analystledger.com/')===0)u=u.replace('https://analystledger.com/','https://analystledger.com/'+LANG+'/');a.href=u;a.textContent=x.title;s.appendChild(a)});m.appendChild(s)}
+add('bot',{{ _("Hi! Ask me about analyst ratings, price targets, a research firm, market news or an options term. I answer only from Analyst Ledger's data and never give buy or sell advice.")|tojson }});
+[{{ _("What do analysts say about NVDA?")|tojson }},{{ _("Which research firms are most accurate?")|tojson }},{{ _("What is a covered call?")|tojson }},{{ _("What is the Buffett test?")|tojson }}].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=function(){q.value=t;f.requestSubmit?f.requestSubmit():f.dispatchEvent(new Event('submit'))};chips.appendChild(b)});
+if(!API){q.disabled=true;send.disabled=true;add('bot',{{ _("The assistant is being set up and will be available soon.")|tojson }});return}
+f.addEventListener('submit',function(e){e.preventDefault();var text=q.value.trim();if(!text||send.disabled)return;
+  add('me',text);q.value='';send.disabled=true;chips.style.display='none';var w=add('bot wait',{{ _("Thinking…")|tojson }});
+  fetch(API.replace(/\/$/,'')+'/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:text,lang:LANG,history:hist.slice(-4)})})
+  .then(function(r){return r.json().catch(function(){return {}})})
+  .then(function(j){w.remove();var ans=j.answer||{{ _("Sorry, something went wrong. Please try again.")|tojson }};var m=add('bot',ans);srcs(m,j.sources);
+     if(!j.error){hist.push({role:'user',content:text},{role:'assistant',content:ans})}})
+  .catch(function(){w.remove();add('bot',{{ _("The assistant is not reachable right now. Please try again later.")|tojson }})})
+  .finally(function(){send.disabled=false;q.focus()});
+});
+})();
+</script>
+{% endblock %}

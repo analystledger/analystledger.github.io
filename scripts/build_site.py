@@ -257,6 +257,7 @@ def main():
     for a in articles:
         render(f"articles/{a['slug']}.html", "article.html", 1, a=a, tracked=set(stocks), **common)
     render("learn.html", "learn.html", 0, **common)
+    render("ask.html", "ask.html", 0, **common)
     render("tools.html", "tools.html", 0, **common)
     drivers = load_json(os.path.join(DATA, "drivers.json"), {"stocks": {}, "macro": [], "updated": ""})
     tracked_slugs = {slugify(s["ticker"]) for s in s_list}
@@ -275,6 +276,14 @@ def main():
     render("terms.html", "terms.html", 0, **common)
     render("privacy.html", "privacy.html", 0, **common)
 
+    # knowledge file for the AI assistant (worker/), English facts only; the assistant translates
+    try:
+        write_ask_index(s_list, news, events, load_json(os.path.join(DATA, "glossary.json"), {"terms": []}),
+                        load_json(os.path.join(DATA, "strategies.json"), []), load_json(os.path.join(DATA, "bank_views.json"), {}),
+                        ranked[:15])
+    except Exception as e:  # never break the site build because of the assistant
+        print("ask index skipped:", e)
+
     # compact search index for the client-side search box
     save_json(os.path.join(DOCS, "assets", "search.json"),
               [{"t": "a", "n": a["name"], "u": f"analysts/{a['slug']}.html"} for a in a_list] +
@@ -283,7 +292,7 @@ def main():
 
     # sitemap, robots, RSS
     base = CFG["base_url"].rstrip("/") + CFG.get("base_path", "")
-    urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "strategies.html", "tools.html", "drivers.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
+    urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "ask.html", "strategies.html", "tools.html", "drivers.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
            [f"analysts/{a['slug']}.html" for a in a_list] + [f"stocks/{slugify(s['ticker'])}.html" for s in s_list] + \
            [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html"]
     urls = [("" if L["code"] == "en" else L["code"] + "/") + u for L in LANGS for u in urls]
@@ -310,6 +319,68 @@ def main():
           f"{len(LANGS)} languages")
     if MISSING:
         print(f"Missing translations ({len(MISSING)}): " + " | ".join(sorted(str(x) for x in MISSING)[:40]))
+
+
+
+def write_ask_index(s_list, news, events, gloss, strategies, bank_views, top_firms):
+    """Small, factual text chunks the assistant retrieves from. Rebuilt with the site."""
+    def f(v, nd=2):
+        return "n/a" if v is None else (f"{v:,.{nd}f}" if isinstance(v, (int, float)) else str(v))
+    chunks = []
+    for s in s_list:
+        t = s["ticker"]; name = s.get("company") or t
+        sig = s.get("signal") or {}; b = s.get("buffett") or {}; pg = s.get("peg") or {}
+        recent = []
+        for e in s["events"][:6]:
+            r = f"{e['date']} {e['firm']}: {ACTIONS.get(e.get('action'), e.get('action', ''))}"
+            if e.get("rating_from") or e.get("rating_to"):
+                r += f" {e.get('rating_from') or ''} -> {e.get('rating_to') or ''}".rstrip()
+            if e.get("pt_to"):
+                r += f", price target {f(e.get('pt_from'))} -> {f(e['pt_to'])}"
+            recent.append(r)
+        fails = [k for k, v in (b.get("checks") or {}).items() if v and v.get("ok") is False]
+        txt = (f"{name} ({t}). Last price {f(s.get('price'))} USD. Analyst views in the last 12 months from {s.get('firms', 0)} firms: "
+               f"{s.get('bull', 0)} bullish, {s.get('neutral', 0)} neutral, {s.get('bear', 0)} bearish. Average price target {f(s.get('avg_pt'))} "
+               f"(range {f(s.get('low_pt'))} to {f(s.get('high_pt'))}), upside to average target {f(s.get('upside'), 1)}%. "
+               f"Ledger signal (rules-based, not advice): {sig.get('label', 'n/a')}. "
+               f"Buffett test (info only): {b.get('result', 'No data')}, P/E {f(b.get('pe'), 1)}" + (f", failed checks: {', '.join(fails)}" if fails else "") + ". "
+               f"Trailing PEG (info only): {f(pg.get('peg') if isinstance(pg, dict) else pg)}. "
+               f"Recent rating changes: " + ("; ".join(recent) if recent else "none recorded") + ".")
+        chunks.append({"id": "s-" + t, "ticker": t, "name": name, "title": f"{t} — {name}", "url": f"https://analystledger.com/stocks/{slugify(t)}.html", "text": txt, "boost": 1.0})
+    for n in news[:60]:
+        chunks.append({"id": "n-" + str(n.get("id")), "title": "News: " + n.get("headline", ""), "url": "https://analystledger.com/news.html",
+                       "text": f"{n.get('date', '')}: {n.get('headline', '')}. {n.get('summary', '')} {n.get('why', '')}".strip(),
+                       "kw": " ".join(n.get("tickers") or []), "boost": 0.9})
+    for g in gloss.get("terms", []):
+        en = g.get("en") or {}
+        if en.get("t"):
+            chunks.append({"id": "g-" + g["id"], "title": "Glossary: " + en["t"], "url": "https://analystledger.com/glossary.html",
+                           "text": f"{en['t']}: {en.get('d', '')}", "boost": 1.1})
+    for st in strategies:
+        chunks.append({"id": "st-" + st["id"], "title": "Strategy: " + st["name"], "url": "https://analystledger.com/strategies.html#s-" + st["id"],
+                       "text": f"{st['name']} (risk {st.get('risk')}). Used by {st.get('platforms')}. Rules: {st.get('rules')} Good for: {st.get('good')} Main risk: {st.get('risk_text')}",
+                       "kw": " ".join(st.get("keywords") or []), "boost": 1.0})
+    for tg in (bank_views.get("targets") or []):
+        chunks.append({"id": "bt-" + tg.get("bank", ""), "title": f"Wall Street view: {tg.get('bank')}", "url": "https://analystledger.com/wall-street.html",
+                       "text": f"{tg.get('bank')} ({tg.get('strategist', '')}) S&P 500 target {tg.get('target')} for {tg.get('horizon')}, set {tg.get('date')}. {tg.get('note', '')}", "boost": 0.9})
+    for nt in (bank_views.get("notes") or [])[:25]:
+        chunks.append({"id": "bn-" + nt.get("id", ""), "title": f"Wall Street view: {nt.get('headline', '')}", "url": "https://analystledger.com/wall-street.html",
+                       "text": f"{nt.get('date')}: {nt.get('bank')}: {nt.get('headline')}. {nt.get('summary', '')} {nt.get('why', '')}", "boost": 0.8})
+    if top_firms:
+        chunks.append({"id": "firms", "title": "Most accurate research firms", "url": "https://analystledger.com/analysts/",
+                       "text": "Analyst Ledger firm ranking (calls scored over 12 months against the S&P 500): " +
+                               "; ".join(f"{i+1}. {x['firm']} (score {x.get('score')}, hit rate {x.get('hit')}%)" for i, x in enumerate(top_firms)),
+                       "kw": "best accurate top firm firms ranking analysts", "boost": 1.2})
+    about = [
+        ("About Analyst Ledger", "about.html", "Analyst Ledger is a free website that records publicly reported Wall Street analyst rating and price-target changes with dates, scores research firms on how their calls did over 12 months against the S&P 500, and offers lessons and tools on options. It is information only, not investment advice, and is not a broker."),
+        ("Ledger signal", "about.html", "The Ledger signal is a calculated, rules-based summary per stock combining the views of high-scoring research firms, the price trend versus the 50-day average, fundamentals and recent downgrades. It is not a recommendation."),
+        ("Buffett test", "about.html#buffett", "Information-only screen inspired by Warren Buffett's ratios: P/E of 15 or less, earnings per share growth between 7% and 200%, a profit in both of the last two 12-month periods, positive operating cash flow and debt to equity below 1 (banks and insurers are not tested on cash flow and debt). Few stocks pass when markets are expensive."),
+        ("Weekly options lessons", "learn.html", "The Learn section explains options basics: calls, puts, covered calls, cash-secured puts, the wheel strategy, strike, expiry, premium, delta, assignment, and risk. It includes calculators, a trade journal and a weekly sigma-band backtest."),
+        ("Opening an account", "start.html", "The start page explains how to open a brokerage account, for example at Interactive Brokers, step by step. The site does not open accounts or hold money."),
+    ]
+    for title, url, text in about:
+        chunks.append({"id": "a-" + slugify(title), "title": title, "url": "https://analystledger.com/" + url, "text": text, "boost": 1.1})
+    save_json(os.path.join(DOCS, "assets", "ask_index.json"), {"updated": date.today().isoformat(), "chunks": chunks})
 
 
 if __name__ == "__main__":

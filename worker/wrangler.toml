@@ -1,0 +1,29 @@
+# Analyst Ledger assistant (Cloudflare Worker). Deployed by .github/workflows/ask-worker.yml.
+name = "analystledger-ask"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# The AI engine. Swap without code changes:
+#   ENGINE = "workers-ai"  -> Cloudflare's own GPUs (binding below), MODEL = a @cf/... model id
+#   ENGINE = "openai"      -> any OpenAI-compatible server (own Ollama/Hetzner box, other provider):
+#                             set ENGINE_URL here and the secret ENGINE_KEY with `wrangler secret put ENGINE_KEY`
+[vars]
+ENGINE = "workers-ai"
+MODEL = "@cf/meta/llama-3.1-8b-instruct-fast"
+ENGINE_URL = ""
+INDEX_URL = "https://analystledger.com/assets/ask_index.json"
+ALLOWED_ORIGINS = "https://analystledger.com,https://www.analystledger.com"
+MAX_ANSWER_TOKENS = "450"
+
+[ai]
+binding = "AI"
+
+# 6 questions per minute per visitor (IP is used only for this counter and is not stored)
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 6, period = 60 }
+
+[observability]
+enabled = false

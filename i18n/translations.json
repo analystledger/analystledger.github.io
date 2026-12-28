@@ -3754,6 +3754,101 @@
    "de": "bei Banken und Versicherern nicht geprüft",
    "sq": "nuk testohet për bankat dhe siguruesit",
    "sr": "ne testira se za banke i osiguravače"
+  },
+  "Ask Analyst Ledger": {
+   "de": "Analyst Ledger fragen",
+   "sq": "Pyet Analyst Ledger",
+   "sr": "Pitajte Analyst Ledger"
+  },
+  "AI assistant for analyst ratings and options basics": {
+   "de": "KI-Assistent für Analystenratings und Optionsgrundlagen",
+   "sq": "Asistent AI për vlerësimet e analistëve dhe bazat e opsioneve",
+   "sr": "AI asistent za ocene analitičara i osnove opcija"
+  },
+  "Ask questions about analyst ratings, price targets, stocks and options in plain language. The assistant answers only from Analyst Ledger's published data. Educational only, not investment advice.": {
+   "de": "Stellen Sie Fragen zu Analystenratings, Kurszielen, Aktien und Optionen in einfacher Sprache. Der Assistent antwortet nur anhand der veröffentlichten Daten von Analyst Ledger. Nur zu Lernzwecken, keine Anlageberatung.",
+   "sq": "Bëni pyetje për vlerësimet e analistëve, çmimet e synuara, aksionet dhe opsionet në gjuhë të thjeshtë. Asistenti përgjigjet vetëm nga të dhënat e publikuara të Analyst Ledger. Vetëm për edukim, jo këshillë investimi.",
+   "sr": "Postavite pitanja o ocenama analitičara, ciljnim cenama, akcijama i opcijama jednostavnim jezikom. Asistent odgovara samo na osnovu objavljenih podataka Analyst Ledger-a. Samo u edukativne svrhe, nije investicioni savet."
+  },
+  "Ask about a stock's analyst ratings and price targets, a research firm, a market story or an options term. Answers come only from this site's published data and link to the page they used.": {
+   "de": "Fragen Sie nach Analystenratings und Kurszielen einer Aktie, einem Researchhaus, einer Marktnachricht oder einem Optionsbegriff. Die Antworten stammen nur aus den veröffentlichten Daten dieser Seite und verlinken die verwendete Seite.",
+   "sq": "Pyetni për vlerësimet dhe çmimet e synuara të një aksioni, një firmë kërkimore, një lajm tregu ose një term opsionesh. Përgjigjet vijnë vetëm nga të dhënat e publikuara të kësaj faqeje dhe lidhen me faqen e përdorur.",
+   "sr": "Pitajte o ocenama i ciljnim cenama neke akcije, istraživačkoj firmi, tržišnoj vesti ili pojmu iz opcija. Odgovori dolaze samo iz objavljenih podataka ovog sajta i povezuju stranicu koja je korišćena."
+  },
+  "e.g. What do analysts say about NVDA?": {
+   "de": "z. B. Was sagen Analysten zu NVDA?",
+   "sq": "p.sh. Çfarë thonë analistët për NVDA?",
+   "sr": "npr. Šta analitičari kažu o NVDA?"
+  },
+  "Your question": {
+   "de": "Ihre Frage",
+   "sq": "Pyetja juaj",
+   "sr": "Vaše pitanje"
+  },
+  "Ask": {
+   "de": "Fragen",
+   "sq": "Pyet",
+   "sr": "Pitaj"
+  },
+  "Ask AI": {
+   "de": "KI fragen",
+   "sq": "Pyet AI",
+   "sr": "Pitaj AI"
+  },
+  "Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered and are not stored. See the privacy page.": {
+   "de": "Nur zu Lernzwecken: Der Assistent gibt nie Kauf- oder Verkaufsempfehlungen, kann Fehler machen und kennt Ihre Situation nicht – prüfen Sie die verlinkte Seite, bevor Sie sich auf eine Antwort verlassen. Fragen werden zur Beantwortung an unseren KI-Dienst gesendet und nicht gespeichert. Siehe Datenschutzseite.",
+   "sq": "Vetëm për edukim: asistenti nuk jep kurrë këshilla për blerje ose shitje, mund të gabojë dhe nuk e njeh situatën tuaj – kontrolloni faqen e lidhur para se të mbështeteni te një përgjigje. Pyetjet dërgohen te shërbimi ynë AI për t'u përgjigjur dhe nuk ruhen. Shihni faqen e privatësisë.",
+   "sr": "Samo u edukativne svrhe: asistent nikada ne daje savete za kupovinu ili prodaju, može da pogreši i ne zna vašu situaciju – proverite povezanu stranicu pre nego što se oslonite na odgovor. Pitanja se šalju našem AI servisu radi odgovora i ne čuvaju se. Pogledajte stranicu o privatnosti."
+  },
+  "Hi! Ask me about analyst ratings, price targets, a research firm, market news or an options term. I answer only from Analyst Ledger's data and never give buy or sell advice.": {
+   "de": "Hallo! Fragen Sie mich nach Analystenratings, Kurszielen, einem Researchhaus, Marktnachrichten oder einem Optionsbegriff. Ich antworte nur anhand der Daten von Analyst Ledger und gebe nie Kauf- oder Verkaufsempfehlungen.",
+   "sq": "Përshëndetje! Më pyetni për vlerësimet e analistëve, çmimet e synuara, një firmë kërkimore, lajmet e tregut ose një term opsionesh. Përgjigjem vetëm nga të dhënat e Analyst Ledger dhe nuk jap kurrë këshilla për blerje ose shitje.",
+   "sr": "Zdravo! Pitajte me o ocenama analitičara, ciljnim cenama, istraživačkoj firmi, tržišnim vestima ili pojmu iz opcija. Odgovaram samo na osnovu podataka Analyst Ledger-a i nikada ne dajem savete za kupovinu ili prodaju."
+  },
+  "What do analysts say about NVDA?": {
+   "de": "Was sagen Analysten zu NVDA?",
+   "sq": "Çfarë thonë analistët për NVDA?",
+   "sr": "Šta analitičari kažu o NVDA?"
+  },
+  "Which research firms are most accurate?": {
+   "de": "Welche Researchhäuser sind am treffsichersten?",
+   "sq": "Cilat firma kërkimore janë më të sakta?",
+   "sr": "Koje istraživačke firme su najpreciznije?"
+  },
+  "What is a covered call?": {
+   "de": "Was ist ein Covered Call?",
+   "sq": "Çfarë është një covered call?",
+   "sr": "Šta je pokriveni kol (covered call)?"
+  },
+  "What is the Buffett test?": {
+   "de": "Was ist der Buffett-Test?",
+   "sq": "Çfarë është testi Buffett?",
+   "sr": "Šta je Bafetov test?"
+  },
+  "The assistant is being set up and will be available soon.": {
+   "de": "Der Assistent wird gerade eingerichtet und ist bald verfügbar.",
+   "sq": "Asistenti po konfigurohet dhe do të jetë i disponueshëm së shpejti.",
+   "sr": "Asistent se podešava i uskoro će biti dostupan."
+  },
+  "Thinking…": {
+   "de": "Denke nach…",
+   "sq": "Duke menduar…",
+   "sr": "Razmišljam…"
+  },
+  "Sorry, something went wrong. Please try again.": {
+   "de": "Entschuldigung, etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+   "sq": "Na vjen keq, diçka shkoi keq. Ju lutemi provoni përsëri.",
+   "sr": "Izvinite, nešto nije u redu. Pokušajte ponovo."
+  },
+  "The assistant is not reachable right now. Please try again later.": {
+   "de": "Der Assistent ist gerade nicht erreichbar. Bitte versuchen Sie es später erneut.",
+   "sq": "Asistenti nuk është i arritshëm tani. Ju lutemi provoni më vonë.",
+   "sr": "Asistent trenutno nije dostupan. Pokušajte kasnije."
+  },
+  "The \"Ask AI\" assistant sends the question you type, and the last few messages of that conversation, to our assistant service on Cloudflare Workers, where an AI model on Cloudflare's servers writes the answer. We do not store questions or answers and do not use them to train models. Your IP address is used only for a short-term counter that limits how many questions can be sent per minute. Please do not type personal or account information into the assistant.": {
+   "de": "Der Assistent „KI fragen“ sendet Ihre eingegebene Frage und die letzten Nachrichten dieses Gesprächs an unseren Assistenzdienst auf Cloudflare Workers, wo ein KI-Modell auf den Servern von Cloudflare die Antwort schreibt. Wir speichern weder Fragen noch Antworten und nutzen sie nicht zum Trainieren von Modellen. Ihre IP-Adresse wird nur für einen kurzfristigen Zähler verwendet, der begrenzt, wie viele Fragen pro Minute gesendet werden können. Bitte geben Sie keine persönlichen oder Kontodaten in den Assistenten ein.",
+   "sq": "Asistenti „Pyet AI” dërgon pyetjen që shkruani dhe mesazhet e fundit të asaj bisede te shërbimi ynë i asistentit në Cloudflare Workers, ku një model AI në serverët e Cloudflare shkruan përgjigjen. Ne nuk ruajmë pyetjet ose përgjigjet dhe nuk i përdorim për të trajnuar modele. Adresa juaj IP përdoret vetëm për një numërues afatshkurtër që kufizon sa pyetje mund të dërgohen në minutë. Ju lutemi mos shkruani të dhëna personale ose të llogarisë në asistent.",
+   "sr": "Asistent „Pitaj AI“ šalje pitanje koje upišete i poslednjih nekoliko poruka tog razgovora našem servisu asistenta na Cloudflare Workers, gde AI model na Cloudflare serverima piše odgovor. Ne čuvamo pitanja ni odgovore i ne koristimo ih za treniranje modela. Vaša IP adresa se koristi samo za kratkoročni brojač koji ograničava koliko pitanja može da se pošalje u minuti. Molimo ne unosite lične podatke ili podatke o nalogu u asistenta."
   }
  },
  "js": {
