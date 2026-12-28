@@ -120,6 +120,36 @@
     ]
    },
    {
+    "name": "High liquidity",
+    "tickers": [
+     "SPY",
+     "IWM",
+     "TSLA",
+     "MU",
+     "AAPL",
+     "AMD",
+     "GOOGL",
+     "META",
+     "MSFT",
+     "UBER",
+     "INTC"
+    ],
+    "options": "weekly",
+    "new": [
+     "SPY",
+     "IWM",
+     "TSLA",
+     "MU",
+     "AAPL",
+     "AMD",
+     "GOOGL",
+     "META",
+     "MSFT",
+     "UBER",
+     "INTC"
+    ]
+   },
+   {
     "name": "Growth watch list (not traded)",
     "tickers": [
      "ORCL",
@@ -137,7 +167,6 @@
    }
   ],
   "removed": [
-   "INTC",
    "STM",
    "CB",
    "PFE"

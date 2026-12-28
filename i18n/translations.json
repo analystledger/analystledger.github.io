@@ -4084,6 +4084,11 @@
    "de": "Am 28. Dez. 2026 entfernt (schwacher oder unbeständiger Umsatz oder keine Wochenoptionen): {r}. Aktien mit nur monatlichen Optionen folgen denselben Regeln mit Puts von etwa vier Wochen.",
    "sq": "Të hequra më 28 dhjetor 2026 (të ardhura të dobëta ose të paqëndrueshme, ose pa opsione javore): {r}. Aksionet me vetëm opsione mujore ndjekin të njëjtat rregulla me put rreth katër javë.",
    "sr": "Uklonjeno 28. decembra 2026 (slab ili nestabilan prihod, ili bez nedeljnih opcija): {r}. Akcije sa samo mesečnim opcijama prate ista pravila sa put opcijama od oko četiri nedelje."
+  },
+  "High liquidity": {
+   "de": "Hohe Liquidität",
+   "sq": "Likuiditet i lartë",
+   "sr": "Visoka likvidnost"
   }
  },
  "js": {

@@ -23,8 +23,9 @@ from ledger_signal import buffett, peg  # noqa: E402
 
 TICKERS = ["NBIS", "COHR", "NVDA", "LLY", "JPM", "AMZN", "BMY", "GILD", "RTX", "CSCO", "NFLX",
            "CRM", "USB", "PG", "KO", "WMB", "QQQ", "TSM", "MRK", "CLS", "PLTR", "ALAB", "VST",
-           "CTSH", "MET", "FAST", "ORLY", "ORCL", "FTNT", "APH", "TXN"]
-EXEMPT = {"QQQ"}
+           "CTSH", "MET", "FAST", "ORLY", "ORCL", "FTNT", "APH", "TXN",
+           "SPY", "IWM", "TSLA", "MU", "AAPL", "AMD", "GOOGL", "META", "MSFT", "UBER", "INTC"]
+EXEMPT = {"QQQ", "SPY", "IWM"}
 TOP_N, DAYS = 10, 30
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com"}
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
