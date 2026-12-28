@@ -8,7 +8,7 @@
  "sector_move": {
   "tech": -14.6,
   "comm": 5.4,
-  "disc": 8.6,
+  "disc": 8.5,
   "fin": 3.4,
   "health": 6.1,
   "staples": 8.7,
@@ -1344,10 +1344,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 289.83,
+   "price": 289.95,
    "asof": "2026-12-28",
    "ma50": 291.44,
-   "diff": -0.6,
+   "diff": -0.5,
    "spark": [
     340.92,
     344.08,
@@ -1411,7 +1411,7 @@
     289.92,
     289.42,
     292.91,
-    289.83
+    289.95
    ],
    "ma_spark": [
     343.99,
@@ -1521,7 +1521,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "GOOGL is 1% below its 50-day average ($291.44)."
+     "text": "GOOGL is 0% below its 50-day average ($291.44)."
     },
     {
      "name": "Market mood",
@@ -1766,7 +1766,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer discretionary sector up 8.6% over about 3 months."
+     "text": "Consumer discretionary sector up 8.5% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2104,7 +2104,7 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 56.83,
+   "price": 56.85,
    "asof": "2026-12-28",
    "ma50": 60.47,
    "diff": -6.0,
@@ -2171,7 +2171,7 @@
     56.06,
     56.1,
     56.53,
-    56.83
+    56.85
    ],
    "ma_spark": [
     64.47,
