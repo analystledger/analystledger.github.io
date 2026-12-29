@@ -29,7 +29,7 @@
   <div class="chips" id="ask-chips"></div>
   <form id="ask-form" autocomplete="off"><input id="ask-q" maxlength="500" placeholder="{{ _("e.g. What do analysts say about NVDA?") }}" aria-label="{{ _('Your question') }}"><button id="ask-send">{{ _("Ask") }}</button></form>
 </div>
-<p class="note">{{ _("Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered and are not stored. See the privacy page.") }}</p>
+<p class="note">{{ _("Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered; we keep the question text (never your IP address or name) to improve the site. See the privacy page.") }}</p>
 <script>
 (function(){
 var API={{ (CFG.get('ask_api') or '')|tojson }}, LANG={{ lang|tojson }}, hist=[];

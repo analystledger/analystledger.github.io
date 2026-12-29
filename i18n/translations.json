@@ -2855,11 +2855,6 @@
    "sq": "Regjistrohu në listën e pritjes",
    "sr": "Prijavi se na listu čekanja"
   },
-  "Last updated: 28 November 2026": {
-   "de": "Zuletzt aktualisiert: 28. November 2026",
-   "sq": "Përditësuar së fundmi: 28 nëntor 2026",
-   "sr": "Poslednje ažuriranje: 28. novembar 2026"
-  },
   "Learn to earn income from options without gambling: how covered calls and cash-secured puts really work, what ten years of data say about them, and the risk rules that keep a small account alive. Taught in Albanian and English, built on the backtests published on this site.": {
    "de": "Lernen Sie, mit Optionen Einkommen zu erzielen, ohne zu zocken: wie Covered Calls und Cash-Secured Puts wirklich funktionieren, was zehn Jahre Daten darüber sagen und die Risikoregeln, die ein kleines Konto am Leben halten. Unterrichtet auf Albanisch und Englisch, auf Basis der Backtests auf dieser Website.",
    "sq": "Mësoni të fitoni të ardhura nga opsionet pa lojëra fati: si funksionojnë vërtet covered calls dhe put-et e mbuluara me para, çfarë thonë dhjetë vjet të dhëna për to dhe rregullat e rrezikut që e mbajnë gjallë një llogari të vogël. Mësohet në shqip dhe anglisht, mbi testimet e publikuara në këtë faqe.",
@@ -3795,11 +3790,6 @@
    "sq": "Pyet AI",
    "sr": "Pitaj AI"
   },
-  "Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered and are not stored. See the privacy page.": {
-   "de": "Nur zu Lernzwecken: Der Assistent gibt nie Kauf- oder Verkaufsempfehlungen, kann Fehler machen und kennt Ihre Situation nicht – prüfen Sie die verlinkte Seite, bevor Sie sich auf eine Antwort verlassen. Fragen werden zur Beantwortung an unseren KI-Dienst gesendet und nicht gespeichert. Siehe Datenschutzseite.",
-   "sq": "Vetëm për edukim: asistenti nuk jep kurrë këshilla për blerje ose shitje, mund të gabojë dhe nuk e njeh situatën tuaj – kontrolloni faqen e lidhur para se të mbështeteni te një përgjigje. Pyetjet dërgohen te shërbimi ynë AI për t'u përgjigjur dhe nuk ruhen. Shihni faqen e privatësisë.",
-   "sr": "Samo u edukativne svrhe: asistent nikada ne daje savete za kupovinu ili prodaju, može da pogreši i ne zna vašu situaciju – proverite povezanu stranicu pre nego što se oslonite na odgovor. Pitanja se šalju našem AI servisu radi odgovora i ne čuvaju se. Pogledajte stranicu o privatnosti."
-  },
   "Hi! Ask me about analyst ratings, price targets, a research firm, market news or an options term. I answer only from Analyst Ledger's data and never give buy or sell advice.": {
    "de": "Hallo! Fragen Sie mich nach Analystenratings, Kurszielen, einem Researchhaus, Marktnachrichten oder einem Optionsbegriff. Ich antworte nur anhand der Daten von Analyst Ledger und gebe nie Kauf- oder Verkaufsempfehlungen.",
    "sq": "Përshëndetje! Më pyetni për vlerësimet e analistëve, çmimet e synuara, një firmë kërkimore, lajmet e tregut ose një term opsionesh. Përgjigjem vetëm nga të dhënat e Analyst Ledger dhe nuk jap kurrë këshilla për blerje ose shitje.",
@@ -3844,11 +3834,6 @@
    "de": "Der Assistent ist gerade nicht erreichbar. Bitte versuchen Sie es später erneut.",
    "sq": "Asistenti nuk është i arritshëm tani. Ju lutemi provoni më vonë.",
    "sr": "Asistent trenutno nije dostupan. Pokušajte kasnije."
-  },
-  "The \"Ask AI\" assistant sends the question you type, and the last few messages of that conversation, to our assistant service on Cloudflare Workers, where an AI model on Cloudflare's servers writes the answer. We do not store questions or answers and do not use them to train models. Your IP address is used only for a short-term counter that limits how many questions can be sent per minute. Please do not type personal or account information into the assistant.": {
-   "de": "Der Assistent „KI fragen“ sendet Ihre eingegebene Frage und die letzten Nachrichten dieses Gesprächs an unseren Assistenzdienst auf Cloudflare Workers, wo ein KI-Modell auf den Servern von Cloudflare die Antwort schreibt. Wir speichern weder Fragen noch Antworten und nutzen sie nicht zum Trainieren von Modellen. Ihre IP-Adresse wird nur für einen kurzfristigen Zähler verwendet, der begrenzt, wie viele Fragen pro Minute gesendet werden können. Bitte geben Sie keine persönlichen oder Kontodaten in den Assistenten ein.",
-   "sq": "Asistenti „Pyet AI” dërgon pyetjen që shkruani dhe mesazhet e fundit të asaj bisede te shërbimi ynë i asistentit në Cloudflare Workers, ku një model AI në serverët e Cloudflare shkruan përgjigjen. Ne nuk ruajmë pyetjet ose përgjigjet dhe nuk i përdorim për të trajnuar modele. Adresa juaj IP përdoret vetëm për një numërues afatshkurtër që kufizon sa pyetje mund të dërgohen në minutë. Ju lutemi mos shkruani të dhëna personale ose të llogarisë në asistent.",
-   "sr": "Asistent „Pitaj AI“ šalje pitanje koje upišete i poslednjih nekoliko poruka tog razgovora našem servisu asistenta na Cloudflare Workers, gde AI model na Cloudflare serverima piše odgovor. Ne čuvamo pitanja ni odgovore i ne koristimo ih za treniranje modela. Vaša IP adresa se koristi samo za kratkoročni brojač koji ograničava koliko pitanja može da se pošalje u minuti. Molimo ne unosite lične podatke ili podatke o nalogu u asistenta."
   },
   "New: Ask AI": {
    "de": "Neu: KI fragen",
@@ -4089,6 +4074,21 @@
    "de": "Hohe Liquidität",
    "sq": "Likuiditet i lartë",
    "sr": "Visoka likvidnost"
+  },
+  "The \"Ask AI\" assistant sends the question you type, and the last few messages of that conversation, to our assistant service on Cloudflare Workers, where an AI model on Cloudflare's servers writes the answer. We keep a copy of each question you type (not the answers), with the date, the site language and the page it was asked on, to learn which topics readers want covered and to improve the site. We do not record your IP address, name or any account details with it, and we do not use questions to train AI models. Saved questions are kept for up to 24 months and then deleted. Your IP address is used only for a short-term counter that limits how many questions can be sent per minute. Please do not type personal or account information into the assistant; if you did and want a question removed, email contact@analystledger.com with the date and the wording.": {
+   "de": "Der Assistent „KI fragen“ sendet Ihre eingegebene Frage und die letzten Nachrichten dieses Gesprächs an unseren Assistenzdienst auf Cloudflare Workers, wo ein KI-Modell auf den Servern von Cloudflare die Antwort schreibt. Wir speichern eine Kopie jeder eingegebenen Frage (nicht die Antworten) mit Datum, Sprache der Website und der Seite, auf der sie gestellt wurde, um zu erfahren, welche Themen Leser interessieren, und um die Website zu verbessern. Wir speichern dazu weder Ihre IP-Adresse noch Ihren Namen oder Kontodaten und nutzen Fragen nicht zum Trainieren von KI-Modellen. Gespeicherte Fragen werden höchstens 24 Monate aufbewahrt und dann gelöscht. Ihre IP-Adresse wird nur für einen kurzfristigen Zähler verwendet, der begrenzt, wie viele Fragen pro Minute gesendet werden können. Bitte geben Sie keine persönlichen oder Kontodaten in den Assistenten ein; falls doch und Sie möchten eine Frage löschen lassen, schreiben Sie mit Datum und Wortlaut an contact@analystledger.com.",
+   "sq": "Asistenti „Pyet AI” dërgon pyetjen që shkruani dhe mesazhet e fundit të asaj bisede te shërbimi ynë i asistentit në Cloudflare Workers, ku një model AI në serverët e Cloudflare shkruan përgjigjen. Ne ruajmë një kopje të çdo pyetjeje që shkruani (jo përgjigjet), me datën, gjuhën e faqes dhe faqen ku u bë pyetja, për të kuptuar cilat tema u interesojnë lexuesve dhe për të përmirësuar faqen. Bashkë me të nuk regjistrojmë adresën tuaj IP, emrin apo të dhëna llogarie dhe nuk i përdorim pyetjet për të trajnuar modele AI. Pyetjet e ruajtura mbahen deri në 24 muaj dhe pastaj fshihen. Adresa juaj IP përdoret vetëm për një numërues afatshkurtër që kufizon sa pyetje mund të dërgohen në minutë. Ju lutemi mos shkruani të dhëna personale ose të llogarisë në asistent; nëse e keni bërë dhe dëshironi që një pyetje të fshihet, shkruani në contact@analystledger.com me datën dhe tekstin e pyetjes.",
+   "sr": "Asistent „Pitaj AI“ šalje pitanje koje upišete i poslednjih nekoliko poruka tog razgovora našem servisu asistenta na Cloudflare Workers, gde AI model na Cloudflare serverima piše odgovor. Čuvamo kopiju svakog pitanja koje upišete (ne i odgovore), sa datumom, jezikom sajta i stranicom na kojoj je postavljeno, da bismo saznali koje teme zanimaju čitaoce i da bismo poboljšali sajt. Uz to ne beležimo vašu IP adresu, ime niti podatke o nalogu i ne koristimo pitanja za treniranje AI modela. Sačuvana pitanja čuvamo najviše 24 meseca, a zatim ih brišemo. Vaša IP adresa se koristi samo za kratkoročni brojač koji ograničava koliko pitanja može da se pošalje u minuti. Molimo ne unosite lične podatke ili podatke o nalogu u asistenta; ako ste to učinili i želite da se pitanje obriše, pišite na contact@analystledger.com sa datumom i tekstom pitanja."
+  },
+  "Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered; we keep the question text (never your IP address or name) to improve the site. See the privacy page.": {
+   "de": "Nur zu Lernzwecken: Der Assistent gibt nie Kauf- oder Verkaufsempfehlungen, kann Fehler machen und kennt Ihre Situation nicht – prüfen Sie die verlinkte Seite, bevor Sie sich auf eine Antwort verlassen. Fragen werden zur Beantwortung an unseren KI-Dienst gesendet; den Text der Frage (nie Ihre IP-Adresse oder Ihren Namen) speichern wir, um die Website zu verbessern. Siehe Datenschutzseite.",
+   "sq": "Vetëm për edukim: asistenti nuk jep kurrë këshilla për blerje ose shitje, mund të gabojë dhe nuk e njeh situatën tuaj – kontrolloni faqen e lidhur para se të mbështeteni te një përgjigje. Pyetjet dërgohen te shërbimi ynë AI për t'u përgjigjur; ruajmë tekstin e pyetjes (kurrë adresën tuaj IP apo emrin) për të përmirësuar faqen. Shihni faqen e privatësisë.",
+   "sr": "Samo u edukativne svrhe: asistent nikada ne daje savete za kupovinu ili prodaju, može da pogreši i ne zna vašu situaciju – proverite povezanu stranicu pre nego što se oslonite na odgovor. Pitanja se šalju našem AI servisu radi odgovora; čuvamo tekst pitanja (nikada vašu IP adresu ili ime) da bismo poboljšali sajt. Pogledajte stranicu o privatnosti."
+  },
+  "Last updated: 29 December 2026": {
+   "de": "Zuletzt aktualisiert: 29. Dezember 2026",
+   "sq": "Përditësuar së fundmi: 29 dhjetor 2026",
+   "sr": "Poslednje ažuriranje: 29. decembar 2026"
   }
  },
  "js": {
