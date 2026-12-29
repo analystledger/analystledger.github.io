@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
+      - name: Restore built site (site branch)
+        run: bash scripts/site_branch.sh restore
       - name: Build this week's carousel
         env:
           STOOQ_API_KEY: ${{ secrets.STOOQ_API_KEY }}
@@ -26,6 +28,7 @@ jobs:
           git diff --cached --quiet || git commit -m "Hold story $(date -u +%F)"
           git pull --rebase -X ours || true
           git push
+          bash scripts/site_branch.sh publish "hold-weekly $(date -u '+%F %H:%M')"
       - name: Post carousel
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
@@ -48,3 +51,4 @@ jobs:
           python scripts/post_social.py hold
           git add -A
           git diff --cached --quiet || (git commit -m "Post log $(date -u +%F)" && git pull --rebase -X ours && git push)
+          bash scripts/site_branch.sh publish "hold-weekly $(date -u '+%F %H:%M')"

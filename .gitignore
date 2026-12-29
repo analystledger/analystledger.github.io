@@ -1,3 +1,7 @@
 __pycache__/
 *.tmp
 build/
+
+# Built website: published to the "site" branch, not stored on main
+docs/*
+!docs/README.md

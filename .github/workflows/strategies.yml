@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt yfinance pandas numpy
+      - name: Restore built site (site branch)
+        run: bash scripts/site_branch.sh restore
       - run: python scripts/strategy_backtest.py
       - run: python scripts/build_site.py
       - name: Commit
@@ -26,3 +28,4 @@ jobs:
           git diff --cached --quiet || git commit -m "Strategy backtests $(date -u +%F)"
           git pull --rebase -X ours || true
           git push
+          bash scripts/site_branch.sh publish "strategies $(date -u '+%F %H:%M')"

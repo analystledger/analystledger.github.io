@@ -15,6 +15,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
+      - name: Restore built site (site branch)
+        run: bash scripts/site_branch.sh restore
       - name: Build carousel (no posting)
         env:
           STOOQ_API_KEY: ${{ secrets.STOOQ_API_KEY }}
@@ -23,7 +25,8 @@ jobs:
         run: |
           git config user.name "analyst-ledger-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/social/hold
+          true  # built site now lives on the site branch
           git diff --cached --quiet || git commit -m "Hold story preview ${{ github.event.inputs.ticker }} ${{ github.event.inputs.year }}"
           git pull --rebase -X ours || true
           git push
+          bash scripts/site_branch.sh publish "hold-story $(date -u '+%F %H:%M')"
