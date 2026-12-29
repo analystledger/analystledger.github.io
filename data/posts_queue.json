@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-brokers-ai-agent-trading-race-2026-11-25",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Brokers let AI agents trade for clients",
-  "card_lines": [
-   "$IBKR: Autonomous Trading, 75,000+ instruments",
-   "$HOOD: AI trading agents for ~29M users",
-   "$ETOR: Claude, ChatGPT and Grok connectors"
-  ],
-  "short": "AI agents can now trade for clients at $IBKR (Autonomous Trading, 21 Oct), $HOOD (29M users) and $ETOR (Claude/ChatGPT/Grok connectors). Each ring-fences the agent in a sub-account. https://analystledger.com/news.html #AI #stocks",
-  "long": "Brokers are racing to let AI agents trade on clients' behalf.\n\n• Interactive Brokers ($IBKR) launched IBKR Autonomous Trading on 21 Oct: eligible clients let a connected AI scan 75,000+ stocks, options and ETFs and place orders inside a separate funded 'AI Partition'.\n• Robinhood ($HOOD) rolled out AI trading agents to about 29 million users on 29 Sep (Fortune).\n• eToro ($ETOR) added Claude, ChatGPT and Grok connectors on 8 Oct.\n\nWhy it matters: more trading activity could lift broker revenue, but liability for agent errors is still unsettled.\n\nSources: https://analystledger.com/news.html\n\n#AI #stocks #fintech",
-  "posted_utc": "2026-11-25 12:44"
- },
- {
   "id": "news-dell-q3-ai-backlog-raises-fy27-2026-11-24",
   "status": "posted",
   "kicker": "Market news",
@@ -1408,7 +1394,7 @@
  },
  {
   "id": "news-mrna-abus-fed-circuit-voids-1-3b-payment-2026-12-29",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Moderna wins appeal, skips $1.3B payment",
   "card_lines": [
@@ -1417,6 +1403,7 @@
    "$ABUS -21% to ~$3.06; $950M settlement stands"
   ],
   "short": "An appeals court ruled Moderna is shielded as a US government vaccine supplier, voiding up to $1.3B it would have owed Arbutus. $MRNA +6%, $ABUS -21%. https://analystledger.com/news.html #Moderna #biotech",
-  "long": "A Federal Circuit ruling on the government-contractor defence reshapes one of the largest COVID-19 vaccine patent fights and could inform Arbutus's parallel case against Pfizer and BioNTech.\n\n• The court held 28 U.S.C. § 1498 shields Moderna on doses made under its August 2020 US Army contract\n• Moderna no longer owes up to $1.3B on top of the $950M March settlement\n• $MRNA rose about 6.3% to $249.60; $ABUS fell about 21% to ~$3.06\n\nSources: https://analystledger.com/news.html\n\n#Moderna #biotech #AnalystLedger"
+  "long": "A Federal Circuit ruling on the government-contractor defence reshapes one of the largest COVID-19 vaccine patent fights and could inform Arbutus's parallel case against Pfizer and BioNTech.\n\n• The court held 28 U.S.C. § 1498 shields Moderna on doses made under its August 2020 US Army contract\n• Moderna no longer owes up to $1.3B on top of the $950M March settlement\n• $MRNA rose about 6.3% to $249.60; $ABUS fell about 21% to ~$3.06\n\nSources: https://analystledger.com/news.html\n\n#Moderna #biotech #AnalystLedger",
+  "posted_utc": "2026-12-29 20:51"
  }
 ]
