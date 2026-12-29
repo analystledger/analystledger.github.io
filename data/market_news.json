@@ -1,5 +1,113 @@
 [
  {
+  "id": "mrna-abus-fed-circuit-voids-1-3b-payment-2026-12-29",
+  "date": "2026-12-29 14:58 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Moderna gains 6% as appeals win wipes out $1.3 billion contingent Arbutus payment",
+  "summary": "The US Court of Appeals for the Federal Circuit reversed a Delaware ruling and held that the federal government-contractor shield (28 U.S.C. § 1498) protects Moderna from Arbutus and Genevant's patent claims on COVID-19 vaccine doses supplied to the US government, removing the extra payment of up to $1.3 billion that Moderna would have owed on top of the $950 million already agreed in the March settlement. Moderna shares were up about 6.3% at $249.60 around 1 p.m. ET Tuesday, while Arbutus fell about 21% to roughly $3.06 and touched an intraday low near $2.73.",
+  "why": "The ruling strengthens the government-supplier defence for vaccine makers that produced doses under federal contracts, a read-through for Arbutus and Genevant's parallel suit against Pfizer and BioNTech and for Genevant co-owner Roivant. It remains unclear whether Arbutus will seek further review, and the decision covers only doses made under the August 2020 US Army contract, leaving commercial-market claims outside its scope.",
+  "tickers": [
+   "MRNA",
+   "ABUS",
+   "ROIV",
+   "PFE",
+   "BNTX"
+  ],
+  "sources": [
+   {
+    "name": "Reuters (via KFGO)",
+    "url": "https://kfgo.com/2026/12/29/moderna-wins-us-appeal-avoids-1-3-billion-payment-in-arbutus-patent-settlement/"
+   },
+   {
+    "name": "Moderna press release",
+    "url": "https://www.marketminute.com/article/accwirecq-2026-12-29-moderna-prevails-in-federal-circuit-appeal-in-arbutusgenevant-patent-litigation"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64486259/moderna-stock-surges-whats-happening"
+   }
+  ]
+ },
+ {
+  "id": "googl-gemini-4-code-stolen-8k-2026-12-29",
+  "date": "2026-12-29 14:24 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Alphabet discloses theft of Gemini 4 model code in material cyber incident filing",
+  "summary": "Alphabet filed an Item 1.05 8-K saying an attacker exploited a vulnerability involving an employee credential to enter a standalone Google cloud testing environment on December 24–25 and copied code from two models, Gemini 4 Hydrogen and the restricted, cyber-capable Gemini 4 Carbon; the company said it found no sign of tampering, insider involvement or access to customer, user or training data and quantified no cost. Class A shares fell nearly 2% before paring losses to close about 1.3% lower, while cybersecurity names rallied, with Okta up about 4%, Rubrik 3.7% and SentinelOne 3% by midday.",
+  "why": "Reuters notes experts see it as the first disclosed theft of AI technology from a major Silicon Valley firm, which could raise security scrutiny across frontier-model developers and support demand for identity and cloud-security vendors. The key unknowns are whether the stolen code includes model weights or only inference software, and who the attacker is; Google is working with law enforcement.",
+  "tickers": [
+   "GOOGL",
+   "GOOG",
+   "OKTA",
+   "S",
+   "FTNT"
+  ],
+  "sources": [
+   {
+    "name": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+   },
+   {
+    "name": "Reuters (via Spokesman-Review)",
+    "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/"
+   },
+   {
+    "name": "Longbridge",
+    "url": "https://longbridge.com/en/news/309997679"
+   }
+  ]
+ },
+ {
+  "id": "tsla-nhtsa-door-handle-probe-3-7m-2026-12-29",
+  "date": "2026-12-29 13:40 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "NHTSA widens Tesla door-handle probe twentyfold to 3.7 million vehicles",
+  "summary": "US auto-safety regulator NHTSA upgraded its investigation of Tesla's electronic door handles to an engineering analysis and expanded it from about 174,290 2021 Model Y vehicles to roughly 3.7 million cars, covering the Model S, X, 3, Y and Cybertruck across model years 2013 to 2026. The agency cited 34 complaints of failed handles, 29 of which involved someone being trapped and one an injury, while Tesla asked for its own incident data to be kept confidential; the shares had closed 2% lower on Monday and are down 14% year to date.",
+  "why": "An engineering analysis is the stage that can end in a formal recall request, and the probe lands as NHTSA pursues a federal rule on door egress systems that could affect other EV makers using flush electronic handles. Whether any fix can be delivered over the air or needs hardware changes, and therefore its cost, is not yet known.",
+  "tickers": [
+   "TSLA"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg (via Transport Topics)",
+    "url": "https://www.ttnews.com/articles/nhtsa-tesla-door-handles"
+   },
+   {
+    "name": "Electrek",
+    "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/nhtsa-widens-tesla-door-handle-probe/"
+   }
+  ]
+ },
+ {
+  "id": "ngl-exits-crude-logistics-500m-sales-2026-12-29",
+  "date": "2026-12-29 11:31 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "NGL Energy jumps 8% after $500 million sale exits crude oil logistics",
+  "summary": "NGL Energy Partners agreed to sell its roughly 34% interest in the 550-mile Grand Mesa crude pipeline from Colorado to Cushing, related Weld County and Cushing terminals, two Gulf Coast terminals and other assets to an unnamed strategic buyer for combined proceeds of about $500 million, completing its exit from crude oil logistics. Proceeds will repurchase about 60% of its Class D preferred units and substantially cut borrowings under its ABL facility, management kept full-year guidance unchanged, and the units were up about 8.4% by late morning Tuesday.",
+  "why": "The deal turns NGL into a near pure-play water solutions business, a read-through for midstream peers weighing divestitures of non-core crude assets to deleverage. The buyer's identity and the price paid for the Grand Mesa interest alone were not disclosed, so the valuation multiple cannot yet be assessed.",
+  "tickers": [
+   "NGL"
+  ],
+  "sources": [
+   {
+    "name": "NGL press release (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-29-ngl-energy-partners-lp-announces-sale-of-grand-mesa-pipeline"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64486777/ngl-energy-exits-crude-oil-logistics-business-to-focus-on-water-business"
+   }
+  ]
+ },
+ {
   "id": "oil-hormuz-tanker-strikes-brent-near-91-2026-12-29",
   "date": "2026-12-29 07:24 UTC",
   "impact": "medium",
