@@ -1,5 +1,81 @@
 [
  {
+  "id": "oil-hormuz-tanker-strikes-brent-near-91-2026-12-29",
+  "date": "2026-12-29 07:24 UTC",
+  "impact": "medium",
+  "category": "Macro & Fed",
+  "headline": "Two tankers hit near Hormuz lift Brent toward $91 as 10-year yield climbs to 5.08%",
+  "summary": "Brent crude rose 74 cents, or 0.8%, to $90.89 a barrel by early European trading on Tuesday and WTI gained about 1.2% to $80.81, after the UK Maritime Trade Operations agency said two tankers were struck near Oman on Monday while transiting the Strait of Hormuz and the US military said it destroyed an Iranian sea drone suspected of laying mines. Iran said it will not negotiate unless US sanctions and the naval blockade are lifted, while the 10-year Treasury yield rose to 5.08% from a 5.04% close and Nasdaq 100 futures were roughly flat to slightly lower ahead of the open.",
+  "why": "Higher crude adds to inflation pressure at a time when CME FedWatch prices roughly 83% odds of a January Fed hike, a read-through for airlines, cruise operators, refiners and rate-sensitive equities alongside integrated oil producers. With US Strategic Petroleum Reserve stocks at a record-low 255.7 million barrels, it is unclear how much buffer exists if shipping disruption escalates, and Wednesday's Fed minutes are the next test of the rate outlook.",
+  "tickers": [
+   "XOM",
+   "CVX",
+   "DAL",
+   "CCL",
+   "RCL"
+  ],
+  "sources": [
+   {
+    "name": "Reuters (via Lufkin Daily News)",
+    "url": "https://lufkindailynews.com/news_reuters/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns/article_db9c6d7c-4319-5f73-ae6f-8c5a9fc6b93c.html"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64471016/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-faces-backlash-on-cuba-attacks-ionq-and-skhy-in-focus"
+   }
+  ]
+ },
+ {
+  "id": "ionq-joins-sp-midcap-400-replacing-eqh-2026-12-28",
+  "date": "2026-12-28 22:15 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "IonQ wins S&P MidCap 400 slot, rising about 6% premarket as it replaces Equitable",
+  "summary": "S&P Dow Jones Indices said IonQ will join the S&P MidCap 400 before the open on January 4, 2027, taking the place of Equitable Holdings, which is being acquired by Corebridge Financial. IonQ shares, which had fallen about 4.7% on Monday to $29.57 amid chip-export worries, rose roughly 6% in overnight and premarket trading to about $31.2-$31.4, with Rigetti and D-Wave also higher.",
+  "why": "Inclusion forces index-tracking funds to buy the stock ahead of January 4, and it gives quantum-computing names such as Rigetti and D-Wave a sentiment lift after a weak stretch for speculative tech. Index-driven buying is typically front-loaded, and IonQ remains about 36% lower over the past year, so whether the bid outlasts the rebalance is uncertain.",
+  "tickers": [
+   "IONQ",
+   "EQH",
+   "CRBG",
+   "RGTI",
+   "QBTS"
+  ],
+  "sources": [
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64469963/ionq-ionq-stock-climbs-over-6-overnight-whats-fueling-the-surge"
+   },
+   {
+    "name": "Benzinga premarket movers",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
+   }
+  ]
+ },
+ {
+  "id": "sgry-unh-bid-likely-superior-talks-open-2026-12-28",
+  "date": "2026-12-28 13:31 UTC",
+  "impact": "medium",
+  "category": "Mergers & acquisitions",
+  "headline": "Surgery Partners opens talks on UnitedHealth bid of up to $30, topping $25 HealthSpan deal",
+  "summary": "Surgery Partners' special committee said UnitedHealth's unsolicited December 22 proposal of $28 a share in cash, plus a ticking fee of up to $2 that accrues at 20 cents a month from March 1, 2027, is reasonably likely to lead to a superior offer versus the agreed $25-a-share HealthSpan Partners deal, a determination that allows information sharing and negotiation. The $28 headline price is about 78% above the October 23 unaffected close of $15.75, yet the board still recommends the HealthSpan transaction, backed by 39% holder Bain Capital, with a shareholder vote set for January 25, 2027.",
+  "why": "A UnitedHealth win would deepen its push into outpatient surgery through Optum, a read-through for ambulatory-surgery peers such as Tenet's USPI and for hospital-system dealmaking. Surgery Partners cannot terminate the HealthSpan agreement or sign with UnitedHealth unless the bid is formally deemed superior, and antitrust review of a UnitedHealth deal is an open question reflected in the ticking-fee structure.",
+  "tickers": [
+   "SGRY",
+   "UNH",
+   "THC"
+  ],
+  "sources": [
+   {
+    "name": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-says-unitedhealth-bid-133137029.html"
+   },
+   {
+    "name": "Surgery Partners 8-K exhibit",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001638833/000110465926140804/tm2632781d1_ex99-1.htm"
+   }
+  ]
+ },
+ {
   "id": "mu-pentagon-drops-cxmt-from-1260h-list-2026-12-28",
   "date": "2026-12-28 14:41 UTC",
   "impact": "medium",
