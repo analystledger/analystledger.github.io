@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Earnings reactions: expected vs actual moves") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("How much stocks really moved after earnings, compared with the move the options market priced in, and how they drifted over the following month.") }}{% endblock %}
+{% block body %}
+<style>
+.er-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 22px}
+.er-kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.er-kpi b{display:block;font-size:30px;line-height:1.1}
+.er-kpi span{color:var(--muted);font-size:14px}
+.er h2{font-size:19px;margin:26px 0 8px}
+.er table{width:100%;border-collapse:collapse;font-size:14.5px}
+.er th,.er td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.er th:first-child,.er td:first-child,.er th:nth-child(2),.er td:nth-child(2){text-align:left}
+.er th{color:var(--muted);font-weight:600;font-size:13px}
+.er .up{color:#0a8a3a}.er .dn{color:#c0262d}
+.er .wrap{overflow-x:auto}
+.er-note{color:var(--muted);font-size:13.5px;margin-top:10px}
+</style>
+<section class="hero small">
+  <h1>{{ _("Earnings reactions: expected vs actual moves") }}</h1>
+  <p>{{ _("Before each report we record the move the options market expects (the at-the-money straddle). Afterwards we record the real move and how the stock did against the S&P 500 over the next 5 and 20 trading days.") }} <a href="{{ root }}calendar.html">{{ _("Upcoming reports →") }}</a></p>
+</section>
+
+<div class="er">
+<div class="er-kpis">
+  <div class="er-kpi"><b>{{ es.n }}</b><span>{{ _("reports measured") }}</span></div>
+  {% if es.med_move is defined %}<div class="er-kpi"><b>±{{ es.med_move }}%</b><span>{{ _("typical (median) move the day after") }}</span></div>{% endif %}
+  {% if es.beats is defined %}<div class="er-kpi"><b>{{ es.beats_down }} / {{ es.beats }}</b><span>{{ _("earnings beats where the stock still fell") }}</span></div>{% endif %}
+  {% if es.drift_n is defined %}<div class="er-kpi"><b>{{ es.drift_same }} / {{ es.drift_n }}</b><span>{{ _("times the 20-day drift followed the first day's direction") }}</span></div>{% endif %}
+  {% if es.below is defined %}<div class="er-kpi"><b>{{ es.below }}%</b><span>{{ _("of reports moved less than options expected ({n} measured)", n=es.n_imp) }}</span></div>{% else %}<div class="er-kpi"><b>—</b><span>{{ _("Expected-move comparison starts with the next reports") }}</span></div>{% endif %}
+</div>
+
+{% if eup %}
+<h2>{{ _("Waiting for the reaction") }}</h2>
+<div class="wrap"><table>
+<tr><th>{{ _("Stock") }}</th><th>{{ _("Report") }}</th><th>{{ _("Expected move") }}</th><th>{{ _("Last close") }}</th></tr>
+{% for r in eup %}<tr><td>{% if r.ticker in tracked %}<a href="{{ root }}stocks/{{ r.ticker|slug }}.html"><b>{{ r.ticker }}</b></a>{% else %}<b>{{ r.ticker }}</b>{% endif %}</td><td>{{ r.date }}</td><td>±{{ "%.1f"|format(r.implied*100) }}%</td><td>${{ r.pre_close }}</td></tr>{% endfor %}
+</table></div>
+{% endif %}
+
+<h2>{{ _("By stock") }}</h2>
+<div class="wrap"><table>
+<tr><th>{{ _("Stock") }}</th><th></th><th>{{ _("Reports") }}</th><th>{{ _("Median move") }}</th><th>{{ _("Up the next day") }}</th><th>{{ _("Avg. 20-day vs S&P 500") }}</th><th>{{ _("Below expected") }}</th></tr>
+{% for r in erows %}<tr><td>{% if r.ticker in tracked %}<a href="{{ root }}stocks/{{ r.ticker|slug }}.html"><b>{{ r.ticker }}</b></a>{% else %}<b>{{ r.ticker }}</b>{% endif %}</td><td></td><td>{{ r.n }}</td><td>±{{ r.med }}%</td><td>{{ r.up }} / {{ r.n }}</td><td class="{{ 'up' if (r.d20 or 0) > 0 else 'dn' }}">{% if r.d20 is not none %}{{ "%+.1f"|format(r.d20) }}%{% else %}—{% endif %}</td><td>{% if r.imp_n %}{{ r.below }} / {{ r.imp_n }}{% else %}—{% endif %}</td></tr>{% endfor %}
+</table></div>
+
+<h2>{{ _("Every report") }}</h2>
+<div class="wrap"><table>
+<tr><th>{{ _("Stock") }}</th><th>{{ _("Report") }}</th><th>{{ _("EPS vs estimate") }}</th><th>{{ _("Expected move") }}</th><th>{{ _("Actual move") }}</th><th>{{ _("5 days vs S&P 500") }}</th><th>{{ _("20 days vs S&P 500") }}</th></tr>
+{% for r in erecent %}<tr><td>{% if r.ticker in tracked %}<a href="{{ root }}stocks/{{ r.ticker|slug }}.html"><b>{{ r.ticker }}</b></a>{% else %}<b>{{ r.ticker }}</b>{% endif %}</td><td>{{ r.date }}</td>
+<td>{% if r.surprise_eps is not none and r.surprise_eps is defined %}<span class="{{ 'up' if r.surprise_eps > 0 else 'dn' }}">{{ "%+.1f"|format(r.surprise_eps*100) }}%</span>{% else %}—{% endif %}</td>
+<td>{% if r.implied %}±{{ "%.1f"|format(r.implied*100) }}%{% else %}—{% endif %}</td>
+<td class="{{ 'up' if r.move > 0 else 'dn' }}">{{ "%+.1f"|format(r.move*100) }}%</td>
+<td>{% if r.d5 is not none %}<span class="{{ 'up' if r.d5 > 0 else 'dn' }}">{{ "%+.1f"|format(r.d5*100) }}%</span>{% else %}…{% endif %}</td>
+<td>{% if r.d20 is not none %}<span class="{{ 'up' if r.d20 > 0 else 'dn' }}">{{ "%+.1f"|format(r.d20*100) }}%</span>{% else %}…{% endif %}</td></tr>{% endfor %}
+</table></div>
+
+<p class="er-note">{{ _("Expected move: price of the at-the-money call plus put for the first expiry after the report, divided by the share price, taken at the last close before the report. Actual move: closing price after the report against the close before it. Drift: return over 5 and 20 trading days after the reaction day, minus the S&P 500 (SPY) over the same days. History before December 2026 has no expected move. Past reactions do not predict the next one. Educational only — not investment advice.") }} {{ _("Updated: {d}", d=edb.updated) }}</p>
+</div>
+{% endblock %}

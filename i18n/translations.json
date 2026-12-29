@@ -4089,6 +4089,146 @@
    "de": "Zuletzt aktualisiert: 29. Dezember 2026",
    "sq": "Përditësuar së fundmi: 29 dhjetor 2026",
    "sr": "Poslednje ažuriranje: 29. decembar 2026"
+  },
+  "Earnings reactions: expected vs actual moves": {
+   "sq": "Reagimet ndaj rezultateve: lëvizja e pritur kundrejt asaj reale",
+   "de": "Reaktionen auf Quartalszahlen: erwartete vs. tatsächliche Bewegung",
+   "sr": "Reakcije na rezultate: očekivano naspram stvarnog kretanja"
+  },
+  "How much stocks really moved after earnings, compared with the move the options market priced in, and how they drifted over the following month.": {
+   "sq": "Sa lëvizën realisht aksionet pas rezultateve, krahasuar me lëvizjen që priste tregu i opsioneve, dhe si vazhduan gjatë muajit pasues.",
+   "de": "Wie stark sich Aktien nach den Quartalszahlen tatsächlich bewegt haben, verglichen mit der vom Optionsmarkt eingepreisten Bewegung, und wie sie sich im Folgemonat entwickelten.",
+   "sr": "Koliko su se akcije zaista pomerile posle rezultata, u poređenju sa kretanjem koje je tržište opcija uračunalo, i kako su se kretale narednih mesec dana."
+  },
+  "Before each report we record the move the options market expects (the at-the-money straddle). Afterwards we record the real move and how the stock did against the S&P 500 over the next 5 and 20 trading days.": {
+   "sq": "Para çdo raporti regjistrojmë lëvizjen që pret tregu i opsioneve (straddle në nivel të parave). Pas raportit regjistrojmë lëvizjen reale dhe si eci aksioni kundrejt S&P 500 në 5 dhe 20 ditët e ardhshme të tregtimit.",
+   "de": "Vor jedem Bericht erfassen wir die vom Optionsmarkt erwartete Bewegung (Straddle am Geld). Danach erfassen wir die tatsächliche Bewegung und die Entwicklung gegenüber dem S&P 500 in den nächsten 5 und 20 Handelstagen.",
+   "sr": "Pre svakog izveštaja beležimo kretanje koje očekuje tržište opcija (straddle na novcu). Posle toga beležimo stvarno kretanje i kako se akcija kretala u odnosu na S&P 500 narednih 5 i 20 dana trgovanja."
+  },
+  "Upcoming reports →": {
+   "sq": "Raportet e ardhshme →",
+   "de": "Kommende Berichte →",
+   "sr": "Predstojeći izveštaji →"
+  },
+  "reports measured": {
+   "sq": "raporte të matura",
+   "de": "gemessene Berichte",
+   "sr": "izmerenih izveštaja"
+  },
+  "typical (median) move the day after": {
+   "sq": "lëvizja tipike (mediane) një ditë pas",
+   "de": "typische (mediane) Bewegung am Tag danach",
+   "sr": "tipično (medijalno) kretanje narednog dana"
+  },
+  "earnings beats where the stock still fell": {
+   "sq": "rezultate mbi pritjet ku aksioni prapë ra",
+   "de": "übertroffene Erwartungen, bei denen die Aktie trotzdem fiel",
+   "sr": "rezultati iznad očekivanja posle kojih je akcija ipak pala"
+  },
+  "times the 20-day drift followed the first day's direction": {
+   "sq": "herë lëvizja 20-ditore ndoqi drejtimin e ditës së parë",
+   "de": "Mal folgte die 20-Tage-Bewegung der Richtung des ersten Tages",
+   "sr": "puta je kretanje za 20 dana pratilo smer prvog dana"
+  },
+  "of reports moved less than options expected ({n} measured)": {
+   "sq": "e raporteve lëvizën më pak se sa prisnin opsionet ({n} të matura)",
+   "de": "der Berichte bewegten sich weniger als von Optionen erwartet ({n} gemessen)",
+   "sr": "izveštaja se kretalo manje nego što su opcije očekivale ({n} izmereno)"
+  },
+  "Expected-move comparison starts with the next reports": {
+   "sq": "Krahasimi me lëvizjen e pritur nis me raportet e ardhshme",
+   "de": "Der Vergleich mit der erwarteten Bewegung beginnt mit den nächsten Berichten",
+   "sr": "Poređenje sa očekivanim kretanjem počinje sa narednim izveštajima"
+  },
+  "Waiting for the reaction": {
+   "sq": "Në pritje të reagimit",
+   "de": "Warten auf die Reaktion",
+   "sr": "Čeka se reakcija"
+  },
+  "Report": {
+   "sq": "Raporti",
+   "de": "Bericht",
+   "sr": "Izveštaj"
+  },
+  "Expected move": {
+   "sq": "Lëvizja e pritur",
+   "de": "Erwartete Bewegung",
+   "sr": "Očekivano kretanje"
+  },
+  "Last close": {
+   "sq": "Mbyllja e fundit",
+   "de": "Letzter Schlusskurs",
+   "sr": "Poslednje zatvaranje"
+  },
+  "By stock": {
+   "sq": "Sipas aksionit",
+   "de": "Nach Aktie",
+   "sr": "Po akciji"
+  },
+  "Reports": {
+   "sq": "Raporte",
+   "de": "Berichte",
+   "sr": "Izveštaji"
+  },
+  "Median move": {
+   "sq": "Lëvizja mediane",
+   "de": "Mediane Bewegung",
+   "sr": "Medijalno kretanje"
+  },
+  "Up the next day": {
+   "sq": "Në rritje ditën pas",
+   "de": "Am Folgetag gestiegen",
+   "sr": "Rast narednog dana"
+  },
+  "Avg. 20-day vs S&P 500": {
+   "sq": "Mesatarja 20-ditore kundrejt S&P 500",
+   "de": "Ø 20 Tage vs. S&P 500",
+   "sr": "Prosek 20 dana naspram S&P 500"
+  },
+  "Below expected": {
+   "sq": "Nën të pritur",
+   "de": "Unter Erwartung",
+   "sr": "Ispod očekivanog"
+  },
+  "Every report": {
+   "sq": "Çdo raport",
+   "de": "Jeder Bericht",
+   "sr": "Svaki izveštaj"
+  },
+  "EPS vs estimate": {
+   "sq": "EPS kundrejt vlerësimit",
+   "de": "EPS vs. Schätzung",
+   "sr": "EPS naspram procene"
+  },
+  "Actual move": {
+   "sq": "Lëvizja reale",
+   "de": "Tatsächliche Bewegung",
+   "sr": "Stvarno kretanje"
+  },
+  "5 days vs S&P 500": {
+   "sq": "5 ditë kundrejt S&P 500",
+   "de": "5 Tage vs. S&P 500",
+   "sr": "5 dana naspram S&P 500"
+  },
+  "20 days vs S&P 500": {
+   "sq": "20 ditë kundrejt S&P 500",
+   "de": "20 Tage vs. S&P 500",
+   "sr": "20 dana naspram S&P 500"
+  },
+  "Expected move: price of the at-the-money call plus put for the first expiry after the report, divided by the share price, taken at the last close before the report. Actual move: closing price after the report against the close before it. Drift: return over 5 and 20 trading days after the reaction day, minus the S&P 500 (SPY) over the same days. History before December 2026 has no expected move. Past reactions do not predict the next one. Educational only — not investment advice.": {
+   "sq": "Lëvizja e pritur: çmimi i call-it plus put-it në nivel të parave për skadimin e parë pas raportit, pjesëtuar me çmimin e aksionit, në mbylljen e fundit para raportit. Lëvizja reale: çmimi i mbylljes pas raportit kundrejt mbylljes para tij. Lëvizja pasuese: kthimi për 5 dhe 20 ditë tregtimi pas ditës së reagimit, minus S&P 500 (SPY) në të njëjtat ditë. Historiku para dhjetorit 2026 nuk ka lëvizje të pritur. Reagimet e kaluara nuk parashikojnë të ardhshmin. Vetëm për edukim — jo këshillë investimi.",
+   "de": "Erwartete Bewegung: Preis von Call plus Put am Geld für den ersten Verfall nach dem Bericht, geteilt durch den Aktienkurs, zum letzten Schlusskurs vor dem Bericht. Tatsächliche Bewegung: Schlusskurs nach dem Bericht gegenüber dem Schlusskurs davor. Drift: Rendite über 5 und 20 Handelstage nach dem Reaktionstag, abzüglich des S&P 500 (SPY) im selben Zeitraum. Die Historie vor Dezember 2026 enthält keine erwartete Bewegung. Frühere Reaktionen sagen die nächste nicht voraus. Nur zu Bildungszwecken — keine Anlageberatung.",
+   "sr": "Očekivano kretanje: cena call plus put opcije na novcu za prvi istek posle izveštaja, podeljena cenom akcije, po poslednjem zatvaranju pre izveštaja. Stvarno kretanje: cena zatvaranja posle izveštaja naspram zatvaranja pre njega. Nastavak kretanja: prinos za 5 i 20 dana trgovanja posle dana reakcije, umanjen za S&P 500 (SPY) u istim danima. Istorija pre decembra 2026 nema očekivano kretanje. Prošle reakcije ne predviđaju sledeću. Samo u obrazovne svrhe — nije investicioni savet."
+  },
+  "Updated: {d}": {
+   "sq": "Përditësuar: {d}",
+   "de": "Aktualisiert: {d}",
+   "sr": "Ažurirano: {d}"
+  },
+  "Past earnings reactions →": {
+   "sq": "Reagimet e kaluara ndaj rezultateve →",
+   "de": "Frühere Reaktionen auf Quartalszahlen →",
+   "sr": "Ranije reakcije na rezultate →"
   }
  },
  "js": {

@@ -29,6 +29,8 @@ jobs:
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: python scripts/update_calendar.py
+      - name: Earnings reactions (expected vs actual move)
+        run: python scripts/earnings_tracker.py || echo "Earnings tracker failed, keeping previous data"
       - name: Score stock drivers
         run: python scripts/drivers_data.py || echo "Drivers failed, keeping previous data"
       - name: Fundamentals from SEC filings (weekly)

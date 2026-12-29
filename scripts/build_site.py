@@ -111,6 +111,40 @@ def calendar_weeks(cal, weeks=10):
     return out
 
 
+def earnings_stats(db):
+    """Summary of data/earnings_moves.json for earnings.html."""
+    import statistics as _st
+    recs = [r for r in db.get("records", []) if r.get("move") is not None]
+    withimp = [r for r in recs if r.get("implied")]
+    s = {"n": len(recs), "n_imp": len(withimp)}
+    if withimp:
+        s["below"] = round(100 * sum(abs(r["move"]) < r["implied"] for r in withimp) / len(withimp))
+        s["ratio"] = round(_st.median(r["ratio"] for r in withimp if r.get("ratio") is not None), 2)
+    if recs:
+        s["med_move"] = round(100 * _st.median(abs(r["move"]) for r in recs), 1)
+        beats = [r for r in recs if (r.get("surprise_eps") or 0) > 0]
+        if beats:
+            s["beats"] = len(beats)
+            s["beats_down"] = sum(r["move"] < 0 for r in beats)
+        both = [r for r in recs if r.get("d20") is not None and r["move"] != 0]
+        if both:
+            s["drift_n"] = len(both)
+            s["drift_same"] = sum((r["move"] > 0) == (r["d20"] > 0) for r in both)
+    per = {}
+    for r in recs:
+        per.setdefault(r["ticker"], []).append(r)
+    rows = []
+    for t, rs in per.items():
+        d20 = [r["d20"] for r in rs if r.get("d20") is not None]
+        imp = [r for r in rs if r.get("implied")]
+        rows.append({"ticker": t, "n": len(rs), "med": round(100 * _st.median(abs(r["move"]) for r in rs), 1),
+                     "up": sum(r["move"] > 0 for r in rs), "d20": round(100 * sum(d20) / len(d20), 1) if d20 else None,
+                     "imp_n": len(imp), "below": sum(abs(r["move"]) < r["implied"] for r in imp)})
+    rows.sort(key=lambda x: (-x["n"], x["ticker"]))
+    upcoming = [r for r in db.get("records", []) if r.get("move") is None]
+    return s, rows, recs[:60], upcoming
+
+
 def main():
     events = load_json(os.path.join(DATA, "events.json"), [])
     prices = load_json(os.path.join(DATA, "prices.json"), {})
@@ -267,6 +301,9 @@ def main():
            drivers_json=json.dumps(drivers, ensure_ascii=False).replace("</", "<\\/"), **common)
     render("calendar.html", "calendar.html", 0, cal=load_json(os.path.join(DATA, "calendar.json"), {}),
            weeks=calendar_weeks(load_json(os.path.join(DATA, "calendar.json"), {})), tracked=set(stocks), **common)
+    _edb = load_json(os.path.join(DATA, "earnings_moves.json"), {"records": []})
+    _es, _erows, _erecent, _eup = earnings_stats(_edb)
+    render("earnings.html", "earnings.html", 0, es=_es, erows=_erows, erecent=_erecent, eup=_eup, edb=_edb, tracked=set(stocks), **common)
     render("glossary.html", "glossary.html", 0, G=load_json(os.path.join(DATA, "glossary.json"), {"cats": {}, "terms": []}), **common)
     render("journal.html", "journal.html", 0, **common)
     render("strategies.html", "strategies.html", 0, strategies=load_json(os.path.join(DATA, "strategies.json"), []),
@@ -294,7 +331,7 @@ def main():
     base = CFG["base_url"].rstrip("/") + CFG.get("base_path", "")
     urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "ask.html", "strategies.html", "tools.html", "drivers.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
            [f"analysts/{a['slug']}.html" for a in a_list] + [f"stocks/{slugify(s['ticker'])}.html" for s in s_list] + \
-           [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html"]
+           [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html", "earnings.html"]
     urls = [("" if L["code"] == "en" else L["code"] + "/") + u for L in LANGS for u in urls]
     with open(os.path.join(DOCS, "sitemap.xml"), "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
