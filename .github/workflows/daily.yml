@@ -49,6 +49,9 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
+          CF_SITE_TAG: ${{ secrets.CF_SITE_TAG }}
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: |
           pip install -q yfinance || true
           timeout 900 python scripts/collect_archive.py || echo "Archive collection failed; site update not affected"

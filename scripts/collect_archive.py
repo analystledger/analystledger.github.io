@@ -173,6 +173,37 @@ def social():
                 out["instagram"] = {"followers": r.get("followers_count"), "posts": r.get("media_count")}
     except Exception as e:  # noqa: BLE001
         errors["facebook"] = type(e).__name__
+    try:
+        tok, site = E("CF_ANALYTICS_TOKEN"), E("CF_SITE_TAG")
+        if tok and site:
+            from datetime import timedelta
+            d = (date.today() - timedelta(days=1)).isoformat()
+            q = """query($a:String!,$s:String!,$d:Date!){viewer{accounts(filter:{accountTag:$a}){
+              total:rumPageloadEventsAdaptiveGroups(limit:1,filter:{date:$d,siteTag:$s}){count sum{visits}}
+              pages:rumPageloadEventsAdaptiveGroups(limit:25,orderBy:[count_DESC],filter:{date:$d,siteTag:$s}){count dimensions{requestPath}}
+              countries:rumPageloadEventsAdaptiveGroups(limit:15,orderBy:[count_DESC],filter:{date:$d,siteTag:$s}){count dimensions{countryName}}}}}"""
+            r = requests.post("https://api.cloudflare.com/client/v4/graphql", timeout=30,
+                              headers={"Authorization": f"Bearer {tok}"},
+                              json={"query": q, "variables": {"a": E("CF_ACCOUNT_ID") or "86cbe26720968b9bd49a7fef66625db4", "s": site, "d": d}}).json()
+            acc = ((r.get("data") or {}).get("viewer") or {}).get("accounts") or [{}]
+            a = acc[0] if acc else {}
+            tot = (a.get("total") or [{}])
+            out["website"] = {"day": d, "page_views": tot[0].get("count") if tot else None,
+                              "visits": (tot[0].get("sum") or {}).get("visits") if tot else None,
+                              "top_pages": [[x["dimensions"]["requestPath"], x["count"]] for x in a.get("pages") or []],
+                              "countries": [[x["dimensions"]["countryName"], x["count"]] for x in a.get("countries") or []]}
+            if r.get("errors"):
+                errors["website"] = str(r["errors"])[:200]
+    except Exception as e:  # noqa: BLE001
+        errors["website"] = type(e).__name__
+    try:
+        key = E("KIT_API_KEY")
+        if key:
+            r = requests.get("https://api.kit.com/v4/subscribers", timeout=30, headers={"X-Kit-Api-Key": key},
+                             params={"status": "active", "include_total_count": "true", "per_page": 1}).json()
+            out["newsletter"] = {"active_subscribers": (r.get("pagination") or {}).get("total_count")}
+    except Exception as e:  # noqa: BLE001
+        errors["newsletter"] = type(e).__name__
     save("social.json", {"date": date.today().isoformat(), "made": NOW, "platforms": out, "errors": errors})
 
 
