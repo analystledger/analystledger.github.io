@@ -39,6 +39,19 @@ jobs:
         run: python scripts/fundamentals_check.py || echo "Rule C check failed, keeping previous file"
       - name: Prepare post images
         run: python scripts/post_social.py alerts --dry-run && python scripts/post_social.py queue --dry-run
+      - name: Collect extra data for our history (options, market, earnings, social)
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          pip install -q yfinance || true
+          timeout 900 python scripts/collect_archive.py || echo "Archive collection failed; site update not affected"
       - name: Commit
         run: |
           git config user.name "analyst-ledger-bot"
