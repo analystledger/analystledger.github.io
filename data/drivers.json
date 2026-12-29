@@ -10,8 +10,8 @@
   "comm": 4.1,
   "disc": 8.5,
   "fin": 3.6,
-  "health": 6.5,
-  "staples": 8.9,
+  "health": 6.4,
+  "staples": 9.0,
   "spy": -3.7
  },
  "fed": {
@@ -1344,10 +1344,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 286.2,
+   "price": 285.55,
    "asof": "2026-12-29",
-   "ma50": 290.35,
-   "diff": -1.4,
+   "ma50": 290.34,
+   "diff": -1.6,
    "spark": [
     344.08,
     338.24,
@@ -1411,7 +1411,7 @@
     289.42,
     292.91,
     290.16,
-    286.2
+    285.55
    ],
    "ma_spark": [
     343.93,
@@ -1476,7 +1476,7 @@
     293.72,
     292.62,
     291.44,
-    290.35
+    290.34
    ],
    "left": [
     {
@@ -1521,7 +1521,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "GOOGL is 1% below its 50-day average ($290.35)."
+     "text": "GOOGL is 2% below its 50-day average ($290.34)."
     },
     {
      "name": "Market mood",
@@ -2038,7 +2038,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.5% over about 3 months."
+     "text": "Health care sector up 6.4% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2111,10 +2111,10 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 56.53,
+   "price": 56.41,
    "asof": "2026-12-29",
    "ma50": 60.41,
-   "diff": -6.4,
+   "diff": -6.6,
    "spark": [
     62.4,
     61.46,
@@ -2178,7 +2178,7 @@
     56.1,
     56.53,
     56.93,
-    56.53
+    56.41
    ],
    "ma_spark": [
     64.5,
@@ -2282,13 +2282,13 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.5% over about 3 months."
+     "text": "Health care sector up 6.4% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "BMY is 6% below its 50-day average ($60.41)."
+     "text": "BMY is 7% below its 50-day average ($60.41)."
     },
     {
      "name": "Market mood",
@@ -2519,7 +2519,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Health care sector up 6.5% over about 3 months."
+     "text": "Health care sector up 6.4% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3206,7 +3206,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 8.9% over about 3 months."
+     "text": "Consumer staples sector up 9.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3435,7 +3435,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 8.9% over about 3 months."
+     "text": "Consumer staples sector up 9.0% over about 3 months."
     },
     {
      "name": "Price trend",

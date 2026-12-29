@@ -487,6 +487,13 @@
   },
   {
    "date": "2027-01-27",
+   "ticker": "CPF",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
    "ticker": "DHR",
    "hour": "",
    "quarter": null,
@@ -1013,6 +1020,13 @@
   {
    "date": "2027-02-02",
    "ticker": "MRCY",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
+   "ticker": "MRK",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1831,6 +1845,13 @@
   },
   {
    "date": "2027-02-08",
+   "ticker": "FRVO",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-08",
    "ticker": "GT",
    "hour": "",
    "quarter": null,
@@ -2244,6 +2265,13 @@
   },
   {
    "date": "2027-02-10",
+   "ticker": "OPXS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-10",
    "ticker": "ROL",
    "hour": "",
    "quarter": null,
@@ -2524,6 +2552,13 @@
   },
   {
    "date": "2027-02-11",
+   "ticker": "PBLS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-11",
    "ticker": "PINS",
    "hour": "",
    "quarter": null,
@@ -2707,6 +2742,20 @@
   {
    "date": "2027-02-16",
    "ticker": "GPC",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-16",
+   "ticker": "GSHD",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-16",
+   "ticker": "HUN",
    "hour": "",
    "quarter": null,
    "year": null
@@ -3050,6 +3099,13 @@
   {
    "date": "2027-02-18",
    "ticker": "FIX",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-18",
+   "ticker": "FTI",
    "hour": "",
    "quarter": null,
    "year": null
