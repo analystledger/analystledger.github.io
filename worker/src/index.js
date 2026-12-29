@@ -115,6 +115,13 @@ export default {
     const question = String(body.q || "").slice(0, 500).trim();
     const lang = LANG[body.lang] ? body.lang : "en";
     if (question.length < 2) return json({ error: "empty" }, 400, h);
+    // Keep the question text for our own analysis (privacy page, 29 Dec 2026): question, language and page path only.
+    // No IP address, name, answer or conversation history is written. Copied daily to the owner's OneDrive.
+    if (env.QLOG) {
+      let page = "";
+      try { page = new URL(req.headers.get("referer") || "").pathname.slice(0, 200); } catch {}
+      try { env.QLOG.writeDataPoint({ blobs: [question, lang, page], indexes: [lang] }); } catch {}
+    }
     const history = Array.isArray(body.history) ? body.history.slice(-4)
       .filter(m => m && (m.role === "user" || m.role === "assistant"))
       .map(m => ({ role: m.role, content: String(m.content || "").slice(0, 800) })) : [];

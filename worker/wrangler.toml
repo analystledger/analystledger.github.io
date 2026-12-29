@@ -26,5 +26,11 @@ name = "LIMITER"
 namespace_id = "1001"
 simple = { limit = 6, period = 60 }
 
+# Questions log (text, language, page path; no IP or answers). Kept 3 months by Cloudflare,
+# copied daily to the owner's OneDrive and deleted there after 24 months. See templates/privacy.html.
+[[analytics_engine_datasets]]
+binding = "QLOG"
+dataset = "ask_questions"
+
 [observability]
 enabled = false
