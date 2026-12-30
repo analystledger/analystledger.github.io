@@ -93,6 +93,7 @@
 <li>{{ _("<b>Rule A — trend:</b> sell a put only if the last close is above the 50-day average.")|safe }}</li>
 <li>{{ _("<b>Rule C — fundamentals:</b> revenue growing year on year, and no Sell rating or downgrade from a top-10 firm in the last 30 days (index funds exempt).")|safe }}</li>
 <li>{{ _("<b>Rule L — liquidity:</b> a real bid, open interest of 100 or more, and a spread no wider than 20% of the mid price; otherwise take the next strike nearer the price, or skip.")|safe }}</li>
+<li>{{ _("<b>Rule E \u2014 no-bid exit:</b> when taking profit, if an option has no bid and is far out of the money (the stock at least 5% from the strike, or delta below 0.05), we let it expire worthless instead of paying the ask.")|safe }}</li>
 <li>{{ _("<b>Rule B2 — falling shares:</b> if assigned shares close a Friday more than 15% below the assignment price, check the latest quarter: revenue up or flat → keep them and keep selling calls; revenue down → sell. Always sell 35% or more below.")|safe }}</li>
 <li>{{ _("<b>Always:</b> take profit at 50%; no trades through earnings, Fed meetings, IPOs or mergers; risk 1–2% per trade; covered or cash-secured only.")|safe }}</li>
 </ol>
