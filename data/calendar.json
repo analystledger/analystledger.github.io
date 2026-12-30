@@ -277,13 +277,6 @@
   },
   {
    "date": "2027-01-25",
-   "ticker": "BKR",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-25",
    "ticker": "BMRC",
    "hour": "",
    "quarter": null,
@@ -466,6 +459,13 @@
   },
   {
    "date": "2027-01-27",
+   "ticker": "BKR",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
    "ticker": "BMI",
    "hour": "",
    "quarter": null,
@@ -495,7 +495,7 @@
   {
    "date": "2027-01-27",
    "ticker": "DHR",
-   "hour": "",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -677,7 +677,7 @@
   {
    "date": "2027-01-28",
    "ticker": "CSX",
-   "hour": "",
+   "hour": "amc",
    "quarter": null,
    "year": null
   },
@@ -3309,6 +3309,13 @@
   {
    "date": "2027-02-22",
    "ticker": "KEYS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-22",
+   "ticker": "KTOS",
    "hour": "",
    "quarter": null,
    "year": null
