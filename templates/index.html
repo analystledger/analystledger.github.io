@@ -1,17 +1,5 @@
 {% extends "base.html" %}{% import "_macros.html" as m with context %}
-{% block title %}{{ CFG.site_name }} — {{ _("Analyst rating changes & track records") }}<script>
-(function(){var el=document.getElementById('mood');if(!el)return;
-fetch('{{ aroot }}data/archive/market.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(m){
- var d=m.data||{},v=(d.VIX||{}).close,spx=d.SP500||d.SPY||{},spy=d.SPY||{};
- if(v!=null){var k=v<15?'calm':v<20?'normal':v<30?'nervous':'fear';var L=document.getElementById('mood-label');L.textContent=el.dataset[k];L.className='mood-label mood-'+k;
-  document.getElementById('mood-vix').textContent='VIX '+v.toFixed(1);}
- if(spy.ma200){document.getElementById('mood-trend').textContent=spy.close>spy.ma200?el.dataset.bull:el.dataset.bear;}
- if(d.US10Y)document.getElementById('mood-10y').textContent=d.US10Y.close.toFixed(2)+'%';
- var dd=(spx.off_high_pct!=null?spx.off_high_pct:spy.off_high_pct);if(dd!=null)document.getElementById('mood-dd').textContent=Math.abs(dd).toFixed(1)+'%';
- document.getElementById('mood-date').textContent=(m.date||'');
-}).catch(function(){el.style.display='none'});})();
-</script>
-{% endblock %}
+{% block title %}{{ CFG.site_name }} — {{ _("Analyst rating changes & track records") }}{% endblock %}
 {% block body %}
 <section class="hero">
   <h1>{{ _(CFG.tagline) }}</h1>
@@ -46,9 +34,9 @@ fetch('{{ aroot }}data/archive/market.json',{cache:'no-cache'}).then(function(r)
     <h2>{{ _("Real results, not simulations") }}</h2>
     {% if ours and ours.live %}
     <div class="kpis kpis3">
-      <div><b class="{{ 'up' if ours.live.options >= 0 else 'down' }}">{{ '+' if ours.live.options >= 0 }}${{ '{:,}'.format(ours.live.options) }}</b><span>{{ _("option income") }}</span></div>
-      <div><b class="{{ 'up' if ours.live.shares >= 0 else 'down' }}">{{ '+' if ours.live.shares >= 0 }}${{ '{:,}'.format(ours.live.shares) }}</b><span>{{ _("shares held") }}</span></div>
-      <div><b class="{{ 'up' if ours.live.combined >= 0 else 'down' }}">{{ '+' if ours.live.combined >= 0 }}${{ '{:,}'.format(ours.live.combined) }}</b><span>{{ _("combined") }}</span></div>
+      <div><b class="{{ 'up' if ours.live.options >= 0 else 'down' }}">{{ '+$' if ours.live.options >= 0 else '−$' }}{{ '{:,}'.format(ours.live.options|abs) }}</b><span>{{ _("option income") }}</span></div>
+      <div><b class="{{ 'up' if ours.live.shares >= 0 else 'down' }}">{{ '+$' if ours.live.shares >= 0 else '−$' }}{{ '{:,}'.format(ours.live.shares|abs) }}</b><span>{{ _("shares held") }}</span></div>
+      <div><b class="{{ 'up' if ours.live.combined >= 0 else 'down' }}">{{ '+$' if ours.live.combined >= 0 else '−$' }}{{ '{:,}'.format(ours.live.combined|abs) }}</b><span>{{ _("combined") }}</span></div>
     </div>
     <p class="note">{{ _("Our own weekly options practice (paper trades on live prices) after {n} weeks, as of {d}. Losses are shown as they happen, and every trade is scored against our written rules.", n=ours.live.after_week, d=ours.live.date) }}</p>
     {% endif %}
