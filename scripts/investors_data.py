@@ -21,6 +21,7 @@ from common import DATA, load_json  # noqa: E402
 OUT = os.path.join(DATA, "investor_filings.json")
 UA = {"User-Agent": "Analyst Ledger research bot contact@analystledger.com", "Accept-Encoding": "gzip, deflate"}
 FORCE = "--force" in sys.argv
+VERSION = 2  # bump to re-read stored filings after a parsing change
 
 
 def log(m):
@@ -149,14 +150,14 @@ def main():
         latest = fl[0]
         log(f"{slug}: 13F filings found " + ", ".join(f"{f['period']}({f['filed']})" for f in fl[:4]))
         old = db.get(slug, {})
-        if old.get("acc") == latest["acc"] and not FORCE:
+        if old.get("acc") == latest["acc"] and old.get("v") == VERSION and not FORCE:
             continue
         cur = info_table(cik, latest["acc"])
         prev = info_table(cik, fl[1]["acc"]) if len(fl) > 1 else None
         if not cur:
             log(f"{slug}: could not read information table for {latest['acc']}")
             continue
-        db[slug] = {"acc": latest["acc"], "period": latest["period"], "filed": latest["filed"],
+        db[slug] = {"v": VERSION, "acc": latest["acc"], "period": latest["period"], "filed": latest["filed"],
                     "prev_period": fl[1]["period"] if len(fl) > 1 else None,
                     "next_due": next_due(latest["period"]), **summarize(cur, prev)}
         changed = True
