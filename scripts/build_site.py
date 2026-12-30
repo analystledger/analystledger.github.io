@@ -286,6 +286,8 @@ def main():
     filings13f = load_json(os.path.join(DATA, "investor_filings.json"), {})
     for i in investors:
         i["f13"] = filings13f.get(i["slug"])
+        if i["f13"]:
+            i["f13"]["stale"] = i["f13"].get("next_due", "9999") < date.today().isoformat()
     bv = load_json(os.path.join(DATA, "bank_views.json"), {"targets": [], "notes": []})
     render("wall-street.html", "wall_street.html", 0, bv=bv, **common)
     render("academy.html", "academy.html", 0, **common)

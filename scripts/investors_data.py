@@ -48,7 +48,7 @@ def filings_13f(cik):
     out = []
     for form, acc, filed, period in zip(r.get("form", []), r.get("accessionNumber", []),
                                         r.get("filingDate", []), r.get("reportDate", [])):
-        if form == "13F-HR":
+        if form.startswith("13F-HR"):
             out.append({"acc": acc, "filed": filed, "period": period})
     # newest period first; for duplicates keep the latest filing of that period
     best = {}
@@ -88,11 +88,16 @@ def info_table(cik, acc):
                 sh = float(f["sshPrnamt"].text) if f.get("sshPrnamt") is not None else 0.0
             except (KeyError, TypeError, ValueError):
                 continue
-            key = cusip or name
+            key = name.upper()  # merge share classes (e.g. Alphabet A and C) under one name
             r = rows.setdefault(key, {"name": name.title(), "cusip": cusip, "value": 0.0, "shares": 0.0})
             r["value"] += val
             r["shares"] += sh
         if rows:
+            # 13F values are in dollars since 2023; a few filers still send thousands. Any 13F filer
+            # holds at least $100M, so a smaller total means the figures are in thousands.
+            if sum(r["value"] for r in rows.values()) < 1e8:
+                for r in rows.values():
+                    r["value"] *= 1000
             return rows
     return None
 
@@ -102,7 +107,7 @@ def summarize(cur, prev):
     top = sorted(cur.values(), key=lambda r: r["value"], reverse=True)
     out = {"total": round(total), "count": len(cur), "top": [], "new": [], "sold": [], "added": [], "cut": []}
     for r in top[:8]:
-        p = (prev or {}).get(r["cusip"] or r["name"])
+        p = (prev or {}).get(r["name"].upper())
         chg = None if prev is None else ("new" if not p else round(100 * (r["shares"] / p["shares"] - 1), 1) if p["shares"] else None)
         out["top"].append({"name": r["name"], "weight": round(100 * r["value"] / total, 1), "value": round(r["value"]), "change": chg})
     if prev is not None:
@@ -142,6 +147,7 @@ def main():
             log(f"{slug}: no 13F-HR found")
             continue
         latest = fl[0]
+        log(f"{slug}: 13F filings found " + ", ".join(f"{f['period']}({f['filed']})" for f in fl[:4]))
         old = db.get(slug, {})
         if old.get("acc") == latest["acc"] and not FORCE:
             continue

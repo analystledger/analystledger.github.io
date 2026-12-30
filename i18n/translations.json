@@ -4269,6 +4269,11 @@
    "sq": "13F i radhës deri më {d}",
    "de": "Nächste 13F-Meldung fällig bis {d}",
    "sr": "Sledeći 13F rok {d}"
+  },
+  "No newer 13F has appeared under this filer; holdings may now be reported elsewhere.": {
+   "sq": "Nuk ka dalë 13F më i ri nën këtë deklarues; pozicionet mund të raportohen tani diku tjetër.",
+   "de": "Unter diesem Melder ist keine neuere 13F-Meldung erschienen; die Bestände werden möglicherweise jetzt anderswo gemeldet.",
+   "sr": "Pod ovim podnosiocem nije se pojavio noviji 13F; pozicije se možda sada prijavljuju na drugom mestu."
   }
  },
  "js": {

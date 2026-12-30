@@ -40,7 +40,7 @@
     <ol>{% for h in f.top[:5] %}<li>{{ h.name }} <span class="w">{{ h.weight }}%</span>{% if h.change == "new" %} <span class="chg up">{{ _("new") }}</span>{% elif h.change is not none and h.change >= 10 %} <span class="chg up">+{{ "%.0f"|format(h.change) }}%</span>{% elif h.change is not none and h.change <= -10 %} <span class="chg dn">{{ "%.0f"|format(h.change) }}%</span>{% endif %}</li>{% endfor %}</ol>
     {% if f.new %}<div><b>{{ _("New:") }}</b> {{ f.new|join(", ") }}</div>{% endif %}
     {% if f.sold %}<div><b>{{ _("Sold out:") }}</b> {{ f.sold|join(", ") }}</div>{% endif %}
-    <div class="hd">{{ _("Next 13F due by {d}", d=f.next_due) }}</div>
+    {% if f.stale %}<div class="hd">{{ _("No newer 13F has appeared under this filer; holdings may now be reported elsewhere.") }}</div>{% else %}<div class="hd">{{ _("Next 13F due by {d}", d=f.next_due) }}</div>{% endif %}
   </div>
   {% endif %}
   <p class="meta"><b>{{ _("How to follow:") }}</b> {{ _(i.follow) }}</p>
