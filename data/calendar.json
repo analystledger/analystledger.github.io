@@ -459,13 +459,6 @@
   },
   {
    "date": "2027-01-27",
-   "ticker": "BKR",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-01-27",
    "ticker": "BMI",
    "hour": "",
    "quarter": null,
@@ -495,7 +488,7 @@
   {
    "date": "2027-01-27",
    "ticker": "DHR",
-   "hour": "bmo",
+   "hour": "",
    "quarter": null,
    "year": null
   },
