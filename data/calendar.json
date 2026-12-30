@@ -459,6 +459,13 @@
   },
   {
    "date": "2027-01-27",
+   "ticker": "BKR",
+   "hour": "amc",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-01-27",
    "ticker": "BMI",
    "hour": "",
    "quarter": null,
@@ -488,7 +495,7 @@
   {
    "date": "2027-01-27",
    "ticker": "DHR",
-   "hour": "",
+   "hour": "bmo",
    "quarter": null,
    "year": null
   },
@@ -907,6 +914,13 @@
   },
   {
    "date": "2027-02-02",
+   "ticker": "BR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-02",
    "ticker": "CB",
    "hour": "",
    "quarter": null,
@@ -1125,6 +1139,13 @@
   {
    "date": "2027-02-03",
    "ticker": "CTSH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-03",
+   "ticker": "EG",
    "hour": "",
    "quarter": null,
    "year": null
@@ -1964,6 +1985,13 @@
   },
   {
    "date": "2027-02-09",
+   "ticker": "FISV",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-09",
    "ticker": "GILD",
    "hour": "",
    "quarter": null,
@@ -2482,6 +2510,13 @@
   },
   {
    "date": "2027-02-11",
+   "ticker": "HR",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-11",
    "ticker": "HWM",
    "hour": "",
    "quarter": null,
@@ -2616,6 +2651,13 @@
   {
    "date": "2027-02-12",
    "ticker": "ATMU",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-12",
+   "ticker": "CCJ",
    "hour": "",
    "quarter": null,
    "year": null
@@ -2888,6 +2930,13 @@
   },
   {
    "date": "2027-02-17",
+   "ticker": "CSTM",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
    "ticker": "CVI",
    "hour": "",
    "quarter": null,
@@ -2924,6 +2973,13 @@
   {
    "date": "2027-02-17",
    "ticker": "INVH",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "KALU",
    "hour": "",
    "quarter": null,
    "year": null
@@ -3036,6 +3092,13 @@
   {
    "date": "2027-02-18",
    "ticker": "AXTI",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-18",
+   "ticker": "CENX",
    "hour": "",
    "quarter": null,
    "year": null
@@ -3308,13 +3371,6 @@
   },
   {
    "date": "2027-02-22",
-   "ticker": "KTOS",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-02-22",
    "ticker": "MAX",
    "hour": "",
    "quarter": null,
@@ -3344,6 +3400,13 @@
   {
    "date": "2027-02-22",
    "ticker": "SCL",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-22",
+   "ticker": "SIBN",
    "hour": "",
    "quarter": null,
    "year": null
@@ -3497,6 +3560,13 @@
   },
   {
    "date": "2027-02-23",
+   "ticker": "JAZZ",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-23",
    "ticker": "KDP",
    "hour": "",
    "quarter": null,
@@ -3582,6 +3652,13 @@
   {
    "date": "2027-02-23",
    "ticker": "VLRS",
+   "hour": "",
+   "quarter": null,
+   "year": null
+  },
+  {
+   "date": "2027-02-23",
+   "ticker": "WLK",
    "hour": "",
    "quarter": null,
    "year": null
