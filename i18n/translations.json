@@ -4274,6 +4274,196 @@
    "sq": "Nuk ka dalë 13F më i ri nën këtë deklarues; pozicionet mund të raportohen tani diku tjetër.",
    "de": "Unter diesem Melder ist keine neuere 13F-Meldung erschienen; die Bestände werden möglicherweise jetzt anderswo gemeldet.",
    "sr": "Pod ovim podnosiocem nije se pojavio noviji 13F; pozicije se možda sada prijavljuju na drugom mestu."
+  },
+  "Less hype. Checked records. Free, with no sign-up.": {
+   "de": "Weniger Hype. Geprüfte Bilanzen. Kostenlos, ohne Anmeldung.",
+   "sq": "Më pak zhurmë. Rezultate të verifikuara. Falas, pa regjistrim.",
+   "sr": "Manje pompe. Provereni rezultati. Besplatno, bez registracije."
+  },
+  "Ask AI →": {
+   "de": "KI fragen →",
+   "sq": "Pyet AI →",
+   "sr": "Pitaj AI →"
+  },
+  "Learn options for free →": {
+   "de": "Optionen kostenlos lernen →",
+   "sq": "Mësoni opsionet falas →",
+   "sr": "Naučite opcije besplatno →"
+  },
+  "See our real practice trades →": {
+   "de": "Unsere echten Übungstrades ansehen →",
+   "sq": "Shihni tregtimet tona reale të praktikës →",
+   "sr": "Pogledajte naše stvarne vežbovne trgovine →"
+  },
+  "Calm": {
+   "de": "Ruhig",
+   "sq": "E qetë",
+   "sr": "Mirno"
+  },
+  "Normal": {
+   "de": "Normal",
+   "sq": "Normale",
+   "sr": "Normalno"
+  },
+  "Nervous": {
+   "de": "Nervös",
+   "sq": "Nervoze",
+   "sr": "Nervozno"
+  },
+  "Fearful": {
+   "de": "Ängstlich",
+   "sq": "Me frikë",
+   "sr": "Uplašeno"
+  },
+  "Uptrend: S&P 500 above its 200-day average": {
+   "de": "Aufwärtstrend: S&P 500 über seinem 200-Tage-Durchschnitt",
+   "sq": "Trend në rritje: S&P 500 mbi mesataren 200-ditore",
+   "sr": "Uzlazni trend: S&P 500 iznad proseka od 200 dana"
+  },
+  "Downtrend: S&P 500 below its 200-day average": {
+   "de": "Abwärtstrend: S&P 500 unter seinem 200-Tage-Durchschnitt",
+   "sq": "Trend në rënie: S&P 500 nën mesataren 200-ditore",
+   "sr": "Silazni trend: S&P 500 ispod proseka od 200 dana"
+  },
+  "Market mood": {
+   "de": "Marktstimmung",
+   "sq": "Gjendja e tregut",
+   "sr": "Raspoloženje tržišta"
+  },
+  "US 10-year yield": {
+   "de": "Rendite 10-jähriger US-Anleihen",
+   "sq": "Yield-i 10-vjeçar i SHBA",
+   "sr": "Prinos 10-godišnjih američkih obveznica"
+  },
+  "S&P 500 below its high": {
+   "de": "S&P 500 unter seinem Hoch",
+   "sq": "S&P 500 nën nivelin më të lartë",
+   "sr": "S&P 500 ispod svog vrha"
+  },
+  "Based on the VIX volatility index: below 15 calm, 15–20 normal, 20–30 nervous, above 30 fearful. Updated with each site update; information only.": {
+   "de": "Basierend auf dem Volatilitätsindex VIX: unter 15 ruhig, 15–20 normal, 20–30 nervös, über 30 ängstlich. Wird mit jeder Website-Aktualisierung erneuert; nur zur Information.",
+   "sq": "Bazuar në indeksin e volatilitetit VIX: nën 15 e qetë, 15–20 normale, 20–30 nervoze, mbi 30 me frikë. Përditësohet me çdo përditësim të faqes; vetëm për informim.",
+   "sr": "Na osnovu indeksa volatilnosti VIX: ispod 15 mirno, 15–20 normalno, 20–30 nervozno, iznad 30 uplašeno. Ažurira se sa svakim ažuriranjem sajta; samo informativno."
+  },
+  "Real results, not simulations": {
+   "de": "Echte Ergebnisse, keine Simulationen",
+   "sq": "Rezultate reale, jo simulime",
+   "sr": "Stvarni rezultati, ne simulacije"
+  },
+  "option income": {
+   "de": "Optionsprämien",
+   "sq": "të ardhura nga opsionet",
+   "sr": "prihod od opcija"
+  },
+  "shares held": {
+   "de": "gehaltene Aktien",
+   "sq": "aksionet e mbajtura",
+   "sr": "držane akcije"
+  },
+  "combined": {
+   "de": "gesamt",
+   "sq": "gjithsej",
+   "sr": "ukupno"
+  },
+  "Our own weekly options practice (paper trades on live prices) after {n} weeks, as of {d}. Losses are shown as they happen, and every trade is scored against our written rules.": {
+   "de": "Unser eigenes wöchentliches Optionstraining (Papiertrades zu Live-Kursen) nach {n} Wochen, Stand {d}. Verluste zeigen wir, sobald sie entstehen, und jeder Trade wird an unseren schriftlichen Regeln gemessen.",
+   "sq": "Praktika jonë javore me opsione (tregtime në letër me çmime reale) pas {n} javësh, më {d}. Humbjet tregohen kur ndodhin dhe çdo tregtim vlerësohet sipas rregullave tona të shkruara.",
+   "sr": "Naša nedeljna vežba sa opcijama (papirne trgovine po živim cenama) posle {n} nedelja, na dan {d}. Gubitke prikazujemo čim nastanu, a svaka trgovina se ocenjuje prema našim pisanim pravilima."
+  },
+  "Our rules and every trade →": {
+   "de": "Unsere Regeln und alle Trades →",
+   "sq": "Rregullat tona dhe çdo tregtim →",
+   "sr": "Naša pravila i svaka trgovina →"
+  },
+  "How we score analysts →": {
+   "de": "Wie wir Analysten bewerten →",
+   "sq": "Si i vlerësojmë analistët →",
+   "sr": "Kako ocenjujemo analitičare →"
+  },
+  "Free tools — no sign-up": {
+   "de": "Kostenlose Tools – ohne Anmeldung",
+   "sq": "Mjete falas – pa regjistrim",
+   "sr": "Besplatni alati – bez registracije"
+  },
+  "Questions answered from our data": {
+   "de": "Antworten aus unseren Daten",
+   "sq": "Përgjigje nga të dhënat tona",
+   "sr": "Odgovori iz naših podataka"
+  },
+  "Analyst scorecards": {
+   "de": "Analysten-Bilanzen",
+   "sq": "Vlerësimet e analistëve",
+   "sr": "Ocene analitičara"
+  },
+  "Who was right, measured": {
+   "de": "Wer richtig lag – gemessen",
+   "sq": "Kush pati të drejtë – e matur",
+   "sr": "Ko je bio u pravu – izmereno"
+  },
+  "What the big banks expect": {
+   "de": "Was die Großbanken erwarten",
+   "sq": "Çfarë presin bankat e mëdha",
+   "sr": "Šta očekuju velike banke"
+  },
+  "Top investors": {
+   "de": "Top-Investoren",
+   "sq": "Investitorët kryesorë",
+   "sr": "Vodeći investitori"
+  },
+  "Moves of famous funds": {
+   "de": "Bewegungen bekannter Fonds",
+   "sq": "Lëvizjet e fondeve të njohura",
+   "sr": "Potezi poznatih fondova"
+  },
+  "Market calendar": {
+   "de": "Marktkalender",
+   "sq": "Kalendari i tregut",
+   "sr": "Tržišni kalendar"
+  },
+  "Fed, data and earnings dates": {
+   "de": "Fed-, Daten- und Berichtstermine",
+   "sq": "Datat e Fed-it, të dhënave dhe fitimeve",
+   "sr": "Datumi Fed-a, podataka i rezultata"
+  },
+  "Earnings moves": {
+   "de": "Kursreaktionen auf Zahlen",
+   "sq": "Lëvizjet pas fitimeve",
+   "sr": "Kretanja posle rezultata"
+  },
+  "How stocks react to results": {
+   "de": "Wie Aktien auf Ergebnisse reagieren",
+   "sq": "Si reagojnë aksionet ndaj rezultateve",
+   "sr": "Kako akcije reaguju na rezultate"
+  },
+  "Premium, break-even, returns": {
+   "de": "Prämie, Break-even, Rendite",
+   "sq": "Prim, pikë barazimi, kthime",
+   "sr": "Premija, prag rentabilnosti, prinos"
+  },
+  "Strategy backtest": {
+   "de": "Strategie-Backtest",
+   "sq": "Testimi historik i strategjisë",
+   "sr": "Istorijski test strategije"
+  },
+  "Test weekly options on history": {
+   "de": "Wöchentliche Optionen historisch testen",
+   "sq": "Testoni opsionet javore në histori",
+   "sr": "Testirajte nedeljne opcije na istoriji"
+  },
+  "Track your own trades": {
+   "de": "Eigene Trades erfassen",
+   "sq": "Ndiqni tregtimet tuaja",
+   "sr": "Pratite svoje trgovine"
+  },
+  "Options lessons": {
+   "de": "Optionen-Lektionen",
+   "sq": "Mësime për opsionet",
+   "sr": "Lekcije o opcijama"
+  },
+  "Short videos, step by step": {
+   "de": "Kurze Videos, Schritt für Schritt",
+   "sq": "Video të shkurtra, hap pas hapi",
+   "sr": "Kratki video snimci, korak po korak"
   }
  },
  "js": {

@@ -1,14 +1,74 @@
 {% extends "base.html" %}{% import "_macros.html" as m with context %}
-{% block title %}{{ CFG.site_name }} — {{ _("Analyst rating changes & track records") }}{% endblock %}
+{% block title %}{{ CFG.site_name }} — {{ _("Analyst rating changes & track records") }}<script>
+(function(){var el=document.getElementById('mood');if(!el)return;
+fetch('{{ aroot }}data/archive/market.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(m){
+ var d=m.data||{},v=(d.VIX||{}).close,spx=d.SP500||d.SPY||{},spy=d.SPY||{};
+ if(v!=null){var k=v<15?'calm':v<20?'normal':v<30?'nervous':'fear';var L=document.getElementById('mood-label');L.textContent=el.dataset[k];L.className='mood-label mood-'+k;
+  document.getElementById('mood-vix').textContent='VIX '+v.toFixed(1);}
+ if(spy.ma200){document.getElementById('mood-trend').textContent=spy.close>spy.ma200?el.dataset.bull:el.dataset.bear;}
+ if(d.US10Y)document.getElementById('mood-10y').textContent=d.US10Y.close.toFixed(2)+'%';
+ var dd=(spx.off_high_pct!=null?spx.off_high_pct:spy.off_high_pct);if(dd!=null)document.getElementById('mood-dd').textContent=Math.abs(dd).toFixed(1)+'%';
+ document.getElementById('mood-date').textContent=(m.date||'');
+}).catch(function(){el.style.display='none'});})();
+</script>
+{% endblock %}
 {% block body %}
 <section class="hero">
   <h1>{{ _(CFG.tagline) }}</h1>
   <p>{{ _("Upgrades, downgrades, new coverage and price-target moves from Wall Street analysts — each one dated, sourced and added to the analyst's permanent history.") }}</p>
+  <p class="hero-sub">{{ _("Less hype. Checked records. Free, with no sign-up.") }}</p>
+  <div class="cta-row">
+    <a class="btn-cta" href="ask.html">{{ _("Ask AI →") }}</a>
+    <a class="btn-cta alt" href="learn.html">{{ _("Learn options for free →") }}</a>
+    <a class="btn-cta alt" href="strategies.html#ours">{{ _("See our real practice trades →") }}</a>
+  </div>
   <div class="kpis">
     <div><b>{{ week|length }}</b><span>{{ _("changes this week") }}</span></div>
     <div><b>{{ week|selectattr("action","equalto","upgrade")|list|length }}</b><span>{{ _("upgrades") }}</span></div>
     <div><b>{{ week|selectattr("action","equalto","downgrade")|list|length }}</b><span>{{ _("downgrades") }}</span></div>
     <div><b>{{ n_analysts }}</b><span>{{ _("analysts tracked") }}</span></div>
+  </div>
+</section>
+
+<div class="grid2" style="margin-bottom:16px">
+  <section class="card mood" id="mood" data-calm="{{ _('Calm') }}" data-normal="{{ _('Normal') }}" data-nervous="{{ _('Nervous') }}" data-fear="{{ _('Fearful') }}"
+    data-bull="{{ _('Uptrend: S&P 500 above its 200-day average') }}" data-bear="{{ _('Downtrend: S&P 500 below its 200-day average') }}">
+    <h2>{{ _("Market mood") }}</h2>
+    <div class="mood-row"><b class="mood-label" id="mood-label">…</b><span class="muted" id="mood-vix"></span></div>
+    <ul class="list mood-list">
+      <li id="mood-trend" class="muted"></li>
+      <li><span class="muted">{{ _("US 10-year yield") }}:</span> <b id="mood-10y">…</b></li>
+      <li><span class="muted">{{ _("S&P 500 below its high") }}:</span> <b id="mood-dd">…</b></li>
+    </ul>
+    <p class="note">{{ _("Based on the VIX volatility index: below 15 calm, 15–20 normal, 20–30 nervous, above 30 fearful. Updated with each site update; information only.") }} <span id="mood-date"></span></p>
+  </section>
+  <section class="card">
+    <h2>{{ _("Real results, not simulations") }}</h2>
+    {% if ours and ours.live %}
+    <div class="kpis kpis3">
+      <div><b class="{{ 'up' if ours.live.options >= 0 else 'down' }}">{{ '+' if ours.live.options >= 0 }}${{ '{:,}'.format(ours.live.options) }}</b><span>{{ _("option income") }}</span></div>
+      <div><b class="{{ 'up' if ours.live.shares >= 0 else 'down' }}">{{ '+' if ours.live.shares >= 0 }}${{ '{:,}'.format(ours.live.shares) }}</b><span>{{ _("shares held") }}</span></div>
+      <div><b class="{{ 'up' if ours.live.combined >= 0 else 'down' }}">{{ '+' if ours.live.combined >= 0 }}${{ '{:,}'.format(ours.live.combined) }}</b><span>{{ _("combined") }}</span></div>
+    </div>
+    <p class="note">{{ _("Our own weekly options practice (paper trades on live prices) after {n} weeks, as of {d}. Losses are shown as they happen, and every trade is scored against our written rules.", n=ours.live.after_week, d=ours.live.date) }}</p>
+    {% endif %}
+    <p class="note"><a href="strategies.html#ours">{{ _("Our rules and every trade →") }}</a> · <a href="about.html#method">{{ _("How we score analysts →") }}</a></p>
+  </section>
+</div>
+
+<section class="card" style="margin-bottom:16px">
+  <h2>{{ _("Free tools — no sign-up") }}</h2>
+  <div class="tools-grid">
+    <a href="ask.html"><b>🤖 {{ _("Ask AI") }}</b><span>{{ _("Questions answered from our data") }}</span></a>
+    <a href="analysts/index.html"><b>🏆 {{ _("Analyst scorecards") }}</b><span>{{ _("Who was right, measured") }}</span></a>
+    <a href="wall-street.html"><b>🏦 {{ _("Wall Street views") }}</b><span>{{ _("What the big banks expect") }}</span></a>
+    <a href="investors.html"><b>🧭 {{ _("Top investors") }}</b><span>{{ _("Moves of famous funds") }}</span></a>
+    <a href="calendar.html"><b>📅 {{ _("Market calendar") }}</b><span>{{ _("Fed, data and earnings dates") }}</span></a>
+    <a href="earnings.html"><b>📊 {{ _("Earnings moves") }}</b><span>{{ _("How stocks react to results") }}</span></a>
+    <a href="tools.html"><b>🧮 {{ _("Options calculators") }}</b><span>{{ _("Premium, break-even, returns") }}</span></a>
+    <a href="backtest.html"><b>🔁 {{ _("Strategy backtest") }}</b><span>{{ _("Test weekly options on history") }}</span></a>
+    <a href="journal.html"><b>📓 {{ _("Trade journal") }}</b><span>{{ _("Track your own trades") }}</span></a>
+    <a href="learn.html"><b>🎓 {{ _("Options lessons") }}</b><span>{{ _("Short videos, step by step") }}</span></a>
   </div>
 </section>
 
@@ -58,4 +118,16 @@
   {{ m.events_table(latest, root, filterable=True) }}
   <p class="note">*{{ _("Return = stock move since the rating date, counted positive when the call was right (Buy-type and the stock rose, or Sell-type and it fell).") }}</p>
 </section>
+<script>
+(function(){var el=document.getElementById('mood');if(!el)return;
+fetch('{{ aroot }}data/archive/market.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(m){
+ var d=m.data||{},v=(d.VIX||{}).close,spx=d.SP500||d.SPY||{},spy=d.SPY||{};
+ if(v!=null){var k=v<15?'calm':v<20?'normal':v<30?'nervous':'fear';var L=document.getElementById('mood-label');L.textContent=el.dataset[k];L.className='mood-label mood-'+k;
+  document.getElementById('mood-vix').textContent='VIX '+v.toFixed(1);}
+ if(spy.ma200){document.getElementById('mood-trend').textContent=spy.close>spy.ma200?el.dataset.bull:el.dataset.bear;}
+ if(d.US10Y)document.getElementById('mood-10y').textContent=d.US10Y.close.toFixed(2)+'%';
+ var dd=(spx.off_high_pct!=null?spx.off_high_pct:spy.off_high_pct);if(dd!=null)document.getElementById('mood-dd').textContent=Math.abs(dd).toFixed(1)+'%';
+ document.getElementById('mood-date').textContent=(m.date||'');
+}).catch(function(){el.style.display='none'});})();
+</script>
 {% endblock %}

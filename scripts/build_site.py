@@ -153,6 +153,12 @@ def main():
                   key=lambda n: n.get("date", ""), reverse=True)[:300]
     events.sort(key=lambda e: (e["date"], e["ticker"]), reverse=True)
 
+    # hand-made files (styles, scripts, logos, videos, verification files) live in static/
+    # and are copied over the built site on every build (the built site itself is not kept on main)
+    static = os.path.join(os.path.dirname(DATA), "static")
+    if os.path.isdir(static):
+        shutil.copytree(static, DOCS, dirs_exist_ok=True)
+
     # clean generated folders (keep assets + social images)
     for sub in ["analysts", "stocks", "articles"] + [L["code"] for L in LANGS if L["code"] != "en"]:
         shutil.rmtree(os.path.join(DOCS, sub), ignore_errors=True)
@@ -260,7 +266,7 @@ def main():
     render("index.html", "index.html", 0, pinned=[a for a in articles if a["pinned"]][:2], latest=events[:150], week=week, top_news=news[:5],
            top_stocks=sorted(s_list, key=lambda s: sum(1 for e in s["events"] if e["date"] >= week_ago),
                              reverse=True)[:10],
-           ranked=ranked[:10], **common)
+           ranked=ranked[:10], ours=load_json(os.path.join(DATA, "our_strategy.json"), {}), **common)
     render("analysts/index.html", "analysts.html", 1, analysts=a_list, firms=ranked,
            ranked_analysts=ranked_analysts, min_calls=MIN_CALLS, **common)
     hist_json = json.dumps({"c": {s["ticker"]: s.get("company", "") for s in s_list}},
