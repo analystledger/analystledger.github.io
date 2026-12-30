@@ -1,5 +1,6 @@
 // Analyst Ledger assistant — answers questions using only the site's own published data.
-// Engine is swappable (see wrangler.toml). No questions or answers are stored.
+// Engine is swappable (see wrangler.toml). Question text, language and page path are kept (no IP, name or answers);
+// see the privacy page. Anonymous "Was this useful?" votes go to a separate dataset.
 
 const SYSTEM = `You are the Analyst Ledger assistant on analystledger.com, a free site that records Wall Street analyst rating changes and teaches options basics.
 Rules you must always follow:
@@ -103,6 +104,18 @@ export default {
     const h = cors(req, env);
     if (req.method === "OPTIONS") return new Response(null, { status: h ? 204 : 403, headers: h || {} });
     if (url.pathname === "/health") return json({ ok: true, engine: env.ENGINE, model: env.MODEL }, 200);
+    if (url.pathname === "/api/feedback" && req.method === "POST") {
+      // Anonymous "Was this useful?" vote: kind, item, yes/no and site language only. No IP, name or text.
+      if (!h) return json({ error: "origin not allowed" }, 403);
+      let b; try { b = await req.json(); } catch { return json({ error: "bad json" }, 400, h); }
+      const kind = ["ask", "lesson", "page"].includes(b.kind) ? b.kind : null;
+      const ref = String(b.ref || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60);
+      const vote = b.vote === "up" ? 1 : b.vote === "down" ? 0 : null;
+      const flang = LANG[b.lang] ? b.lang : "en";
+      if (!kind || !ref || vote === null) return json({ error: "bad vote" }, 400, h);
+      if (env.FBLOG) { try { env.FBLOG.writeDataPoint({ blobs: [kind, ref, vote ? "up" : "down", flang], doubles: [vote], indexes: [kind] }); } catch {} }
+      return json({ ok: true }, 200, h);
+    }
     if (url.pathname !== "/api/ask" || req.method !== "POST") return json({ error: "not found" }, 404, h);
     if (!h) return json({ error: "origin not allowed" }, 403);
 

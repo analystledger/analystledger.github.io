@@ -32,5 +32,10 @@ simple = { limit = 6, period = 60 }
 binding = "QLOG"
 dataset = "ask_questions"
 
+# Anonymous "Was this useful?" votes (kind, item, yes/no, language)
+[[analytics_engine_datasets]]
+binding = "FBLOG"
+dataset = "site_feedback"
+
 [observability]
 enabled = false
