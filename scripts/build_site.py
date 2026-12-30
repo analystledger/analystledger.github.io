@@ -282,7 +282,10 @@ def main():
         a["bio"] = (corr.get((a.get("author_login") or "").lower()) or {}).get("bio", "")
     investors = load_json(os.path.join(DATA, "investors.json"), [])
     for i in investors:
-        i["article"] = next((a for a in articles if a.get("investor", "").lower() == i["name"].lower()), None)
+        i["article"] = next((a for a in articles if a.get("investor", "").lower() == i.get("match", i["name"]).lower()), None)
+    filings13f = load_json(os.path.join(DATA, "investor_filings.json"), {})
+    for i in investors:
+        i["f13"] = filings13f.get(i["slug"])
     bv = load_json(os.path.join(DATA, "bank_views.json"), {"targets": [], "notes": []})
     render("wall-street.html", "wall_street.html", 0, bv=bv, **common)
     render("academy.html", "academy.html", 0, **common)

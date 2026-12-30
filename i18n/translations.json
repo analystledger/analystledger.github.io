@@ -4229,6 +4229,46 @@
    "sq": "Reagimet e kaluara ndaj rezultateve →",
    "de": "Frühere Reaktionen auf Quartalszahlen →",
    "sr": "Ranije reakcije na rezultate →"
+  },
+  "Warren Buffett's company · CEO Greg Abel": {
+   "sq": "Kompania e Warren Buffett · CEO Greg Abel",
+   "de": "Warren Buffetts Unternehmen · CEO Greg Abel",
+   "sr": "Kompanija Vorena Bafeta · CEO Greg Abel"
+  },
+  "Warren Buffett died on 1 December 2026, aged 96. We keep following Berkshire Hathaway, now run by Greg Abel, and Buffett's own method: the Buffett test on every stock page.": {
+   "sq": "Warren Buffett ndërroi jetë më 1 dhjetor 2026, në moshën 96-vjeçare. Vazhdojmë të ndjekim Berkshire Hathaway, tani nën drejtimin e Greg Abel, dhe metodën e vetë Buffett-it: testi Buffett në faqen e çdo aksioni.",
+   "de": "Warren Buffett ist am 1. Dezember 2026 im Alter von 96 Jahren gestorben. Wir verfolgen weiterhin Berkshire Hathaway, das jetzt von Greg Abel geführt wird, und Buffetts eigene Methode: den Buffett-Test auf jeder Aktienseite.",
+   "sr": "Voren Bafet je preminuo 1. decembra 2026. u 96. godini. I dalje pratimo Berkshire Hathaway, kojim sada upravlja Greg Abel, i Bafetov metod: Bafetov test na stranici svake akcije."
+  },
+  "How the Buffett test works": {
+   "sq": "Si funksionon testi Buffett",
+   "de": "So funktioniert der Buffett-Test",
+   "sr": "Kako funkcioniše Bafetov test"
+  },
+  "Latest 13F: quarter to {p}, filed {d}": {
+   "sq": "13F i fundit: tremujori deri më {p}, dorëzuar më {d}",
+   "de": "Letzte 13F-Meldung: Quartal bis {p}, eingereicht am {d}",
+   "sr": "Poslednji 13F: kvartal do {p}, podnet {d}"
+  },
+  "{n} holdings": {
+   "sq": "{n} pozicione",
+   "de": "{n} Positionen",
+   "sr": "{n} pozicija"
+  },
+  "New:": {
+   "sq": "Të reja:",
+   "de": "Neu:",
+   "sr": "Novo:"
+  },
+  "Sold out:": {
+   "sq": "Shitur plotësisht:",
+   "de": "Komplett verkauft:",
+   "sr": "Potpuno prodato:"
+  },
+  "Next 13F due by {d}": {
+   "sq": "13F i radhës deri më {d}",
+   "de": "Nächste 13F-Meldung fällig bis {d}",
+   "sr": "Sledeći 13F rok {d}"
   }
  },
  "js": {

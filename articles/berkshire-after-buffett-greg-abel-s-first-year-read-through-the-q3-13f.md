@@ -18,6 +18,8 @@ SEC EDGAR: Berkshire Hathaway filings | https://www.sec.gov/cgi-bin/browse-edgar
 ---
 ## Who they are
 
+*Editor's note, 30 December 2026: Warren Buffett died on 1 December 2026, aged 96, after this article was published. Berkshire Hathaway confirmed his death; the company is run by chief executive Greg Abel. We continue to follow Berkshire's filings and Buffett's investment method.*
+
 Warren Buffett built Berkshire Hathaway from a struggling textile maker into a conglomerate that owns insurers, a railroad, utilities and dozens of operating businesses, alongside one of the largest stock portfolios in the world. In 2024 it became the first non-technology US company valued above $1 trillion, according to the Associated Press.
 
 The leadership handover is now complete. Greg Abel, who oversaw the non-insurance businesses as vice chairman from 2018, became chief executive at the start of 2026. On 18 September 2026 Buffett, aged 96, stepped down as chairman, a post he had held since 1970. His son Howard Buffett, a director since 1993, became chairman, while Warren Buffett took the title of chairman emeritus and remains on the board, the AP reported. Kiplinger reports that Abel now oversees the equity portfolio.

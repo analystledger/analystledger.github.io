@@ -29,6 +29,8 @@ jobs:
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: python scripts/update_calendar.py
+      - name: Investor 13F holdings (SEC)
+        run: python scripts/investors_data.py || echo "13F update failed, keeping previous data"
       - name: Earnings reactions (expected vs actual move)
         run: python scripts/earnings_tracker.py || echo "Earnings tracker failed, keeping previous data"
       - name: Score stock drivers

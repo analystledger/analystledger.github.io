@@ -12,6 +12,12 @@
 .meta{font-size:12.5px;color:var(--muted)}
 .tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:20px;padding:1px 9px;background:#e8eefc;color:#2a4fa8}
 .tag.c{background:#e9f6ee;color:#1f7a45}
+.inv .memo{background:#f4f1ea;border-left:3px solid #8a6d3b;padding:8px 10px;border-radius:6px;font-size:13.5px}
+.f13{font-size:13.5px;border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:5px}
+.f13 .hd{color:var(--muted);font-size:12.5px}
+.f13 ol{margin:0;padding-left:18px}.f13 li{margin:1px 0}
+.f13 .w{color:var(--muted);font-variant-numeric:tabular-nums}
+.f13 .chg{font-size:12px}.f13 .up{color:#0a8a3a}.f13 .dn{color:#c0262d}
 </style>
 <section class="hero small">
   <h1>{{ _("Investors & articles") }}</h1>
@@ -24,8 +30,19 @@
 {% for i in investors %}
 <div class="inv" id="{{ i.slug }}">
   <h3>{{ i.name }}</h3>
-  <div class="firm">{{ i.firm }}</div>
+  <div class="firm">{{ _(i.firm) }}</div>
+  {% if i.note %}<p class="memo">{{ _(i.note) }} <a href="{{ root }}about.html#buffett">{{ _("How the Buffett test works") }} →</a></p>{% endif %}
   <p>{{ _(i.style) }}</p>
+  {% set f = i.f13 %}
+  {% if f %}
+  <div class="f13">
+    <div class="hd">{{ _("Latest 13F: quarter to {p}, filed {d}", p=f.period, d=f.filed) }} · ${{ "%.1f"|format(f.total/1e9) }}bn · {{ _("{n} holdings", n=f.count) }}</div>
+    <ol>{% for h in f.top[:5] %}<li>{{ h.name }} <span class="w">{{ h.weight }}%</span>{% if h.change == "new" %} <span class="chg up">{{ _("new") }}</span>{% elif h.change is not none and h.change >= 10 %} <span class="chg up">+{{ "%.0f"|format(h.change) }}%</span>{% elif h.change is not none and h.change <= -10 %} <span class="chg dn">{{ "%.0f"|format(h.change) }}%</span>{% endif %}</li>{% endfor %}</ol>
+    {% if f.new %}<div><b>{{ _("New:") }}</b> {{ f.new|join(", ") }}</div>{% endif %}
+    {% if f.sold %}<div><b>{{ _("Sold out:") }}</b> {{ f.sold|join(", ") }}</div>{% endif %}
+    <div class="hd">{{ _("Next 13F due by {d}", d=f.next_due) }}</div>
+  </div>
+  {% endif %}
   <p class="meta"><b>{{ _("How to follow:") }}</b> {{ _(i.follow) }}</p>
   <div class="lnk">
     {% if i.article %}<a href="{{ root }}articles/{{ i.article.slug }}.html">{{ _("Latest article") }} →</a>{% endif %}

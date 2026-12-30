@@ -8,7 +8,6 @@ author_login: UrimBex
 author_type: staff
 date: 2026-11-28
 status: approved
-pinned: yes
 sources: Roic AI: Goldman warns of $100 billion more in systematic selling, sees early-December stabilization | https://www.roic.ai/news/goldman-sachs-warns-of-100-billion-more-in-systematic-selling-sees-early-december-stabilization-11-27-2026
 CryptoBriefing: Goldman Sachs warns of $100 billion in automated stock selling ahead | https://cryptobriefing.com/goldman-sachs-100-billion-systematic-selling/
 TokenPost: Goldman warns of $100 billion in systematic equity selling | https://www.tokenpost.com/news/investing/63524
