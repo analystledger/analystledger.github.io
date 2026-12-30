@@ -1,5 +1,127 @@
 [
  {
+  "id": "macro-fed-minutes-almost-all-see-more-hikes-2026-12-30",
+  "date": "2026-12-30 19:00 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "Fed minutes show almost all officials see more hikes, a couple open to half-point moves",
+  "summary": "Minutes of the December 8–9 meeting show all 12 voters backed the quarter-point hike to a 4.00%–4.25% range, with almost all participants judging further increases likely appropriate and a couple saying moves larger than 25 basis points could be needed if inflation fails to make convincing progress. Most officials said progress toward 2% inflation had stalled, and the Nasdaq and S&P 500 slid to session lows of about -1.4% and -1.2% by mid-afternoon after the release, while the 2-year Treasury yield eased about 3 basis points to 4.835%.",
+  "why": "The hawkish tone bears on rate-sensitive groups such as high-multiple tech, homebuilders and small caps, as CME data showed traders already pricing roughly 85% odds of another quarter-point hike at the January 27 meeting. The minutes do not say when further hikes would come, leaving December inflation and jobs data due in January as the deciding inputs.",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis (Fed minutes)",
+    "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+   },
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+   },
+   {
+    "name": "AP via Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes"
+   }
+  ]
+ },
+ {
+  "id": "spcx-nyt-grok-trained-on-anthropic-models-2026-12-30",
+  "date": "2026-12-30 15:53 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "SpaceX falls more than 3% on report its engineers used Anthropic models to train Grok",
+  "summary": "The New York Times reported that SpaceX engineers used Anthropic's models for over a year to improve the Grok chatbot, a practice known as distillation that most AI developers bar in their terms, and that employee access at SpaceX and Tesla was cut off last month. Elon Musk said on X that he had cut access himself over a data-ownership dispute that was resolved within days, as SpaceX shares fell more than 3% in Wednesday trading.",
+  "why": "The dispute touches SpaceX's deal to supply Anthropic with up to $120.5 billion of cloud-computing capacity through 2029, which Reuters describes as a key revenue driver for its xAI unit, and Tesla reportedly signed a long-term Anthropic usage agreement last week. Neither company has detailed any contractual consequences, and Anthropic did not respond to Reuters' request for comment.",
+  "tickers": [
+   "SPCX",
+   "TSLA"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571"
+   }
+  ]
+ },
+ {
+  "id": "snap-state-ag-teen-settlement-up-to-500m-2026-12-30",
+  "date": "2026-12-30 13:00 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Snap settles state teen-safety claims for about $350 million, up to $500 million",
+  "summary": "Snap agreed to pay up to $500 million to settle claims from 38 state and territory attorneys general plus D.C. over children's use of Snapchat, with current participants putting the total near $350 million, payable in eight roughly equal annual installments starting after a February 1, 2027 effective date. The 10-year deal adds protections for 13- to 17-year-olds, including age assurance, daily use caps and automatic blurring of possible nudity, with no admission of wrongdoing, and the stock rose about 4% in Wednesday trading.",
+  "why": "The agreement follows Meta's multibillion-dollar settlement with states in August and narrows one of the larger legal overhangs on social-media platforms with young audiences. Each settling state still needs court approval, and the bill could rise toward $500 million if more states join or Snap settles separately with states that had not sued.",
+  "tickers": [
+   "SNAP",
+   "META"
+  ],
+  "sources": [
+   {
+    "name": "Snap Form 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001564408/000119312526514090/d194242d8k.htm"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+   },
+   {
+    "name": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   }
+  ]
+ },
+ {
+  "id": "orcl-avgo-15-7b-loan-for-openai-chips-2026-12-30",
+  "date": "2026-12-30 02:50 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "Oracle reportedly lines up $15.7 billion Broadcom loan to buy OpenAI's custom chips",
+  "summary": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño data-center chips through a delayed-draw term loan at 5.5% that can be tapped in installments through 2029, The Information reported, with no funds drawn as of November 30. The report comes two weeks after Oracle's CFO said the company was fully funded through fiscal 2030, and the shares fell 2.1% on Tuesday and a further 0.2% overnight, leaving them down about 40% this year.",
+  "why": "Supplier financing of this kind is a fresh data point in the debate over how AI infrastructure is being funded, with read-through for Broadcom's custom-chip business and OpenAI's other partners such as CoreWeave. Neither company has named the other in filings, and the loan's eventual size depends on how much of the facility Oracle actually draws.",
+  "tickers": [
+   "ORCL",
+   "AVGO"
+  ],
+  "sources": [
+   {
+    "name": "MarketScreener (The Information)",
+    "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
+   },
+   {
+    "name": "Yahoo Finance (Stocktwits)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/oracle-reportedly-seeks-16b-loan-050504914.html"
+   }
+  ]
+ },
+ {
+  "id": "djt-judge-truth-api-likely-unconstitutional-2026-12-29",
+  "date": "2026-12-29 23:03 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Trump Media drops nearly 9% as judge faults paid early access to Trump posts",
+  "summary": "US District Judge J. Paul Oetken said President Trump is likely violating the Constitution by letting Wall Street firms pay up to $100,000 a month through the Truth API for his posts milliseconds before the public sees them, and rejected a request to dismiss the suit brought by The Intercept and the Freedom of the Press Foundation. He issued no order yet, asking for further arguments due January 15, and Trump Media & Technology Group shares fell 8.7% by early afternoon Wednesday.",
+  "why": "The Truth API is a paid data product for Trump Media, which is not a party to the case but filed a brief calling the claims frivolous, so any order could limit a revenue line investors had tied to market-moving posts. The judge signaled any relief would be confined to government announcements rather than a broader posting ban, and the scope remains undecided.",
+  "tickers": [
+   "DJT"
+  ],
+  "sources": [
+   {
+    "name": "CBS News (AP)",
+    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+   },
+   {
+    "name": "AP via Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes"
+   }
+  ]
+ },
+ {
   "id": "cyber-stocks-rally-after-google-rs-breaches-2026-12-30",
   "date": "2026-12-30 12:24 UTC",
   "impact": "medium",
