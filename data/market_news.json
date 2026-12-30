@@ -1,5 +1,62 @@
 [
  {
+  "id": "cyber-stocks-rally-after-google-rs-breaches-2026-12-30",
+  "date": "2026-12-30 12:24 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Cybersecurity stocks climb as much as 4.3% premarket as Google, RS Group breaches mount",
+  "summary": "Okta rose 4.3%, Zscaler 3.7%, CrowdStrike 3.6%, Palo Alto Networks 3.4% and Fortinet 3.2% in premarket trading on Wednesday, extending a move that saw Okta close about 5% higher on Tuesday. The buying followed Alphabet's disclosure that a hacker used an employee credential to copy code from two Gemini 4 models, and UK distributor RS Group's warning that a cyber incident at its international operations could cost up to £100 million in revenue and leave annual adjusted pretax profit near the low end of forecasts.",
+  "why": "Back-to-back incidents at large companies keep security budgets in focus heading into 2027, a theme that spans identity, endpoint and cloud-security vendors. Some strategists have already flagged crowded positioning and stretched valuations in the group, and premarket gains can fade once regular trading opens.",
+  "tickers": [
+   "OKTA",
+   "ZS",
+   "CRWD",
+   "PANW",
+   "FTNT"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance (Investing.com)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269"
+   },
+   {
+    "name": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+   }
+  ]
+ },
+ {
+  "id": "asml-sk-hynix-6-9b-duv-scanner-order-2026-12-30",
+  "date": "2026-12-30 08:00 UTC",
+  "impact": "medium",
+  "category": "Products & contracts",
+  "headline": "SK hynix commits €6.53 billion to ASML DUV scanners as memory capex climbs",
+  "summary": "SK hynix disclosed a plan to buy DUV lithography scanners and related equipment from ASML for €6.53 billion (about 9.31 trillion won, or roughly $6.9 billion), equal to 5.3% of its total assets, with units delivered and paid for in installments through the end of 2028. The order lifts its ASML lithography commitments this year to about 21.3 trillion won after a March EUV deal of roughly 11.95 trillion won, and SK hynix's US-listed shares (SKHY) and ASML rose 0.8% and 0.6% in premarket trading.",
+  "why": "The equipment is earmarked for new fabs in Yongin and the M15X plant in Cheongju, a read-through for chip-equipment peers such as Applied Materials, Lam Research and KLA and for memory rival Micron. The filing says the final value and delivery schedule may change after further talks with ASML, and worries about slowing memory price growth, which hit Micron on Tuesday, remain a counterweight.",
+  "tickers": [
+   "ASML",
+   "SKHY"
+  ],
+  "sources": [
+   {
+    "name": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools"
+   },
+   {
+    "name": "Investing.com (Reuters)",
+    "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144"
+   },
+   {
+    "name": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-stock-rises-premarket-after-7-b-asml-order/cNdyHikRaQI"
+   }
+  ]
+ },
+ {
   "id": "mrna-abus-fed-circuit-voids-1-3b-payment-2026-12-29",
   "date": "2026-12-29 14:58 UTC",
   "impact": "high",
