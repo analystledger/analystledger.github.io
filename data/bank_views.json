@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-30",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -1047,6 +1047,36 @@
     {
      "name": "ZeroHedge",
      "url": "https://www.zerohedge.com/markets/real-money-shorted-hole-asset-managers-dumped-135-billion-sp-futures-just-melt"
+    }
+   ]
+  },
+  {
+   "id": "gs-pension-buying-12bn-cta-2026-12-28",
+   "date": "2026-12-28",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "$12 billion: Goldman cuts its year-end pension buying estimate by about 80% after the rebound",
+   "summary": "Goldman's derivatives team now estimates US pension funds need to buy only about $12 billion of US stocks before year-end, down from roughly $63 billion on December 15, because the rally from mid-December lows narrowed their stock-bond gap; monthly rebalancers have flipped to selling while quarterly ones still buy. With the S&P 500 back above 7,352, the desk expects trend-following funds to add roughly $13 billion to $21 billion of stock purchases by January 4.",
+   "why": "The large mechanical bid that supported the late-December rebound is fading, leaving trend funds as the main systematic buyer into early January. Those funds follow price, so their buying could turn to selling quickly if the index slips, and Goldman's Brian Garrett says the rally needs fresh buyers to last.",
+   "sources": [
+    {
+     "name": "Longbridge (Wallstreetcn)",
+     "url": "https://longbridge.com/en/news/310021802"
+    }
+   ]
+  },
+  {
+   "id": "gs-first-fed-cut-november-2027-2026-12-27",
+   "date": "2026-12-27",
+   "bank": "Goldman Sachs",
+   "topic": "Fed & economy",
+   "headline": "November 2027: Goldman pencils in the Fed's first rate cut after one last hike in January",
+   "summary": "Goldman chief US economist David Mericle expects a final quarter-point hike in January to 4.25%–4.50%, followed by a first cut in November 2027, while bond markets price about 2.5 more hikes and Fed officials signal no cuts until 2028. He sees core PCE inflation at 2.4% by end-2027, below the Fed's 2.7% median, with US growth near 2% and recession odds at 20%.",
+   "why": "A shift from hikes to cuts within 2027 would ease pressure on valuations and bond yields, which sit near 5% on the 10-year. The call depends on inflation cooling faster than the Fed itself projects, and Goldman is further from market pricing than most peers.",
+   "sources": [
+    {
+     "name": "TheStreet",
+     "url": "https://www.thestreet.com/fed/goldman-sachs-fed-interest-rate-curveball-2027"
     }
    ]
   }
