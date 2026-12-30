@@ -16,6 +16,10 @@
 <link rel="alternate" type="application/rss+xml" title="{{ CFG.site_name }}" href="{{ aroot }}feed.xml">
 <link rel="stylesheet" href="{{ aroot }}assets/style.css">
 <script>window.ROOT = "{{ root }}"; window.AROOT = "{{ aroot }}"; window.LANG = "{{ lang }}"; window.TR = {{ js_t|safe }}; window.T = function (s) { return window.TR[s] || s; };</script>
+<link rel="manifest" href="{{ aroot }}manifest.webmanifest">
+<meta name="theme-color" content="#0b1730">
+<link rel="apple-touch-icon" href="{{ aroot }}assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Analyst Ledger">
 </head>
 <body data-forms="{{ CFG.forms_endpoint }}" data-kit-news="{{ CFG.kit_forms.newsletter }}" data-kit-academy="{{ CFG.kit_forms.academy }}">
 <header class="top">
@@ -69,6 +73,36 @@
   <p>{{ _("{n} rating changes", n=total) }} · {{ _("{n} analysts", n=n_analysts) }} · {{ _("{n} stocks", n=n_stocks) }} · {{ _("Updated") }} {{ updated or _("daily") }} · <a href="{{ aroot }}feed.xml">RSS</a> · <a href="{{ root }}terms.html">{{ _("Terms") }}</a> · <a href="{{ root }}privacy.html">{{ _("Privacy") }}</a></p>
 </footer>
 <script src="{{ aroot }}assets/app.js"></script>
+<script>
+window.AL_API = {{ (CFG.get('ask_api') or '')|tojson }};
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('{{ aroot }}sw.js').catch(function () {}); }); }
+/* "Was this useful?" — anonymous yes/no votes (see the privacy page) */
+window.alFb = function (host, kind, ref) {
+  if (!window.AL_API || !host) return;
+  var d = document.createElement('div'); d.className = 'fb';
+  d.appendChild(document.createTextNode(T('Was this useful?') + ' '));
+  [['up', '👍 ' + T('Yes')], ['down', '👎 ' + T('No')]].forEach(function (v) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = v[1];
+    b.onclick = function () {
+      d.textContent = T('Thanks for the feedback!');
+      try { fetch(window.AL_API.replace(/\/$/, '') + '/api/feedback', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ kind: kind, ref: ref, vote: v[0], lang: window.LANG }) }); } catch (e) {}
+    };
+    d.appendChild(b);
+  });
+  host.appendChild(d);
+};
+document.querySelectorAll('article.lesson[id]').forEach(function (a) { window.alFb(a, 'lesson', a.id); });
+/* install button (shown only where the browser supports installing) */
+(function () {
+  var b = document.getElementById('al-install'), tip = document.getElementById('al-install-ios'), ev = null;
+  if (!b) return;
+  if (window.matchMedia('(display-mode: standalone)').matches) return;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; b.style.display = 'inline-block'; });
+  b.onclick = function () { if (ev) { ev.prompt(); ev = null; b.style.display = 'none'; } };
+  if (tip && /iphone|ipad|ipod/i.test(navigator.userAgent) && !navigator.standalone) tip.style.display = 'block';
+})();
+</script>
 {% if CFG.cf_analytics_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ CFG.cf_analytics_token }}"}'></script>{% endif %}
 </body>
 </html>

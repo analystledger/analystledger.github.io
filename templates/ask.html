@@ -44,7 +44,7 @@ f.addEventListener('submit',function(e){e.preventDefault();var text=q.value.trim
   add('me',text);q.value='';send.disabled=true;chips.style.display='none';var w=add('bot wait',{{ _("Thinking…")|tojson }});
   fetch(API.replace(/\/$/,'')+'/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:text,lang:LANG,history:hist.slice(-4)})})
   .then(function(r){return r.json().catch(function(){return {}})})
-  .then(function(j){w.remove();var ans=j.answer||{{ _("Sorry, something went wrong. Please try again.")|tojson }};var m=add('bot',ans);srcs(m,j.sources);
+  .then(function(j){w.remove();var ans=j.answer||{{ _("Sorry, something went wrong. Please try again.")|tojson }};var m=add('bot',ans);srcs(m,j.sources);if(!j.error&&window.alFb)window.alFb(m,'ask','answer');
      if(!j.error){hist.push({role:'user',content:text},{role:'assistant',content:ans})}})
   .catch(function(){w.remove();add('bot',{{ _("The assistant is not reachable right now. Please try again later.")|tojson }})})
   .finally(function(){send.disabled=false;q.focus()});

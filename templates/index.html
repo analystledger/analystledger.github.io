@@ -9,7 +9,9 @@
     <a class="btn-cta" href="ask.html">{{ _("Ask AI →") }}</a>
     <a class="btn-cta alt" href="learn.html">{{ _("Learn options for free →") }}</a>
     <a class="btn-cta alt" href="strategies.html#ours">{{ _("See our real practice trades →") }}</a>
+    <button type="button" class="btn-cta alt" id="al-install" style="display:none">📲 {{ _("Install the app") }}</button>
   </div>
+  <p class="note" id="al-install-ios" style="display:none">📲 {{ _("On iPhone: tap the Share button, then “Add to Home Screen” to install Analyst Ledger as an app.") }}</p>
   <div class="kpis">
     <div><b>{{ week|length }}</b><span>{{ _("changes this week") }}</span></div>
     <div><b>{{ week|selectattr("action","equalto","upgrade")|list|length }}</b><span>{{ _("upgrades") }}</span></div>
@@ -43,6 +45,29 @@
     <p class="note"><a href="strategies.html#ours">{{ _("Our rules and every trade →") }}</a> · <a href="about.html#method">{{ _("How we score analysts →") }}</a></p>
   </section>
 </div>
+
+{% if sector_alerts %}
+<section class="card" style="margin-bottom:16px">
+  <h2>{{ _("What our alerts look like") }}</h2>
+  <p class="note">{{ _("Real examples: when news hits a whole group of stocks, we publish an alert within the hour on the site, our social accounts and Telegram. Every Monday we also check our practice list against our four written rules.") }}</p>
+  <div class="alerts-demo">
+  {% for n in sector_alerts %}
+    <div class="alert-card">
+      <span class="alert-tag">⚡ {{ _("Sector alert") }} · {{ n.date[:10] }}</span>
+      <b><a href="news.html#{{ n.id }}">{{ n.headline }}</a></b>
+      <p>{{ n.why }}</p>
+      {% if n.tickers %}<span class="muted">{% for t in n.tickers %}${{ t }} {% endfor %}</span>{% endif %}
+    </div>
+  {% endfor %}
+    <div class="alert-card">
+      <span class="alert-tag">📋 {{ _("Monday rules check") }}</span>
+      <b><a href="strategies.html#ours">{{ _("Which practice stocks pass our rules this week") }}</a></b>
+      <p>{{ _("Trend above the 50-day average, revenue growth with no fresh Sell ratings, enough option trading, and no earnings or Fed meeting before expiry.") }}</p>
+    </div>
+  </div>
+  <p class="note"><a href="#newsletter" data-nl>{{ _("Get the weekly briefing by email →") }}</a></p>
+</section>
+{% endif %}
 
 <section class="card" style="margin-bottom:16px">
   <h2>{{ _("Free tools — no sign-up") }}</h2>

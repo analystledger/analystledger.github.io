@@ -4464,6 +4464,51 @@
    "de": "Kurze Videos, Schritt für Schritt",
    "sq": "Video të shkurtra, hap pas hapi",
    "sr": "Kratki video snimci, korak po korak"
+  },
+  "\"Was this useful?\" buttons under Ask AI answers and lessons record only an anonymous vote (yes or no), which item it was about and the site language — no IP address, name or text. We publish the totals, for example how many readers found a lesson useful.": {
+   "de": "Die Schaltflächen „War das hilfreich?“ unter Antworten von „KI fragen“ und unter Lektionen speichern nur eine anonyme Stimme (ja oder nein), worauf sie sich bezieht und die Sprache der Website – keine IP-Adresse, keinen Namen und keinen Text. Wir veröffentlichen die Summen, zum Beispiel wie viele Leser eine Lektion hilfreich fanden.",
+   "sq": "Butonat „A ishte e dobishme?” nën përgjigjet e „Pyet AI” dhe nën mësimet regjistrojnë vetëm një votë anonime (po ose jo), për cilin element ishte dhe gjuhën e faqes – pa adresë IP, emër apo tekst. Ne publikojmë totalet, për shembull sa lexues e gjetën të dobishëm një mësim.",
+   "sr": "Dugmad „Da li je ovo bilo korisno?“ ispod odgovora „Pitaj AI“ i ispod lekcija beleže samo anonimni glas (da ili ne), na šta se odnosi i jezik sajta – bez IP adrese, imena ili teksta. Objavljujemo zbirne rezultate, na primer koliko je čitalaca smatralo lekciju korisnom."
+  },
+  "Install the app": {
+   "de": "App installieren",
+   "sq": "Instaloni aplikacionin",
+   "sr": "Instalirajte aplikaciju"
+  },
+  "On iPhone: tap the Share button, then “Add to Home Screen” to install Analyst Ledger as an app.": {
+   "de": "Auf dem iPhone: Tippen Sie auf „Teilen“ und dann auf „Zum Home-Bildschirm“, um Analyst Ledger als App zu installieren.",
+   "sq": "Në iPhone: prekni butonin Ndaj, pastaj „Shto në ekranin bazë” për ta instaluar Analyst Ledger si aplikacion.",
+   "sr": "Na iPhone-u: dodirnite dugme Deli, zatim „Dodaj na početni ekran“ da instalirate Analyst Ledger kao aplikaciju."
+  },
+  "What our alerts look like": {
+   "de": "So sehen unsere Warnungen aus",
+   "sq": "Si duken njoftimet tona",
+   "sr": "Ovako izgledaju naša upozorenja"
+  },
+  "Real examples: when news hits a whole group of stocks, we publish an alert within the hour on the site, our social accounts and Telegram. Every Monday we also check our practice list against our four written rules.": {
+   "de": "Echte Beispiele: Wenn Nachrichten eine ganze Gruppe von Aktien treffen, veröffentlichen wir innerhalb einer Stunde eine Warnung auf der Website, in unseren sozialen Netzwerken und auf Telegram. Jeden Montag prüfen wir außerdem unsere Übungsliste anhand unserer vier schriftlichen Regeln.",
+   "sq": "Shembuj realë: kur një lajm prek një grup të tërë aksionesh, publikojmë një njoftim brenda orës në faqe, në rrjetet tona sociale dhe në Telegram. Çdo të hënë kontrollojmë edhe listën tonë të praktikës sipas katër rregullave tona të shkruara.",
+   "sr": "Stvarni primeri: kada vest pogodi celu grupu akcija, u roku od sat vremena objavljujemo upozorenje na sajtu, našim društvenim mrežama i Telegramu. Svakog ponedeljka proveravamo i našu listu za vežbu prema četiri pisana pravila."
+  },
+  "Monday rules check": {
+   "de": "Regelcheck am Montag",
+   "sq": "Kontrolli i rregullave të hënën",
+   "sr": "Provera pravila ponedeljkom"
+  },
+  "Which practice stocks pass our rules this week": {
+   "de": "Welche Übungsaktien diese Woche unsere Regeln erfüllen",
+   "sq": "Cilat aksione të praktikës i kalojnë rregullat tona këtë javë",
+   "sr": "Koje akcije za vežbu ove nedelje prolaze naša pravila"
+  },
+  "Trend above the 50-day average, revenue growth with no fresh Sell ratings, enough option trading, and no earnings or Fed meeting before expiry.": {
+   "de": "Trend über dem 50-Tage-Durchschnitt, Umsatzwachstum ohne neue Verkaufsempfehlungen, genug Optionshandel und keine Zahlen oder Fed-Sitzung vor dem Verfall.",
+   "sq": "Trend mbi mesataren 50-ditore, rritje e të ardhurave pa vlerësime të reja Shit, tregtim i mjaftueshëm opsionesh dhe pa raporte fitimesh apo mbledhje të Fed-it para skadimit.",
+   "sr": "Trend iznad proseka od 50 dana, rast prihoda bez novih preporuka za prodaju, dovoljno trgovanja opcijama i bez rezultata ili sastanka Fed-a pre isteka."
+  },
+  "Get the weekly briefing by email →": {
+   "de": "Wöchentliches Briefing per E-Mail →",
+   "sq": "Merrni përmbledhjen javore me email →",
+   "sr": "Primajte nedeljni pregled e-poštom →"
   }
  },
  "js": {
@@ -5481,6 +5526,16 @@
    "de": "Für Fragen zu einer bestimmten Aktie, einem Analysten oder Kursziel nutzen Sie „KI fragen“ (Menü oben).",
    "sq": "Për pyetje për një aksion, analist ose çmim të synuar të caktuar, përdorni „Pyet AI“ (menuja lart).",
    "sr": "Za pitanja o određenoj akciji, analitičaru ili ciljnoj ceni koristite „Pitaj AI“ (meni gore)."
+  },
+  "Was this useful?": {
+   "de": "War das hilfreich?",
+   "sq": "A ishte e dobishme?",
+   "sr": "Da li je ovo bilo korisno?"
+  },
+  "Thanks for the feedback!": {
+   "de": "Danke für Ihr Feedback!",
+   "sq": "Faleminderit për vlerësimin!",
+   "sr": "Hvala na povratnoj informaciji!"
   }
  }
 }

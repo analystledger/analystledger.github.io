@@ -266,7 +266,8 @@ def main():
     render("index.html", "index.html", 0, pinned=[a for a in articles if a["pinned"]][:2], latest=events[:150], week=week, top_news=news[:5],
            top_stocks=sorted(s_list, key=lambda s: sum(1 for e in s["events"] if e["date"] >= week_ago),
                              reverse=True)[:10],
-           ranked=ranked[:10], ours=load_json(os.path.join(DATA, "our_strategy.json"), {}), **common)
+           ranked=ranked[:10], ours=load_json(os.path.join(DATA, "our_strategy.json"), {}),
+           sector_alerts=[n for n in news if n.get("category") == "Sector alert"][:2], **common)
     render("analysts/index.html", "analysts.html", 1, analysts=a_list, firms=ranked,
            ranked_analysts=ranked_analysts, min_calls=MIN_CALLS, **common)
     hist_json = json.dumps({"c": {s["ticker"]: s.get("company", "") for s in s_list}},

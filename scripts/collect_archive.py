@@ -207,17 +207,55 @@ def social():
     save("social.json", {"date": date.today().isoformat(), "made": NOW, "platforms": out, "errors": errors})
 
 
+def feedback():
+    """Add yesterday's anonymous "Was this useful?" votes to running totals (public: counts only)."""
+    tok = os.environ.get("CF_ANALYTICS_TOKEN")
+    if not tok:
+        return
+    from datetime import timedelta
+    path = os.path.join(OUT, "feedback.json")
+    try:
+        cur = json.load(open(path))
+    except (OSError, ValueError):
+        cur = {"items": {}, "days": []}
+    day = (date.today() - timedelta(days=1)).isoformat()
+    if day in cur.get("days", []):
+        print("archive/feedback.json: yesterday already counted")
+        return
+    acc = os.environ.get("CF_ACCOUNT_ID") or "86cbe26720968b9bd49a7fef66625db4"
+    sql = ("SELECT blob1 AS kind, blob2 AS ref, SUM(_sample_interval * double1) AS up, SUM(_sample_interval) AS total "
+           f"FROM site_feedback WHERE timestamp >= toDateTime('{day} 00:00:00') AND timestamp < toDateTime('{date.today().isoformat()} 00:00:00') "
+           "GROUP BY kind, ref FORMAT JSON")
+    r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/analytics_engine/sql",
+                      headers={"Authorization": f"Bearer {tok}"}, data=sql, timeout=30)
+    if r.status_code != 200:
+        print(f"archive/feedback.json: query failed ({r.status_code})")
+        return
+    for row in r.json().get("data", []):
+        k = f"{row['kind']}/{row['ref']}"
+        it = cur["items"].setdefault(k, {"up": 0, "total": 0})
+        it["up"] += int(float(row["up"]))
+        it["total"] += int(float(row["total"]))
+    cur["days"] = (cur.get("days", []) + [day])[-400:]
+    cur["updated"] = date.today().isoformat()
+    for it in cur["items"].values():
+        it["useful_pct"] = round(100 * it["up"] / it["total"]) if it["total"] else None
+    save("feedback.json", cur)
+
+
 def main():
     try:
         import yfinance as yf
     except ImportError:
         yf = None
         print("yfinance not installed; skipping market data")
-    parts = sys.argv[1:] or ["options", "market", "earnings", "social"]
+    parts = sys.argv[1:] or ["options", "market", "earnings", "social", "feedback"]
     for p in parts:
         try:
             if p == "social":
                 social()
+            elif p == "feedback":
+                feedback()
             elif yf is not None:
                 {"options": options, "market": market, "earnings": earnings}[p](yf)
         except Exception as e:  # noqa: BLE001

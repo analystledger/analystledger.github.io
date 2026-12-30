@@ -140,3 +140,12 @@ table.ev{border-collapse:collapse;width:100%;font-size:14px}
 .tools-grid a:hover{border-color:var(--brand)}
 .tools-grid b{display:block;font-size:15px}.tools-grid span{font-size:13px;color:var(--muted)}
 @media(max-width:600px){.kpis3{grid-template-columns:1fr 1fr 1fr}.kpis3 b{font-size:17px}.btn-cta{padding:8px 12px;font-size:14px}}
+
+.alerts-demo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin:8px 0}
+.alert-card{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.alert-card b{display:block;margin:4px 0}.alert-card p{margin:0 0 4px;font-size:14px;color:var(--muted)}
+.alert-tag{font-size:12px;font-weight:600;color:var(--brand)}
+.fb{margin-top:8px;font-size:13px;color:var(--muted)}
+.fb button{margin-left:6px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px 10px;cursor:pointer;font-size:13px}
+.fb button:hover{border-color:var(--brand)}
+button.btn-cta{cursor:pointer;font:inherit;font-weight:600}
