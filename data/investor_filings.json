@@ -1,12 +1,13 @@
 {
  "warren-buffett": {
+  "v": 2,
   "acc": "0001193125-26-463399",
   "period": "2026-09-30",
   "filed": "2026-11-16",
   "prev_period": "2026-06-30",
   "next_due": "2027-02-14",
   "total": 304196581325,
-  "count": 30,
+  "count": 27,
   "top": [
    {
     "name": "Apple Inc",
@@ -21,15 +22,15 @@
     "change": 0.0
    },
    {
-    "name": "Coca Cola Co",
-    "weight": 11.3,
-    "value": 34432000000,
+    "name": "Alphabet Inc",
+    "weight": 12.0,
+    "value": 36374651401,
     "change": 0.0
    },
    {
-    "name": "Alphabet Inc",
-    "weight": 8.9,
-    "value": 27110464741,
+    "name": "Coca Cola Co",
+    "weight": 11.3,
+    "value": 34432000000,
     "change": 0.0
    },
    {
@@ -68,11 +69,7 @@
    },
    {
     "name": "Lennar Corp",
-    "pct": 99
-   },
-   {
-    "name": "Lennar Corp",
-    "pct": 85
+    "pct": 98
    }
   ],
   "cut": [
@@ -95,60 +92,61 @@
   ]
  },
  "stanley-druckenmiller": {
+  "v": 2,
   "acc": "0001536411-26-000011",
   "period": "2026-09-30",
   "filed": "2026-11-16",
   "prev_period": "2026-06-30",
   "next_due": "2027-02-14",
-  "total": 4148873,
-  "count": 60,
+  "total": 4148873000,
+  "count": 59,
   "top": [
    {
     "name": "Natera Inc",
     "weight": 31.5,
-    "value": 1306335,
+    "value": 1306335000,
     "change": -0.8
    },
    {
     "name": "Seagate Technology Hldngs Pl",
     "weight": 7.6,
-    "value": 315247,
+    "value": 315247000,
     "change": 180.2
+   },
+   {
+    "name": "Fox Corp",
+    "weight": 5.5,
+    "value": 226450000,
+    "change": 29.7
    },
    {
     "name": "Amazon Com Inc",
     "weight": 4.6,
-    "value": 192493,
+    "value": 192493000,
     "change": 42.7
-   },
-   {
-    "name": "Fox Corp",
-    "weight": 4.6,
-    "value": 190835,
-    "change": 38.2
    },
    {
     "name": "Ypf Sociedad Anonima",
     "weight": 4.3,
-    "value": 177555,
+    "value": 177555000,
     "change": 12.8
    },
    {
     "name": "Unity Software Inc",
     "weight": 3.9,
-    "value": 161935,
+    "value": 161935000,
     "change": 435.5
    },
    {
     "name": "Sea Ltd",
     "weight": 3.7,
-    "value": 155072,
+    "value": 155072000,
     "change": 44.8
    },
    {
     "name": "Ishares Inc",
     "weight": 3.0,
-    "value": 125814,
+    "value": 125814000,
     "change": -1.7
    }
   ],
@@ -172,12 +170,12 @@
     "pct": 180
    },
    {
-    "name": "Amazon Com Inc",
-    "pct": 43
+    "name": "Fox Corp",
+    "pct": 30
    },
    {
-    "name": "Fox Corp",
-    "pct": 38
+    "name": "Amazon Com Inc",
+    "pct": 43
    },
    {
     "name": "Ypf Sociedad Anonima",
@@ -212,87 +210,79 @@
   ]
  },
  "bill-ackman": {
-  "acc": "0001172661-26-002336",
-  "period": "2026-03-31",
-  "filed": "2026-05-15",
-  "prev_period": "2025-12-31",
-  "next_due": "2026-08-14",
-  "total": 13714299861,
-  "count": 11,
+  "v": 2,
+  "acc": "0001172661-26-005427",
+  "period": "2026-09-30",
+  "filed": "2026-11-16",
+  "prev_period": "2026-06-30",
+  "next_due": "2027-02-14",
+  "total": 30796550126,
+  "count": 16,
   "top": [
    {
-    "name": "Brookfield Corp",
-    "weight": 17.6,
-    "value": 2415946008,
-    "change": -2.8
-   },
-   {
-    "name": "Amazon Com Inc",
-    "weight": 17.4,
-    "value": 2385104083,
-    "change": 19.2
+    "name": "Pershing Square Inc",
+    "weight": 33.5,
+    "value": 10309165762,
+    "change": "new"
    },
    {
     "name": "Uber Technologies Inc",
-    "weight": 15.7,
-    "value": 2154934398,
-    "change": -0.8
+    "weight": 7.6,
+    "value": 2347719794,
+    "change": "new"
+   },
+   {
+    "name": "Amazon Com Inc",
+    "weight": 6.9,
+    "value": 2119214838,
+    "change": "new"
    },
    {
     "name": "Microsoft Corp",
-    "weight": 15.3,
-    "value": 2092970053,
+    "weight": 6.8,
+    "value": 2084825149,
+    "change": "new"
+   },
+   {
+    "name": "Meta Platforms Inc",
+    "weight": 6.7,
+    "value": 2054651769,
+    "change": "new"
+   },
+   {
+    "name": "Howard Hughes Holdings Inc",
+    "weight": 6.7,
+    "value": 2050468952,
+    "change": "new"
+   },
+   {
+    "name": "Brookfield Corp",
+    "weight": 6.1,
+    "value": 1871531870,
     "change": "new"
    },
    {
     "name": "Restaurant Brands Intl Inc",
-    "weight": 12.2,
-    "value": 1673501194,
-    "change": -1.0
-   },
-   {
-    "name": "Meta Platforms Inc",
-    "weight": 11.1,
-    "value": 1522358404,
-    "change": -0.5
-   },
-   {
-    "name": "Howard Hughes Holdings Inc",
-    "weight": 8.7,
-    "value": 1192581569,
-    "change": 0.0
-   },
-   {
-    "name": "Seaport Entmt Group Inc",
-    "weight": 0.8,
-    "value": 107910794,
-    "change": 0.0
+    "weight": 5.1,
+    "value": 1564263175,
+    "change": "new"
    }
   ],
   "new": [
-   "Microsoft Corp"
+   "Pershing Square Inc",
+   "Uber Technologies Inc",
+   "Amazon Com Inc",
+   "Microsoft Corp",
+   "Meta Platforms Inc"
   ],
   "sold": [
-   "Hilton Worldwide Hldgs Inc"
+   "Pershing Square Inc."
   ],
-  "added": [
-   {
-    "name": "Amazon Com Inc",
-    "pct": 19
-   }
-  ],
-  "cut": [
-   {
-    "name": "Alphabet Inc",
-    "pct": -95
-   },
-   {
-    "name": "Alphabet Inc",
-    "pct": -95
-   }
-  ]
+  "added": [],
+  "cut": []
  },
  "david-tepper": {
+  "v": 2,
   "acc": "0001656456-26-000004",
   "period": "2026-09-30",
   "filed": "2026-11-16",
@@ -409,60 +399,61 @@
   ]
  },
  "seth-klarman": {
+  "v": 2,
   "acc": "0001061768-26-000015",
   "period": "2026-09-30",
   "filed": "2026-11-13",
   "prev_period": "2026-06-30",
   "next_due": "2027-02-14",
-  "total": 5045853,
+  "total": 5045853000,
   "count": 21,
   "top": [
    {
     "name": "Amazon Com Inc",
     "weight": 18.5,
-    "value": 932781,
+    "value": 932781000,
     "change": 0.0
    },
    {
     "name": "Elevance Health Inc Formerly",
     "weight": 9.8,
-    "value": 495805,
+    "value": 495805000,
     "change": 0.0
    },
    {
     "name": "Restaurant Brands Intl Inc",
     "weight": 9.5,
-    "value": 480104,
+    "value": 480104000,
     "change": 0.0
    },
    {
     "name": "Genuine Parts Co",
     "weight": 7.7,
-    "value": 389540,
+    "value": 389540000,
     "change": 10.0
    },
    {
     "name": "Ferguson Enterprises Inc",
     "weight": 6.9,
-    "value": 349868,
+    "value": 349868000,
     "change": 8.3
    },
    {
     "name": "Alphabet Inc",
     "weight": 6.4,
-    "value": 323679,
+    "value": 323679000,
     "change": -30.8
    },
    {
     "name": "Wesco Intl Inc",
     "weight": 5.1,
-    "value": 258374,
+    "value": 258374000,
     "change": 8.4
    },
    {
     "name": "Visa Inc",
     "weight": 5.0,
-    "value": 252018,
+    "value": 252018000,
     "change": 0.0
    }
   ],
@@ -510,6 +501,7 @@
   ]
  },
  "carl-icahn": {
+  "v": 2,
   "acc": "0001539497-26-002964",
   "period": "2026-09-30",
   "filed": "2026-11-13",
@@ -589,31 +581,26 @@
   ]
  },
  "li-lu": {
+  "v": 2,
   "acc": "0002043585-26-000030",
   "period": "2026-09-30",
   "filed": "2026-11-16",
   "prev_period": "2026-06-30",
   "next_due": "2027-02-14",
   "total": 3781431260,
-  "count": 8,
+  "count": 7,
   "top": [
+   {
+    "name": "Alphabet Inc",
+    "weight": 45.2,
+    "value": 1710354626,
+    "change": 0.0
+   },
    {
     "name": "Pdd Holdings Inc",
     "weight": 24.2,
     "value": 916661615,
     "change": 9.3
-   },
-   {
-    "name": "Alphabet Inc",
-    "weight": 23.1,
-    "value": 875098664,
-    "change": 0.0
-   },
-   {
-    "name": "Alphabet Inc",
-    "weight": 22.1,
-    "value": 835255962,
-    "change": 0.0
    },
    {
     "name": "Berkshire Hathaway Inc Del",
@@ -657,13 +644,14 @@
   "cut": []
  },
  "howard-marks": {
+  "v": 2,
   "acc": "0000949509-26-000005",
   "period": "2026-06-30",
   "filed": "2026-08-14",
   "prev_period": "2026-03-31",
   "next_due": "2026-11-14",
   "total": 5310831670,
-  "count": 138,
+  "count": 127,
   "top": [
    {
     "name": "Torm Plc",
@@ -693,7 +681,7 @@
     "name": "Indivior Pharmaceuticals Inc",
     "weight": 4.7,
     "value": 251399508,
-    "change": "new"
+    "change": -12.3
    },
    {
     "name": "Telephone And Data Systems Inc",
@@ -711,15 +699,15 @@
     "name": "Core Scientific Inc",
     "weight": 2.4,
     "value": 127788987,
-    "change": -46.9
+    "change": -46.6
    }
   ],
   "new": [
-   "Indivior Pharmaceuticals Inc",
-   "Sea Ltd",
    "Viasat Inc",
    "Makemytrip Ltd",
-   "Matthews International Corp"
+   "Matthews International Corp",
+   "Enovis Corp",
+   "Quantum Corp"
   ],
   "sold": [
    "Petroleo Brasileiro Sa - Petrobras",
@@ -734,6 +722,10 @@
     "pct": 23
    },
    {
+    "name": "Sea Ltd",
+    "pct": 32
+   },
+   {
     "name": "Barrick Mining Corp",
     "pct": 22
    },
@@ -742,12 +734,8 @@
     "pct": 325
    },
    {
-    "name": "Pebblebrook Hotel Trust",
-    "pct": 10
-   },
-   {
-    "name": "Biomarin Pharmaceutical Inc",
-    "pct": 14
+    "name": "Etsy Inc",
+    "pct": 41
    }
   ],
   "cut": [
@@ -760,16 +748,16 @@
     "pct": -48
    },
    {
+    "name": "Indivior Pharmaceuticals Inc",
+    "pct": -12
+   },
+   {
     "name": "Core Scientific Inc",
     "pct": -47
    },
    {
     "name": "Riot Platforms Inc",
     "pct": -67
-   },
-   {
-    "name": "Transalta Corp",
-    "pct": -53
    }
   ]
  },
