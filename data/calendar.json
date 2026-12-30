@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-29",
- "earnings_updated": "2026-12-29",
+ "updated": "2026-12-30",
+ "earnings_updated": "2026-12-30",
  "earnings": [
-  {
-   "date": "2026-12-29",
-   "ticker": "BHP",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "DAVA",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
   {
    "date": "2026-12-31",
    "ticker": "HUBG",
@@ -3392,6 +3378,11 @@
    "date": "2027-02-11",
    "kind": "cpi",
    "note": "Jan 2027"
+  },
+  {
+   "date": "2027-03-10",
+   "kind": "cpi",
+   "note": "Feb 2027"
   }
  ]
 }
