@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-dell-q3-ai-backlog-raises-fy27-2026-11-24",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Dell doubles revenue, AI backlog $132B",
-  "card_lines": [
-   "$DELL Q3 revenue $54.9B, +103% vs ~$49.3B expected",
-   "AI server sales $22.0B, up 291%; backlog $132.3B",
-   "FY27 revenue guide raised to $202B; $25B buyback"
-  ],
-  "short": "$DELL Q3 revenue doubled to a record $54.9B vs ~$49.3B expected; AI backlog hit $132.3B and FY27 guide rose to $202B, though AI server margins stay thin. https://analystledger.com/news.html #stocks #AI",
-  "long": "Dell's quarter is the latest test of AI infrastructure demand after a sharp chip selloff, and the order book points to more growth while margins stay the open question.\n\n• Q3 revenue $54.9B, up 103% and above ~$49.3B consensus; adjusted EPS $9.45 vs $6.59 expected\n• AI-optimized server sales $22.0B (+291%), orders $60.2B, record $132.3B backlog\n• FY27 revenue forecast raised to $202B from $192B; new $25B buyback authorization\n\nSources: https://analystledger.com/news.html\n\n#stocks #AI #AnalystLedger",
-  "posted_utc": "2026-11-25 12:49"
- },
- {
   "id": "feature-ai-strategy-assistant-2026-11-25",
   "status": "posted",
   "kicker": "New on Analyst Ledger",
@@ -1408,7 +1394,7 @@
  },
  {
   "id": "news-macro-fed-minutes-almost-all-see-more-hikes-2026-12-30",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Fed minutes: almost all see more hikes",
   "card_lines": [
@@ -1417,6 +1403,7 @@
    "~85% odds priced for a Jan 27 hike (CME)"
   ],
   "short": "Fed minutes: all 12 voters backed December's hike to 4.00%–4.25%, almost all see more ahead and a couple are open to bigger moves. Nasdaq hit a session low near -1.4%. https://analystledger.com/news.html #Fed #FOMC",
-  "long": "The December Fed minutes leaned hawkish, putting rate-sensitive stocks and the January 27 decision in focus as 2026 trading winds down.\n\n• All 12 voters backed the quarter-point hike to 4.00%–4.25%; almost all see further hikes as likely appropriate\n• A couple said moves larger than 25bp could be needed if inflation stalls; most said progress toward 2% has stalled\n• Nasdaq and S&P 500 fell to session lows of about -1.4% and -1.2% after the 2 p.m. ET release\n\nSources: https://analystledger.com/news.html\n\n#Fed #FOMC #AnalystLedger"
+  "long": "The December Fed minutes leaned hawkish, putting rate-sensitive stocks and the January 27 decision in focus as 2026 trading winds down.\n\n• All 12 voters backed the quarter-point hike to 4.00%–4.25%; almost all see further hikes as likely appropriate\n• A couple said moves larger than 25bp could be needed if inflation stalls; most said progress toward 2% has stalled\n• Nasdaq and S&P 500 fell to session lows of about -1.4% and -1.2% after the 2 p.m. ET release\n\nSources: https://analystledger.com/news.html\n\n#Fed #FOMC #AnalystLedger",
+  "posted_utc": "2026-12-30 23:31"
  }
 ]
