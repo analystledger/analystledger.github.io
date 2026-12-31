@@ -1,5 +1,60 @@
 [
  {
+  "id": "macro-10y-yield-tops-5-15-year-end-2026-12-31",
+  "date": "2026-12-31 10:41 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "10-year Treasury yield climbs to 5.15%, set for highest year-end close since 2000",
+  "summary": "The 10-year Treasury yield rose from 5.06% to 5.15% early Thursday, nearly a full percentage point above its 4.18% close at the end of 2025, while the 2-year rose to 4.91% from 4.84% and the 30-year to 5.55% from 5.47%. The jump tracked a more than 5% rise in oil on reports the White House is weighing new strikes on Iran, coming a day after Fed minutes showed almost all officials expect further hikes, and the iShares 20+ Year Treasury Bond ETF (TLT) was down about 1% premarket.",
+  "why": "Higher long-term yields weigh on valuation-sensitive groups such as long-duration tech, homebuilders, utilities and small caps, and raise borrowing costs across the economy into 2027. It is unclear how much of the move reflects an oil-driven inflation scare that could fade versus lasting concern over a deficit near $2 trillion, with December jobs (January 8) and CPI (January 13) the next tests.",
+  "tickers": [
+   "TLT",
+   "SPY",
+   "QQQ",
+   "IWM"
+  ],
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/10-year-treasury-yield-year-end-above-5-1-percent"
+   },
+   {
+    "name": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jobs-data-could-early-2027-110133448.html"
+   }
+  ]
+ },
+ {
+  "id": "cai-joins-sp-smallcap-600-replacing-natl-2026-12-30",
+  "date": "2026-12-30 22:15 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Caris Life Sciences gains 5% premarket on S&P SmallCap 600 entry, replacing NCR Atleos",
+  "summary": "S&P Dow Jones Indices said Caris Life Sciences will join the S&P SmallCap 600 before the open on January 5, 2027, replacing NCR Atleos, which is being acquired by S&P MidCap 400 member Brink's in a $6.6 billion deal expected to complete soon. In the same release, KBR spin-off Trinzic will enter the index on January 4, replacing Papa John's, and Caris shares were up 5.3% in Thursday premarket trading.",
+  "why": "Index inclusion typically brings buying from funds that track the S&P SmallCap 600, and the removals of NCR Atleos and Papa John's shift small-cap fund weightings in financials and restaurants. The size of any lasting effect is uncertain, as index demand is usually concentrated around the effective date and Brink's still has final closing conditions to clear.",
+  "tickers": [
+   "CAI",
+   "NATL",
+   "BCO",
+   "PZZA",
+   "KBR"
+  ],
+  "sources": [
+   {
+    "name": "S&P Dow Jones Indices",
+    "url": "https://press.spglobal.com/2026-12-30-Trinzic-and-Caris-Life-Sciences-Set-to-Join-S-P-SmallCap-600"
+   },
+   {
+    "name": "Yahoo Finance (Investing.com)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html"
+   }
+  ]
+ },
+ {
   "id": "copper-us-refined-copper-tariff-15pct-2026-12-31",
   "date": "2026-12-31 05:00 UTC",
   "impact": "high",
