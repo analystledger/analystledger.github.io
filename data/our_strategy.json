@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-28",
  "backtest": {
-  "period": "2022\u20132026 (from 25 Mar 2022)",
-  "stocks": "16\u201317 stocks and index funds, one contract each",
+  "period": "2022–2026 (from 25 Mar 2022)",
+  "stocks": "16–17 stocks and index funds, one contract each",
   "years": [
    {
     "y": "2022",
@@ -42,11 +42,11 @@
   }
  },
  "live": {
-  "after_week": 4,
-  "date": "24 Dec 2026",
-  "options": 1365,
-  "shares": -784,
-  "combined": 581
+  "after_week": 5,
+  "date": "31 Dec 2026",
+  "options": 1752,
+  "shares": -2635,
+  "combined": -883
  },
  "list": {
   "updated": "28 Dec 2026",
