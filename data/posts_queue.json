@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-ustr-section-301-tariffs-14-economies-2026-11-25",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "US proposes tariffs on 14 economies",
-  "card_lines": [
-   "Up to 20% on China, 15% on EU under Section 301",
-   "Vietnam up to 35%, India up to 25%",
-   "Comments due Jan 5; hearings from Jan 25"
-  ],
-  "short": "USTR proposed Section 301 tariffs on 14 economies, from 15% on the EU to up to 35% on Vietnam, with hearings set for late January; Mexico and Norway spared for now. https://analystledger.com/news.html #tariffs #stocks",
-  "long": "Washington moved to rebuild its global tariff wall after the Supreme Court struck down the IEEPA levies, raising cost questions for import-heavy companies.\n\n• Proposed rates: up to 20% on China, 15% on the EU, up to 15% on Japan, Korea and Taiwan\n• Vietnam faces up to 35% and India up to 25%, lower if trade deals are reached\n• Comments due Jan 5, hearings from Jan 25; no action yet on Mexico and Norway\n\nSources: https://analystledger.com/news.html\n\n#tariffs #stocks #AnalystLedger",
-  "posted_utc": "2026-11-25 20:55"
- },
- {
   "id": "news-vrtx-povetacicept-fda-delay-2026-11-25",
   "status": "posted",
   "kicker": "Market news",
@@ -1408,7 +1394,7 @@
  },
  {
   "id": "news-macro-10y-yield-tops-5-15-year-end-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "10-year yield hits 5.15% into year-end",
   "card_lines": [
@@ -1417,6 +1403,7 @@
    "Oil up 5%+ on Iran strike report; Fed hawkish"
   ],
   "short": "The 10-year Treasury yield hit 5.15% on the last trading day of 2026, on track for its highest year-end since 2000, as oil jumped on Iran strike reports. https://analystledger.com/news.html #Bonds #Markets",
-  "long": "The 10-year yield is set for its highest year-end close since 2000, a backdrop that shapes equity valuations heading into 2027.\n\n- The 10-year Treasury yield rose to 5.15% from 5.06% early Thursday, up from 4.18% at the end of 2025.\n- The 2-year yield rose to 4.91% and the 30-year to 5.55%, while $TLT fell about 1% premarket.\n- Oil jumped more than 5% on reports the White House is weighing new Iran strikes, a day after Fed minutes signaled more hikes.\n\nSources: https://analystledger.com/news.html\n\n#Bonds #Markets"
+  "long": "The 10-year yield is set for its highest year-end close since 2000, a backdrop that shapes equity valuations heading into 2027.\n\n- The 10-year Treasury yield rose to 5.15% from 5.06% early Thursday, up from 4.18% at the end of 2025.\n- The 2-year yield rose to 4.91% and the 30-year to 5.55%, while $TLT fell about 1% premarket.\n- Oil jumped more than 5% on reports the White House is weighing new Iran strikes, a day after Fed minutes signaled more hikes.\n\nSources: https://analystledger.com/news.html\n\n#Bonds #Markets",
+  "posted_utc": "2026-12-31 12:56"
  }
 ]
