@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "id": "news-airlines-cruise-slide-as-brent-tops-89-2026-12-31",
+  "title": "Oil tops $89, airline stocks sink up to 11%",
+  "line": "JetBlue and Frontier fell more than 11% as Brent jumped about 6% past $89 on reports Trump is weighing new Iran strikes; United, Delta and cruise lines lost 4%-6%.",
+  "image": "social/news-airlines-cruise-slide-as-brent-tops-89-2026-12-31.png",
+  "added": "2026-12-31T20:49:42.675729+00:00"
+ },
+ {
+  "id": "news-ant-amodei-shifts-researchers-to-security-2026-12-31",
+  "title": "Anthropic falls ~7% on security pivot",
+  "line": "Anthropic fell about 7% after CEO Dario Amodei said top researchers will shift to security in January, even if it slows model work. Up to 303M shares unlock Jan 5.",
+  "image": "social/news-ant-amodei-shifts-researchers-to-security-2026-12-31.png",
+  "added": "2026-12-31T20:51:01.783576+00:00"
+ }
+]

@@ -1,33 +1,5 @@
 [
  {
-  "id": "news-vrtx-povetacicept-fda-delay-2026-11-25",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "FDA delays Vertex kidney drug to February",
-  "card_lines": [
-   "FDA decision moves from Nov 30 to Feb 28, 2027",
-   "$VRTX down about 7.5% after hours",
-   "Rival $VERA jumped more than 18%"
-  ],
-  "short": "FDA pushed its decision on Vertex's IgA nephropathy drug povetacicept back up to three months, to Feb 28, 2027. $VRTX fell ~7.5% after hours; rival $VERA rose 18%+. https://analystledger.com/news.html #biotech #stocks",
-  "long": "A late-cycle FDA request has delayed a key launch for Vertex and shifted the competitive picture in IgA nephropathy.\n\n• FDA target date moved from Nov 30, 2026 to no later than Feb 28, 2027 after a major amendment\n• $VRTX fell about 7.5% in after-hours trading on Wednesday\n• Rival Vera Therapeutics ($VERA) rose more than 18%\n\nSources: https://analystledger.com/news.html\n\n#biotech #stocks #AnalystLedger",
-  "posted_utc": "2026-11-26 12:56"
- },
- {
-  "id": "news-nvda-sp-creditwatch-governance-2026-11-25",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "S&P puts Nvidia's AA rating on watch",
-  "card_lines": [
-   "$NVDA AA rating on CreditWatch negative",
-   "Decision due within 90 days; one-notch risk",
-   "$NVDA closed down 3.9% on Wednesday"
-  ],
-  "short": "S&P put Nvidia's AA rating on CreditWatch negative, citing board oversight, key-person risk and China controls; a decision is due within 90 days. $NVDA closed down 3.9%. https://analystledger.com/news.html #Nvidia #stocks",
-  "long": "Nvidia's governance questions have reached the credit market after Jensen Huang's resignation and reinstatement as CEO.\n\n• S&P placed the AA rating on CreditWatch negative; any cut likely limited to one notch\n• Concerns: board oversight, long-tenured directors, no succession plan, China-related controls\n• $NVDA closed down 3.9% Wednesday; S&P expects to decide within 90 days\n\nSources: https://analystledger.com/news.html\n\n#Nvidia #stocks #AnalystLedger",
-  "posted_utc": "2026-11-26 12:56"
- },
- {
   "id": "news-market-black-friday-futures-ai-rebound-2026-11-27",
   "status": "posted",
   "kicker": "Market news",
@@ -1408,7 +1380,7 @@
  },
  {
   "id": "news-airlines-cruise-slide-as-brent-tops-89-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Oil tops $89, airline stocks sink up to 11%",
   "card_lines": [
@@ -1417,11 +1389,12 @@
    "$UAL, $DAL, $CCL, $NCLH fall roughly 4%-6%"
   ],
   "short": "JetBlue and Frontier fell more than 11% as Brent jumped about 6% past $89 on reports Trump is weighing new Iran strikes; United, Delta and cruise lines lost 4%-6%. https://analystledger.com/news.html #Airlines #Oil",
-  "long": "Oil's year-end spike is hitting the companies least able to pass on fuel costs quickly.\n\n- Brent rose about 6% to above $89 on reports President Trump is weighing fresh strikes on Iran; Iran claimed seven tankers hit mines near Hormuz (unverified)\n- JetBlue and Frontier fell more than 11%; United, American, Southwest and Delta lost about 4%-5%\n- Norwegian, Carnival and Royal Caribbean fell 4%-6%; Carnival says a 10% fuel cost rise cuts adjusted net income by about $206M\n\nSources: https://analystledger.com/news.html\n#Airlines #Oil #Stocks"
+  "long": "Oil's year-end spike is hitting the companies least able to pass on fuel costs quickly.\n\n- Brent rose about 6% to above $89 on reports President Trump is weighing fresh strikes on Iran; Iran claimed seven tankers hit mines near Hormuz (unverified)\n- JetBlue and Frontier fell more than 11%; United, American, Southwest and Delta lost about 4%-5%\n- Norwegian, Carnival and Royal Caribbean fell 4%-6%; Carnival says a 10% fuel cost rise cuts adjusted net income by about $206M\n\nSources: https://analystledger.com/news.html\n#Airlines #Oil #Stocks",
+  "posted_utc": "2026-12-31 20:51"
  },
  {
   "id": "news-ant-amodei-shifts-researchers-to-security-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Anthropic falls ~7% on security pivot",
   "card_lines": [
@@ -1430,6 +1403,7 @@
    "303M shares unlock on Jan 5; IPO price was $83"
   ],
   "short": "Anthropic fell about 7% after CEO Dario Amodei said top researchers will shift to security in January, even if it slows model work. Up to 303M shares unlock Jan 5. https://analystledger.com/news.html #AI #Anthropic",
-  "long": "Anthropic ends its first year as a public company with a sharp drop as security takes priority over speed.\n\n- CEO Dario Amodei said more of the best researchers move to security in January, even if model development slows, after Google disclosed stolen AI model code\n- Elon Musk opened a Grok 5 beta and said Tesla signed a long-term deal for Anthropic's technology\n- Up to 303M shares become sellable on Jan 5; the stock remains about 75% above its $83 IPO price\n\nSources: https://analystledger.com/news.html\n#AI #Anthropic"
+  "long": "Anthropic ends its first year as a public company with a sharp drop as security takes priority over speed.\n\n- CEO Dario Amodei said more of the best researchers move to security in January, even if model development slows, after Google disclosed stolen AI model code\n- Elon Musk opened a Grok 5 beta and said Tesla signed a long-term deal for Anthropic's technology\n- Up to 303M shares become sellable on Jan 5; the stock remains about 75% above its $83 IPO price\n\nSources: https://analystledger.com/news.html\n#AI #Anthropic",
+  "posted_utc": "2026-12-31 20:51"
  }
 ]
