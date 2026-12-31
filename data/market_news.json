@@ -1,5 +1,96 @@
 [
  {
+  "id": "airlines-cruise-slide-as-brent-tops-89-2026-12-31",
+  "date": "2026-12-31 14:30 UTC",
+  "impact": "high",
+  "category": "Other",
+  "headline": "JetBlue and Frontier sink over 11% as Brent tops $89, dragging airlines and cruise lines",
+  "summary": "Airline and cruise stocks fell sharply on the year's last session as Brent jumped about 6% above $89 a barrel on reports that President Trump is weighing fresh strikes on Iran, while Iran's army claimed seven tankers hit mines near the Strait of Hormuz. By early afternoon JetBlue and Frontier were down more than 11%, United, American, Southwest and Delta lost roughly 4% to 5%, and Norwegian, Carnival and Royal Caribbean fell 4% to 6%.",
+  "why": "Fuel is the largest swing cost for carriers and cruise operators, and fares and voyages already sold months ago cannot be repriced to absorb it; Carnival has said a 10% rise in fuel cost per ton cuts adjusted net income by about $206 million. Iran's mine claims are unverified, and how long crude stays elevated depends on whether Washington actually orders new strikes, which no source says has been decided.",
+  "tickers": [
+   "JBLU",
+   "ULCC",
+   "UAL",
+   "CCL",
+   "NCLH"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+   }
+  ]
+ },
+ {
+  "id": "ant-amodei-shifts-researchers-to-security-2026-12-31",
+  "date": "2026-12-31 14:30 UTC",
+  "impact": "high",
+  "category": "Leadership",
+  "headline": "Anthropic drops about 7% as Amodei moves top researchers to security, Grok 5 beta opens",
+  "summary": "Anthropic shares fell roughly 6% to 7% on Thursday after CEO Dario Amodei said late Wednesday the company would move more of its best researchers onto security in January even if that slows model development, following Google's disclosure that hackers stole code from two of its AI models. The same evening Elon Musk opened a Grok 5 beta to select users, claiming it beat public frontier models on some internal benchmarks without publishing scores, and said Tesla had signed a long-term deal for Anthropic's technology.",
+  "why": "The move puts AI model security and the pace of releases in focus across Alphabet, SpaceX's xAI unit and other frontier-model developers, and the stock still trades about 75% above its $83 IPO price. Supply is a further open question: up to 303 million shares become eligible for sale on January 5, with roughly 353 million more on each of January 19 and February 2.",
+  "tickers": [
+   "ANT",
+   "GOOGL",
+   "TSLA"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
+   },
+   {
+    "name": "The Inference",
+    "url": "https://theinference.org/article/anthropic-falls-6-8-after-ceo-amodei-puts-security-over-speed"
+   }
+  ]
+ },
+ {
+  "id": "macro-jobless-claims-188k-christmas-week-2026-12-31",
+  "date": "2026-12-31 13:30 UTC",
+  "impact": "medium",
+  "category": "Macro & Fed",
+  "headline": "Jobless claims edge up to 188,000, still below forecasts as layoffs stay near lows",
+  "summary": "Initial US jobless claims rose 6,000 to 188,000 in the week ended December 26, just under the 190,000 economists expected, from a revised 182,000 the prior week, while continuing claims held around 1.64 million. The data remain distorted by cyberattacks on unemployment systems in at least 17 states, with Maryland and Texas still offline and Mississippi reporting no new filings.",
+  "why": "A labor market this tight supports the Fed's hawkish tilt after minutes showed nearly all officials expect further hikes, a backdrop that has pushed the 10-year yield above 5.1%. The open question is how much the state system outages are understating true filings.",
+  "tickers": [],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches"
+   }
+  ]
+ },
+ {
+  "id": "autos-connected-vehicle-ban-china-15-years-2026-12-31",
+  "date": "2026-12-31 13:21 UTC",
+  "impact": "medium",
+  "category": "Regulation & legal",
+  "headline": "Trump signs law barring Chinese-linked cars from the US for at least 15 years",
+  "summary": "President Trump signed the bipartisan Connected Vehicle Security Act, which bans the import, manufacture and sale of vehicles and certain automotive software, hardware and in-car AI linked to China, Russia, Iran or North Korea. The law codifies and widens a Biden-era rule, runs for 15 years and lets the commerce secretary extend it in five-year steps; Ford, GM, Toyota, Honda and the UAW backed it, while Beijing criticized the move.",
+  "why": "The law shields US automakers and their suppliers from low-cost Chinese EV competition well into the 2040s and puts connected-car component sourcing under scrutiny across the industry. Uncertain are how broadly regulators will define covered software and hardware, and whether China retaliates against US companies.",
+  "tickers": [
+   "F",
+   "GM",
+   "TM",
+   "HMC"
+  ],
+  "sources": [
+   {
+    "name": "AP via ABC News",
+    "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+   }
+  ]
+ },
+ {
   "id": "macro-10y-yield-tops-5-15-year-end-2026-12-31",
   "date": "2026-12-31 10:41 UTC",
   "impact": "high",
