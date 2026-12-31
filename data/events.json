@@ -25,7 +25,7 @@
   "rating_to": "Hold",
   "pt_from": 37.0,
   "pt_to": 42.0,
-  "price_at_rating": null,
+  "price_at_rating": 33.9,
   "source": "News",
   "source_url": "https://www.gurufocus.com/news/9275839/supn-maintained-by-stifel-at-hold-pt-raised-to-42",
   "action": "target_raise",
