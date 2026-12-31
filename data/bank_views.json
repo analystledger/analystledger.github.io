@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "targets": [
   {
    "bank": "Deutsche Bank",
@@ -1077,6 +1077,21 @@
     {
      "name": "TheStreet",
      "url": "https://www.thestreet.com/fed/goldman-sachs-fed-interest-rate-curveball-2027"
+    }
+   ]
+  },
+  {
+   "id": "gs-hedge-funds-etf-selling-45pct-2026-12-28",
+   "date": "2026-12-28",
+   "bank": "Goldman Sachs",
+   "topic": "Flows & positioning",
+   "headline": "45.4% net leverage: Goldman says hedge funds cut US market exposure but keep buying single stocks",
+   "summary": "Goldman's prime brokerage data show hedge funds made their biggest net sales of US equities in three months in the week to December 24, driven by index products and ETFs, while single stocks saw a fifth straight week of net buying, with long purchases outpacing short sales by about 2.1 to 1. Gross leverage at US long/short funds rose 2.5 points to 203.1%, but net leverage fell 2.2 points to 45.4%, near the bottom of its one-year range.",
+   "why": "Professional investors appear to be hedging the broad market while still picking individual stocks, so their low net exposure leaves room to add risk if the rally holds. The uncertainty is whether the hedges signal doubts about the late-December rebound that could weigh on the index in early January.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/hedge-funds-cut-us-market-exposure-while-buying-single-stocks-93CH-5104371"
     }
    ]
   }
