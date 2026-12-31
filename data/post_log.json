@@ -1425,5 +1425,21 @@
  "digest-2026-12-31-01": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "news-copper-us-refined-copper-tariff-15pct-2026-12-31": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
+ },
+ "news-oil-trump-weighs-iran-strikes-houthi-saudi-2026-12-31": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "facebook": "ok",
+  "instagram": "ok",
+  "tiktok": "ok"
  }
 }

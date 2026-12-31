@@ -1,33 +1,5 @@
 [
  {
-  "id": "feature-ai-strategy-assistant-2026-11-25",
-  "status": "posted",
-  "kicker": "New on Analyst Ledger",
-  "title": "Bot and AI-agent strategies, tested",
-  "card_lines": [
-   "13 strategies from Pionex, 3Commas, Composer, eToro, IBKR",
-   "10 years of backtests vs buy-and-hold SPY",
-   "Builds safe instructions for your own AI agent"
-  ],
-  "short": "New: a free strategy assistant. 13 strategies trading bots and AI agents run (grid, DCA, momentum, trend, VIX switch, covered calls), tested 2016–2026. None beat buy-and-hold SPY on return; 5 cut the worst fall by a third. https://analystledger.com/strategies.html",
-  "long": "New on Analyst Ledger: a free strategy assistant.\n\nIt explains 13 strategies that trading bots and AI agents run at Pionex, 3Commas, Composer, eToro, Robinhood and Interactive Brokers — grid bots, DCA, rebalancing, momentum rotation, trend filters, RSI dip-buying, a VIX switch, crash breakers, covered calls and cash-secured puts — and shows how each did from 2016 to 2026.\n\nThe headline: none beat simply holding the S&P 500 on return; five cut the worst fall by a third or more.\n\nAnswer five questions and it writes instructions with safety limits for your own AI agent. Educational only — it never places trades.\n\nhttps://analystledger.com/strategies.html\n\n#investing #AI #trading",
-  "posted_utc": "2026-11-25 12:56"
- },
- {
-  "id": "news-macro-pce-core-3-3-gdp-4-3-fed-hike-2026-11-25",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Core PCE 3.3%, GDP 4.3%: hike bets firm",
-  "card_lines": [
-   "Oct PCE 3.8% YoY; core 3.3%, up from 3.1%",
-   "Q3 GDP revised up to 4.3% from 3.4%",
-   "Nasdaq fell ~4% intraday; $NVDA $AMD led drop"
-  ],
-  "short": "Core PCE accelerated to 3.3% in October and Q3 GDP was revised up to 4.3%, cementing bets on a December Fed hike; the Nasdaq fell nearly 4% before paring losses. https://analystledger.com/news.html #stocks #Fed",
-  "long": "Hotter inflation and faster growth landed together on Wednesday, strengthening the case for another Fed hike and fueling a chip-led selloff that later faded.\n\n• October PCE up 3.8% YoY; core PCE 3.3%, up from 3.1%\n• Q3 GDP revised to 4.3% annualized from 3.4%; jobless claims 189,000\n• Futures price a quarter-point hike at the Dec 8-9 meeting; $NVDA $AMD $MU led a Nasdaq drop of nearly 4% before a rebound\n\nSources: https://analystledger.com/news.html\n\n#stocks #Fed #AnalystLedger",
-  "posted_utc": "2026-11-25 20:55"
- },
- {
   "id": "news-ustr-section-301-tariffs-14-economies-2026-11-25",
   "status": "posted",
   "kicker": "Market news",
@@ -1408,7 +1380,7 @@
  },
  {
   "id": "news-copper-us-refined-copper-tariff-15pct-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Copper jumps on 15% US tariff",
   "card_lines": [
@@ -1417,11 +1389,12 @@
    "Overnight: $FCX +14.9%, $SCCO +10%, $RIO +4.7%"
   ],
   "short": "Sector alert: Trump sets a 15% tariff on refined copper imports from Jan 1, rising to 30% in 2028. London copper up as much as 9%. Overnight: $FCX +14.9%, $SCCO +10%, $RIO +4.7%. https://analystledger.com/news.html #copper #mining #stocks",
-  "long": "Sector alert for copper miners.\n\nPresident Trump imposed a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% a year later.\n\n• London copper rose as much as 9% to about $13,088 a ton; Shanghai copper hit its 9% daily limit\n• Overnight US trading: $FCX +14.9%, $SCCO +10%, $RIO +4.7%\n• Affected group: $FCX, $SCCO, $RIO, $TECK, $COPX\n\nNot yet known: which countries reach trade deals that could pause or change the duty before 2028.\n\nSources: https://analystledger.com/news.html\n\n#copper #mining #stocks #AnalystLedger"
+  "long": "Sector alert for copper miners.\n\nPresident Trump imposed a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% a year later.\n\n• London copper rose as much as 9% to about $13,088 a ton; Shanghai copper hit its 9% daily limit\n• Overnight US trading: $FCX +14.9%, $SCCO +10%, $RIO +4.7%\n• Affected group: $FCX, $SCCO, $RIO, $TECK, $COPX\n\nNot yet known: which countries reach trade deals that could pause or change the duty before 2028.\n\nSources: https://analystledger.com/news.html\n\n#copper #mining #stocks #AnalystLedger",
+  "posted_utc": "2026-12-31 09:14"
  },
  {
   "id": "news-oil-trump-weighs-iran-strikes-houthi-saudi-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Oil jumps 4% on Iran strike risk",
   "card_lines": [
@@ -1430,6 +1403,7 @@
    "Houthis claim attacks on Saudi energy sites"
   ],
   "short": "Sector alert: Oil jumps over 4% after a report that Trump is weighing new Iran strikes and Houthi attacks on Saudi energy sites. Brent $87.96, WTI $79.86. Watch $XOM $CVX $XLE. https://analystledger.com/news.html #energy #oil #stocks",
-  "long": "Sector alert for oil and energy stocks.\n\nCrude rose sharply overnight after the New York Times reported that President Trump is seriously weighing new major strikes on Iran, and Yemen's Houthis claimed attacks on Saudi energy sites.\n\n• Brent rose 4.3% to $87.96 and WTI 4.6% to $79.86 before the European open\n• The jump reversed Wednesday's roughly 3% drop on a US inventory build\n• Affected group: $XOM, $CVX, $OXY, $COP, $XLE\n\nNot confirmed: no final decision on strikes has been made, and Saudi Arabia had not confirmed the attacks.\n\nSources: https://analystledger.com/news.html\n\n#energy #oil #stocks #AnalystLedger"
+  "long": "Sector alert for oil and energy stocks.\n\nCrude rose sharply overnight after the New York Times reported that President Trump is seriously weighing new major strikes on Iran, and Yemen's Houthis claimed attacks on Saudi energy sites.\n\n• Brent rose 4.3% to $87.96 and WTI 4.6% to $79.86 before the European open\n• The jump reversed Wednesday's roughly 3% drop on a US inventory build\n• Affected group: $XOM, $CVX, $OXY, $COP, $XLE\n\nNot confirmed: no final decision on strikes has been made, and Saudi Arabia had not confirmed the attacks.\n\nSources: https://analystledger.com/news.html\n\n#energy #oil #stocks #AnalystLedger",
+  "posted_utc": "2026-12-31 09:14"
  }
 ]
