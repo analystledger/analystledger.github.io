@@ -6,12 +6,12 @@
   "note": "Set direction to 'cut' when the Fed starts cutting; drivers_data.py uses it for the interest-rate factor."
  },
  "sector_move": {
-  "tech": -17.5,
-  "comm": 3.5,
+  "tech": -17.7,
+  "comm": 3.4,
   "disc": 7.4,
   "fin": 2.7,
-  "health": 7.9,
-  "staples": 9.3,
+  "health": 8.0,
+  "staples": 9.4,
   "spy": -5.4
  },
  "fed": {
@@ -216,7 +216,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 17.5% over about 3 months."
+     "text": "Technology sector down 17.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -481,7 +481,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 17.5% over about 3 months."
+     "text": "Technology sector down 17.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -746,7 +746,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 17.5% over about 3 months."
+     "text": "Technology sector down 17.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1011,7 +1011,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 17.5% over about 3 months."
+     "text": "Technology sector down 17.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1255,7 +1255,7 @@
      "name": "Sector trend",
      "dir": "neg",
      "str": "High",
-     "text": "Technology sector down 17.5% over about 3 months."
+     "text": "Technology sector down 17.7% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -1349,10 +1349,10 @@
    "name": "Alphabet (Google)",
    "group": "Search, ads & cloud",
    "sector": "Communication",
-   "price": 280.64,
+   "price": 280.49,
    "asof": "2026-12-31",
-   "ma50": 287.91,
-   "diff": -2.5,
+   "ma50": 287.9,
+   "diff": -2.6,
    "spark": [
     343.5,
     346.47,
@@ -1416,7 +1416,7 @@
     290.16,
     285.55,
     282.05,
-    280.64
+    280.49
    ],
    "ma_spark": [
     344.37,
@@ -1481,7 +1481,7 @@
     291.44,
     290.34,
     289.1,
-    287.91
+    287.9
    ],
    "left": [
     {
@@ -1500,7 +1500,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "Medium",
-     "text": "0 positive and 1 negative of 4 GOOGL stories in the last 45 days."
+     "text": "0 positive and 1 negative of 5 GOOGL stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -1520,13 +1520,13 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "Communication sector up 3.5% over about 3 months."
+     "text": "Communication sector up 3.4% over about 3 months."
     },
     {
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "GOOGL is 2% below its 50-day average ($287.91)."
+     "text": "GOOGL is 3% below its 50-day average ($287.90)."
     },
     {
      "name": "Market mood",
@@ -1539,6 +1539,13 @@
    "pos": 5,
    "next_earnings": "2027-02-03",
    "news": [
+    {
+     "date": "2026-12-31",
+     "cat": "Leadership",
+     "headline": "Anthropic drops about 7% as Amodei moves top researchers to security, Grok 5 beta opens",
+     "tone": 0,
+     "id": "ant-amodei-shifts-researchers-to-security-2026-12-31"
+    },
     {
      "date": "2026-12-29",
      "cat": "Regulation & legal",
@@ -2043,7 +2050,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Health care sector up 7.9% over about 3 months."
+     "text": "Health care sector up 8.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2116,7 +2123,7 @@
    "name": "Bristol Myers Squibb",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 55.28,
+   "price": 55.32,
    "asof": "2026-12-31",
    "ma50": 60.23,
    "diff": -8.2,
@@ -2183,7 +2190,7 @@
     56.93,
     56.41,
     56.04,
-    55.28
+    55.32
    ],
    "ma_spark": [
     64.51,
@@ -2287,7 +2294,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Health care sector up 7.9% over about 3 months."
+     "text": "Health care sector up 8.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -2524,7 +2531,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Health care sector up 7.9% over about 3 months."
+     "text": "Health care sector up 8.0% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3211,7 +3218,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 9.3% over about 3 months."
+     "text": "Consumer staples sector up 9.4% over about 3 months."
     },
     {
      "name": "Price trend",
@@ -3440,7 +3447,7 @@
      "name": "Sector trend",
      "dir": "pos",
      "str": "High",
-     "text": "Consumer staples sector up 9.3% over about 3 months."
+     "text": "Consumer staples sector up 9.4% over about 3 months."
     },
     {
      "name": "Price trend",
