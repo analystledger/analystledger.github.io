@@ -1,5 +1,61 @@
 [
  {
+  "id": "copper-us-refined-copper-tariff-15pct-2026-12-31",
+  "date": "2026-12-31 05:00 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Copper jumps up to 9% as Trump sets 15% refined copper tariff; Freeport up 15% overnight",
+  "summary": "President Trump on Wednesday evening imposed a 15% tariff on refined copper imports from January 1, 2027, rising to 30% a year later, according to a White House proclamation reported by Reuters and Bloomberg. London copper rose as much as 9% to about $13,088 a ton and Shanghai copper hit its 9% daily limit in Asian trading, while in overnight US trading shortly after midnight ET Freeport-McMoRan rose 14.9%, Southern Copper 10% and US-listed Rio Tinto 4.7%, per StockAnalysis.",
+  "why": "Affected group: copper miners and producers FCX, SCCO, RIO and TECK, the copper-miners ETF COPX, and US manufacturers that use imported refined copper as an input. The key open question is which countries secure trade deals that could pause or change the duty before the 30% step in 2028, and how far the gap between US and London copper prices widens.",
+  "tickers": [
+   "FCX",
+   "SCCO",
+   "RIO",
+   "TECK",
+   "COPX"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
+   },
+   {
+    "name": "Business Recorder (Reuters)",
+    "url": "https://www.brecorder.com/news/40456145/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses"
+   },
+   {
+    "name": "ThePrint (Bloomberg)",
+    "url": "https://theprint.in/world/trump-jolts-metal-markets-with-15-tariff-on-refined-copper/3140831/"
+   }
+  ]
+ },
+ {
+  "id": "oil-trump-weighs-iran-strikes-houthi-saudi-2026-12-31",
+  "date": "2026-12-31 01:15 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Oil jumps over 4% as Trump weighs new Iran strikes and Houthis hit Saudi sites",
+  "summary": "The New York Times reported that President Trump is seriously weighing a return to major strikes on Iran, with no final decision made, while Yemen's Houthis claimed attacks late Wednesday on Saudi energy sites including an Aramco pumping station near Yanbu, according to Reuters. Brent rose 3.7% to $87.43 and WTI 3.8% to $79.28 by 04:20 GMT, and Euronews put Brent up 4.3% at $87.96 and WTI up 4.6% at $79.86 before the European open, reversing Wednesday's roughly 3% drop.",
+  "why": "Affected group: oil producers and energy stocks XOM, CVX, OXY and COP, the energy ETF XLE, plus fuel-sensitive airlines and refiners. The key open question is whether the White House decides on new strikes and whether Saudi Arabia confirms damage to its facilities; neither had happened at the time of the reports.",
+  "tickers": [
+   "XOM",
+   "CVX",
+   "OXY",
+   "COP",
+   "XLE"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
+   },
+   {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years"
+   }
+  ]
+ },
+ {
   "id": "macro-fed-minutes-almost-all-see-more-hikes-2026-12-30",
   "date": "2026-12-30 19:00 UTC",
   "impact": "high",
