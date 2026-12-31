@@ -45,12 +45,11 @@
    "name": "Nvidia",
    "group": "AI chips",
    "sector": "Technology",
-   "price": 140.11,
-   "asof": "2026-12-29",
-   "ma50": 164.22,
-   "diff": -14.7,
+   "price": 136.67,
+   "asof": "2026-12-30",
+   "ma50": 162.61,
+   "diff": -16.0,
    "spark": [
-    228.38,
     230.86,
     233.95,
     238.9,
@@ -112,10 +111,10 @@
     140.81,
     141.83,
     141.85,
-    140.11
+    140.11,
+    136.67
    ],
    "ma_spark": [
-    217.4,
     217.77,
     218.28,
     218.92,
@@ -177,7 +176,8 @@
     168.8,
     167.21,
     165.7,
-    164.22
+    164.22,
+    162.61
    ],
    "left": [
     {
@@ -221,8 +221,8 @@
     {
      "name": "Price trend",
      "dir": "neg",
-     "str": "Medium",
-     "text": "NVDA is 15% below its 50-day average ($164.22)."
+     "str": "High",
+     "text": "NVDA is 16% below its 50-day average ($162.61)."
     },
     {
      "name": "Market mood",
@@ -231,7 +231,7 @@
      "text": "S&P 500 down 4.3% over about 3 months."
     }
    ],
-   "neg": 13,
+   "neg": 14,
    "pos": 3,
    "next_earnings": null,
    "news": [
@@ -310,12 +310,11 @@
    "name": "Intel",
    "group": "Chips",
    "sector": "Technology",
-   "price": 57.5,
-   "asof": "2026-12-29",
-   "ma50": 63.5,
-   "diff": -9.4,
+   "price": 56.57,
+   "asof": "2026-12-30",
+   "ma50": 62.79,
+   "diff": -9.9,
    "spark": [
-    120.23,
     120.0,
     119.33,
     116.19,
@@ -377,10 +376,10 @@
     58.0,
     57.07,
     58.44,
-    57.5
+    57.5,
+    56.57
    ],
    "ma_spark": [
-    100.15,
     100.49,
     100.87,
     101.35,
@@ -442,7 +441,8 @@
     65.71,
     64.89,
     64.15,
-    63.5
+    63.5,
+    62.79
    ],
    "left": [
     {
@@ -487,7 +487,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Medium",
-     "text": "INTC is 9% below its 50-day average ($63.50)."
+     "text": "INTC is 10% below its 50-day average ($62.79)."
     },
     {
      "name": "Market mood",
@@ -575,12 +575,11 @@
    "name": "Nebius",
    "group": "AI cloud",
    "sector": "Technology",
-   "price": 91.11,
-   "asof": "2026-12-29",
-   "ma50": 117.98,
-   "diff": -22.8,
+   "price": 88.2,
+   "asof": "2026-12-30",
+   "ma50": 116.33,
+   "diff": -24.2,
    "spark": [
-    235.88,
     232.28,
     242.81,
     232.57,
@@ -642,10 +641,10 @@
     95.31,
     95.17,
     93.86,
-    91.11
+    91.11,
+    88.2
    ],
    "ma_spark": [
-    218.13,
     218.41,
     218.85,
     219.75,
@@ -707,7 +706,8 @@
     123.17,
     121.35,
     119.46,
-    117.98
+    117.98,
+    116.33
    ],
    "left": [
     {
@@ -752,7 +752,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "High",
-     "text": "NBIS is 23% below its 50-day average ($117.98)."
+     "text": "NBIS is 24% below its 50-day average ($116.33)."
     },
     {
      "name": "Market mood",
@@ -840,12 +840,11 @@
    "name": "Coherent",
    "group": "AI optics",
    "sector": "Technology",
-   "price": 248.2,
-   "asof": "2026-12-29",
-   "ma50": 231.96,
-   "diff": 7.0,
+   "price": 244.52,
+   "asof": "2026-12-30",
+   "ma50": 232.21,
+   "diff": 5.3,
    "spark": [
-    287.81,
     319.19,
     337.04,
     333.64,
@@ -907,10 +906,10 @@
     261.73,
     257.4,
     252.0,
-    248.2
+    248.2,
+    244.52
    ],
    "ma_spark": [
-    296.41,
     296.55,
     297.03,
     298.05,
@@ -972,7 +971,8 @@
     231.75,
     231.63,
     231.66,
-    231.96
+    231.96,
+    232.21
    ],
    "left": [
     {
@@ -1017,7 +1017,7 @@
      "name": "Price trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "COHR is 7% above its 50-day average ($231.96)."
+     "text": "COHR is 5% above its 50-day average ($232.21)."
     },
     {
      "name": "Market mood",
@@ -1084,12 +1084,11 @@
    "name": "CoreWeave",
    "group": "AI cloud",
    "sector": "Technology",
-   "price": 56.46,
-   "asof": "2026-12-29",
-   "ma50": 51.08,
-   "diff": 10.5,
+   "price": 53.82,
+   "asof": "2026-12-30",
+   "ma50": 50.94,
+   "diff": 5.7,
    "spark": [
-    87.12,
     88.57,
     89.62,
     87.39,
@@ -1151,10 +1150,10 @@
     55.74,
     57.05,
     57.79,
-    56.46
+    56.46,
+    53.82
    ],
    "ma_spark": [
-    86.41,
     86.53,
     86.7,
     87.01,
@@ -1216,7 +1215,8 @@
     51.59,
     51.42,
     51.18,
-    51.08
+    51.08,
+    50.94
    ],
    "left": [
     {
@@ -1261,7 +1261,7 @@
      "name": "Price trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "CRWV is 10% above its 50-day average ($51.08)."
+     "text": "CRWV is 6% above its 50-day average ($50.94)."
     },
     {
      "name": "Market mood",
@@ -1607,12 +1607,11 @@
    "name": "Amazon",
    "group": "Online retail & cloud",
    "sector": "Consumer discretionary",
-   "price": 273.99,
-   "asof": "2026-12-29",
-   "ma50": 258.56,
-   "diff": 6.0,
+   "price": 271.84,
+   "asof": "2026-12-30",
+   "ma50": 258.75,
+   "diff": 5.1,
    "spark": [
-    249.15,
     248.23,
     251.52,
     251.4,
@@ -1674,10 +1673,10 @@
     273.24,
     274.21,
     274.04,
-    273.99
+    273.99,
+    271.84
    ],
    "ma_spark": [
-    256.12,
     256.19,
     256.54,
     256.93,
@@ -1739,7 +1738,8 @@
     257.3,
     257.7,
     258.08,
-    258.56
+    258.56,
+    258.75
    ],
    "left": [
     {
@@ -1784,7 +1784,7 @@
      "name": "Price trend",
      "dir": "pos",
      "str": "Medium",
-     "text": "AMZN is 6% above its 50-day average ($258.56)."
+     "text": "AMZN is 5% above its 50-day average ($258.75)."
     },
     {
      "name": "Market mood",
@@ -1872,12 +1872,11 @@
    "name": "Eli Lilly",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 1350.39,
-   "asof": "2026-12-29",
-   "ma50": 1366.11,
-   "diff": -1.2,
+   "price": 1339.25,
+   "asof": "2026-12-30",
+   "ma50": 1368.09,
+   "diff": -2.1,
    "spark": [
-    1157.08,
     1149.85,
     1142.85,
     1143.12,
@@ -1939,10 +1938,10 @@
     1329.23,
     1349.81,
     1346.24,
-    1350.39
+    1350.39,
+    1339.25
    ],
    "ma_spark": [
-    1177.91,
     1177.65,
     1176.79,
     1175.73,
@@ -2004,7 +2003,8 @@
     1359.53,
     1362.35,
     1364.25,
-    1366.11
+    1366.11,
+    1368.09
    ],
    "left": [
     {
@@ -2049,7 +2049,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "LLY is 1% below its 50-day average ($1,366.11)."
+     "text": "LLY is 2% below its 50-day average ($1,368.09)."
     },
     {
      "name": "Market mood",
@@ -2353,12 +2353,11 @@
    "name": "Gilead",
    "group": "Drug maker",
    "sector": "Health care",
-   "price": 165.89,
-   "asof": "2026-12-29",
-   "ma50": 166.03,
-   "diff": -0.1,
+   "price": 164.59,
+   "asof": "2026-12-30",
+   "ma50": 166.26,
+   "diff": -1.0,
    "spark": [
-    149.05,
     147.5,
     144.74,
     144.63,
@@ -2420,10 +2419,10 @@
     161.97,
     163.33,
     165.6,
-    165.89
+    165.89,
+    164.59
    ],
    "ma_spark": [
-    142.57,
     142.92,
     143.2,
     143.5,
@@ -2485,7 +2484,8 @@
     165.48,
     165.68,
     165.84,
-    166.03
+    166.03,
+    166.26
    ],
    "left": [
     {
@@ -2530,7 +2530,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "GILD is 0% below its 50-day average ($166.03)."
+     "text": "GILD is 1% below its 50-day average ($166.26)."
     },
     {
      "name": "Market mood",
@@ -2582,12 +2582,11 @@
    "name": "JPMorgan",
    "group": "Bank",
    "sector": "Financials",
-   "price": 311.19,
-   "asof": "2026-12-29",
-   "ma50": 323.42,
-   "diff": -3.8,
+   "price": 308.22,
+   "asof": "2026-12-30",
+   "ma50": 322.91,
+   "diff": -4.5,
    "spark": [
-    330.83,
     333.18,
     332.38,
     332.38,
@@ -2649,10 +2648,10 @@
     308.99,
     311.5,
     311.42,
-    311.19
+    311.19,
+    308.22
    ],
    "ma_spark": [
-    352.89,
     352.59,
     352.24,
     351.82,
@@ -2714,7 +2713,8 @@
     324.95,
     324.47,
     323.99,
-    323.42
+    323.42,
+    322.91
    ],
    "left": [
     {
@@ -2759,7 +2759,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "JPM is 4% below its 50-day average ($323.42)."
+     "text": "JPM is 4% below its 50-day average ($322.91)."
     },
     {
      "name": "Market mood",
@@ -2811,12 +2811,11 @@
    "name": "Chubb",
    "group": "Insurance",
    "sector": "Financials",
-   "price": 365.1,
-   "asof": "2026-12-29",
-   "ma50": 366.25,
-   "diff": -0.3,
+   "price": 364.23,
+   "asof": "2026-12-30",
+   "ma50": 366.41,
+   "diff": -0.6,
    "spark": [
-    325.25,
     331.3,
     330.89,
     330.49,
@@ -2878,10 +2877,10 @@
     360.47,
     362.98,
     363.79,
-    365.1
+    365.1,
+    364.23
    ],
    "ma_spark": [
-    343.48,
     343.25,
     342.8,
     342.21,
@@ -2943,7 +2942,8 @@
     365.67,
     365.93,
     366.15,
-    366.25
+    366.25,
+    366.41
    ],
    "left": [
     {
@@ -2988,7 +2988,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "CB is 0% below its 50-day average ($366.25)."
+     "text": "CB is 1% below its 50-day average ($366.41)."
     },
     {
      "name": "Market mood",
@@ -3040,12 +3040,11 @@
    "name": "Procter & Gamble",
    "group": "Household goods",
    "sector": "Consumer staples",
-   "price": 175.31,
-   "asof": "2026-12-29",
-   "ma50": 169.37,
-   "diff": 3.5,
+   "price": 173.85,
+   "asof": "2026-12-30",
+   "ma50": 169.7,
+   "diff": 2.4,
    "spark": [
-    145.28,
     143.95,
     144.91,
     145.94,
@@ -3107,10 +3106,10 @@
     175.13,
     176.49,
     175.35,
-    175.31
+    175.31,
+    173.85
    ],
    "ma_spark": [
-    145.88,
     145.78,
     145.73,
     145.7,
@@ -3172,7 +3171,8 @@
     168.29,
     168.69,
     169.05,
-    169.37
+    169.37,
+    169.7
    ],
    "left": [
     {
@@ -3217,7 +3217,7 @@
      "name": "Price trend",
      "dir": "pos",
      "str": "Low",
-     "text": "PG is 4% above its 50-day average ($169.37)."
+     "text": "PG is 2% above its 50-day average ($169.70)."
     },
     {
      "name": "Market mood",
@@ -3269,12 +3269,11 @@
    "name": "Coca-Cola",
    "group": "Drinks",
    "sector": "Consumer staples",
-   "price": 94.7,
-   "asof": "2026-12-29",
-   "ma50": 95.13,
-   "diff": -0.5,
+   "price": 94.11,
+   "asof": "2026-12-30",
+   "ma50": 95.14,
+   "diff": -1.1,
    "spark": [
-    86.08,
     86.1,
     85.65,
     86.51,
@@ -3336,10 +3335,10 @@
     93.59,
     94.07,
     94.86,
-    94.7
+    94.7,
+    94.11
    ],
    "ma_spark": [
-    87.77,
     87.85,
     87.94,
     88.02,
@@ -3401,7 +3400,8 @@
     95.01,
     95.05,
     95.11,
-    95.13
+    95.13,
+    95.14
    ],
    "left": [
     {
@@ -3446,7 +3446,7 @@
      "name": "Price trend",
      "dir": "neg",
      "str": "Low",
-     "text": "KO is 0% below its 50-day average ($95.13)."
+     "text": "KO is 1% below its 50-day average ($95.14)."
     },
     {
      "name": "Market mood",
