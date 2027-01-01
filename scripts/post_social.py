@@ -203,6 +203,18 @@ def hold_post():
             "title": f"The hold test: ${t} since {meta['year']}"}
 
 
+def carousel_post():
+    """A one-off approved carousel described in data/carousel_current.json (dir of 1..N.png + captions)."""
+    cur = load_json(os.path.join(DATA, "carousel_current.json"), None)
+    if not cur:
+        return None
+    images = [os.path.join(DOCS, cur["dir"], f"{i}.png") for i in range(1, cur.get("slides", 6) + 1)]
+    if not all(os.path.exists(i) for i in images):
+        return None
+    return {"id": cur["id"], "short": cur["short"], "long": cur["long"], "image": images[0], "images": images,
+            "title": cur["title"]}
+
+
 # ------------------------------------------------------------------ platforms
 def public_image_url(post, ext=None, path=None):
     path = path or post["image"]
@@ -561,6 +573,9 @@ def main():
     elif mode == "hold":
         hp = hold_post()
         posts = [hp] if hp else []
+    elif mode == "carousel":
+        cp = carousel_post()
+        posts = [cp] if cp else []
     configured = [n for n, keys, _ in PLATFORMS if all(ENV(k) for k in keys) and not paused(n)]
     print(f"Mode {mode}: {len(posts)} post(s); platforms configured: {configured or 'none yet'}")
     for p in posts:
