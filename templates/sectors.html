@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Sector analysis") }} | {{ CFG.site_name }}{% endblock %}
+{% block desc %}{{ _("How whole sectors are performing: who depends on whom, SWOT analysis and valuation.") }}{% endblock %}
+{% block body %}
+<h1>{{ _("Sector analysis") }}</h1>
+<p class="muted">{{ _("How whole sectors are performing: who depends on whom, SWOT analysis and valuation.") }}</p>
+{% for a in sectors %}
+<div class="card" style="margin:14px 0">
+  <p class="muted" style="font-size:13px;margin:0 0 4px">{{ a.date }}</p>
+  <h2 style="margin:0 0 6px"><a href="{{ root }}sectors/{{ a.slug }}.html">{{ a.title }}</a></h2>
+  <p style="margin:0">{{ a.summary }}</p>
+</div>
+{% else %}
+<p>{{ _("No sector reports yet.") }}</p>
+{% endfor %}
+{% endblock %}

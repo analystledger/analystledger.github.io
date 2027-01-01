@@ -4514,6 +4514,31 @@
    "de": "<b>Regel E — Ausstieg ohne Geldkurs:</b> Wenn beim Gewinnmitnehmen eine Option keinen Geldkurs hat und weit aus dem Geld ist (Aktie mindestens 5 % vom Strike entfernt oder Delta unter 0,05), lassen wir sie wertlos verfallen, statt den Briefkurs zu zahlen.",
    "sq": "<b>Rregulli E — dalja pa ofertë blerjeje:</b> kur marrim fitimin, nëse një opsion nuk ka ofertë blerjeje dhe është larg nga çmimi (aksioni të paktën 5% larg strike-it ose delta nën 0,05), e lëmë të skadojë pa vlerë në vend që të paguajmë çmimin e shitjes.",
    "sr": "<b>Pravilo E — izlaz bez ponude za kupovinu:</b> kada uzimamo profit, ako opcija nema ponudu za kupovinu i daleko je van novca (akcija najmanje 5% od strike-a ili delta ispod 0,05), puštamo je da istekne bez vrednosti umesto da plaćamo prodajnu cenu."
+  },
+  "Sector analysis": {
+   "de": "Sektoranalyse",
+   "sq": "Analiza e sektorëve",
+   "sr": "Analiza sektora"
+  },
+  "AI and other sectors: who depends on whom": {
+   "de": "KI und andere Sektoren: wer von wem abhängt",
+   "sq": "AI dhe sektorë të tjerë: kush varet nga kush",
+   "sr": "AI i drugi sektori: ko od koga zavisi"
+  },
+  "How whole sectors are performing: who depends on whom, SWOT analysis and valuation.": {
+   "de": "Wie sich ganze Sektoren entwickeln: wer von wem abhängt, SWOT-Analyse und Bewertung.",
+   "sq": "Si po ecin sektorët e plotë: kush varet nga kush, analiza SWOT dhe vlerësimi.",
+   "sr": "Kako posluju čitavi sektori: ko od koga zavisi, SWOT analiza i vrednovanje."
+  },
+  "No sector reports yet.": {
+   "de": "Noch keine Sektorberichte.",
+   "sq": "Ende nuk ka raporte sektoriale.",
+   "sr": "Još nema izveštaja o sektorima."
+  },
+  "Sector reports describe public information at the date shown. Nothing here is a recommendation to buy or sell any security.": {
+   "de": "Sektorberichte beschreiben öffentliche Informationen zum angegebenen Datum. Nichts hier ist eine Empfehlung, ein Wertpapier zu kaufen oder zu verkaufen.",
+   "sq": "Raportet sektoriale përshkruajnë informacion publik në datën e treguar. Asgjë këtu nuk është rekomandim për të blerë ose shitur ndonjë letër me vlerë.",
+   "sr": "Izveštaji o sektorima opisuju javne informacije na navedeni datum. Ništa ovde nije preporuka za kupovinu ili prodaju bilo koje hartije od vrednosti."
   }
  },
  "js": {

@@ -27,7 +27,7 @@
     <a class="brand" href="{{ root }}index.html"><img src="{{ aroot }}assets/logo.svg" alt="" width="28" height="28"> {{ CFG.site_name }}</a>
     <nav>
       <a href="{{ root }}index.html">{{ _("Latest") }}</a>
-      {% set rsec = 'analysts' if page_path.startswith('analysts/') else 'stocks' if page_path.startswith('stocks/') else 'investors' if (page_path == 'investors.html' or page_path.startswith('articles/')) else 'wallst' if page_path == 'wall-street.html' else 'drivers' if page_path == 'drivers.html' else '' %}
+      {% set rsec = 'analysts' if page_path.startswith('analysts/') else 'stocks' if page_path.startswith('stocks/') else 'investors' if (page_path == 'investors.html' or page_path.startswith('articles/')) else 'wallst' if page_path == 'wall-street.html' else 'drivers' if page_path == 'drivers.html' else 'sectors' if (page_path == 'sectors.html' or page_path.startswith('sectors/')) else '' %}
       <details class="navdd{{ ' on' if rsec }}">
         <summary>{{ _("Research") }}<span class="car" aria-hidden="true">▾</span></summary>
         <div class="navmenu">
@@ -36,6 +36,7 @@
           <a href="{{ root }}investors.html"{% if rsec == 'investors' %} class="on"{% endif %}><b>{{ _("Investors") }}</b><span>{{ _("Famous investors and articles") }}</span></a>
           <a href="{{ root }}wall-street.html"{% if rsec == 'wallst' %} class="on"{% endif %}><b>{{ _("Wall Street views") }}</b><span>{{ _("Goldman Sachs and other big banks' outlooks") }}</span></a>
           <a href="{{ root }}drivers.html"{% if rsec == 'drivers' %} class="on"{% endif %}><b>{{ _("Stock drivers") }}</b><span>{{ _("What is pushing a stock up or down") }}</span></a>
+          <a href="{{ root }}sectors.html"{% if rsec == 'sectors' %} class="on"{% endif %}><b>{{ _("Sector analysis") }}</b><span>{{ _("AI and other sectors: who depends on whom") }}</span></a>
         </div>
       </details>
       <a href="{{ root }}news.html">{{ _("News") }}</a>
@@ -63,6 +64,7 @@
 <a href="{{ root }}investors.html"{% if rsec == 'investors' %} class="on" aria-current="page"{% endif %}>{{ _("Investors") }}</a>
 <a href="{{ root }}wall-street.html"{% if rsec == 'wallst' %} class="on" aria-current="page"{% endif %}>{{ _("Wall Street views") }}</a>
 <a href="{{ root }}drivers.html"{% if rsec == 'drivers' %} class="on" aria-current="page"{% endif %}>{{ _("Stock drivers") }}</a>
+<a href="{{ root }}sectors.html"{% if rsec == 'sectors' %} class="on" aria-current="page"{% endif %}>{{ _("Sector analysis") }}</a>
 </div>{% endif %}
 {% if lang != "en" %}{% block langnote %}{% endblock %}{% endif %}
 {% block body %}{% endblock %}

@@ -10,7 +10,7 @@ from xml.sax.saxutils import escape
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from articles import load_articles  # noqa: E402
+from articles import load_articles, parse_front, render_md  # noqa: E402
 from analyst_scores import MIN_CALLS, norm_firm, score_all  # noqa: E402
 import re as _re  # noqa: E402
 from ledger_signal import BUFFETT, DEFAULTS, buffett, fundamentals_checks, peg, signal  # noqa: E402
@@ -160,7 +160,7 @@ def main():
         shutil.copytree(static, DOCS, dirs_exist_ok=True)
 
     # clean generated folders (keep assets + social images)
-    for sub in ["analysts", "stocks", "articles"] + [L["code"] for L in LANGS if L["code"] != "en"]:
+    for sub in ["analysts", "stocks", "articles", "sectors"] + [L["code"] for L in LANGS if L["code"] != "en"]:
         shutil.rmtree(os.path.join(DOCS, sub), ignore_errors=True)
 
     analysts = defaultdict(lambda: {"events": []})
@@ -302,6 +302,20 @@ def main():
     render("contribute.html", "contribute.html", 0, **common)
     for a in articles:
         render(f"articles/{a['slug']}.html", "article.html", 1, a=a, tracked=set(stocks), **common)
+    sectors = []
+    sec_dir = os.path.join(ROOT, "sectors")
+    if os.path.isdir(sec_dir):
+        for fn in sorted(os.listdir(sec_dir)):
+            if fn.endswith(".md"):
+                with open(os.path.join(sec_dir, fn), encoding="utf-8") as fh:
+                    m, body = parse_front(fh.read())
+                if m.get("status", "approved") == "approved" and m.get("title"):
+                    m.update(slug=fn[:-3], html=render_md(body), words=len(body.split()))
+                    sectors.append(m)
+    sectors.sort(key=lambda a: a.get("date", ""), reverse=True)
+    render("sectors.html", "sectors.html", 0, sectors=sectors, **common)
+    for a in sectors:
+        render(f"sectors/{a['slug']}.html", "sector.html", 1, a=a, tracked=set(stocks), **common)
     render("learn.html", "learn.html", 0, **common)
     render("ask.html", "ask.html", 0, **common)
     render("tools.html", "tools.html", 0, **common)
@@ -343,7 +357,7 @@ def main():
     base = CFG["base_url"].rstrip("/") + CFG.get("base_path", "")
     urls = ["", "analysts/", "stocks/", "news.html", "investors.html", "contribute.html", "learn.html", "ask.html", "strategies.html", "tools.html", "drivers.html", "backtest.html", "journal.html", "planner.html", "start.html", "about.html"] + \
            [f"analysts/{a['slug']}.html" for a in a_list] + [f"stocks/{slugify(s['ticker'])}.html" for s in s_list] + \
-           [f"articles/{a['slug']}.html" for a in articles] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html", "earnings.html"]
+           [f"articles/{a['slug']}.html" for a in articles] + ["sectors.html"] + ["wall-street.html", "academy.html", "glossary.html", "calendar.html", "earnings.html"]
     urls = [("" if L["code"] == "en" else L["code"] + "/") + u for L in LANGS for u in urls]
     with open(os.path.join(DOCS, "sitemap.xml"), "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

@@ -149,3 +149,6 @@ table.ev{border-collapse:collapse;width:100%;font-size:14px}
 .fb button{margin-left:6px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px 10px;cursor:pointer;font-size:13px}
 .fb button:hover{border-color:var(--brand)}
 button.btn-cta{cursor:pointer;font:inherit;font-weight:600}
+.sector-report .tablewrap table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;font-size:13px;margin:10px 0 18px}
+.sector-report .tablewrap th,.sector-report .tablewrap td{border:1px solid var(--line,#e3e3e3);padding:6px 8px;vertical-align:top;text-align:left;min-width:90px}
+.sector-report .tablewrap th{background:var(--soft,#f6f6f6)}
