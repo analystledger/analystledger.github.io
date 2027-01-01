@@ -33,6 +33,8 @@ LEADERS = {  # year -> top 5 S&P 500 stocks of that year, best first
 # Total return in the FOLLOWING year when Yahoo has no data (bought out / delisted), with the reason
 MANUAL = {
     ("AGN", 2015): (0.149, "Allergan was bought by Actavis in March 2015: $129.22 cash + 0.3683 Actavis shares, valued at Actavis' end-2015 price"),
+    ("EA", 2015): (0.461, "Electronic Arts 2015: $47.02 to $68.72 (no dividend); EA has since been taken private"),
+    ("QRVO", 2020): (0.431, "Qorvo 2020: $116.23 to $166.27 (no dividend); Qorvo has since merged with Skyworks"),
     ("ATVI", 2016): (-0.061, "Activision Blizzard 2016: $38.71 to $36.11 plus $0.26 dividend"),
     ("CVC", 2016): (0.101, "Cablevision was bought by Altice for $34.90 cash in June 2016 (from $31.90), plus dividends; cash held to year end"),
     ("SE", 2017): (-0.017, "Spectra Energy merged into Enbridge in February 2017 at 0.984 Enbridge shares; Enbridge end-2017 price plus dividends"),
