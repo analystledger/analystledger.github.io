@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "cycle": {
   "direction": "hike",
   "text": "The Fed raised rates to 4.00-4.25% on 9 Dec 2026 and signals two more hikes in 2027.",
@@ -233,7 +233,7 @@
    ],
    "neg": 14,
    "pos": 3,
-   "next_earnings": null,
+   "next_earnings": "2027-02-24",
    "news": [
     {
      "date": "2026-12-28",
@@ -557,7 +557,7 @@
     },
     "L": {
      "s": "mixed",
-     "text": "Lip-Bu Tan, CEO since 2025; new in the role (1 year)."
+     "text": "Lip-Bu Tan, CEO since 2025; new in the role (2 years)."
     },
     "I": {
      "s": "pass",
@@ -1066,7 +1066,7 @@
     },
     "L": {
      "s": "mixed",
-     "text": "Jim Anderson, CEO since 2024; new in the role (2 years)."
+     "text": "Jim Anderson, CEO since 2024; new in the role (3 years)."
     },
     "I": {
      "s": "pass",
@@ -2342,7 +2342,7 @@
     },
     "L": {
      "s": "mixed",
-     "text": "Christopher Boerner, CEO since 2023; new in the role (3 years)."
+     "text": "Christopher Boerner, CEO since 2023; new in the role (4 years)."
     },
     "I": {
      "s": "pass",
@@ -3258,7 +3258,7 @@
     },
     "L": {
      "s": "mixed",
-     "text": "Shailesh Jejurikar, CEO since 2025; new in the role (1 year)."
+     "text": "Shailesh Jejurikar, CEO since 2025; new in the role (2 years)."
     },
     "I": {
      "s": "pass",
@@ -3487,7 +3487,7 @@
     },
     "L": {
      "s": "mixed",
-     "text": "Henrique Braun, CEO since 2026; new in the role (0 years)."
+     "text": "Henrique Braun, CEO since 2026; new in the role (1 year)."
     },
     "I": {
      "s": "pass",
