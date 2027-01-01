@@ -196,7 +196,7 @@
      "name": "Company news",
      "dir": "neg",
      "str": "High",
-     "text": "8 positive and 18 negative of 39 NVDA stories in the last 45 days."
+     "text": "8 positive and 18 negative of 40 NVDA stories in the last 45 days."
     },
     {
      "name": "Analyst ratings",
@@ -236,6 +236,13 @@
    "next_earnings": "2027-02-24",
    "news": [
     {
+     "date": "2026-12-31",
+     "cat": "Macro & Fed",
+     "headline": "S&P 500 ends 2026 up just 6.1%, its weakest year since 2022, as yields hit 5.21%",
+     "tone": 0,
+     "id": "macro-sp500-ends-2026-up-6pct-weakest-since-2022-2026-12-31"
+    },
+    {
      "date": "2026-12-28",
      "cat": "Regulation & legal",
      "headline": "Trump lets AI chip export bill become law unsigned, sending Nvidia and Micron lower",
@@ -262,13 +269,6 @@
      "headline": "US and China extend trade truce to July 10, knocking rare earth stocks lower",
      "tone": -1,
      "id": "macro-us-china-trade-truce-extended-july-2026-12-23"
-    },
-    {
-     "date": "2026-12-23",
-     "cat": "Products & contracts",
-     "headline": "SpaceX reportedly plans about $250 billion of Nvidia chip purchases in 2027",
-     "tone": 0,
-     "id": "nvda-spcx-250b-chip-purchases-2027-report-2026-12-23"
     }
    ],
    "fundamentals": {
