@@ -1,14 +1,12 @@
 {
- "updated_utc": "2027-01-01 03:04 UTC",
+ "updated_utc": "2027-01-01 11:35 UTC",
  "total_events": 1278,
  "new_events": 0,
  "log": [
   "FMP: no FMP_API_KEY set - skipped",
   "Finnhub: no FINNHUB_API_KEY set - skipped",
   "News (Claude): 1278 events",
-  "Prices: 812 tickers updated, 6 rating prices filled, 2 failed",
-  "  Yahoo IRDM: 'timestamp'; IRDM: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=irdm.us&i=d&d1=20261222&d2=20270101 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f43d1709040>, 'Connection to stooq.com timed out. (connect timeout=10)'))",
-  "  Yahoo RPID: 'timestamp'; RPID: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=rpid.us&i=d&d1=20261222&d2=20270101 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f43d170a8d0>, 'Connection to stooq.com timed out. (connect timeout=10)'))",
+  "Prices: 0 tickers updated, 0 rating prices filled, 0 failed",
   "Alerts queued: 0 pending"
  ]
 }
