@@ -328,6 +328,182 @@
   "source_url": "https://price-target.com/2026/12/31/181938/"
  },
  {
+  "date": "2026-12-31",
+  "ticker": "ACIC",
+  "company": "American Coastal Insurance",
+  "analyst": "Dmitriy Pozdnyakov",
+  "firm": "Freedom Broker",
+  "rating_to": "Hold",
+  "pt_to": 10,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "UVE",
+  "company": "Universal Insurance Holdings",
+  "analyst": "Dmitriy Pozdnyakov",
+  "firm": "Freedom Broker",
+  "rating_to": "Hold",
+  "pt_to": 44,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "HRTG",
+  "company": "Heritage Insurance Holdings",
+  "analyst": "Dmitriy Pozdnyakov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 38,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "SLDE",
+  "company": "Slide Insurance Holdings",
+  "analyst": "Dmitriy Pozdnyakov",
+  "firm": "Freedom Broker",
+  "rating_to": "Hold",
+  "pt_to": 23,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "EOLS",
+  "company": "Evolus",
+  "analyst": "Ilya Zubkov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 13,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "SKIN",
+  "company": "SkinHealth Systems",
+  "analyst": "Ilya Zubkov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 18,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "APYX",
+  "company": "Apyx Medical",
+  "analyst": "Ilya Zubkov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 3.4,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "BANF",
+  "company": "BancFirst",
+  "analyst": "Amirlan Kalymbekov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 113,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "BSVN",
+  "company": "Bank7",
+  "analyst": "Amirlan Kalymbekov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 64,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "FFIN",
+  "company": "First Financial Bankshares",
+  "analyst": "Amirlan Kalymbekov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 32,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "SPFI",
+  "company": "South Plains Financial",
+  "analyst": "Amirlan Kalymbekov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 47,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "TCBX",
+  "company": "Third Coast Bancshares",
+  "analyst": "Amirlan Kalymbekov",
+  "firm": "Freedom Broker",
+  "rating_to": "Buy",
+  "pt_to": 48,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "MGNI",
+  "company": "Magnite",
+  "analyst": "Saken Ismailov",
+  "firm": "Freedom Broker",
+  "rating_to": "Hold",
+  "pt_to": 26,
+  "action": "initiate",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "FBK",
+  "company": "FB Financial",
+  "analyst": "Steve Moss",
+  "firm": "Raymond James",
+  "rating_from": "Strong Buy",
+  "rating_to": "Strong Buy",
+  "pt_from": 58,
+  "pt_to": 62,
+  "action": "target_raise",
+  "source_url": "https://www.benzinga.com/analyst-stock-ratings"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "RIVN",
+  "company": "Rivian Automotive",
+  "firm": "Cantor Fitzgerald",
+  "rating_to": "Neutral",
+  "pt_to": 16,
+  "action": "reiterate",
+  "source_url": "https://price-target.com/weekly/2026-12-28/"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "LCID",
+  "company": "Lucid Group",
+  "firm": "Cantor Fitzgerald",
+  "rating_to": "Neutral",
+  "pt_to": 6,
+  "action": "reiterate",
+  "source_url": "https://price-target.com/weekly/2026-12-28/"
+ },
+ {
   "date": "2026-12-30",
   "ticker": "TSLA",
   "company": "Tesla",
@@ -580,6 +756,39 @@
   "pt_to": 64,
   "action": "target_cut",
   "source_url": "https://www.gurufocus.com/news/9275816/wlk-maintained-by-mizuho-at-neutral-pt-lowered-to-64"
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "GOOGL",
+  "company": "Alphabet",
+  "firm": "Rosenblatt",
+  "rating_from": "Buy",
+  "rating_to": "Buy",
+  "pt_from": 410,
+  "pt_to": 380,
+  "action": "target_cut",
+  "source_url": "https://price-target.com/weekly/2026-12-28/"
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "UBER",
+  "company": "Uber Technologies",
+  "firm": "Rosenblatt",
+  "rating_from": "Buy",
+  "rating_to": "Buy",
+  "pt_from": 95,
+  "pt_to": 90,
+  "action": "target_cut",
+  "source_url": "https://price-target.com/weekly/2026-12-28/"
+ },
+ {
+  "date": "2026-12-30",
+  "ticker": "RIO",
+  "company": "Rio Tinto",
+  "firm": "JPMorgan",
+  "rating_to": "Overweight",
+  "action": "upgrade",
+  "source_url": "https://www.theboombust.com/post/big-bank-ratings-wednesday-december-30-2026"
  },
  {
   "date": "2026-12-29",
