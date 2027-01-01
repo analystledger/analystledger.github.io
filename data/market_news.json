@@ -1,5 +1,61 @@
 [
  {
+  "id": "macro-sp500-ends-2026-up-6pct-weakest-since-2022-2026-12-31",
+  "date": "2026-12-31 21:00 UTC",
+  "impact": "high",
+  "category": "Macro & Fed",
+  "headline": "S&P 500 ends 2026 up just 6.1%, its weakest year since 2022, as yields hit 5.21%",
+  "summary": "The S&P 500 slipped 0.9% on the year's final session, its fourth straight daily decline, to finish 2026 up 6.1%, after three consecutive double-digit years; the Nasdaq gained 5.4% and the Dow 3% for the year. December was the index's fourth monthly loss in a row, the longest such streak since 2011, as the 10-year Treasury yield rose to 5.21% from 5.06% a day earlier and Brent crude jumped 7.1% to $90.33 on reports of possible new US strikes on Iran.",
+  "why": "Higher long-term borrowing costs and near-$90 oil weigh on valuations for growth and rate-sensitive sectors, and tech was the biggest drag on the final day, with Nvidia, Broadcom and Micron all lower. The early-2027 path hinges on the December jobs report due Jan. 8 and whether the Fed follows through on the further rate hikes that nearly all officials anticipated in the December minutes.",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "DIA",
+   "NVDA",
+   "FCX"
+  ],
+  "sources": [
+   {
+    "name": "AP (via WXXV)",
+    "url": "https://www.wxxv25.com/markets-slides-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent-2026/"
+   },
+   {
+    "name": "Stock Titan",
+    "url": "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
+   }
+  ]
+ },
+ {
+  "id": "autos-canada-vehicle-parts-tariff-35pct-2026-12-31",
+  "date": "2026-12-31 20:26 UTC",
+  "impact": "high",
+  "category": "Regulation & legal",
+  "headline": "Trump raises Canadian car and parts tariff to 35% from 25%, short of threatened 50%",
+  "summary": "President Trump signed a New Year's Eve proclamation raising tariffs on Canadian passenger vehicles and core auto parts to 35% from 25%, with USMCA-qualifying goods taxed only on their non-US content; the move stops short of the 50% rate he threatened in August for Jan. 1. The higher rate starts within a week of a Commerce Department Federal Register notice, and a separate action would cap duties at 10% for automakers that commit to US manufacturing investments by the end of 2027; Ford and Stellantis traded within about 0.6% of their closes after hours.",
+  "why": "Ford, GM and Stellantis run integrated plants across the border, so the increase bears on their costs and on parts suppliers, though content exemptions hold the current effective rate near 6% and limit the immediate hit. Timing is unclear until Commerce publishes its notice, and Canada called the tariffs unjustified while Democrats, who control Congress from Jan. 3, plan to try to curb them.",
+  "tickers": [
+   "GM",
+   "F",
+   "STLA",
+   "TM",
+   "HMC"
+  ],
+  "sources": [
+   {
+    "name": "CP24 (Reuters, Canadian Press)",
+    "url": "https://www.cp24.com/news/canada/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25/"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+   },
+   {
+    "name": "The Detroit News (via Spokesman-Review)",
+    "url": "https://www.spokesman.com/stories/2026/dec/31/trump-announces-new-35-canadian-auto-tariffs-sets-/"
+   }
+  ]
+ },
+ {
   "id": "airlines-cruise-slide-as-brent-tops-89-2026-12-31",
   "date": "2026-12-31 14:30 UTC",
   "impact": "high",
