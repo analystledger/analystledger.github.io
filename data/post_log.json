@@ -1473,5 +1473,17 @@
  "digest-2027-01-01-01": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "news-macro-sp500-ends-2026-up-6pct-weakest-since-2022-2026-12-31": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
+ },
+ "news-autos-canada-vehicle-parts-tariff-35pct-2026-12-31": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }

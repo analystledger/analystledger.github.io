@@ -1,33 +1,5 @@
 [
  {
-  "id": "news-market-black-friday-futures-ai-rebound-2026-11-27",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Nasdaq futures +2% into Black Friday",
-  "card_lines": [
-   "Nasdaq-100 futures up ~2% before 1 p.m. ET close",
-   "$NVDA up nearly 4%, $MU ~6% premarket",
-   "10-yr yield ~4.84%; Brent near $92 on Houthi strikes"
-  ],
-  "short": "Nasdaq-100 futures rose about 2% ahead of Friday's shortened session as chip stocks rebounded: Nvidia up nearly 4%, Micron ~6% premarket. Brent near $92 on Houthi strikes. https://analystledger.com/news.html #stocks #AI",
-  "long": "Wall Street reopens after Thanksgiving with a holiday-shortened session that tests whether this week's AI-led selloff has run its course.\n\n• Nasdaq-100 futures up about 2%, S&P 500 futures up roughly 1.5%-1.7%, Dow futures about 1%\n• Nvidia up nearly 4% and Micron about 6% premarket; 10-year yield near 4.84%\n• Brent crude around $92 after Houthi attacks on Saudi energy sites; stocks close at 1 p.m. ET\n\nSources: https://analystledger.com/news.html\n\n#stocks #AI #AnalystLedger",
-  "posted_utc": "2026-11-27 20:18"
- },
- {
-  "id": "news-nvda-southeast-asia-shipment-halt-2026-11-26",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Nvidia halts SE Asia AI server shipments",
-  "card_lines": [
-   "$NVDA pauses shipments to 4 SE Asian markets (FT)",
-   "$DELL, $SMCI told customers orders not authorized",
-   "Singapore unit billed $104B in 2025, up 72%"
-  ],
-  "short": "Nvidia told partners to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia amid tighter US export curbs, per the FT; its Singapore unit billed $104B in 2025. https://analystledger.com/news.html #Nvidia #chips",
-  "long": "A Financial Times report puts a fast-growing outlet for AI hardware in question just as investors reassess AI spending.\n\n• Nvidia asked partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia\n• Dell and Supermicro told customers there their orders will not be authorized\n• Nvidia booked $104 billion through its Singapore subsidiary in 2025, up 72%; unclear if the pause is temporary\n\nSources: https://analystledger.com/news.html\n\n#Nvidia #semiconductors #AnalystLedger",
-  "posted_utc": "2026-11-27 12:49"
- },
- {
   "id": "options-2026-11-27",
   "status": "posted",
   "kicker": "Weekly options watch",
@@ -1408,7 +1380,7 @@
  },
  {
   "id": "news-macro-sp500-ends-2026-up-6pct-weakest-since-2022-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "S&P 500 ends 2026 up 6.1%, weakest since 2022",
   "card_lines": [
@@ -1417,11 +1389,12 @@
    "10-year yield 5.21%; Brent up 7.1% to $90.33"
   ],
   "short": "The S&P 500 closed 2026 up 6.1%, its weakest year since 2022, after a fourth straight monthly loss. The 10-year yield ended at 5.21% and Brent jumped 7.1% to $90.33. https://analystledger.com/news.html #StockMarket #Stocks",
-  "long": "Wall Street closed a difficult 2026 with its smallest annual gain in four years, as rising yields and oil weighed on stocks into the finish.\n\n- The S&P 500 fell 0.9% on Dec. 31 and ended the year up 6.1%; the Nasdaq gained 5.4% and the Dow 3%\n- December was the S&P 500's fourth straight monthly loss, the longest run since 2011\n- The 10-year Treasury yield rose to 5.21% and Brent crude climbed 7.1% to $90.33 a barrel\n\nSources: https://analystledger.com/news.html\n#StockMarket #Stocks"
+  "long": "Wall Street closed a difficult 2026 with its smallest annual gain in four years, as rising yields and oil weighed on stocks into the finish.\n\n- The S&P 500 fell 0.9% on Dec. 31 and ended the year up 6.1%; the Nasdaq gained 5.4% and the Dow 3%\n- December was the S&P 500's fourth straight monthly loss, the longest run since 2011\n- The 10-year Treasury yield rose to 5.21% and Brent crude climbed 7.1% to $90.33 a barrel\n\nSources: https://analystledger.com/news.html\n#StockMarket #Stocks",
+  "posted_utc": "2027-01-01 12:51"
  },
  {
   "id": "news-autos-canada-vehicle-parts-tariff-35pct-2026-12-31",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Market news",
   "title": "Canada auto tariff rises to 35% from 25%",
   "card_lines": [
@@ -1430,6 +1403,7 @@
    "10% cap for US investment pledges; $GM $F $STLA"
   ],
   "short": "Trump raised tariffs on Canadian cars and core auto parts to 35% from 25%, short of the 50% he threatened. A 10% cap is offered for automakers pledging US investment by end-2027. https://analystledger.com/news.html #Tariffs #Autos",
-  "long": "A New Year's Eve proclamation escalates the US-Canada auto trade fight, with Detroit automakers' cross-border supply chains most exposed.\n\n- Tariffs on Canadian passenger vehicles and core parts rise to 35% from 25%; USMCA goods are taxed only on non-US content\n- The rate starts within a week of a Commerce Department notice, with no date yet set\n- A separate action caps duties at 10% for automakers committing to US manufacturing investment by end-2027\n\nSources: https://analystledger.com/news.html\n#Tariffs #Autos"
+  "long": "A New Year's Eve proclamation escalates the US-Canada auto trade fight, with Detroit automakers' cross-border supply chains most exposed.\n\n- Tariffs on Canadian passenger vehicles and core parts rise to 35% from 25%; USMCA goods are taxed only on non-US content\n- The rate starts within a week of a Commerce Department notice, with no date yet set\n- A separate action caps duties at 10% for automakers committing to US manufacturing investment by end-2027\n\nSources: https://analystledger.com/news.html\n#Tariffs #Autos",
+  "posted_utc": "2027-01-01 12:51"
  }
 ]
