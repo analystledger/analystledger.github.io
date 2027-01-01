@@ -738,13 +738,6 @@
    "year": null
   },
   {
-   "date": "2027-01-28",
-   "ticker": "WERN",
-   "hour": "amc",
-   "quarter": null,
-   "year": null
-  },
-  {
    "date": "2027-01-29",
    "ticker": "AON",
    "hour": "",
@@ -3421,13 +3414,6 @@
   {
    "date": "2027-02-22",
    "ticker": "KEYS",
-   "hour": "",
-   "quarter": null,
-   "year": null
-  },
-  {
-   "date": "2027-02-22",
-   "ticker": "KTOS",
    "hour": "",
    "quarter": null,
    "year": null
