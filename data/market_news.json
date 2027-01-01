@@ -1,5 +1,82 @@
 [
  {
+  "id": "byd-2026-sales-flat-overseas-up-77pct-2027-01-01",
+  "date": "2027-01-01 09:30 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "BYD's 2026 sales stall at 4.61 million as a 77% overseas jump masks softness at home",
+  "summary": "BYD sold 4,605,774 new-energy vehicles in 2026, up just 0.07% from 4,602,436 in 2025, as passenger-car sales slipped 0.3% while overseas passenger and pickup sales rose 76.5% to about 1.85 million. December sales of 483,860 were up 15.1% year on year but down 3.3% from November; a company spokesman posted the figures on Weibo while US markets were shut for the New Year holiday.",
+  "why": "The flat year is a benchmark for Tesla, which reports fourth-quarter deliveries on Jan. 2 against a company-compiled consensus of about 481,900 vehicles, and a gauge of how hard price competition in China's EV market is biting. BYD had not yet filed its detailed exchange report, so the battery-electric versus plug-in hybrid mix and the exact domestic volume are still to be confirmed.",
+  "tickers": [
+   "BYDDY",
+   "TSLA"
+  ],
+  "sources": [
+   {
+    "name": "CnEVPost",
+    "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+   },
+   {
+    "name": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2"
+   }
+  ]
+ },
+ {
+  "id": "iran-us-denies-new-strikes-talks-sunday-2027-01-01",
+  "date": "2027-01-01 04:58 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "US denies new strikes on Iran after overnight blasts as regional talks are eyed for Sunday",
+  "summary": "US Central Command denied carrying out new strikes after residents reported explosions early Friday in Bandar Abbas, on Qeshm Island and near Isfahan, with Iranian officials reporting no damage, while President Trump said nothing was imminent but that Iran was misbehaving. Iran's Foreign Ministry said it would host the foreign ministers of Saudi Arabia, Egypt, Turkey, Qatar and Pakistan, reportedly on Jan. 3, after Brent crude rose more than 5% to around $90 a barrel on Thursday on strike reports.",
+  "why": "Oil producers such as Exxon Mobil and Chevron, along with airlines and cruise lines, are most exposed to the next swing in crude when US markets reopen on Jan. 4. Iran's claims that more tankers hit mines near Hormuz have not been independently verified, no decision on strikes has been announced and attendance at the talks is unconfirmed, leaving the weekend meeting as the key signpost.",
+  "tickers": [
+   "XOM",
+   "CVX",
+   "UAL",
+   "DAL",
+   "CCL"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east"
+   },
+   {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+   },
+   {
+    "name": "The Link Paper",
+    "url": "https://thelinkpaper.ca/no-american-strikes-in-iran-tonight-us-military-after-blasts-reported-in-bandar-abbas-qeshm/"
+   }
+  ]
+ },
+ {
+  "id": "xpev-nio-li-december-deliveries-q4-guidance-2027-01-01",
+  "date": "2027-01-01 02:28 UTC",
+  "impact": "medium",
+  "category": "Other",
+  "headline": "Xpeng December deliveries jump 61% while Nio and Li Auto slip yet top Q4 guidance",
+  "summary": "Xpeng delivered a record 60,252 vehicles in December, up 60.6% year on year, taking fourth-quarter volume to 170,530, inside its 169,000-174,000 guidance, while Nio's 35,581 (down 26.1%) and Li Auto's 41,553 (down 6.1%) both fell from a year earlier. Nio's quarterly total of 104,150 and Li Auto's 115,828 each edged past the top of their guidance ranges; the US-listed shares first trade on the figures when markets reopen on Jan. 4.",
+  "why": "Full-year totals show the US-listed Chinese EV startups diverging, with Nio up 24.1% to 404,451 vehicles, Xpeng up 5.9% to 454,897 and Li Auto up 0.7% to 409,264, while Hong Kong-listed rival Leapmotor passed 1 million. Delivery counts say little about pricing and margins, which come with fourth-quarter results, and first-quarter volume guidance has not yet been published.",
+  "tickers": [
+   "XPEV",
+   "NIO",
+   "LI"
+  ],
+  "sources": [
+   {
+    "name": "CnEVPost",
+    "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+   },
+   {
+    "name": "CnEVPost (Xpeng)",
+    "url": "https://cnevpost.com/2027/01/01/xpeng-deliveries-dec-2026/"
+   }
+  ]
+ },
+ {
   "id": "macro-sp500-ends-2026-up-6pct-weakest-since-2022-2026-12-31",
   "date": "2026-12-31 21:00 UTC",
   "impact": "high",
