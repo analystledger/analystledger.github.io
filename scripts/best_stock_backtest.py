@@ -55,8 +55,13 @@ def adj_series(t):
             r.raise_for_status()
             res = r.json()["chart"]["result"][0]
             adj = res["indicators"]["adjclose"][0]["adjclose"]
-            return {datetime.fromtimestamp(ts, timezone.utc).date().isoformat(): float(a)
-                    for ts, a in zip(res.get("timestamp") or [], adj) if a}
+            out = {datetime.fromtimestamp(ts, timezone.utc).date().isoformat(): float(a)
+                   for ts, a in zip(res.get("timestamp") or [], adj) if a}
+            if len(out) < 100 and attempt < 2:
+                print("short series, retrying", t, len(out))
+                time.sleep(3)
+                continue
+            return out
         except Exception as e:  # noqa: BLE001
             print("retry", t, e)
             time.sleep(2)
@@ -65,7 +70,10 @@ def adj_series(t):
 
 def main():
     tickers = sorted({t for v in LEADERS.values() for t in v} | {"SPY"})
-    data = {t: adj_series(t) for t in tickers}
+    data = {}
+    for t in tickers:
+        data[t] = adj_series(t)
+        time.sleep(0.7)
     for t in tickers:
         print(t, len(data[t]), "days")
     spy = data["SPY"]
