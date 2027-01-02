@@ -1,5 +1,35 @@
 [
  {
+  "id": "crypto-us-israel-resume-iran-strikes-btc-drops-2027-01-01",
+  "date": "2027-01-01 22:41 UTC",
+  "impact": "high",
+  "category": "Sector alert",
+  "headline": "Bitcoin drops about 5% below $47,000 as US and Israel resume strikes on Iran",
+  "summary": "President Trump said late Friday that the US had launched missile, air and drone attacks on Iran, and Israel's military said it joined in an operation aimed at Iran's nuclear and military capabilities, the first such strikes in more than three months, according to Reuters; Iran fired missiles toward Israel in response. Bitcoin slid from above $51,000 on Dec. 31 to about $46,500 on Bitstamp, down roughly 5%, while Ether, XRP and Solana fell about 3% to 7% and CoinGlass data showed more than $465 million in liquidations over 24 hours, according to crypto outlets Bitcoin.com and Coinpedia.",
+  "why": "Affected group: crypto-linked stocks, including exchanges COIN and HOOD, bitcoin treasury MSTR, miners MARA and the spot bitcoin ETF IBIT, which cannot react until US markets reopen on Jan. 4, with oil producers and airlines also exposed. The key open questions are how long the operation lasts, which Trump said is not finished, and whether Iran's retaliation reaches shipping in the Strait of Hormuz.",
+  "tickers": [
+   "COIN",
+   "MSTR",
+   "HOOD",
+   "MARA",
+   "IBIT"
+  ],
+  "sources": [
+   {
+    "name": "Business Recorder (Reuters)",
+    "url": "https://www.brecorder.com/news/40456440/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting"
+   },
+   {
+    "name": "Bitcoin.com News",
+    "url": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+   },
+   {
+    "name": "Coinpedia",
+    "url": "https://coinpedia.org/news/us-strikes-iran-again-sending-oil-higher-and-bitcoin-below-47k/"
+   }
+  ]
+ },
+ {
   "id": "byd-2026-sales-flat-overseas-up-77pct-2027-01-01",
   "date": "2027-01-01 09:30 UTC",
   "impact": "medium",
