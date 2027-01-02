@@ -1405,5 +1405,19 @@
   "short": "Trump raised tariffs on Canadian cars and core auto parts to 35% from 25%, short of the 50% he threatened. A 10% cap is offered for automakers pledging US investment by end-2027. https://analystledger.com/news.html #Tariffs #Autos",
   "long": "A New Year's Eve proclamation escalates the US-Canada auto trade fight, with Detroit automakers' cross-border supply chains most exposed.\n\n- Tariffs on Canadian passenger vehicles and core parts rise to 35% from 25%; USMCA goods are taxed only on non-US content\n- The rate starts within a week of a Commerce Department notice, with no date yet set\n- A separate action caps duties at 10% for automakers committing to US manufacturing investment by end-2027\n\nSources: https://analystledger.com/news.html\n#Tariffs #Autos",
   "posted_utc": "2027-01-01 12:51"
+ },
+ {
+  "id": "options-2027-01-02",
+  "status": "pending",
+  "kicker": "Weekly options watch",
+  "title": "Options watch: $JEF, $MSM, $BHP",
+  "card_lines": [
+   "$JEF: ~8.5% implied; Jan 6",
+   "$MSM: ~7.4% implied; Jan 6",
+   "$BHP: ~5.5% implied; Jan 5"
+  ],
+  "short": "Options watch: $JEF ~8.5% (Jan 6), $MSM ~7.4% (Jan 6), $BHP ~5.5% (Jan 5). https://analystledger.com #options #stocks",
+  "long": "Weekly options watch: the at-the-money straddle shows how big a move the options market is pricing for each company's earnings next week.\n\n• $JEF (Jefferies Financial Group Inc.) reports Wed Jan 6 after the close. Options imply a move near ±8.5%.\n\n• $MSM (MSC Industrial Direct Company, ) reports Wed Jan 6 before the open. Options imply a move near ±7.4%.\n\n• $BHP (BHP Group Limited) reports Tue Jan 5. Options imply a move near ±5.5%.\n\nAlso on deck: $STZ (±5.2%).\n\nImplied moves are as of Jan 2 and change with option prices. Averages are the stock's typical one-day move after its recent reports.\n\nTrack every rating change free at https://analystledger.com\n\nEducational only — not investment advice.\n#options #stocks",
+  "source": "rules"
  }
 ]
