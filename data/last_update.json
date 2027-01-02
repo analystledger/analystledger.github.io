@@ -1,12 +1,14 @@
 {
- "updated_utc": "2027-01-01 21:50 UTC",
+ "updated_utc": "2027-01-02 02:52 UTC",
  "total_events": 1297,
- "new_events": 19,
+ "new_events": 0,
  "log": [
   "FMP: no FMP_API_KEY set - skipped",
   "Finnhub: no FINNHUB_API_KEY set - skipped",
   "News (Claude): 1297 events",
-  "Prices: 13 tickers updated, 13 rating prices filled, 0 failed",
+  "Prices: 825 tickers updated, 6 rating prices filled, 2 failed",
+  "  Yahoo IRDM: 'timestamp'; IRDM: HTTP 200 '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T'",
+  "  Yahoo RPID: 'timestamp'; RPID: HTTP 200 '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T'",
   "Alerts queued: 0 pending"
  ]
 }
