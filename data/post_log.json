@@ -1497,5 +1497,11 @@
  "digest-2027-01-01-18": {
   "facebook": "ok",
   "instagram": "ok"
+ },
+ "options-2027-01-02": {
+  "bluesky": "ok",
+  "mastodon": "ok",
+  "telegram": "ok",
+  "tiktok": "ok"
  }
 }

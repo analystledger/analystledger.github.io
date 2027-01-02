@@ -1,19 +1,5 @@
 [
  {
-  "id": "options-2026-11-27",
-  "status": "posted",
-  "kicker": "Weekly options watch",
-  "title": "Earnings week: Marvell, Salesforce, Dollar General",
-  "card_lines": [
-   "$MRVL: ~15.6% implied move on Dec 1 earnings",
-   "$CRM: ~11.5% implied vs ~8% avg; reports Dec 2",
-   "$DG: ~9.4% implied Dec 3 after Piper Sandler upgrade"
-  ],
-  "short": "Weekly options watch: $MRVL prices a ~15.6% earnings move (Dec 1), $CRM ~11.5% vs ~8% avg (Dec 2), $DG ~9.4% after a Piper upgrade (Dec 3). https://analystledger.com #options #stocks",
-  "long": "Weekly options watch: here is what the options market is pricing for the week of Nov 30, after VIX spiked near 40 on Nov 20 and eased to the high 20s as stocks rebounded.\n\n• $MRVL — reports Tue Dec 1 after the close. Options imply a move of about ±15.6%, well above its ~10% historical average reaction, a sign traders expect an outsized AI-chip print after a volatile month for semis.\n\n• $CRM — reports Wed Dec 2 after the close with an implied move near ±11.5%, versus a historical average around 8%. Last quarter the stock moved +23.8%, so the market is pricing a wider-than-usual range again.\n\n• $DG — reports Thu Dec 3 before the open with an implied move near ±9.4%. Piper Sandler upgraded the stock this week on our tracker, making it a read on budget-consumer demand going into the holidays.\n\nAlso on deck: $SNOW (±15%), $MDB (±17%), $OKTA (±16%), $ULTA and $KR.\n\nTrack every rating change free at https://analystledger.com\n\nEducational only — not investment advice.\n#options #stocks",
-  "posted_utc": "2026-11-27 20:18"
- },
- {
   "id": "news-rbrk-q3-beat-q4-outlook-selloff-2026-11-30",
   "status": "posted",
   "kicker": "Market news",
@@ -1408,7 +1394,7 @@
  },
  {
   "id": "options-2027-01-02",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Weekly options watch",
   "title": "Options watch: $JEF, $MSM, $BHP",
   "card_lines": [
@@ -1418,6 +1404,7 @@
   ],
   "short": "Options watch: $JEF ~8.5% (Jan 6), $MSM ~7.4% (Jan 6), $BHP ~5.5% (Jan 5). https://analystledger.com #options #stocks",
   "long": "Weekly options watch: the at-the-money straddle shows how big a move the options market is pricing for each company's earnings next week.\n\n• $JEF (Jefferies Financial Group Inc.) reports Wed Jan 6 after the close. Options imply a move near ±8.5%.\n\n• $MSM (MSC Industrial Direct Company, ) reports Wed Jan 6 before the open. Options imply a move near ±7.4%.\n\n• $BHP (BHP Group Limited) reports Tue Jan 5. Options imply a move near ±5.5%.\n\nAlso on deck: $STZ (±5.2%).\n\nImplied moves are as of Jan 2 and change with option prices. Averages are the stock's typical one-day move after its recent reports.\n\nTrack every rating change free at https://analystledger.com\n\nEducational only — not investment advice.\n#options #stocks",
-  "source": "rules"
+  "source": "rules",
+  "posted_utc": "2027-01-02 02:56"
  }
 ]
