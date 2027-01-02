@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earnings reactions: expected vs actual moves | Analyst Ledger</title>
+<meta name="description" content="How much stocks really moved after earnings, compared with the move the options market priced in, and how they drifted over the following month.">
+<meta property="og:title" content="Earnings reactions: expected vs actual moves | Analyst Ledger">
+<meta property="og:description" content="How much stocks really moved after earnings, compared with the move the options market priced in, and how they drifted over the following month.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://analystledger.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://analystledger.com/earnings.html">
+<link rel="alternate" hreflang="de" href="https://analystledger.com/de/earnings.html">
+<link rel="alternate" hreflang="sq" href="https://analystledger.com/sq/earnings.html">
+<link rel="alternate" hreflang="sr" href="https://analystledger.com/sr/earnings.html">
+<link rel="alternate" hreflang="x-default" href="https://analystledger.com/earnings.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Analyst Ledger" href="feed.xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.ROOT = ""; window.AROOT = ""; window.LANG = "en"; window.TR = {}; window.T = function (s) { return window.TR[s] || s; };</script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b1730">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Analyst Ledger">
+</head>
+<body data-forms="https://formsubmit.co/ajax/urimbexheti+analystledger@gmail.com" data-kit-news="10256265" data-kit-academy="10256274">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"> Analyst Ledger</a>
+    <nav>
+      <a href="index.html">Latest</a>
+      
+      <details class="navdd">
+        <summary>Research<span class="car" aria-hidden="true">▾</span></summary>
+        <div class="navmenu">
+          <a href="analysts/index.html"><b>Analysts</b><span>Ratings and track records</span></a>
+          <a href="stocks/index.html"><b>Stocks</b><span>Consensus, targets and history</span></a>
+          <a href="investors.html"><b>Investors</b><span>Famous investors and articles</span></a>
+          <a href="wall-street.html"><b>Wall Street views</b><span>Goldman Sachs and other big banks&#39; outlooks</span></a>
+          <a href="drivers.html"><b>Stock drivers</b><span>What is pushing a stock up or down</span></a>
+          <a href="sectors.html"><b>Sector analysis</b><span>AI and other sectors: who depends on whom</span></a>
+        </div>
+      </details>
+      <a href="news.html">News</a>
+      <a href="learn.html">Learn &amp; tools</a>
+      <a href="academy.html">Academy</a>
+      <a href="ask.html">Ask AI</a>
+      <a href="strategies.html">AI strategies</a>
+      <a href="start.html">Open account</a>
+      <a href="about.html">About</a>
+    </nav>
+    <details class="langs">
+      <summary aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>EN<span class="car" aria-hidden="true">▾</span></summary>
+      <div class="langmenu"><a href="earnings.html" hreflang="en" lang="en" class="on" aria-current="true"><b>EN</b> English</a><a href="de/earnings.html" hreflang="de" lang="de"><b>DE</b> Deutsch</a><a href="sq/earnings.html" hreflang="sq" lang="sq"><b>SQ</b> Shqip</a><a href="sr/earnings.html" hreflang="sr" lang="sr"><b>SR</b> Srpski</a></div>
+    </details>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search ticker, analyst, firm…" autocomplete="off" aria-label="Search">
+      <div id="qres" class="qres" hidden></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+
+
+
+<style>
+.er-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 22px}
+.er-kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.er-kpi b{display:block;font-size:30px;line-height:1.1}
+.er-kpi span{color:var(--muted);font-size:14px}
+.er h2{font-size:19px;margin:26px 0 8px}
+.er table{width:100%;border-collapse:collapse;font-size:14.5px}
+.er th,.er td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.er th:first-child,.er td:first-child,.er th:nth-child(2),.er td:nth-child(2){text-align:left}
+.er th{color:var(--muted);font-weight:600;font-size:13px}
+.er .up{color:#0a8a3a}.er .dn{color:#c0262d}
+.er .wrap{overflow-x:auto}
+.er-note{color:var(--muted);font-size:13.5px;margin-top:10px}
+</style>
+<section class="hero small">
+  <h1>Earnings reactions: expected vs actual moves</h1>
+  <p>Before each report we record the move the options market expects (the at-the-money straddle). Afterwards we record the real move and how the stock did against the S&amp;P 500 over the next 5 and 20 trading days. <a href="calendar.html">Upcoming reports →</a></p>
+</section>
+
+<div class="er">
+<div class="er-kpis">
+  <div class="er-kpi"><b>15</b><span>reports measured</span></div>
+  <div class="er-kpi"><b>±3.9%</b><span>typical (median) move the day after</span></div>
+  <div class="er-kpi"><b>9 / 14</b><span>earnings beats where the stock still fell</span></div>
+  <div class="er-kpi"><b>10 / 15</b><span>times the 20-day drift followed the first day&#39;s direction</span></div>
+  <div class="er-kpi"><b>—</b><span>Expected-move comparison starts with the next reports</span></div>
+</div>
+
+
+
+<h2>By stock</h2>
+<div class="wrap"><table>
+<tr><th>Stock</th><th></th><th>Reports</th><th>Median move</th><th>Up the next day</th><th>Avg. 20-day vs S&amp;P 500</th><th>Below expected</th></tr>
+<tr><td><a href="stocks/nvda.html"><b>NVDA</b></a></td><td></td><td>5</td><td>±3.1%</td><td>1 / 5</td><td class="dn">-3.8%</td><td>—</td></tr><tr><td><a href="stocks/aapl.html"><b>AAPL</b></a></td><td></td><td>4</td><td>±1.8%</td><td>2 / 4</td><td class="up">+3.1%</td><td>—</td></tr><tr><td><a href="stocks/msft.html"><b>MSFT</b></a></td><td></td><td>4</td><td>±7.0%</td><td>1 / 4</td><td class="dn">-0.5%</td><td>—</td></tr><tr><td><a href="stocks/crwv.html"><b>CRWV</b></a></td><td></td><td>2</td><td>±15.3%</td><td>1 / 2</td><td class="dn">-13.0%</td><td>—</td></tr>
+</table></div>
+
+<h2>Every report</h2>
+<div class="wrap"><table>
+<tr><th>Stock</th><th>Report</th><th>EPS vs estimate</th><th>Expected move</th><th>Actual move</th><th>5 days vs S&amp;P 500</th><th>20 days vs S&amp;P 500</th></tr>
+<tr><td><a href="stocks/nvda.html"><b>NVDA</b></a></td><td>2026-11-17</td>
+<td><span class="up">+8.5%</span></td>
+<td>—</td>
+<td class="dn">-2.9%</td>
+<td><span class="up">+0.8%</span></td>
+<td><span class="dn">-7.2%</span></td></tr><tr><td><a href="stocks/nvda.html"><b>NVDA</b></a></td><td>2026-08-26</td>
+<td><span class="up">+6.2%</span></td>
+<td>—</td>
+<td class="up">+8.7%</td>
+<td><span class="dn">-0.1%</span></td>
+<td><span class="dn">-1.3%</span></td></tr><tr><td><a href="stocks/crwv.html"><b>CRWV</b></a></td><td>2026-08-11</td>
+<td><span class="up">+19.1%</span></td>
+<td>—</td>
+<td class="up">+19.3%</td>
+<td><span class="dn">-15.2%</span></td>
+<td><span class="dn">-15.4%</span></td></tr><tr><td><a href="stocks/aapl.html"><b>AAPL</b></a></td><td>2026-07-30</td>
+<td><span class="up">+6.9%</span></td>
+<td>—</td>
+<td class="dn">-7.3%</td>
+<td><span class="dn">-2.1%</span></td>
+<td><span class="up">+0.5%</span></td></tr><tr><td><a href="stocks/msft.html"><b>MSFT</b></a></td><td>2026-07-29</td>
+<td><span class="up">+12.1%</span></td>
+<td>—</td>
+<td class="up">+15.5%</td>
+<td><span class="up">+7.2%</span></td>
+<td><span class="up">+8.0%</span></td></tr><tr><td><a href="stocks/nvda.html"><b>NVDA</b></a></td><td>2026-05-20</td>
+<td><span class="up">+6.2%</span></td>
+<td>—</td>
+<td class="dn">-1.8%</td>
+<td><span class="dn">-5.7%</span></td>
+<td><span class="dn">-5.2%</span></td></tr><tr><td><a href="stocks/crwv.html"><b>CRWV</b></a></td><td>2026-05-07</td>
+<td><span class="dn">-53.8%</span></td>
+<td>—</td>
+<td class="dn">-11.4%</td>
+<td><span class="dn">-6.2%</span></td>
+<td><span class="dn">-10.5%</span></td></tr><tr><td><a href="stocks/aapl.html"><b>AAPL</b></a></td><td>2026-04-30</td>
+<td><span class="up">+3.6%</span></td>
+<td>—</td>
+<td class="up">+3.2%</td>
+<td><span class="up">+2.4%</span></td>
+<td><span class="up">+4.1%</span></td></tr><tr><td><a href="stocks/msft.html"><b>MSFT</b></a></td><td>2026-04-29</td>
+<td><span class="up">+4.9%</span></td>
+<td>—</td>
+<td class="dn">-3.9%</td>
+<td><span class="up">+1.4%</span></td>
+<td><span class="up">+5.1%</span></td></tr><tr><td><a href="stocks/nvda.html"><b>NVDA</b></a></td><td>2026-02-25</td>
+<td><span class="up">+8.0%</span></td>
+<td>—</td>
+<td class="dn">-5.5%</td>
+<td><span class="up">+0.3%</span></td>
+<td><span class="dn">-1.0%</span></td></tr><tr><td><a href="stocks/aapl.html"><b>AAPL</b></a></td><td>2026-01-29</td>
+<td><span class="up">+6.8%</span></td>
+<td>—</td>
+<td class="up">+0.5%</td>
+<td><span class="up">+7.4%</span></td>
+<td><span class="up">+2.8%</span></td></tr><tr><td><a href="stocks/msft.html"><b>MSFT</b></a></td><td>2026-01-28</td>
+<td><span class="up">+7.2%</span></td>
+<td>—</td>
+<td class="dn">-10.0%</td>
+<td><span class="dn">-6.8%</span></td>
+<td><span class="dn">-8.2%</span></td></tr><tr><td><a href="stocks/nvda.html"><b>NVDA</b></a></td><td>2025-11-19</td>
+<td><span class="up">+6.6%</span></td>
+<td>—</td>
+<td class="dn">-3.1%</td>
+<td><span class="dn">-6.7%</span></td>
+<td><span class="dn">-4.1%</span></td></tr><tr><td><a href="stocks/aapl.html"><b>AAPL</b></a></td><td>2025-10-30</td>
+<td><span class="up">+5.7%</span></td>
+<td>—</td>
+<td class="dn">-0.4%</td>
+<td><span class="up">+0.9%</span></td>
+<td><span class="up">+5.0%</span></td></tr><tr><td><a href="stocks/msft.html"><b>MSFT</b></a></td><td>2025-10-29</td>
+<td><span class="up">+12.8%</span></td>
+<td>—</td>
+<td class="dn">-2.9%</td>
+<td><span class="dn">-4.0%</span></td>
+<td><span class="dn">-6.9%</span></td></tr>
+</table></div>
+
+<p class="er-note">Expected move: price of the at-the-money call plus put for the first expiry after the report, divided by the share price, taken at the last close before the report. Actual move: closing price after the report against the close before it. Drift: return over 5 and 20 trading days after the reaction day, minus the S&amp;P 500 (SPY) over the same days. History before December 2026 has no expected move. Past reactions do not predict the next one. Educational only — not investment advice. Updated: 2027-01-02</p>
+</div>
+
+<section class="card signup" id="newsletter">
+  <div class="su-text">
+    <h2>The weekly analyst briefing — free</h2>
+    <p>Every Saturday: the week&#39;s most important upgrades and downgrades, which analysts were right, what the big banks expect, and one options idea explained. No spam; unsubscribe anytime.</p>
+  </div>
+  <form class="su-form js-form" data-subject="Analyst Ledger newsletter sign-up" data-ok="Almost done! Check your inbox and click the link to confirm your subscription." data-err="Sorry, that did not work. Please try again in a minute.">
+    <input type="hidden" name="list" value="newsletter"><input type="hidden" name="language" value="en">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="su-row"><input type="email" name="email" required placeholder="Your email" aria-label="Your email"><button type="submit">Subscribe</button></div>
+    <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree to receive the weekly email and accept the <a href="privacy.html">privacy policy</a>.</span></label>
+    <p class="su-msg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap foot">
+  <p><strong>Disclaimer:</strong> Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.</p>
+  <p>1297 rating changes · 455 analysts · 830 stocks · Updated 2027-01-02 09:09 UTC · <a href="feed.xml">RSS</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+</footer>
+<script src="assets/app.js"></script>
+<script>
+window.AL_API = "https://analystledger-ask.analyst-ledger.workers.dev";
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }
+/* "Was this useful?" — anonymous yes/no votes (see the privacy page) */
+window.alFb = function (host, kind, ref) {
+  if (!window.AL_API || !host) return;
+  var d = document.createElement('div'); d.className = 'fb';
+  d.appendChild(document.createTextNode(T('Was this useful?') + ' '));
+  [['up', '👍 ' + T('Yes')], ['down', '👎 ' + T('No')]].forEach(function (v) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = v[1];
+    b.onclick = function () {
+      d.textContent = T('Thanks for the feedback!');
+      try { fetch(window.AL_API.replace(/\/$/, '') + '/api/feedback', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ kind: kind, ref: ref, vote: v[0], lang: window.LANG }) }); } catch (e) {}
+    };
+    d.appendChild(b);
+  });
+  host.appendChild(d);
+};
+document.querySelectorAll('article.lesson[id]').forEach(function (a) { window.alFb(a, 'lesson', a.id); });
+/* install button (shown only where the browser supports installing) */
+(function () {
+  var b = document.getElementById('al-install'), tip = document.getElementById('al-install-ios'), ev = null;
+  if (!b) return;
+  if (window.matchMedia('(display-mode: standalone)').matches) return;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; b.style.display = 'inline-block'; });
+  b.onclick = function () { if (ev) { ev.prompt(); ev = null; b.style.display = 'none'; } };
+  if (tip && /iphone|ipad|ipod/i.test(navigator.userAgent) && !navigator.standalone) tip.style.display = 'block';
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>
+</body>
+</html>

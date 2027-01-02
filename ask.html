@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Analyst Ledger: AI assistant for analyst ratings and options basics | Analyst Ledger</title>
+<meta name="description" content="Ask questions about analyst ratings, price targets, stocks and options in plain language. The assistant answers only from Analyst Ledger&#39;s published data. Educational only, not investment advice.">
+<meta property="og:title" content="Ask Analyst Ledger: AI assistant for analyst ratings and options basics | Analyst Ledger">
+<meta property="og:description" content="Ask questions about analyst ratings, price targets, stocks and options in plain language. The assistant answers only from Analyst Ledger&#39;s published data. Educational only, not investment advice.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://analystledger.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://analystledger.com/ask.html">
+<link rel="alternate" hreflang="de" href="https://analystledger.com/de/ask.html">
+<link rel="alternate" hreflang="sq" href="https://analystledger.com/sq/ask.html">
+<link rel="alternate" hreflang="sr" href="https://analystledger.com/sr/ask.html">
+<link rel="alternate" hreflang="x-default" href="https://analystledger.com/ask.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Analyst Ledger" href="feed.xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.ROOT = ""; window.AROOT = ""; window.LANG = "en"; window.TR = {}; window.T = function (s) { return window.TR[s] || s; };</script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b1730">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Analyst Ledger">
+</head>
+<body data-forms="https://formsubmit.co/ajax/urimbexheti+analystledger@gmail.com" data-kit-news="10256265" data-kit-academy="10256274">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"> Analyst Ledger</a>
+    <nav>
+      <a href="index.html">Latest</a>
+      
+      <details class="navdd">
+        <summary>Research<span class="car" aria-hidden="true">▾</span></summary>
+        <div class="navmenu">
+          <a href="analysts/index.html"><b>Analysts</b><span>Ratings and track records</span></a>
+          <a href="stocks/index.html"><b>Stocks</b><span>Consensus, targets and history</span></a>
+          <a href="investors.html"><b>Investors</b><span>Famous investors and articles</span></a>
+          <a href="wall-street.html"><b>Wall Street views</b><span>Goldman Sachs and other big banks&#39; outlooks</span></a>
+          <a href="drivers.html"><b>Stock drivers</b><span>What is pushing a stock up or down</span></a>
+          <a href="sectors.html"><b>Sector analysis</b><span>AI and other sectors: who depends on whom</span></a>
+        </div>
+      </details>
+      <a href="news.html">News</a>
+      <a href="learn.html">Learn &amp; tools</a>
+      <a href="academy.html">Academy</a>
+      <a href="ask.html">Ask AI</a>
+      <a href="strategies.html">AI strategies</a>
+      <a href="start.html">Open account</a>
+      <a href="about.html">About</a>
+    </nav>
+    <details class="langs">
+      <summary aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>EN<span class="car" aria-hidden="true">▾</span></summary>
+      <div class="langmenu"><a href="ask.html" hreflang="en" lang="en" class="on" aria-current="true"><b>EN</b> English</a><a href="de/ask.html" hreflang="de" lang="de"><b>DE</b> Deutsch</a><a href="sq/ask.html" hreflang="sq" lang="sq"><b>SQ</b> Shqip</a><a href="sr/ask.html" hreflang="sr" lang="sr"><b>SR</b> Srpski</a></div>
+    </details>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search ticker, analyst, firm…" autocomplete="off" aria-label="Search">
+      <div id="qres" class="qres" hidden></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+
+
+
+<style>
+.ask{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;height:min(640px,72vh);max-width:860px}
+.ask-log{flex:1;overflow:auto;padding:14px 14px 4px}
+.msg{max-width:88%;margin:0 0 10px;padding:9px 12px;border-radius:12px;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}
+.msg.bot{background:var(--bg);border:1px solid var(--line);border-top-left-radius:4px}
+.msg.me{background:var(--brand);color:#fff;margin-left:auto;border-top-right-radius:4px}
+.msg .src{display:block;margin-top:6px;font-size:13px}
+.msg .src a{margin-right:10px}
+.msg.wait{color:var(--muted);font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+.chips button{border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:16px;padding:5px 11px;font-size:13.5px;cursor:pointer}
+.chips button:hover{background:var(--brand);color:#fff}
+.ask form{display:flex;gap:8px;border-top:1px solid var(--line);padding:10px}
+.ask input{flex:1;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:16px;min-width:0}
+.ask form button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:0 16px;font-weight:600;cursor:pointer}
+.ask form button:disabled{opacity:.5;cursor:default}
+.note{font-size:13.5px;color:var(--muted);max-width:860px}
+</style>
+<section class="hero small">
+  <h1>Ask Analyst Ledger</h1>
+  <p>Ask about a stock&#39;s analyst ratings and price targets, a research firm, a market story or an options term. Answers come only from this site&#39;s published data and link to the page they used.</p>
+</section>
+<div class="ask" aria-label="Ask Analyst Ledger">
+  <div class="ask-log" id="ask-log" aria-live="polite"></div>
+  <div class="chips" id="ask-chips"></div>
+  <form id="ask-form" autocomplete="off"><input id="ask-q" maxlength="500" placeholder="e.g. What do analysts say about NVDA?" aria-label="Your question"><button id="ask-send">Ask</button></form>
+</div>
+<p class="note">Educational only: the assistant never gives buy or sell advice, can make mistakes, and does not know your situation — check the linked page before relying on an answer. Questions are sent to our AI service to be answered; we keep the question text (never your IP address or name) to improve the site. See the privacy page.</p>
+<script>
+(function(){
+var API="https://analystledger-ask.analyst-ledger.workers.dev", LANG="en", hist=[];
+var log=document.getElementById('ask-log'), f=document.getElementById('ask-form'), q=document.getElementById('ask-q'), send=document.getElementById('ask-send'), chips=document.getElementById('ask-chips');
+function add(cls,text){var m=document.createElement('div');m.className='msg '+cls;m.textContent=text;log.appendChild(m);log.scrollTop=log.scrollHeight;return m}
+function srcs(m,list){if(!list||!list.length)return;var s=document.createElement('span');s.className='src';s.appendChild(document.createTextNode("Sources:"+' '));
+  list.forEach(function(x){var a=document.createElement('a');var u=x.url;if(LANG!=='en'&&u.indexOf('https://analystledger.com/')===0)u=u.replace('https://analystledger.com/','https://analystledger.com/'+LANG+'/');a.href=u;a.textContent=x.title;s.appendChild(a)});m.appendChild(s)}
+add('bot',"Hi! Ask me about analyst ratings, price targets, a research firm, market news or an options term. I answer only from Analyst Ledger\u0027s data and never give buy or sell advice.");
+["What do analysts say about NVDA?","Which research firms are most accurate?","What is a covered call?","What is the Buffett test?"].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=function(){q.value=t;f.requestSubmit?f.requestSubmit():f.dispatchEvent(new Event('submit'))};chips.appendChild(b)});
+if(!API){q.disabled=true;send.disabled=true;add('bot',"The assistant is being set up and will be available soon.");return}
+f.addEventListener('submit',function(e){e.preventDefault();var text=q.value.trim();if(!text||send.disabled)return;
+  add('me',text);q.value='';send.disabled=true;chips.style.display='none';var w=add('bot wait',"Thinking\u2026");
+  fetch(API.replace(/\/$/,'')+'/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:text,lang:LANG,history:hist.slice(-4)})})
+  .then(function(r){return r.json().catch(function(){return {}})})
+  .then(function(j){w.remove();var ans=j.answer||"Sorry, something went wrong. Please try again.";var m=add('bot',ans);srcs(m,j.sources);if(!j.error&&window.alFb)window.alFb(m,'ask','answer');
+     if(!j.error){hist.push({role:'user',content:text},{role:'assistant',content:ans})}})
+  .catch(function(){w.remove();add('bot',"The assistant is not reachable right now. Please try again later.")})
+  .finally(function(){send.disabled=false;q.focus()});
+});
+})();
+</script>
+
+<section class="card signup" id="newsletter">
+  <div class="su-text">
+    <h2>The weekly analyst briefing — free</h2>
+    <p>Every Saturday: the week&#39;s most important upgrades and downgrades, which analysts were right, what the big banks expect, and one options idea explained. No spam; unsubscribe anytime.</p>
+  </div>
+  <form class="su-form js-form" data-subject="Analyst Ledger newsletter sign-up" data-ok="Almost done! Check your inbox and click the link to confirm your subscription." data-err="Sorry, that did not work. Please try again in a minute.">
+    <input type="hidden" name="list" value="newsletter"><input type="hidden" name="language" value="en">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="su-row"><input type="email" name="email" required placeholder="Your email" aria-label="Your email"><button type="submit">Subscribe</button></div>
+    <label class="su-consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree to receive the weekly email and accept the <a href="privacy.html">privacy policy</a>.</span></label>
+    <p class="su-msg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap foot">
+  <p><strong>Disclaimer:</strong> Analyst Ledger publishes factual records of publicly reported analyst rating and price-target changes for information only. Nothing here is investment advice or a recommendation to buy or sell any security. Data may be delayed or incomplete — always verify with the original source.</p>
+  <p>1297 rating changes · 455 analysts · 830 stocks · Updated 2027-01-02 09:09 UTC · <a href="feed.xml">RSS</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+</footer>
+<script src="assets/app.js"></script>
+<script>
+window.AL_API = "https://analystledger-ask.analyst-ledger.workers.dev";
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }
+/* "Was this useful?" — anonymous yes/no votes (see the privacy page) */
+window.alFb = function (host, kind, ref) {
+  if (!window.AL_API || !host) return;
+  var d = document.createElement('div'); d.className = 'fb';
+  d.appendChild(document.createTextNode(T('Was this useful?') + ' '));
+  [['up', '👍 ' + T('Yes')], ['down', '👎 ' + T('No')]].forEach(function (v) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = v[1];
+    b.onclick = function () {
+      d.textContent = T('Thanks for the feedback!');
+      try { fetch(window.AL_API.replace(/\/$/, '') + '/api/feedback', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ kind: kind, ref: ref, vote: v[0], lang: window.LANG }) }); } catch (e) {}
+    };
+    d.appendChild(b);
+  });
+  host.appendChild(d);
+};
+document.querySelectorAll('article.lesson[id]').forEach(function (a) { window.alFb(a, 'lesson', a.id); });
+/* install button (shown only where the browser supports installing) */
+(function () {
+  var b = document.getElementById('al-install'), tip = document.getElementById('al-install-ios'), ev = null;
+  if (!b) return;
+  if (window.matchMedia('(display-mode: standalone)').matches) return;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; b.style.display = 'inline-block'; });
+  b.onclick = function () { if (ev) { ev.prompt(); ev = null; b.style.display = 'none'; } };
+  if (tip && /iphone|ipad|ipod/i.test(navigator.userAgent) && !navigator.standalone) tip.style.display = 'block';
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9551f8685e2a4291b28148ee68642ab3"}'></script>
+</body>
+</html>

@@ -1,0 +1,1109 @@
+{
+ "updated": "2027-01-02",
+ "top_firms": [
+  "Northland",
+  "China Renaissance",
+  "MKM Partners",
+  "CICC",
+  "Summit Insights Group",
+  "New Street Research",
+  "Melius Research",
+  "Alembic Global",
+  "WestPark Capital",
+  "SVB Leerink"
+ ],
+ "stocks": {
+  "NBIS": {
+   "growth": null,
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": null,
+   "buffett_info_only": null,
+   "pass": true,
+   "note": "no growth data, judged on analysts only"
+  },
+  "COHR": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +49.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 4.7683,
+    "eps_prev": 1.2366,
+    "g": 285.6,
+    "basis": "12 months",
+    "pe": 50.2,
+    "peg": 0.18,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 50.2,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "NVDA": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +103.2% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 5
+   },
+   "peg_info_only": {
+    "eps": 9.3548,
+    "eps_prev": 4.1015,
+    "g": 128.1,
+    "basis": "12 months",
+    "pe": 14.4,
+    "peg": 0.11,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 14.4,
+    "failed": []
+   },
+   "pass": true,
+   "note": ""
+  },
+  "LLY": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +38.6% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 30.8697,
+    "eps_prev": 20.6098,
+    "g": 49.8,
+    "basis": "12 months",
+    "pe": 43.0,
+    "peg": 0.86,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 43.0,
+    "failed": [
+     "pe",
+     "de"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "JPM": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +8.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 24.5736,
+    "eps_prev": 21.6388,
+    "g": 13.6,
+    "basis": "12 months",
+    "pe": 12.4,
+    "peg": 0.91,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 12.4,
+    "failed": []
+   },
+   "pass": true,
+   "note": ""
+  },
+  "AMZN": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +12.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 4
+   },
+   "peg_info_only": {
+    "eps": 12.3322,
+    "eps_prev": 6.9981,
+    "g": 76.2,
+    "basis": "12 months",
+    "pe": 21.9,
+    "peg": 0.29,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 21.9,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "BMY": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +6.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": null,
+   "buffett_info_only": null,
+   "pass": true,
+   "note": ""
+  },
+  "GILD": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +6.8% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": -3.0879,
+    "eps_prev": 6.4828,
+    "g": -147.6,
+    "basis": "12 months",
+    "pe": null,
+    "peg": null,
+    "why": "loss"
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": null,
+    "failed": [
+     "pe",
+     "g",
+     "profit",
+     "de"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "RTX": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +11.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": null,
+   "buffett_info_only": null,
+   "pass": true,
+   "note": ""
+  },
+  "CSCO": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +24.4% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 4
+   },
+   "peg_info_only": {
+    "eps": 3.7604,
+    "eps_prev": 2.5965,
+    "g": 44.8,
+    "basis": "12 months",
+    "pe": 35.7,
+    "peg": 0.8,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 35.7,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "NFLX": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +11.8% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 3.5199,
+    "eps_prev": 2.4866,
+    "g": 41.6,
+    "basis": "12 months",
+    "pe": 17.7,
+    "peg": 0.43,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 17.7,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "CRM": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +13.4% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": {
+    "eps": 11.6768,
+    "eps_prev": 8.7752,
+    "g": 33.1,
+    "basis": "12 months",
+    "pe": 13.1,
+    "peg": 0.39,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 13.1,
+    "failed": []
+   },
+   "pass": true,
+   "note": ""
+  },
+  "USB": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +8.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 5.3682,
+    "eps_prev": 4.6106,
+    "g": 16.4,
+    "basis": "12 months",
+    "pe": 9.6,
+    "peg": 0.59,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 9.6,
+    "failed": []
+   },
+   "pass": true,
+   "note": ""
+  },
+  "PG": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +4.0% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 6.6575,
+    "eps_prev": 6.9641,
+    "g": -4.4,
+    "basis": "12 months",
+    "pe": 25.9,
+    "peg": null,
+    "why": "nogrowth"
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 25.9,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "KO": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +7.4% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 3.3911,
+    "eps_prev": 3.0206,
+    "g": 12.3,
+    "basis": "12 months",
+    "pe": 27.5,
+    "peg": 2.24,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 27.5,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "WMB": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q2 2026 +9.8% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 2.5086,
+    "eps_prev": 1.9829,
+    "g": 26.5,
+    "basis": "12 months",
+    "pe": 29.0,
+    "peg": 1.09,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 29.0,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "QQQ": {
+   "pass": true,
+   "note": "index fund, exempt"
+  },
+  "TSM": {
+   "growth": null,
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": null,
+   "buffett_info_only": null,
+   "pass": true,
+   "note": "no growth data, judged on analysts only"
+  },
+  "MRK": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +4.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": null,
+   "buffett_info_only": null,
+   "pass": true,
+   "note": ""
+  },
+  "CLS": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +82.5% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 10.2282,
+    "eps_prev": 5.8842,
+    "g": 73.8,
+    "basis": "12 months",
+    "pe": 21.9,
+    "peg": 0.3,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 21.9,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "PLTR": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +95.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 1.4255,
+    "eps_prev": 0.4256,
+    "g": 235.0,
+    "basis": "12 months",
+    "pe": 147.7,
+    "peg": 0.63,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 147.7,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "ALAB": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +153.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": {
+    "eps": 2.5061,
+    "eps_prev": 1.0803,
+    "g": 132.0,
+    "basis": "12 months",
+    "pe": 77.0,
+    "peg": 0.58,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 77.0,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "VST": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +27.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 8.0124,
+    "eps_prev": 3.4098,
+    "g": 135.0,
+    "basis": "12 months",
+    "pe": 17.3,
+    "peg": 0.13,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 17.3,
+    "failed": [
+     "pe",
+     "de"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "CTSH": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +4.6% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 5.7178,
+    "eps_prev": 4.7289,
+    "g": 20.9,
+    "basis": "12 months",
+    "pe": 10.8,
+    "peg": 0.52,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 10.8,
+    "failed": []
+   },
+   "pass": true,
+   "note": ""
+  },
+  "MET": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +18.2% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 7.6903,
+    "eps_prev": 5.69,
+    "g": 35.2,
+    "basis": "12 months",
+    "pe": 12.0,
+    "peg": 0.34,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Pass",
+    "pe": 12.0,
+    "failed": []
+   },
+   "pass": true,
+   "note": ""
+  },
+  "FAST": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +15.5% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 1.233,
+    "eps_prev": 1.0665,
+    "g": 15.6,
+    "basis": "12 months",
+    "pe": 41.2,
+    "peg": 2.64,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 41.2,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "ORLY": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +8.8% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 3.3367,
+    "eps_prev": 3.0585,
+    "g": 9.1,
+    "basis": "12 months",
+    "pe": 26.6,
+    "peg": 2.92,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 26.6,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "ORCL": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +29.6% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": {
+    "eps": 5.7384,
+    "eps_prev": 4.9887,
+    "g": 15.0,
+    "basis": "12 months",
+    "pe": 19.4,
+    "peg": 1.29,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 19.4,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "FTNT": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +20.5% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 3.0734,
+    "eps_prev": 2.5231,
+    "g": 21.8,
+    "basis": "12 months",
+    "pe": 69.5,
+    "peg": 3.19,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 69.5,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "APH": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +65.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 2.2965,
+    "eps_prev": 1.4793,
+    "g": 55.2,
+    "basis": "12 months",
+    "pe": 33.1,
+    "peg": 0.6,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 33.1,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "TXN": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +27.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 0
+   },
+   "peg_info_only": {
+    "eps": 7.7231,
+    "eps_prev": 5.4756,
+    "g": 41.0,
+    "basis": "12 months",
+    "pe": 36.7,
+    "peg": 0.9,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 36.7,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "SPY": {
+   "pass": true,
+   "note": "index fund, exempt"
+  },
+  "IWM": {
+   "pass": true,
+   "note": "index fund, exempt"
+  },
+  "TSLA": {
+   "growth": {
+    "ok": false,
+    "how": "revenue Q3 2026 -0.2% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 0.926,
+    "eps_prev": 1.4527,
+    "g": -36.3,
+    "basis": "12 months",
+    "pe": 421.2,
+    "peg": null,
+    "why": "nogrowth"
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 421.2,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   },
+   "pass": false,
+   "note": ""
+  },
+  "MU": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q2 2026 +345.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 3
+   },
+   "peg_info_only": {
+    "eps": 110.7679,
+    "eps_prev": 10.3918,
+    "g": 965.9,
+    "basis": "12 months",
+    "pe": 6.1,
+    "peg": 0.01,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 6.1,
+    "failed": [
+     "g"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "AAPL": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q2 2026 +16.4% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": {
+    "eps": 8.9825,
+    "eps_prev": 7.6121,
+    "g": 18.0,
+    "basis": "12 months",
+    "pe": 37.6,
+    "peg": 2.09,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 37.6,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "AMD": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +44.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 4
+   },
+   "peg_info_only": {
+    "eps": 4.587,
+    "eps_prev": 1.9904,
+    "g": 130.5,
+    "basis": "12 months",
+    "pe": 101.7,
+    "peg": 0.78,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 101.7,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "GOOGL": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +24.7% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 4
+   },
+   "peg_info_only": null,
+   "buffett_info_only": null,
+   "pass": true,
+   "note": ""
+  },
+  "META": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +26.1% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 3
+   },
+   "peg_info_only": {
+    "eps": 29.2456,
+    "eps_prev": 22.747,
+    "g": 28.6,
+    "basis": "12 months",
+    "pe": 24.0,
+    "peg": 0.84,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 24.0,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "MSFT": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +18.8% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 2
+   },
+   "peg_info_only": {
+    "eps": 19.1554,
+    "eps_prev": 14.0897,
+    "g": 36.0,
+    "basis": "12 months",
+    "pe": 23.9,
+    "peg": 0.66,
+    "why": null
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 23.9,
+    "failed": [
+     "pe"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "UBER": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +9.6% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 1
+   },
+   "peg_info_only": {
+    "eps": 1.69,
+    "eps_prev": 8.1158,
+    "g": -79.2,
+    "basis": "12 months",
+    "pe": 34.5,
+    "peg": null,
+    "why": "nogrowth"
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": 34.5,
+    "failed": [
+     "pe",
+     "g"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  "INTC": {
+   "growth": {
+    "ok": true,
+    "how": "revenue Q3 2026 +20.9% vs a year earlier"
+   },
+   "analysts": {
+    "ok": true,
+    "sells": [],
+    "downgrades": [],
+    "top_firm_buys": 3
+   },
+   "peg_info_only": {
+    "eps": -2.2672,
+    "eps_prev": 0.0373,
+    "g": -6176.8,
+    "basis": "12 months",
+    "pe": null,
+    "peg": null,
+    "why": "loss"
+   },
+   "buffett_info_only": {
+    "result": "Fail",
+    "pe": null,
+    "failed": [
+     "pe",
+     "g",
+     "profit"
+    ]
+   },
+   "pass": true,
+   "note": ""
+  }
+ }
+}
