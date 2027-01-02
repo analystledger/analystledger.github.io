@@ -1,19 +1,5 @@
 [
  {
-  "id": "news-rbrk-q3-beat-q4-outlook-selloff-2026-11-30",
-  "status": "posted",
-  "kicker": "Market news",
-  "title": "Rubrik beats, raises, then drops 14%",
-  "card_lines": [
-   "$RBRK Q3 revenue $461.5M, +32% YoY vs ~$430M est.",
-   "Adj. EPS $0.27 vs $0.08 consensus",
-   "Q4 guide $456M-$458M implies sequential dip"
-  ],
-  "short": "Rubrik topped Q3 forecasts with $461.5M revenue (+32%) and raised FY guidance, yet $RBRK fell 14%+ after hours as its Q4 outlook implies a sequential revenue dip. https://analystledger.com/news.html #Rubrik #earnings",
-  "long": "Rubrik's results show how little room for error AI-linked software stocks have after a strong year.\n\n• Fiscal Q3 revenue rose 32% to $461.5M vs about $430M expected; adjusted EPS $0.27 vs $0.08\n• Full-year revenue guidance raised to $1.732B-$1.734B\n• Q4 revenue guide of $456M-$458M implies a sequential decline; shares fell more than 14% after hours\n\nSources: https://analystledger.com/news.html\n\n#Rubrik #earnings #AnalystLedger",
-  "posted_utc": "2026-12-01 12:50"
- },
- {
   "id": "news-be-spacex-starbase-fuel-cell-filing-2026-11-30",
   "status": "posted",
   "kicker": "Market news",
@@ -1409,7 +1395,7 @@
  },
  {
   "id": "news-crypto-us-israel-resume-iran-strikes-btc-drops-2027-01-01",
-  "status": "pending",
+  "status": "posted",
   "kicker": "Sector alert",
   "title": "Bitcoin falls 5% as Iran strikes resume",
   "card_lines": [
@@ -1418,6 +1404,7 @@
    "Crypto liquidations top $465M in 24 hours"
   ],
   "short": "Sector alert: US and Israel resume strikes on Iran. Bitcoin drops about 5% to near $46,500; crypto stocks $COIN $MSTR $IBIT reopen Monday. https://analystledger.com/news.html #crypto #stocks",
-  "long": "Sector alert for crypto and crypto-linked stocks.\n\nThe US and Israel resumed strikes on Iran late Friday, the first in more than three months, Reuters reported, and Iran fired missiles toward Israel.\n\n• Bitcoin fell from above $51,000 on Dec. 31 to about $46,500\n• Ether, XRP and Solana dropped roughly 3% to 7%\n• Liquidations topped $465M in 24 hours (CoinGlass)\n• Affected group: $COIN, $HOOD, $MSTR, $MARA, $IBIT\n\nNot known: how long the operation lasts; US stocks only react when markets reopen Jan. 4.\n\nSources: https://analystledger.com/news.html\n\n#crypto #bitcoin #stocks #AnalystLedger"
+  "long": "Sector alert for crypto and crypto-linked stocks.\n\nThe US and Israel resumed strikes on Iran late Friday, the first in more than three months, Reuters reported, and Iran fired missiles toward Israel.\n\n• Bitcoin fell from above $51,000 on Dec. 31 to about $46,500\n• Ether, XRP and Solana dropped roughly 3% to 7%\n• Liquidations topped $465M in 24 hours (CoinGlass)\n• Affected group: $COIN, $HOOD, $MSTR, $MARA, $IBIT\n\nNot known: how long the operation lasts; US stocks only react when markets reopen Jan. 4.\n\nSources: https://analystledger.com/news.html\n\n#crypto #bitcoin #stocks #AnalystLedger",
+  "posted_utc": "2027-01-02 09:13"
  }
 ]
